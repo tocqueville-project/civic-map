@@ -1,0 +1,706 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-hi
+name: Hawaii
+kind: state
+state: HI
+census:
+  geoid: '15'
+law:
+- what: statutes
+  name: Hawaii Revised Statutes
+  publisher: Hawaii Legislative Reference Bureau
+  url: https://data.capitol.hawaii.gov/hrscurrent/
+  contents: https://data.capitol.hawaii.gov/hrscurrent/
+  unit: section (one .htm file per section; some sections split into sub-range files like HRS_0001-0004_0005.htm)
+  link_pattern: https://data.capitol.hawaii.gov/hrscurrent/Vol{VOL}_Ch{FIRST}-{LAST}{S}/{CHAPDIR}/HRS_{CHAP4}-{SECTION}.htm — e.g. Vol01_Ch0001-0042F/HRS0001/HRS_0001-0001.htm, Vol04_Ch0201-0257/HRS0205/HRS_0205-0001.htm; CHAPDIR = 'HRS' + 4-digit chapter (HRS0001, HRS0205)
+  example: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0001/HRS_0001-0001.htm
+  pages: 14 volume folders (section count not stated on site)
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+  crawl_delay: 'disallows (robots.txt contains ''Disallow: /*.htm$'' — forbids crawling .htm pages, which are all the statute files)'
+  blocks: none found for reading (site serves pages normally), but robots.txt explicitly disallows .htm pages for crawlers
+  note: The given address is the capitol's plain directory listing of the HRS — all sections live as individual .htm files in volume/chapter folders dated 2026-01-06 (currency not stated explicitly; folder dates noted). The robots.txt disallow applies to the .htm files themselves, which covers essentially the entire code — weigh this before any automated crawl.
+  source: https://data.capitol.hawaii.gov/hrscurrent/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-hi/hrs
+    sections: 22970
+    current_to: Legislative Reference Bureau's current HRS files as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Hawaii Administrative Rules
+  url: https://ltgov.hawaii.gov/the-office/administrative-rules/
+  contents: https://ltgov.hawaii.gov/the-office/administrative-rules/
+  unit: rule chapter as one PDF
+  link_pattern: 'No single pattern — Hawaii has no unified online admin code; rules are published as chapter PDFs on each agency''s own site. Examples: DLNR publishes at https://dlnr.hawaii.gov/wp-content/uploads/.../HAR-13-5-...pdf (chapter 13-5); DOH publishes at https://health.hawaii.gov/{branch}/files/.../{CHAPTER}.pdf (chapter 11-263.1).'
+  example: https://dev-dlnr.hawaii.gov/occl/files/2013/08/HAR-13-5-2021.pdf
+  pages: not stated on site (hundreds of rule chapters across ~20+ titles)
+  format: PDF
+  current_through: not stated on site
+  bulk:
+    status: none found
+  crawl_delay: none (ltgov.hawaii.gov/robots.txt only disallows /wp-admin/)
+  note: The given address is the official hub page listing each department's admin rules page (Titles 1–23). The Legislative Reference Bureau's Admin Rules Directory (https://lrb.hawaii.gov/admin-rules-directory/) is the official chapter-level TOC — 2001 cumulative + annual supplements, latest 2025 — but it lists chapters, not full text; full text is the per-agency PDFs. No LexisNexis or other commercial publisher is involved; all sources above are state sites.
+  source: https://ltgov.hawaii.gov/the-office/administrative-rules/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-hi/har
+    sections: 10872
+    current_to: Hawaii Administrative Rules as the departments posted them, saved 23 and 25 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of the State of Hawaii
+  publisher: Hawaii Legislative Reference Bureau
+  url: https://data.capitol.hawaii.gov/hrscurrent/
+  source: https://data.capitol.hawaii.gov/hrscurrent/
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-hi/const
+    sections: 171
+    current_to: Legislative Reference Bureau's current HRS files as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: rules register
+  name: Hawaii proposed rule changes (Lieutenant Governor's index)
+  url: https://ltgov.hawaii.gov/the-office/administrative-rules/proposed-changes/
+  source: https://ltgov.hawaii.gov/the-office/administrative-rules/proposed-changes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.capitol.hawaii.gov/
+  schedule: https://www.capitol.hawaii.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-20'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@HawaiiHouseOfRepresentatives
+    example: https://www.youtube.com/watch?v=tXzCvqytefM
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@HawaiiHouseOfRepresentatives
+    example: https://www.youtube.com/watch?v=9aTcuABh-U4
+    status: found
+  organized: one recording per hearing
+  find_one: 'On capitol.hawaii.gov open the Events menu, then ''Live and On-Demand Video'', then the House YouTube channel; or search the channel directly by committee and date. Examples: https://www.youtube.com/watch?v=tXzCvqytefM (House Agriculture public hearing, 2026-04-17); https://www.youtube.com/watch?v=9aTcuABh-U4 (House Chamber floor session Day 58, 2026-05-08).'
+  youtube: https://www.youtube.com/@HawaiiHouseOfRepresentatives
+  captions: could not tell
+  download: 'no'
+  archive_from: '2024-04-01'
+  live: https://www.youtube.com/@HawaiiHouseOfRepresentatives
+  access: open
+  note: 'Channel verified: name ''Hawai''i House of Representatives'', description ''Hawai''i State Capitol House of Representatives'' (sfca.hawaii.gov also lists youtube.com/@HawaiiHouseOfRepresentatives as the official channel). Hearing notices on data.capitol.hawaii.gov link each meeting''s YouTube live stream and list the bills (e.g., CPC 03-31-26 notice lists HCR 168/HR 158, HCR 145/HR 137). I: hearing notices/schedule via the Current Hearings section of capitol.hawaii.gov. Z: oldest video seen in channel search is the HSG/WAL/JHA Joint Public Hearing of 2024-04-01. Notices state live/cable broadcasts include closed captioning; captions on archived YouTube videos not verified.'
+  committees:
+  - name: Energy and Environmental Protection
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EEP&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=9iMrUnrCkM4
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=EEP; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Energy & Environmental Protection (code EEP), Chair Nicole E. Lowen. Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); captionTracks (auto-captions) present on the video page, and 2026 hearing notices state ''The livestream and/or cable TV broadcast of this meeting will include closed captioning.'' Room 325 per official 2026 EEP hearing notices. No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EEP&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water and Land
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WAL&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wcKWew0IQ3c
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=WAL; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Water & Land (code WAL), Chair Mark J. Hashem (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 411 per the 4/16/26 WAL hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WAL&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture and Food Systems
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=AGR&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=tXzCvqytefM
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=AGR; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Agriculture & Food Systems (code AGR), Chair Cory M. Chun (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); title/date match the official 4/17/26 AGR hearing notice (10:30 AM). 2026 hearing notices state livestreams include closed captioning. Room 325 per the 4/17/26 AGR hearing notice. No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=AGR&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection and Commerce
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CPC&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=d9ty4qBTAWM
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=CPC; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Consumer Protection & Commerce (code CPC), Chair Scot Z. Matayoshi (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 329 per the 4/9/26 CPC hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CPC&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Culture and Arts
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CAA&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=UFbNuYSm80Q
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=CAA; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official 2026 name: Committee on Culture & Arts (code CAA), Chair Jeanne Kapela; sheet name ''Culture and Arts'' is the same committee (ampersand styling only). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 309 per the 2/4/26 CAA hearing notice. Older CAI-titled videos (e.g. 2024) belong to the predecessor Culture, Arts & International Affairs committee. No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CAA&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Technology
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=ECD&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=lsV9Cpht7UE
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=ECD; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official 2026 name: Committee on Economic Development & Technology (code ECD), Chair Greggor Ilagan; sheet name ''Economic Development and Technology'' is the same committee (ampersand styling only). Newest ECD video is the 3/17/26 TOU-ECD joint hearing, verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); newest solo ECD video is 2/18/26. 2026 hearing notices state livestreams include closed captioning. Room 423 per the 3/13/26 ECD hearing notice. No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=ECD&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDN&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=pKbRZoKA9gw
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=EDN; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Education (code EDN), Chair Justin H. Woodson (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 309 per the 3/19/26 EDN hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDN&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=FIN&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=8u1UJ3OLXBU
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=FIN; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Finance (code FIN), Chair Chris Todd (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 308 per the 4/8/26 FIN hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=FIN&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HLT&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=x492G09mZBE
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=HLT; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Health (code HLT), Chair Gregg Takayama (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 329 per the 4/17/26 HLT hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HLT&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HED&year=2026
+    schedule: https://www.capitol.hawaii.gov/docs/HouseCommitteeHearingSchedule.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=7yF-qV9Wpv0
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official capitol.hawaii.gov Committees listing (2026 session, comm=HED; the site initially showed a Cloudflare block page, which cleared on its own and the pages loaded normally via the site''s LEGISLATURE > COMMITTEES navigation; no sign-in required). No per-committee hearing-schedule URL exists on the official site: the only schedule link offered is the chamber-wide House Committee Hearing Schedule PDF (col I); each committee page instead carries its own ''Measures Scheduled for Hearing'' section on the page itself. capitol.hawaii.gov returns 403 to text fetchers on all subpaths (only the homepage opens). In the live browser open https://www.capitol.hawaii.gov/, use its Committees navigation to reach this House committee''s own page, and capture the exact committee-page URL for col H (plus any per-committee hearing-schedule URL to refine col I). | Official name: Committee on Higher Education (code HED), Chair Andrew Takuya Garrett (2026). Video verified via YouTube oEmbed (200, author ''Hawai''i House of Representatives''); 2026 hearing notices state livestreams include closed captioning. Room 309 per the 3/16/26 HED hearing notice (same hearing as the video). No per-committee playlist found on the channel.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HED&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HSG
+    schedule: http://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_TRN-HSG_04-15-26_.PDF
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGpGJMO4xe2vLBKGX3SIVcnO
+      example: https://www.youtube.com/watch?v=rzYVVlvym1g
+      captions: could not tell
+      access: open
+    note: HSG = Housing (Chair Luke A. Evslin). Official 2026 playlist '2026 Housing (HSG)' (11 videos) on the Hawai'i House of Representatives YouTube channel (UCvoLAX1ww3e63K8qQ5of0bw). Newest recording is joint HSG (House) / HOU (Senate) info briefing 2026-09-03; newest pure-HSG hearing is 2026-04-15. I is a joint TRN-HSG hearing notice (official agenda); full schedule on capitol.hawaii.gov. Interim briefing caption status not verified.
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HSG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services and Homelessness
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HSH
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_HSH_02-10-26_2_.HTM
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGqK6BFT8GsnjdojYbYt0Esz
+      example: https://www.youtube.com/watch?v=dxSkaZTF0Bo
+      captions: captions on the video
+      access: open
+    note: 'HSH = Human Services and Homelessness (Chair Lisa Marten). Official 2026 playlist ''2026 Human Services & Homelessness (HSH)'' (16 videos). Newest recording is joint HSH/HLT public hearing 2026-04-16. Official hearing notices state: ''The livestream and/or cable TV broadcast of this meeting will include closed captioning.'''
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HSH
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Hawaiian Affairs
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JHA
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_JHA_04-07-26_.HTM
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGoDxJh6okwItqWeeBnRYvTG
+      example: https://www.youtube.com/watch?v=MadHjpMmjD0
+      captions: captions on the video
+      access: open
+    note: 'JHA = Judiciary and Hawaiian Affairs (Chair David A. Tarnas). Official 2026 playlist ''2026 Judiciary & Hawaiian Affairs (JHA)'' (28 videos). Newest recording is JHA Public Hearing 2026-04-22. Hearing notice 2026-04-07 states: ''The livestream and/or cable TV broadcast of this meeting will include closed captioning.'''
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JHA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LAB
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_LAB_02-10-26_.HTM
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGrVvH4yRecgEqxzc6y3gBMk
+      example: https://www.youtube.com/watch?v=p3KBOLB5RlY
+      captions: captions on the video
+      access: open
+    note: 'LAB = Labor (Chair Jackson D. Sayama). Official 2026 playlist ''2026 Labor (LAB)'' (13 videos). Newest recording is LAB Public Hearing 2026-04-16. Hearing notice 2026-02-10 states: ''The livestream and/or cable TV broadcast of this meeting will include closed captioning.'''
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LAB
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Management
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LMG
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGpN_1O8tBxbWnUXiMlORcP0
+      example: https://www.youtube.com/watch?v=TqPmMhMkguI
+      captions: could not tell
+      access: open
+    note: 'LMG = Legislative Management, procedural (Chair Sean Quinlan, Vice Chair Linda Ichiyama per official committee page). Official playlist ''Legislative Management (LMG)'' (15 videos); newest recording is LMG Public Hearing 2024-03-20 -- stopped posting video after 2024-03-20. Room 312 per the 2024-03-20 hearing record. No 2025 or 2026 LMG videos found on the official channel. I: no LMG hearing notice URL located.'
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LMG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=PBS
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/HearingNotices/HEARING_PBS_02-18-26_2_.HTM
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGrOWbp_5CHGma2cOFAfbn4c
+      example: https://www.youtube.com/watch?v=aozptiS2j0Y
+      captions: could not tell
+      access: open
+    note: PBS = Public Safety (Chair Della Au Belatti). Official 2026 playlist '2026 Public Safety (PBS)' (18 videos). The two newest playlist entries (Oct 20 and Oct 22, 2026) are upcoming scheduled premieres, not yet streamed; newest played recording is PBS Info Briefing 2026-04-20. Briefing caption status not verified from an official notice.
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=PBS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TOU
+    schedule: http://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_TOU_04-16-26_.PDF
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGolL0EB2B_atUG6cCE04XQe
+      example: https://www.youtube.com/watch?v=Xv0j3Gm4fvo
+      captions: could not tell
+      access: open
+    note: TOU = Tourism (Chair Adrian K. Tam). Official 2026 playlist '2026 Tourism (TOU)' (12 videos). Newest recording is joint TOU (House) / EDT (Senate) info briefing 2026-10-14. Interim briefing caption status not verified.
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TOU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TRN
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/HearingNotices/HEARING_TRN_02-12-26_.HTM
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLcmtMpTZQLGphB4gyd_4jA-GiQxiDNFlA
+      example: https://www.youtube.com/watch?v=fK7AGX09Nng
+      captions: could not tell
+      access: open
+    note: 'TRN = Transportation (Chair Darius K. Kila). Official 2026 playlist ''2026 Transportation (TRN)'' (14 videos). Newest recording is joint TRN/CPC info briefing 2026-08-19. Note: the TRN playlist also contains one misfiled HSG hearing (2026-04-15, channel curation error) -- excluded; the selected video is TRN''s. Interim briefing caption status not verified.'
+    source: https://data.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TRN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@HawaiiHouseOfRepresentatives
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.capitol.hawaii.gov/
+  schedule: https://www.capitol.hawaii.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-20'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@hawaiisenate
+    example: https://www.youtube.com/watch?v=m2516bQ_HSY
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint hearings/briefings stream on the House and Senate YouTube channels (per LRB Public Access Room: for a joint hearing ''you can choose either one''). Search the channel by committee codes and date. Example: https://www.youtube.com/watch?v=m2516bQ_HSY (JDC-HWN joint informational briefing, 2026-10-13).'
+  youtube: https://www.youtube.com/@hawaiisenate
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-03-11'
+  live: https://www.youtube.com/@hawaiisenate
+  access: open
+  note: 'Joint/interim row: uses a joint committee proceeding (JDC-HWN = Senate Judiciary + Hawaiian Affairs joint informational briefing, 2026-10-13). Other recent joint items seen on the channels: CPC-CPN Joint Info Briefing 2026-04-06, AGR-AEN-EEP-WLA Joint Info Briefing 2026-04-01 (Senate); TOU-EDT Joint Info Briefing 2026-10-14 (House).'
+  source: https://www.youtube.com/@hawaiisenate
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.capitol.hawaii.gov/
+  schedule: https://www.capitol.hawaii.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-20'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@hawaiisenate
+    example: https://www.youtube.com/watch?v=jkcbZokhlAs
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@hawaiisenate
+    example: https://www.youtube.com/watch?v=oSj8IyQ4A5Y
+    status: found
+  organized: one recording per hearing
+  find_one: 'On capitol.hawaii.gov open the Events menu, then ''Live and On-Demand Video'', then the Senate YouTube channel; or search the channel directly by committee and date. Examples: https://www.youtube.com/watch?v=jkcbZokhlAs (Senate WLA public hearing, 2026-05-04); https://www.youtube.com/watch?v=oSj8IyQ4A5Y (Senate floor session, 2026-05-08).'
+  youtube: https://www.youtube.com/@hawaiisenate
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-03-11'
+  live: https://www.youtube.com/@hawaiisenate
+  access: open
+  note: 'Channel verified: name ''Hawai''i State Senate'', description ''Watch live and archived Senate committee hearings, floor sessions, and other legislative proceedings''; the Senate Majority''s 2021 press release directs the public to youtube.com/hawaiisenate for all streams on demand. Senate hearing notices list bills (e.g., JDC 02-03-26 notice lists SB 2149, SB 2203, SB 2251). Z: oldest video seen in channel listing is the EDT-WLA-HOU informational briefing of 2026-03-11.'
+  committees:
+  - name: Agriculture and Environment
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=AEN&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH27d2RgQ2-yM5MQUYb17GF0
+      example: https://www.youtube.com/watch?v=p1reoNXPXKs
+      captions: could not tell
+      access: open
+    note: 'Video "EIG-AEN, WLA-AEN, AEN-HHS, AEN, AEN DEFER Public Hearings 04-17-2026" (2026-04-17) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "AEN" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest AEN-titled video; bundled same-day stream (EIG-AEN, WLA-AEN, AEN-HHS, AEN, AEN DEFER); newest solo AEN hearing 2026-04-06 (watch?v=K7iOmpH3i9U). 2026 name confirmed by Senate Rule 16 (SR1 2026): Committee on Agriculture and Environment (AEN).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=AEN&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Intergovernmental Affairs
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EIG&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH0yZywtA1ARQMCoHJ0KST42
+      example: https://www.youtube.com/watch?v=rIzwMJxdghM
+      captions: could not tell
+      access: open
+    note: 'Video "EIG DEFER Public Hearing 04-21-2026" (2026-04-21) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "EIG" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo EIG decision-making (DEFER) hearing, newest EIG video. 2026 name confirmed by official notice HEARING_LBT-EIG_02-03-26: COMMITTEE ON ENERGY AND INTERGOVERNMENTAL AFFAIRS.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EIG&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water, Land, Culture and the Arts
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WLA&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH1VQIecpAzwVrMJIJX5iA4C
+      example: https://www.youtube.com/watch?v=jkcbZokhlAs
+      captions: could not tell
+      access: open
+    note: 'Video "WLA Public Hearing 05-04-2026" (2026-05-04) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "WLA" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo WLA hearing, newest WLA video. Committee code changed WTL->WLA for 2026 (SR1 2026); official notice HEARING_WLA_02-06-26: COMMITTEE ON WATER, LAND, CULTURE AND THE ARTS (Senate). Not the House WLA committee - this is the Senate channel and Senate notices.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WLA&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Consumer Protection
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CPN&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH04UbFpKtJSpDPirRtpKfJ9
+      example: https://www.youtube.com/watch?v=U57wR8hBHM0
+      captions: could not tell
+      access: open
+    note: 'Video "CPN Public Hearing 04-16-2026" (2026-04-16) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "CPN" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo CPN hearing, newest CPN video. 2026 name confirmed by Senate Rule 16 (SR1 2026): Committee on Commerce and Consumer Protection (CPN).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=CPN&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Tourism
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDT&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH1333fHCuJfnpdU-PWhSuoA
+      example: https://www.youtube.com/watch?v=ZGOquAvAHk8
+      captions: could not tell
+      access: open
+    note: 'Video "EDT Public Hearing 04-07-2026" (2026-04-07) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "EDT" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo EDT hearing, newest EDT video. 2026 name confirmed by Senate Rule 16 (SR1 2026): Committee on Economic Development and Tourism (EDT).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDT&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDU&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH1zB8Fe-sph_MpFLDhqkb8C
+      example: https://www.youtube.com/watch?v=qlnC_I21QK0
+      captions: could not tell
+      access: open
+    note: 'Video "EDU-GVO, EDU-HWN, EDU-AEN, EDU Public Hearings 04-08-2026" (2026-04-08) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "EDU" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest EDU-titled video; bundled same-day stream of EDU joint/solo hearings; newest solo EDU hearing 2026-04-06 (watch?v=qomw7JxOgb8). 2026 name confirmed by Senate Rule 16 (SR1 2026): Committee on Education (EDU).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=EDU&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=GVO&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH2YC4tkvkVWNrBzf8bAaCeG
+      example: https://www.youtube.com/watch?v=rfM_Qny7bIo
+      captions: could not tell
+      access: open
+    note: 'Video "GVO Public Hearing 04-14-2026" (2026-04-14) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "GVO" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo GVO hearing, newest GVO video. 2026 name confirmed by official notice HEARING_GVO-AEN_04-01-26: COMMITTEE ON GOVERNMENT OPERATIONS.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=GVO&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Hawaiian Affairs
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HWN&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH0PKQrYtfpVwzH1uFsiFx2J
+      example: https://www.youtube.com/watch?v=m2516bQ_HSY
+      captions: could not tell
+      access: open
+    note: 'Video "JDC-HWN Informational Briefing 10-13-2026" (2026-10-13) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "HWN" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest HWN-titled video; joint JDC-HWN informational briefing (interim). 2026 name confirmed by official notice HEARING_HWN_02-03-26: COMMITTEE ON HAWAIIAN AFFAIRS.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HWN&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HHS&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH1PD-Gl7UAyJnQ2Qe2gtktC
+      example: https://www.youtube.com/watch?v=5eNyJYFZpJQ
+      captions: could not tell
+      access: open
+    note: 'Video "HHS Public Hearing 04-17-2026" (2026-04-17) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "HHS" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo HHS hearing, newest HHS video. 2026 name confirmed by official notice HEARING_HHS_01-28-26: COMMITTEE ON HEALTH AND HUMAN SERVICES.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HHS&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HOU&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH25J2FjQEElZQrxcP667sAm
+      example: https://www.youtube.com/watch?v=_adPE1lgAGE
+      captions: could not tell
+      access: open
+    note: 'Video "HOU, EIG-HOU Public Hearings 04-16-2026" (2026-04-16) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "HOU" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest HOU-titled video; bundled same-day stream (HOU + EIG-HOU); newest solo HOU hearing 2026-03-17 (watch?v=pkkck9kmr1U). 2026 name confirmed by official notice HEARING_HOU_01-27-26: COMMITTEE ON HOUSING.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=HOU&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JDC&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH0V335i-_snS3wZ1Y9CfKWv
+      example: https://www.youtube.com/watch?v=K15N1gRA1Ns
+      captions: could not tell
+      access: open
+    note: 'Video "JDC Informational Briefing 09-15-2026" (2026-09-15) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "JDC" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo JDC informational briefing (interim). A newer joint JDC-HWN briefing 2026-10-13 (watch?v=m2516bQ_HSY) also names JDC. 2026 name confirmed by official JDC hearing notices (e.g. HEARING_CPN-JDC series).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=JDC&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Technology
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LBT&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH2bpShPHMbJNZBAvsxrcQSi
+      example: https://www.youtube.com/watch?v=pXE49NDCGng
+      captions: could not tell
+      access: open
+    note: 'Video "LBT Public Hearing 04-17-2026" (2026-04-17) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "LBT" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo LBT hearing, newest LBT video. 2026 name confirmed by official notice HEARING_LBT-PSM_02-18-26: COMMITTEE ON LABOR AND TECHNOLOGY.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=LBT&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Military Affairs
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=PSM&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH1nst7nGnZeA36Div-Scsef
+      example: https://www.youtube.com/watch?v=0A51o461awE
+      captions: could not tell
+      access: open
+    note: 'Video "PSM-HWN Informational Briefing 04-13-2026" (2026-04-13) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "PSM" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest PSM-titled video; joint PSM-HWN informational briefing; newest solo PSM hearing 2026-04-06 (watch?v=B0U1IjbJbVE). 2026 name confirmed by official notice HEARING_LBT-PSM_02-18-26: COMMITTEE ON PUBLIC SAFETY AND MILITARY AFFAIRS.'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=PSM&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TRS&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH2-n7TCohQe4NzBJ4ESM6DS
+      example: https://www.youtube.com/watch?v=5lzjxTOODK8
+      captions: could not tell
+      access: open
+    note: 'Video "EIG-TRS, EIG-JDC Public Hearings 04-07-2026" (2026-04-07) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "TRS" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Newest TRS-titled video; EIG-led joint hearing block including TRS. Committee code changed TRN->TRS for 2026 (SR1 2026 amends Rule 16: Committee on Transportation (TRS), replacing Transportation and Culture and the Arts (TCA)); official notice HEARING_TRS_03-24-26: COMMITTEE ON TRANSPORTATION (Senate).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=TRS&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WAM&year=2026
+    schedule: https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLAEwDhLrRKH0dMkU2XuA9zfynnnmkGAWD
+      example: https://www.youtube.com/watch?v=RPQhypX2CtU
+      captions: could not tell
+      access: open
+    note: 'Video "WAM Public Hearing 04-27-2026" (2026-04-27) on the official Hawai''i State Senate YouTube channel @hawaiisenate; oEmbed verifies it exists with that title and author "Hawai''i State Senate". Own 2026 playlist: "WAM" playlist on the same channel. Official 2026 hearing notices (data.capitol.hawaii.gov): "A live stream of all Senate Standing Committee meetings will be available on the Senate YouTube Channel." Notices also state the live stream includes closed captioning; captions on the YouTube recording itself not verifiable by text methods. Schedule/agendas: official hearing-notice archive; per-committee schedule on the committee page (capitol.hawaii.gov is Cloudflare-gated for text fetch, pattern verified via official citations). Solo WAM hearing, newest WAM video. 2026 name confirmed by Senate Rule 16 (SR1 2026): Committee on Ways and Means (WAM).'
+    source: https://www.capitol.hawaii.gov/legislature/committeepage.aspx?comm=WAM&year=2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@hawaiisenate
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Hawaii Public Utilities Commission (PUC)
+  kind: utility commission
+  url: https://puc.hawaii.gov/
+  holds_meetings: 'yes'
+  calendar: https://puc.hawaii.gov/news/
+  dockets_listed: 'yes'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@hpuc/videos
+    example: https://www.youtube.com/watch?v=BIJYmqs_AP0
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@hpuc
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCBVv_-iAjybJFDSKbTZ3hYA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2020'
+  live: https://www.youtube.com/@hpuc
+  access: open
+  note: 'No open/voting-meeting recordings found: checked ~55 newest channel videos plus the yearly playlists (PUC 2019-2026 Videos) - content is public hearings, evidentiary hearings, community/public meetings, technical conferences and status conferences only; the PUC site describes its video as ''hearings, conferences, workshops, and events''. Most recent hearing: Molokai public hearing on the Hawaiian Electric rebasing proposal (Docket 2026-0162), 2026-10-07. Recordings also air on community TV (Olelo, Akaku, Na Leo TV). recordings_back_to is 2020: oldest videos labeled ''6 years ago'' (YouTube relative dates only); channel joined 2018-06-27.'
+  source: https://www.youtube.com/@hpuc
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Hawaii Legislature per-measure status RSS files
+  kind: official feed
+  carries: One RSS XML status feed for each measure (the 2025 folder lists 5,961 files) giving dated status lines, plus feeds for members and committees. Measure text and documents are also served from data.capitol.hawaii.gov.
+  url: https://www.capitol.hawaii.gov/rss.aspx
+  example: https://www.capitol.hawaii.gov/sessions/session2025/rss/DC1.xml
+  kept_up: Folder current (2025 session files listed 2026-10-13).
+  note: 2026-10-14 GET /sessions/session2025/rss/ 200 directory listing; DC1.xml 200 RSS. Hawaii returned 403 to plain requests for /session/upcominghearingsfiltered.aspx and several other paths.
+  source: https://www.capitol.hawaii.gov/rss.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: Hawaii Campaign Spending Commission open data (Socrata)
+  kind: official API
+  carries: Contributions and expenditures of state and county candidates and noncandidate committees from 2010 or 2015 forward.
+  terms: Hawaii open data terms; Socrata app token optional.
+  url: https://hicscdata.hawaii.gov/
+  example: https://hicscdata.hawaii.gov/resource/jexd-xbcg.json?$limit=5
+  kept_up: Updated 2026-10-09.
+  note: 2026-10-14 GET jexd-xbcg.json 200 JSON.
+  source: https://hicscdata.hawaii.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Hawaii Administrative Rules directory (Lieutenant Governor) and the Legislative Reference Bureau rules directory
+  kind: none found (official web pages only)
+  carries: A directory pointing to each department's own site for its titles of the HAR; no central file.
+  url: https://lrb.hawaii.gov/admin-rules-directory/
+  example: https://ltgov.hawaii.gov/the-office/administrative-rules/
+  kept_up: Page Last-Modified 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Wed, 14 Oct 2026 21:04:12 GMT)
+  source: https://lrb.hawaii.gov/admin-rules-directory/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Hawaii proposed rule changes (Lieutenant Governor's index)
+  carries: Hawaii has no register. The index links each department's own page; the page offers an email sign-up through a third-party tool.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: ltgov.hawaii.gov: robots.txt allows this path.'
+  url: https://ltgov.hawaii.gov/the-office/administrative-rules/proposed-changes/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://ltgov.hawaii.gov/the-office/administrative-rules/proposed-changes/ returned 200 (72414 bytes).
+  source: https://ltgov.hawaii.gov/the-office/administrative-rules/proposed-changes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Hawaii Revised Statutes static file tree (Legislative Reference Bureau, data.capitol.hawaii.gov/hrscurrent)
+  kind: official bulk download
+  carries: IIS directory listing of volume folders (Vol01_Ch0001-0042F and so on), each holding one static file per section; listing last changed 2026-10-01, volumes dated 2026-01-06.
+  url: https://data.capitol.hawaii.gov/hrscurrent/
+  example: https://data.capitol.hawaii.gov/hrscurrent/
+  kept_up: Listing Last-Modified 2026-10-01; volume folders dated 2026-01-06.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Thu, 01 Oct 2026 21:06:09 GMT)
+  source: https://data.capitol.hawaii.gov/hrscurrent/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Hawaii PUC Case and Document Management System (CDMS, Salesforce)
+  kind: undocumented JSON on an official site
+  carries: 'CDMS is a Salesforce Experience Cloud site; its Aura service answers a guest''s POST for public list views (dockets opened this year, filings of the last two days) once the page''s framework id is read. Each docket can be subscribed to by email (PUC FAQ: Search Case & Filings, then Subscribe; the first subscription asks for a 6-digit code emailed to the address; the FAQ does not say whether a CDMS account is needed). The PUC''s WordPress site has a news feed of public notices (10 items) and a REST API.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: hpuc.my.site.com: robots.txt allows this path; puc.hawaii.gov: robots.txt allows this path; asks for a 10 second pause between requests.'
+  url: https://hpuc.my.site.com/cdms/s/
+  example: https://puc.hawaii.gov/feed/
+  kept_up: Feed items dated 5 to 9 Oct 2026
+  note: 2026-10-14 plain Python GET https://hpuc.my.site.com/cdms/s/ returned 200 (159507 bytes). CDMS page returned 200 with Aura markers; puc.hawaii.gov/feed/ returned 200 RSS with 10 items.
+  source: https://hpuc.my.site.com/cdms/s/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

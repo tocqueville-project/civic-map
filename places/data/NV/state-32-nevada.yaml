@@ -1,0 +1,597 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nv
+name: Nevada
+kind: state
+state: NV
+census:
+  geoid: '32'
+law:
+- what: statutes
+  name: Nevada Revised Statutes
+  publisher: Nevada Legislative Counsel Bureau
+  url: https://www.leg.state.nv.us/nrs/
+  contents: https://www.leg.state.nv.us/nrs/
+  unit: chapter (whole chapter in one HTML file)
+  link_pattern: https://www.leg.state.nv.us/nrs/NRS-{CHAPTER}.html — CHAPTER = chapter number as on the TOC (704, 704A, 701B; letter suffixes uppercase)
+  example: http://www.leg.state.nv.us/nrs/NRS-704.html
+  pages: ~750+ chapters (rough)
+  format: HTML
+  current_through: through the 2025 regular session (pages show 'Rev. 4/15/2026 --2025')
+  bulk:
+    status: none found
+    format: HTML, one page per chapter; no bulk download found; no date shown
+  terms:
+    text: https://www.leg.state.nv.us/nac/ — 'Copyright © by State of Nevada' and 'All rights reserved.' No separate terms-of-use page found.
+    url: https://www.leg.state.nv.us/nac/
+  crawl_delay: none (leg.state.nv.us/robots.txt has no Crawl-delay; code pages not disallowed)
+  note: Chapter pages carry a revision stamp ('Rev. 4/15/2026').
+  source: https://www.leg.state.nv.us/nrs/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nv/nrs
+    sections: 49744
+    current_to: Legislative Counsel Bureau chapter pages as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Nevada Administrative Code
+  publisher: Nevada Legislative Counsel Bureau
+  url: https://www.leg.state.nv.us/nac/
+  contents: https://www.leg.state.nv.us/nac/Chapters.html
+  unit: chapter, one HTML page per chapter
+  link_pattern: https://www.leg.state.nv.us/nac/NAC-{CHAPTER}.html — CHAPTER = chapter number from the TOC (e.g., 375A, 689A; alphanumeric chapter numbers occur)
+  example: https://www.leg.state.nv.us/nac/NAC-375A.html
+  pages: ~408 chapters
+  format: HTML
+  current_through: 2026-08-25 (TOC revision date)
+  bulk:
+    status: none found
+    format: HTML, one page per chapter (NAC Table of Chapters); no bulk download found; no date shown
+  terms:
+    text: https://www.leg.state.nv.us/nac/ — 'Copyright © by State of Nevada' and 'All rights reserved.' No separate terms-of-use page found.
+    url: https://www.leg.state.nv.us/nac/
+  crawl_delay: none (no Crawl-delay)
+  source: https://www.leg.state.nv.us/nac/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nv/nac
+    sections: 28746
+    current_to: Legislative Counsel Bureau NAC chapter pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Nevada
+  url: https://www.leg.state.nv.us/Const/NvConst.html
+  source: https://www.leg.state.nv.us/Const/NvConst.html
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nv/const
+    sections: 224
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Nevada Register of Administrative Regulations (Legislative Counsel Bureau)
+  url: https://www.leg.state.nv.us/Register/
+  source: https://www.leg.state.nv.us/Register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: Assembly
+  website: https://www.leg.state.nv.us/
+  schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.leg.state.nv.us/Video/
+    example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251116/-1/17930
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://www.leg.state.nv.us/Video/
+    example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251119/-1/17947
+    status: found
+  organized: one recording per hearing
+  find_one: On leg.state.nv.us/Video/ open the SLIQ Harmony recordings list, filter by session category (e.g. '36th Special Session / Assembly / Floor Sessions') and date; or find the meeting in the NELIS Meetings app. Event URLs follow http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/YYYYMMDD/-1/<event-id> — e.g. Assembly Floor Session 2025-11-19 .../20251119/-1/17947 and Assembly Jobs and Economy 2025-11-16 .../20251116/-1/17930.
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2013-02-04'
+  live: http://leg.state.nv.us/MeetingDisplay/AudioVideo/
+  access: open
+  note: NV holds regular sessions in odd-numbered years only, so a 2025-11 newest floor session is expected (36th Special Session). Agendas note meetings are also on 'the Legislature's YouTube Channel' but its URL could not be verified via text, so it is not recorded here. R (17947, Assembly Floor Session 2025-11-19) was individually opened and confirmed playable; M uses the verified player pattern. Player pages show 'Download Media'.
+  committees:
+  - name: Government Affairs
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/443/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/443/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=rI7v8mR9Myg
+      captions: could not tell
+      access: open
+    note: Title '5/31/2025 - Assembly Committee on Government Affairs' confirmed in the legislature's own channel search listing (oEmbed rate-limited at verification time for this video; 6 sibling videos verified via oEmbed as 'by Nevada State Legislature'). Same recordings also archived in the Harmony system (the chamber's archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/443/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Growth and Infrastructure
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/453/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/453/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=cmO6JVsZi8Y
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''5/16/2025 - Assembly Committee on Growth and Infrastructure'' by Nevada State Legislature. Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/453/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/442/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/442/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=9igy6pT1Eao
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''5/27/2025 - Assembly Committee on Natural Resources'' by Nevada State Legislature. Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/442/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Labor
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/448/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/448/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=nB67Uk5fFy4
+      captions: could not tell
+      access: open
+    note: Title '6/1/2025 - Assembly Committee on Commerce and Labor' confirmed in the legislature's own channel search listing (oEmbed rate-limited at verification time for this video; 6 sibling videos verified via oEmbed as 'by Nevada State Legislature'). Same recordings also archived in the Harmony system (the chamber's archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/448/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/436/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/436/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=xC-F7hOGwo8
+      captions: could not tell
+      access: open
+    note: Title '6/2/2025 - Assembly Committee on Education, Pt. 1' confirmed in the legislature's own channel search listing (oEmbed rate-limited at verification time for this video; 6 sibling videos verified via oEmbed as 'by Nevada State Legislature'). Same recordings also archived in the Harmony system (the chamber's archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/436/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: End-of-Life Care Select
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/454/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/454/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=oaQVxyqbtg8
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''4/2/2025 - Assembly Select Committee on End-of-Life Care'' by Nevada State Legislature; NELIS confirms the select committee sat in the 83rd session (ID 454). Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/454/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/433/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/433/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250531/-1/17618
+      captions: captions on the video
+      access: open
+    note: Verified via NV Legislature's public Harmony JSON API (sg001-harmony.sliq.net /00324/Harmony/en/api/Data/GetCategoryList -> category id 352 'Assembly > Committees > Health and Human Services' under '83rd 2025 Session'; GetListViewData returned 37 events, newest used. PowerBrowserV3 single-meeting page title is 'Nevada State Legislature - Assembly Committee on Health and Human Services' and embeds an mp4 stream; player JS includes Caption.js/CaptionArchive.js. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/433/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Wellness Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/460/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/460/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251115/-1/17923
+      captions: captions on the video
+      access: open
+    note: Still exists under essentially this name; official name is 'Select Committee on Health and Wellness' (SCHW). It was a 36th (2025) Special Session committee (session convened 2025-11-13, adjourned sine die 2025-11-19), not a standing committee of the 83rd regular session. Harmony category id 390 '36th Special Session > Assembly > Committees > Select Committee on Health and Wellness' has 3 events, newest used. Single-meeting page title 'Nevada State Legislature - Assembly Health and Wellness' with embedded mp4 and captions confirmed.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/460/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Jobs and Economy Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/458/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/458/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251116/-1/17930
+      captions: captions on the video
+      access: open
+    note: Still exists under essentially this name; official name is 'Select Committee on Jobs and Economy' (SCJE). It was a 36th (2025) Special Session committee (convened 2025-11-13, adjourned sine die 2025-11-19), not a standing committee of the 83rd regular session. Harmony category id 389 '36th Special Session > Assembly > Committees > Select Committee on Jobs and Economy' has 4 events, newest used. Single-meeting page title 'Nevada State Legislature - Assembly Jobs and Economy' with embedded mp4 and captions confirmed.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/458/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/447/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/447/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250602/-1/17649
+      captions: captions on the video
+      access: open
+    note: Harmony category id 353 '83rd 2025 Session > Assembly > Committees > Judiciary' has 50 events, newest used. Single-meeting page title 'Nevada State Legislature - Assembly Committee on Judiciary' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/447/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Operations and Elections
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/450/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/450/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250529/-1/17584
+      captions: captions on the video
+      access: open
+    note: Harmony category id 354 '83rd 2025 Session > Assembly > Committees > Legislative Operations and Elections' has 26 events; the newest is a joint meeting of the Assembly and Senate Committees on Legislative Operations and Elections, so this committee's own most recent recorded meeting is the joint one. Single-meeting page title 'Nevada State Legislature - Joint Meeting of the Assembly Committee on Legislative Operations and Elections and Senate Committee on Legislative Operations and Elections' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/450/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Security Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/456/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/456/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251113/-1/17908
+      captions: captions on the video
+      access: open
+    note: Still exists under essentially this name; official name is 'Select Committee on Public Safety and Security' (SCPS). It was a 36th (2025) Special Session committee (convened 2025-11-13, adjourned sine die 2025-11-19), not a standing committee of the 83rd regular session. Harmony category id 391 '36th Special Session > Assembly > Committees > Select Committee on Public Safety and Security' has 1 event, used. Single-meeting page title 'Nevada State Legislature - Assembly Public Safety and Security' with embedded mp4 and captions confirmed.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/456/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/445/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/445/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250522/-1/17489
+      captions: captions on the video
+      access: open
+    note: Harmony category id 356 '83rd 2025 Session > Assembly > Committees > Revenue' has 23 events, newest used. Single-meeting page title 'Nevada State Legislature - Assembly Committee on Revenue' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/445/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/452/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/452/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250601/-1/17634
+      captions: captions on the video
+      access: open
+    note: Harmony category id 357 '83rd 2025 Session > Assembly > Committees > Ways and Means' has 50 events, newest used. Single-meeting page title 'Nevada State Legislature - Assembly Committee on Ways and Means' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/452/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.leg.state.nv.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.leg.state.nv.us/
+  schedule: https://www.leg.state.nv.us/App/InterimCommittee/REL/Interim2025/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.leg.state.nv.us/Video/
+    example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20261009/-1/18488
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: On leg.state.nv.us/Video/ open the SLIQ Harmony recordings list and filter by the 'Interim 2025-2026 Statutory' category and date; or find the meeting in the Interim Committee Meetings app. Event URLs follow http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/YYYYMMDD/-1/<event-id> — e.g. Legislative Commission 2026-10-09 .../20261009/-1/18488 and Assembly Floor Session 2025-11-19 .../20251119/-1/17947.
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2013-02-04'
+  live: http://leg.state.nv.us/MeetingDisplay/AudioVideo/
+  access: open
+  note: Interim hearings post to the same Harmony archive under session category 'Interim 2025-2026 Statutory' (cat 375); other recent interim events include the Interim Finance Committee 2026-08-28 and the Joint Interim Standing Committee on Government Affairs 2026-08-27. The Legislative Commission 2026-10-09 event (id 18488) is the newest interim event found.
+  source: https://www.leg.state.nv.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.leg.state.nv.us/
+  schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.leg.state.nv.us/Video/
+    example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251116/-1/17933
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://www.leg.state.nv.us/Video/
+    example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251119/-1/17951
+    status: found
+  organized: one recording per hearing
+  find_one: On leg.state.nv.us/Video/ open the SLIQ Harmony recordings list, filter by session category (e.g. '36th Special Session / Senate / Floor Sessions') and date; or find the meeting in the NELIS Meetings app. Event URLs follow http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/YYYYMMDD/-1/<event-id> — e.g. Senate Floor Session 2025-11-19 .../20251119/-1/17951 and Senate Health and Wellness 2025-11-16 .../20251116/-1/17933.
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2013-02-04'
+  live: http://leg.state.nv.us/MeetingDisplay/AudioVideo/
+  access: open
+  note: NV holds regular sessions in odd-numbered years only, so a 2025-11 newest floor session is expected (36th Special Session). The legislature's YouTube channel is mentioned on agendas but its URL could not be verified via text, so it is not recorded here. M/R use the verified player pattern (R on row 23 individually opened and confirmed playable).
+  committees:
+  - name: Government Affairs
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/434/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/434/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=Tr-z8rKEq-k
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''5/30/2025 - Senate Committee on Government Affairs'' by Nevada State Legislature. Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/434/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Growth and Infrastructure
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/441/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/441/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=zt-KyGU9E08
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''5/27/2025 - Senate Committee on Growth and Infrastructure'' by Nevada State Legislature. Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/441/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/439/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/439/Meetings
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=Jb4nCWkI3PM
+      captions: could not tell
+      access: open
+    note: 'oEmbed-verified: ''5/30/2025 - Senate Committee on Natural Resources'' by Nevada State Legislature. Same recordings also archived in the Harmony system (the chamber''s archive at leg.state.nv.us/Video/). Channel linked from leg.state.nv.us/assembly/committees/observe-a-committee-meeting/.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/439/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Labor
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/440/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/440/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250601/-1/17627
+      captions: captions on the video
+      access: open
+    note: Harmony category id 361 '83rd 2025 Session > Senate > Committees > Commerce and Labor' has 46 events, newest used. Single-meeting page title 'Nevada State Legislature - Senate Committee on Commerce and Labor' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/440/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/451/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/451/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250601/-1/17632
+      captions: captions on the video
+      access: open
+    note: Harmony category id 363 '83rd 2025 Session > Senate > Committees > Education' has 36 events, newest used. Single-meeting page title 'Nevada State Legislature - Senate Committee on Education' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/451/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/446/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/446/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250601/-1/17635
+      captions: captions on the video
+      access: open
+    note: Harmony category id 364 '83rd 2025 Session > Senate > Committees > Finance' has 50 events, newest used. Single-meeting page title 'Nevada State Legislature - Senate Committee on Finance' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/446/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/437/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/437/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250531/-1/17628
+      captions: captions on the video
+      access: open
+    note: Harmony category id 367 '83rd 2025 Session > Senate > Committees > Health and Human Services' has 32 events, newest used. Single-meeting page title 'Nevada State Legislature - Senate Committee on Health and Human Services' with embedded mp4 and captions confirmed. NV holds regular sessions in odd years only, so 2025 recordings are the newest expected.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/437/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Wellness Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/457/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/457/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251116/-1/17933
+      captions: captions on the video
+      access: open
+    note: 'Official name: Select Committee on Health and Wellness, 36th (2025) Special Session (NELIS title ''Senate Health and Wellness (SENSCHW)''; Harmony archive category ''Select Committee on Health and Wellness''). Verified in NELIS 36th2025Special committee list and leg.state.nv.us statutes of the 36th special session. Archive has 4 video''d meetings (Nov 13-16, 2025); newest 2025-11-16 event verified playable via SLIQ/Harmony page, title ''Nevada State Legislature - Senate Health and Wellness'', .mp4 stream present, CC button in player. Room 2134 per archive event Location (NELIS renders these as ''Room NNNN of the Legislative Building''). 2025 newest expected: NV holds regular sessions in odd years. No legislature-linked YouTube channel.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/457/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Jobs and Economy Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/462/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/462/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251119/-1/17950
+      captions: captions on the video
+      access: open
+    note: 'Official name: Select Committee on Jobs and Economy, 36th (2025) Special Session (NELIS title ''Senate Jobs and Economy (SENSCJE)''). Verified in NELIS 36th2025Special committee list. Archive has 5 video''d meetings (Nov 13-19, 2025). Newest event 2025-11-19 is a JOINT meeting of the Senate and Assembly Jobs and Economy committees (Room 4100) — page title ''Nevada State Legislature - Joint Meeting of the Senate Jobs and Economy and Assembly Jobs and Economy'', verified playable, names the state and this committee; Senate-only meetings meet in Room 2135. 2025 newest expected (odd-year sessions). SLIQ/Harmony archive, CC available.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/462/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/444/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/444/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250531/-1/17625
+      captions: captions on the video
+      access: open
+    note: 'Verified standing committee in NELIS 83rd2025 committee list (title ''Senate Judiciary (JUD) Overview''); committee-specific Meetings page lists agendas. SLIQ/Harmony archive has 50 video''d meetings (Feb-May 2025); newest 2025-05-31 event verified playable, page title ''Nevada State Legislature - Senate Committee on Judiciary'', .mp4 stream + CC present. Room 1214 per archive event Location (NELIS: ''Room NNNN of the Legislative Building''). 2025 newest expected: NV holds regular sessions in odd years. No legislature-linked YouTube channel.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/444/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Operations and Elections
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/435/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/435/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250601/-1/17629
+      captions: captions on the video
+      access: open
+    note: Verified standing committee in NELIS 83rd2025 committee list (title 'Senate Legislative Operations and Elections (LOE) Overview'); committee-specific Meetings page lists agendas. SLIQ/Harmony archive has 27 video'd meetings (Feb-Jun 2025); newest 2025-06-01 event verified playable, page title 'Nevada State Legislature - Senate Committee on Legislative Operations and Elections', .mp4 stream + CC present. Room 2149 per archive event Location. 2025 newest expected (odd-year sessions). No legislature-linked YouTube channel.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/435/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Security Special
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/459/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/459/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20251116/-1/17934
+      captions: captions on the video
+      access: open
+    note: 'Official name: Select Committee on Public Safety and Security, 36th (2025) Special Session (NELIS title ''Senate Public Safety and Security (SENSCPS)''). Verified in NELIS 36th2025Special committee list and 36th-special-session statutes (SB3/AB3 from this committee). Archive category contains 7 events (Nov 13-17, 2025) but MIXES Assembly-titled events; newest event 2025-11-17 is ''Assembly Public Safety and Security'' (not this committee), so the newest SENATE-titled event (2025-11-16, Room 1214) is used: verified playable, page title ''Nevada State Legislature - Senate Public Safety and Security'', .mp4 + CC present. Room 1214 per archive event Location. 2025 newest expected (odd-year sessions). No legislature-linked YouTube channel.'
+    source: https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Committee/459/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Economic Development
+    still_meets: 'yes'
+    url: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/449/Overview
+    schedule: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/449/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00324/Harmony/en/PowerBrowser/PowerBrowserV3/20250531/-1/17615
+      captions: captions on the video
+      access: open
+    note: Verified standing committee in NELIS 83rd2025 committee list (title 'Senate Revenue and Economic Development (RED) Overview'); committee-specific Meetings page lists agendas. SLIQ/Harmony archive has 23 video'd meetings (Feb-May 2025); newest 2025-05-31 event verified playable, page title 'Nevada State Legislature - Senate Committee on Revenue and Economic Development', .mp4 stream + CC present. Room 2149 per archive event Location. 2025 newest expected (odd-year sessions). No legislature-linked YouTube channel.
+    source: https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Committee/449/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.leg.state.nv.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Utilities Commission of Nevada
+  kind: utility commission
+  url: https://puc.nv.gov
+  holds_meetings: 'yes'
+  calendar: https://puc.nv.gov/agendas/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: Granicus
+    url: https://pucnv.granicus.com/ViewPublisher.php?view_id=1
+    example: https://pucnv.granicus.com/ViewPublisher.php?view_id=1
+    status: found
+  hearings_video:
+    platform: Granicus
+    url: https://pucnv.granicus.com/ViewPublisher.php?view_id=1
+    status: found
+  organized: one recording per meeting or hearing
+  captions: could not tell
+  download: 'no'
+  archive_from: '2021-01-13'
+  live: https://pucnv.granicus.com/ViewPublisher.php?view_id=1
+  access: open
+  note: 'Agendas (voting meetings) are held roughly biweekly and archived back to Agenda 01-21 (Jan 13, 2021). Hearings/prehearing conferences/workshops stream on the same Granicus page, but the archive is dominated by agenda meetings (only one non-agenda entry found: Docket 23-10019 Workshop, Las Vegas, Apr 3, 2024); no archived hearing video was located. Captions not verified in fetched text; MP4 download not visible.'
+  source: https://puc.nv.gov/agendas/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Nevada Legislature: no bill feed found (NELIS)'
+  carries: NELIS bill pages and a Personalized Legislative Tracking tool whose reports export to Excel by hand. leg.state.nv.us/downloads/ holds folders named BPS, FTR and Research of unclear content.
+  url: https://www.leg.state.nv.us/
+  kept_up: Site current.
+  note: 2026-10-14 GET NELIS bills list 200 HTML; /downloads/ 200 directory listing (BPS, FTR, Research); guessed /rss, /data, /api paths 404. Folder contents not opened.
+  source: https://www.leg.state.nv.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Nevada Administrative Code (Legislative Counsel Bureau), one HTML file per chapter
+  kind: official bulk download
+  carries: NAC-704.html style files, one per chapter, listed from the NAC table of chapters.
+  url: https://www.leg.state.nv.us/nac/
+  example: https://www.leg.state.nv.us/nac/NAC-704.html
+  kept_up: Chapter 704 Last-Modified 2026-04-13.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Mon, 13 Apr 2026 21:53:06 GMT)
+  source: https://www.leg.state.nv.us/nac/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Nevada Register of Administrative Regulations (Legislative Counsel Bureau)
+  carries: One PDF per document, listed in two yearly numerical indexes (permanent, and temporary and emergency). No feed was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.leg.state.nv.us: robots.txt allows this path.'
+  url: https://www.leg.state.nv.us/Register/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.leg.state.nv.us/Register/ returned 200 (32088 bytes).
+  source: https://www.leg.state.nv.us/Register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Nevada Revised Statutes (Legislative Counsel Bureau), one HTML file per chapter
+  kind: official bulk download
+  carries: A whole chapter per file (NRS-704.html), several hundred chapter files listed on one index page (Last-Modified 2026-09-09); the open-source public-law parser reads this layout.
+  url: https://www.leg.state.nv.us/nrs/
+  example: https://www.leg.state.nv.us/nrs/NRS-704.html
+  kept_up: Chapter 704 Last-Modified 2026-04-21.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Tue, 21 Apr 2026 21:23:19 GMT)
+  source: https://www.leg.state.nv.us/nrs/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Nevada PUCN OnBase document search API (puc-onbase.nv.gov/api)
+  kind: undocumented JSON on an official site
+  carries: JSON of every docket document filed in a date range (docket, document type, date, filer, utility type); capped at 1,000 rows. The site holds only docket number, date and description for dockets filed after October 2023. The PUCN accepts email service list requests by form (per docket, master lists for rulemakings and new dockets) and posts a Daily Filings Report and Weekly Notice Summary.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: puc-onbase.nv.gov: no robots.txt (HTTP 404).'
+  url: https://puc-onbase.nv.gov/
+  example: https://puc-onbase.nv.gov/api/CustomQuery/KeywordSearch
+  kept_up: Returned filings dated 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://puc-onbase.nv.gov/ returned 200 (4016 bytes). POST above returned 200 JSON.
+  source: https://puc-onbase.nv.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

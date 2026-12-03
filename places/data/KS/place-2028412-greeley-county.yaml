@@ -1,0 +1,52 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ks/place-2028412
+name: Greeley County
+kind: consolidated government
+state: KS
+county_id: us-ks/county-20071
+census:
+  geoid: '2028412'
+  cog_id: '164742'
+  gnis: 02664358
+  census_name: Greeley County unified government (balance)
+  cog_name: UNIFIED GOVERNMENT OF GREELEY COUNTY
+  lsad: '00'
+  funcstat: F
+  population: 380
+  population_year: 2025
+  lat: 38.480413
+  lon: -101.806024
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://greeleycounty.org
+  source: http://greeleycounty.org
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'no'
+  how_sure: likely
+  source: http://greeleycounty.org/clerks-frequently-asked-questions/
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+codes: []
+boards:
+- name: Unified Board of Supervisors
+  kind: governing
+  source: http://greeleycounty.org
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+agendas: {}
+video:
+  status: none found
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: Earlier research found no meeting video for this county.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

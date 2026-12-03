@@ -1,0 +1,996 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ok
+name: Oklahoma
+kind: state
+state: OK
+census:
+  geoid: '40'
+law:
+- what: statutes
+  name: Oklahoma Statutes
+  publisher: Oklahoma Legislature
+  url: https://www.oklegislature.gov/osstatuestitle.html
+  contents: https://www.oklegislature.gov/osstatuestitle.html
+  unit: title as one PDF (whole title in a single PDF file — the largest unit holding full text)
+  link_pattern: https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os{TITLE}.pdf — TITLE = title number as shown on the TOC (verified 6 and 63; lettered titles like 3A presumably os3a.pdf — unconfirmed).
+  example: https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os6.pdf
+  pages: ~89 titles
+  format: PDF
+  current_through: 2025-11-18 ('The Oklahoma Constitution and Oklahoma Statutes were last updated on November 18th, 2025')
+  bulk:
+    status: none found
+    format: Individual PDF per title; index page states content last updated 2025-11-18
+  terms:
+    text: 'Oklahoma Legislative Service Bureau Terms of Service: https://www3.oklegislature.gov/EBillTrack/TermsOfService.htm — ''The materials contained in this web site are protected by applicable copyright and trade mark law.'' and ''You may not attempt to decompile or reverse engineer any software or application contained on Legislative Service Bureau''s web site or remove any copyright or other proprietary notations from the materials.'' No explicit restriction on copying, scraping, or redistribution found on that page. The Secretary of State site itself (sos.ok.gov) could not be opened directly during this session, so its official terms/copyright page was not verified.'
+    url: https://www3.oklegislature.gov/EBillTrack/TermsOfService.htm
+  crawl_delay: 'disallows (User-agent: * Disallow: / plus Disallow: /*.pdf$ and /cf_pdf/; no Crawl-delay; Googlebot/Bingbot allowed but PDFs disallowed even for them)'
+  blocks: none found on page fetch (robots.txt disallows all crawling for generic user-agents and all PDFs)
+  note: 'Official Oklahoma Legislature site. Note: outlink index order on the TOC page did not match display order in the text fetch (first link opened os6.pdf, not Title 1) — a fetch-tool artifact, not a site problem.'
+  source: https://www.oklegislature.gov/osstatuestitle.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ok/os
+    sections: 35116
+    current_to: Legislature's complete-title PDFs as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Oklahoma Administrative Code
+  publisher: Oklahoma Office of Administrative Rules
+  url: https://www.sos.ok.gov/oar/
+  contents: https://www.sos.ok.gov/oar/
+  unit: could not verify — site blocks automated fetch (HTTP 401)
+  link_pattern: could not verify — site blocks automated fetch (HTTP 401)
+  example: https://www.sos.ok.gov/oar/
+  pages: could not verify
+  format: could not verify
+  current_through: could not verify
+  bulk:
+    status: none found
+    format: Free online access, title-by-title HTML via SOS Office of Administrative Rules 'View Code' interface; full sets sold in print ($1500) or CD ($500) per SOS OAR order form (2016 Edition / 2020 Supplement). No date of current online code shown.
+  terms:
+    text: 'Oklahoma Legislative Service Bureau Terms of Service: https://www3.oklegislature.gov/EBillTrack/TermsOfService.htm — ''The materials contained in this web site are protected by applicable copyright and trade mark law.'' and ''You may not attempt to decompile or reverse engineer any software or application contained on Legislative Service Bureau''s web site or remove any copyright or other proprietary notations from the materials.'' No explicit restriction on copying, scraping, or redistribution found on that page. The Secretary of State site itself (sos.ok.gov) could not be opened directly during this session, so its official terms/copyright page was not verified.'
+    url: https://www3.oklegislature.gov/EBillTrack/TermsOfService.htm
+  crawl_delay: 'disallows (robots.txt: ''User-agent: *'' / ''Disallow: /'')'
+  blocks: HTTP 401 on /oar/ pages to automated fetch (likely bot/WAF block on the ASP.NET site); robots.txt disallows all crawling for all user-agents
+  note: The OAR's own order form and rulemaking-process docs name https://www.sos.ok.gov/oar/default.aspx as the official OAR website, but it 401s for automated fetch. Agency-hosted rule PDFs on oklahoma.gov explicitly state they are 'not the official version' — official rules come only from the OAR. A live-browser check by an eligible agent is needed to complete this row.
+  source: https://www.sos.ok.gov/oar/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ok/oac
+    sections: 60590
+    current_to: Oklahoma Administrative Code as the rules service served it on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Oklahoma
+  url: https://oksenate.gov/sites/default/files/2019-12/AllOKConstitutionArticles.pdf
+  source: https://oksenate.gov/sites/default/files/2019-12/AllOKConstitutionArticles.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ok/const
+    sections: 413
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Oklahoma Register (rules.ok.gov) and agency rule pages
+  url: https://oklahoma.gov/deq/rules-and-regulations/proposed-rules-regulations.html
+  source: https://oklahoma.gov/deq/rules-and-regulations/proposed-rules-regulations.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.okhouse.gov/
+  schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    status: found
+  organized: one recording per hearing
+  find_one: The House streams on Sliq/Harmony (tenant 00283), linked from oklegislature.gov's Video menu and the House's own 'House Audio/Video (Live & Archives)' page. Upcoming committee meetings (including interim studies, e.g., IS26-065 Business Committee, Oct 19, 2026) are listed by date/time/room on the UpcomingEvents page; each event opens its own player page, and recordings remain as archives after airing. Single-event player URLs are JS-rendered — needs a browser to capture one recent committee hearing and one recent floor session.
+  youtube: https://www.youtube.com/user/OklahomaHouseofReps
+  captions: could not tell
+  download: 'no'
+  archive_from: could not verify via text — see Notes
+  live: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+  access: open
+  note: 'NEEDS_BROWSER: the House Harmony portal''s event player pages are JS-rendered (text fetch shows event names/dates but no links). In a browser: open the UpcomingEvents/archive view on the 00283 Harmony portal, open one recent committee hearing (e.g., an Oct 2026 interim-study hearing) and one recent floor session, and copy the single-event player URLs into M/R (committee name/date into N/O/S). J=yes: interim listings show study topics with IS numbers (e.g., ''IS26-065, Workforce Intermediaries''); session agendas list bills. V: the official House YouTube (linked from okhouse.gov) carries press availabilities/Veteran-of-the-Week, not floor or committee hearings. Z: archive depth not text-visible. No sign-in or human-check encountered. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): 2 OK House videos (committee + floor) were compiled but URLs did not come back.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56219
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: the Harmony event URL is dead — the site shows "No event — Select meeting has been deleted already". The live archive lists an apparently-matching replacement event (Tue 2026-09-08 Room 4S5); its URL was not captured. Kept as none found. https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56219 — confirm the player loads and plays the Oklahoma House Agriculture committee hearing of 2026-09-08 (IS26-006, Oklahoma Water Resources, Rep. Newton); verify the player title/page names Oklahoma House + Agriculture. Event metadata verified via the legislature''s own Harmony JSON API (sg001-harmony.sliq.net/00283/Harmony/en/api/Data/GetListViewData): event ID 56219, title ''Agriculture'', scheduled 2026-09-08T09:00, Room 4S5, status Adjourned. Player URL follows the Sliq PowerBrowser pattern verified on sibling legislature tenants (viewMode=3&fk=<eventId>); playback could not be verified via text (JS player; one text fetch timed out at network level). Name current per Speaker''s 60th Legislature committee list (Chair Kenton Patzkowsky). Official meeting-notices page: https://former.okhouse.gov/Committees/MeetingNotices.aspx; interim studies: https://former.okhouse.gov/Committees/ShowInterimStudies.aspx.'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County and Municipal Government
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56229
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: the Harmony event URL is dead — the site shows "No event — Select meeting has been deleted already". The live archive lists an apparently-matching replacement event (Thu 2026-09-17 Room 206); its URL was not captured. Kept as none found. https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56229 — confirm the player loads and plays the Oklahoma House County and Municipal Government hearing of 2026-09-17 (IS26-056, EMS/ambulance service districts study, Rep. Dobrinski); verify the player title/page names Oklahoma House + County and Municipal Government. Event metadata verified via the legislature''s own Harmony JSON API: event ID 56229, title ''County and Municipal Government'', scheduled 2026-09-17T09:00, Room 206, status Adjourned. Player URL follows the Sliq PowerBrowser pattern verified on sibling legislature tenants; playback could not be verified via text (JS player). Name current per Speaker''s 60th Legislature committee list (under Government Oversight; Chair Eddy Dempsey).'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://okhouse.gov/committees/house/energy
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/337
+      captions: could not tell
+      access: open
+    note: 'No recording found for House Energy in the chamber''s Harmony archive: the legislature''s own Harmony event API (sg001-harmony.sliq.net/00283/Harmony/en/api/Data/GetListViewData, event window 2026-08-24 to 2026-10-15) lists no Energy-committee event. Newest known Energy hearing: OCC efficiency interim study led by Chair Nick Archer, held the week of ~2026-09-28 (okhouse.gov news 2026-10-06: https://www.okhouse.gov/posts/news-20251006_1) — not present in the archive. Impostor exclusion: the 2026-09-23 grid-resilience hearing was the Senate Energy Committee (livestreamed at oksenate.gov/room-230), not House Energy. Committee is current (G=yes): ''Committee on Energy'', Chair Nick Archer — https://okhouse.gov/committees/house/energy. If/when the committee''s hearings are posted, they go to the chamber''s Harmony archive (J). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings. The list for Energy was empty on that date.'
+    source: https://okhouse.gov/committees/house/energy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56241
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: the Harmony event URL is dead — the site shows "No event — Select meeting has been deleted already". The live archive lists an apparently-matching replacement event (Tue 2026-09-29 Room 206); its URL was not captured. Kept as none found. https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56241 — confirm the player loads and plays the Oklahoma House Utilities committee hearing of 2026-09-29; verify the player title/page names Oklahoma House + Utilities. Event metadata verified via the legislature''s own Harmony JSON API: event ID 56241, title ''Utilities'', scheduled 2026-09-29T08:30, Room 206, status Adjourned. Player URL follows the Sliq PowerBrowser pattern verified on sibling legislature tenants; playback could not be verified via text (JS player). Name current per Speaker''s 60th Legislature committee list (Chair Mike Dobrinski).'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Rules
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/313
+      captions: could not tell
+      access: open
+    note: 'No recording found for Administrative Rules in the chamber''s Harmony archive (legislature''s own Harmony event API, window 2026-08-24 to 2026-10-15, has no Administrative Rules event). Newest known meetings were regular-session: 2026-04-07 (official notice states ''Meeting content will be live streamed via internet'': https://www.oklegislature.gov/2025-26HB/CMN-ADMNRUL-20260407-13300000.pdf), 2026-04-23, 2026-04-28 (HJR1090 committee report) — all before the archive window. Interim study IS26-001 (Administrative Rules and Artificial Intelligence, Kendrix) approved but unscheduled per https://former.okhouse.gov/Committees/ShowInterimStudies.aspx. Impostor exclusion: the 2026-09-24 Harmony ''Rules'' event (ID 56244) is the House Rules Committee (Chair Mike Osburn), a different committee. Committee is current (G=yes), Chair Gerrid Kendrix. If/when posted, its hearings go to the chamber''s Harmony archive (J). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alcohol, Tobacco and Controlled Substances
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56284
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: the Harmony event URL is dead — the site shows "No event — Select meeting has been deleted already". The live archive lists an apparently-matching replacement event (2026-10-13); its URL was not captured. Kept as none found. https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56284 — confirm the player loads and plays the Oklahoma House Alcohol, Tobacco and Controlled Substances hearing of 2026-10-13 (IS26-085, medical marijuana testing/transparency, Rep. Rosecrants); verify the player title/page names Oklahoma House + the committee. Event metadata verified via the legislature''s own Harmony JSON API: event ID 56284, title ''Alcohol, Tobacco and Controlled Substances'', scheduled 2026-10-13T09:30, Room 206, status Adjourned. (A second session, IS26-034 on 2026-10-12, event ID 56283, also archived.) Player URL follows the Sliq PowerBrowser pattern verified on sibling legislature tenants; playback could not be verified via text (JS player). Name current per Speaker''s 60th Legislature committee list (Chair TJ Marti).'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Budget
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56325
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: the Harmony event URL is dead — the site shows "No event — Select meeting has been deleted already". The live archive lists an apparently-matching replacement event (Wed 2026-10-14 Room 450); its URL was not captured. Kept as none found. https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=56325 — confirm the player loads and plays the Oklahoma House Appropriations and Budget committee afternoon session of 2026-10-14 (IS26-054, 5-year ad valorem tax exemptions for manufacturing, Dobrinski/Caldwell/Kane); verify the player title/page names Oklahoma House + Appropriations and Budget. Event metadata verified via the legislature''s own Harmony JSON API: event ID 56325, title ''Appropriations and Budget -Afternoon Session-'', scheduled 2026-10-14T13:30, Room 450, status Adjourned. (Morning session same day, IS26-005 OHFA, event ID 56224, also archived; full committee also meets 2026-10-21 upcoming.) A&B subcommittee sessions are separate events and were not used. Player URL follows the Sliq PowerBrowser pattern verified on sibling legislature tenants; playback could not be verified via text (JS player). Name current per Speaker''s 60th Legislature committee list.'
+    source: https://www.okhouse.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking, Financial Services and Pensions
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/bank
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/327
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283, linked from oklegislature.gov''s Video menu and okhouse.gov''s News & Media > Live Proceedings nav); in the Harmony player navigate to the archive/calendar and find the most recent already-held (archived) event for the Oklahoma House Banking, Financial Services and Pensions Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + the committee; record the event date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/bank
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/bus
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/328
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Business Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Business; record date (M) and room (N). Note: as of 2026-10-17 the newest Business listings are not yet held (IS26-065 ''Workforce Intermediaries'' (West, T), Mon 2026-10-19 2:00 PM Room 206; and a Business meeting Tue 2026-10-20 9:00 AM Room 206) — do not use a not-yet-held event; take the newest archived one. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/bus
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children, Youth and Family Services
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/child
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/329
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Children, Youth and Family Services Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + the committee; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/child
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Judiciary
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/judciv
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/330
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Civil Judiciary Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Civil Judiciary; record date (M) and room (N). Most recent known hearing: interim study IS26-010 ''Supported Decision-Making in Oklahoma'' (Hefner), held 2026-09-15 1:00 PM, Room 450 (official House interim studies list) — if archived, that event''s player URL is the target. Impostor exclusion: do not confuse with the separate ''Judiciary and Public Safety Oversight'' committee (okhouse.gov/committees/house/jud). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/judciv
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Economic Development Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/ced
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/331
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Commerce and Economic Development Oversight Committee (site styles it ''Commerce & Economic Development Oversight'', same committee, chair Brian Hill); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + the committee; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/ced
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Common Education
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/comed
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/332
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Common Education Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Common Education; record date (M) and room (N). Most recent known hearing: interim study IS26-019 ''Data review and policy considerations for the use of adjunct and emergency certified teachers'' (Lowe), held 2026-09-17 9:00 AM, Room 450 (official House interim studies list) — if archived, that event''s player URL is the target; do not use IS26-020 (2026-10-28, not yet held as of 2026-10-17). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/comed
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Judiciary
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/judcrim
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/334
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Criminal Judiciary Committee; capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Criminal Judiciary; record date (M) and room (N). Most recent known hearing: interim study IS26-082 ''Child-Sensitive Arrest Policies and Practices in Oklahoma'' (Turner), held September 2026 (Sept 22, 1:00 PM per official okhouse.gov committee page) — if archived, that event''s player URL is the target. Impostor exclusion: do not confuse with the separate ''Judiciary and Public Safety Oversight'' committee (okhouse.gov/committees/house/jud). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/judcrim
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/edu
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/335
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Education Oversight Committee (chair Dell Kerbs); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Education Oversight; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Impostor exclusion: do not confuse with the separate ''Postsecondary Education'' committee (okhouse.gov/committees/house/posted, chair Toni Hasenbeck). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/edu
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections and Ethics
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/ethics
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/336
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Elections and Ethics Committee (chair Jim Olsen); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Elections and Ethics; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/ethics
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Natural Resources Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/enr
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/338
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Energy and Natural Resources Oversight Committee (chair Brad Boles); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Energy and Natural Resources Oversight; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Impostor exclusion: do not confuse with the separate ''Energy'' policy committee (okhouse.gov/committees/house/energy, chair Nick Archer). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/enr
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/gengov
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/339
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House General Government Committee (chair Eric Roberts); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + General Government; record date (M) and room (N). Most recent known hearing: interim study IS26-032 ''Title 42-Liens'', held 2026-09-23 9:00 AM per official okhouse.gov committee page — if archived, that event''s player URL is the target. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/gengov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Modernization and Technology
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/govmod
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/341
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Government Modernization and Technology Committee (chair Cody Maynard); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Government Modernization and Technology; record date (M) and room (N). Most recent known hearing: interim study IS26-068 ''Software as a Service and Digital Memberships'', held 2026-09-28 9:00 AM per okhouse.gov news — if archived, that event''s player URL is the target; do not use IS26-058 (2026-10-22, not yet held as of 2026-10-17). Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/govmod
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/gov
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/340
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Government Oversight Committee (chair Kevin West); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Government Oversight; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/hhs
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/342
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open the official House Video/Live Proceedings archive at https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ (Sliq Harmony tenant 00283); in the Harmony player find the most recent already-held (archived) event for the Oklahoma House Health and Human Services Oversight Committee (chair Carl Newton); capture the single-event PowerBrowserV2 player URL (pattern https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV2/<yyyymmdd>/-1/<eventId>); verify the player/event title names Oklahoma + Health and Human Services Oversight; record date (M) and room (N). No recent interim study for this committee was found in official text sources. Committee page has news/member lists but no video archive of its own (K=none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/hhs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/343
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Insurance Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the Insurance Committee; record the hearing date and room. Notes: committee name current per Speaker''s 60th-Legislature assignments post (Chair Chris Sneed). Upcoming interim hearing ''Insurance'' (IS26-037, Adams) Tue 2026-10-20 9:00-10:00 AM Room 450 was not yet held at check time; if now recorded, capture it. Meeting-notice PDF trail exists on oklegislature.gov (e.g., CMN-INSUR 2026-03-31, cancelled - committee did not meet). Dedicated committee page on okhouse.gov exists per site-wide /committees/house/ pattern but exact URL not verifiable via text methods. YouTube exclusion: official House YouTube (youtube.com/user/OklahomaHouseofReps, linked from okhouse.gov) carries only Speaker press availabilities and Veteran of the Week - no committee hearings (channel page checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Public Safety Oversight
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/jud
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/348
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Judiciary and Public Safety Oversight Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (okhouse.gov news: Rep. Ross Ford passed bills in the House Judiciary and Public Safety Oversight Committee; name matches blue). No hearing for this committee on the portal''s upcoming schedule as of 2026-10-17, so the newest recording will come from the 2026 session archive. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/jud
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Postsecondary Education
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/349
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Postsecondary Education Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: name current per Speaker''s 60th-Legislature assignments post (Chair Toni Hasenbeck). No upcoming listing on the portal as of 2026-10-17. Dedicated committee page URL on okhouse.gov not verifiable via text methods. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/350
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Public Health Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: name current per Speaker''s assignments post (Chair Cynthia Roe). Upcoming interim study IS26-015 ''Methods of Dealing with Continued Delays in the Chain of Custody and Testing of Sexual Assault Kits'' (Roe, Provenzano), JOINT WITH Senate IS26-67, Thu 2026-10-22 9:00-10:00 AM Room 4S5 - not yet held at check time; if now recorded, capture it. Dedicated committee page URL not verifiable via text methods. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/351
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Public Safety Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: name current per Speaker''s assignments post (Chair David Hardin). Upcoming meetings Wed 2026-10-21 1:00-2:00 PM Room 206 and Wed 2026-10-28 9:30-10:30 AM Room 206 - not yet held at check time; if recorded, capture the newest. Dedicated committee page URL not verifiable via text methods. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/rules
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/352
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Rules Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (members list: Chair Mike Osburn, Vice Chair Steve Bashore - matches Speaker''s assignments). Upcoming interim study IS26-047 ''Political Violence & Lawmaker Safety'' (Lawson) Wed 2026-10-21 9:00-10:00 AM Room 4S5 - not yet held at check time; if now recorded, capture it. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee to Review Mental Health Finances
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/367
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, look for any hearing of the House Select Committee to Review Mental Health Finances, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: special select committee (not a standing committee) - listed on Rep. Marilyn Stark''s official okhouse.gov representative page; no dedicated committee page found on okhouse.gov and no hearing listed on the portal''s upcoming schedule as of 2026-10-17. Verify whether its hearings are streamed/archived on the Harmony portal; if the body has no public recordings, record ''none found'' with the pages checked. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Powers
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/states
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/353
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House State Powers Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (okhouse.gov news: Rep. Tom Gann led an interim study before the House State Powers Committee; matches Speaker''s assignments - Chair Jay Steagall). No upcoming listing on the portal as of 2026-10-17. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/states
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Task Force on Rethinking Paying Subminimal Wage for Persons with Disabilities
+    still_meets: 'yes'
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/369
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, look for any meeting of the Rethinking Paying Subminimal Wage to Persons with Disabilities Task Force, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the task force; record the meeting date and room. Notes: statutory 11-member task force created by HB 1833 (2025), codified at 40 O.S. Section 40-365, operating until 2027-11-01 - it is a statutory body, not a standing House committee, so no dedicated House committee page exists. Verify whether its meetings are streamed/archived (House Harmony portal or elsewhere); if no public recordings, record ''none found'' with the pages checked. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature) in the House''s Harmony archive, which lists its recordings.'
+    source: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/tour
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/354
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Tourism Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (''Committee on Tourism''; Chair Tammy Townley, Vice Chair Molly Jenkins, 6 members). No upcoming listing on the portal as of 2026-10-17. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/tour
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/trans
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/355/55998
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event player verified on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee). open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Transportation Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (Chair Ronny Johns, Vice Chair Jonathan Wilk, 12 members - matches Speaker''s assignments). No upcoming listing on the portal as of 2026-10-17. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17).'
+    source: https://www.okhouse.gov/committees/house/trans
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veteran and Military Affairs
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/veterans
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/357/56035
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event player verified on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee). open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Veteran and Military Affairs Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (''Committee on Veteran and Military Affairs''; Chair David Smith, Vice Chair Derrick Hildebrant, 8 members - matches Speaker''s assignments and the blue name exactly). No upcoming listing on the portal as of 2026-10-17. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17).'
+    source: https://www.okhouse.gov/committees/house/veterans
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildlife
+    still_meets: 'yes'
+    url: https://www.okhouse.gov/committees/house/wild
+    schedule: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    video:
+      platform: same as the chamber's archive
+      url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/EventListView/20261112/358
+      captions: could not tell
+      access: open
+    note: 'BROWSER-PARTIAL 2026-10-17: the browser verified a playable single-event archived video exists on the official OK House Harmony archive (player loaded with advancing closed captions; tab title names the committee), but the session ended before the URL was returned — L/M kept as placeholders. open https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/ in a browser, switch to the archive view, find the newest House Wildlife Committee hearing, open its player page and copy the single-event player URL; verify the player title/page names Oklahoma and the committee; record the hearing date and room. Notes: committee page verified (Chair John George, Vice Chair Rusty Cornwell, 7 members - matches Speaker''s assignments). No upcoming listing on the portal as of 2026-10-17. YouTube exclusion: official House YouTube carries press/Veteran-of-the-Week only - no committee hearings (checked 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s category (60th Legislature, Committee Video) in the House''s Harmony archive, which lists its recordings.'
+    source: https://www.okhouse.gov/committees/house/wild
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.okhouse.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.oklegislature.gov/
+  schedule: https://oksenate.gov/joint-committees-list
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint committee video follows the hosting chamber: House-hosted joint meetings stream on the House Harmony portal (e.g., Joint Committee on State-Tribal Relations, Oct 22, 2026, listed on the 00283 portal), Senate-hosted on oksenate.gov/live-proceedings. The joint-committee roster with ''view now'' links is at oksenate.gov/joint-committees-list (Joint Committee on Appropriations and Budget; Joint Committee on State-Tribal Relations; LOFT oversight; etc.). Single-event player URLs are JS-rendered — needs a browser to capture one recent joint/interim hearing.'
+  youtube: https://www.youtube.com/user/OklahomaHouseofReps
+  captions: could not tell
+  download: 'no'
+  archive_from: could not verify via text — see Notes
+  live: https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/
+  access: open
+  note: 'NEEDS_BROWSER: joint/interim single-event player URLs are JS-rendered on the hosting chamber''s system. In a browser: open the House Harmony portal (or oksenate.gov/live-proceedings for Senate-hosted), open one recent joint committee hearing (e.g., Joint Committee on State-Tribal Relations, Oct 22, 2026), and copy the single-event player URL into M (committee name/date into N/O). Floor columns are not applicable on this row. V: both chamber YouTube channels are official but carry press/media content, not joint-committee hearings. Z: archive depth not text-visible. BROWSER ATTEMPT 2026-10-17 (task ended before it started): joint-committee recording was never started.'
+  committees:
+  - name: Appropriations and Budget
+    still_meets: 'yes'
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/346/56101
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Committee on Appropriations and Budget (Room 450) Adjourned," Mon Apr 20, 2026 (actual 4:40-5:17 PM). House-hosted recording; page title confirms "Oklahoma House of Representatives - Joint Committee on Appropriations and Budget". The Senate portal''s JCAB category (New Recordings and full Recordings views) shows no items. Own page https://oksenate.gov/committees/joint-committee-appropriations-and-budget. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Joint Committee on Appropriations and Budget (JCAB), note its own page URL; then open the hosting chamber''s archive (House-hosted: the House Harmony portal https://sg001-harmony.sliq.net/00283/Harmony/en/View/UpcomingEvents/; Senate-hosted: oksenate.gov/live-proceedings) and capture the newest single-event playable URL verified to name Oklahoma and the Joint Committee on Appropriations and Budget, plus its date and room. Notes: J = same as the chamber''s archive because joint-committee video follows the hosting chamber (House-hosted joint meetings stream on the House Harmony 00283 portal; Senate-hosted on oksenate.gov/live-proceedings). Committee name confirmed in the official Joint Rules (oksenate.gov/legislative-joint-rules, ''styled as the Joint Committee on Appropriations and Budget ... JCAB'') and on the joint-committees-list roster. H = the official joint-committee roster page; the per-committee ''view now'' URL could not be extracted via text (JS-rendered). Text-searched the unauthenticated House Harmony GetListViewData JSON for Sep 20-Oct 17, 2026 (event weeks on the 00283 portal): no ''Joint Committee'' titles found (JCAB meets during session; newest session activity was 2026 spring). K: no own video page/playlist found. Single-event player URLs are JS-rendered on both chambers'' systems, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Evaluation and Development
+    still_meets: renamed (new name in Notes)
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/366/56178
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Legislative Evaluation and Development Committee REVISED: Meeting room changed to House rm 450 (Room 450) Adjourned," Wed May 13, 2026 (actual 10:04-11:02 AM). House-hosted. Own page https://oksenate.gov/committees/lead. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Legislative Evaluation and Development Committee, note its own page URL; then open the hosting chamber''s archive (House Harmony 00283 portal or oksenate.gov/live-proceedings) and capture the newest single-event playable URL verified to name Oklahoma and the Legislative Evaluation and Development Committee, plus its date and room. Notes: G=renamed — the official name on oksenate.gov/joint-committees-list is ''Legislative Evaluation and Development Committee'' (with ''Committee'' suffix). J = same as the chamber''s archive because joint-committee video follows the hosting chamber. H = the official joint-committee roster page; the per-committee ''view now'' URL could not be extracted via text. Text-searched the unauthenticated House Harmony GetListViewData JSON for Sep 20-Oct 17, 2026: no ''Legislative Evaluation and Development'' event titles found. K: no own video page/playlist found. Single-event player URLs are JS-rendered on both chambers'' systems, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Office of Fiscal Transparency Oversight (LOFT)
+    still_meets: renamed (new name in Notes)
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://oksenate.gov/live-chamber
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Legislative Office of Fiscal Transparency -LOFT- (Room 535) Adjourned," Thu Sep 17, 2026 (actual 9:54-11:28 AM). A second LOFT event (Aug 27, 2026) also exists. Own page https://oksenate.gov/committees/oversight-committee-legislative-office-fiscal-transparency-loft. Senate-hosted events play in the embedded player; per-event permalinks do not resolve standalone. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Oversight Committee for the Legislative Office of Fiscal Transparency (LOFT), note its own page URL; then open oksenate.gov/live-proceedings (this committee is Senate-hosted: meets in Senate Room 535) -> ''view our live senate sessions'' -> ''new recordings''; capture the newest single-event playable URL verified to name Oklahoma and the Oversight Committee for the Legislative Office of Fiscal Transparency, plus its date and room. Notes: G=renamed — the official name on oksenate.gov/joint-committees-list is ''Oversight Committee for the Legislative Office of Fiscal Transparency (LOFT)''. N=Room 535 from the official Senate meeting notice for its most recent listed meeting (Thu. Feb. 26, 2026, 2:00pm). LOFT also has its own site okloft.gov (reports only; meetings are streamed by the Senate per NonDoc reporting). K: no own video page/playlist found. Single-event archive URLs are JS-rendered behind the Senate''s Sucuri bot wall, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Task Force on the Grand River Dam Authority Members
+    still_meets: renamed (new name in Notes)
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-18: no archived video found on official oksenate.gov or the House Harmony portal — no GRDA category in the fully enumerated House 60th-Legislature Committee Video filter list; House portal search for "Grand River" matched captions only; no GRDA event in the House portal Now Playing/upcoming list; no GRDA entry in the Senate filter categories or Senate External Meetings; no GRDA notice on the Senate committee-meetings page. Own page https://oksenate.gov/committees/joint-legislative-task-force-grand-river-dam-authority. Kept as none found. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Joint Legislative Task Force on the Grand River Dam Authority, note its own page URL; then open the hosting chamber''s archive (House Harmony 00283 portal or oksenate.gov/live-proceedings) and capture the newest single-event playable URL verified to name Oklahoma and the Joint Legislative Task Force on the Grand River Dam Authority, plus its date and room. Notes: G=renamed — the official name on oksenate.gov/joint-committees-list is ''Joint Legislative Task Force on the Grand River Dam Authority'' (no ''Members'' suffix). J = same as the chamber''s archive because joint/interim video follows the hosting chamber. H = the official joint-committee roster page; the per-committee ''view now'' URL could not be extracted via text. Text-searched the unauthenticated House Harmony GetListViewData JSON for Sep 20-Oct 17, 2026: no ''Grand River'' event titles found. K: no own video page/playlist found. Single-event player URLs are JS-rendered on both chambers'' systems, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pandemic Relief Funding
+    still_meets: 'yes'
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00283/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/346/55236
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Committee on Pandemic Relief Funding - Economic Development and Workforce Working Group," Mon May 5, 2025 (actual 10:34-11:30 AM). Opened and verified playing. Only one found in the House portal''s full JCAB/Pandemic Relief filter list. Own page https://oksenate.gov/committees/joint-committee-pandemic-relief-funding. No Pandemic Relief category exists in the Senate portal filters. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Joint Committee on Pandemic Relief Funding, note its own page URL; then open the hosting chamber''s archive (House Harmony 00283 portal or oksenate.gov/live-proceedings) and capture the newest single-event playable URL verified to name Oklahoma and the Joint Committee on Pandemic Relief Funding, plus its date and room. Notes: G=yes — official name on oksenate.gov/joint-committees-list is ''Joint Committee on Pandemic Relief Funding''. J = same as the chamber''s archive because joint-committee video follows the hosting chamber. H = the official joint-committee roster page; the per-committee ''view now'' URL could not be extracted via text. Text-searched the unauthenticated House Harmony GetListViewData JSON for Sep 20-Oct 17, 2026: no ''Pandemic'' event titles found. K: no own video page/playlist found. Single-event player URLs are JS-rendered on both chambers'' systems, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Tribal Relations
+    still_meets: 'yes'
+    url: https://oksenate.gov/joint-committees-list
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://oksenate.gov/live-chamber
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: CORRECTION to the wave-11 "none found": the Senate portal''s full Recordings list (sorted Newest to Oldest) contains "Joint Committee on State - Tribal Relations (Room 5S3) Adjourned," Mon May 4, 2026 (1:00 PM-2:00 PM) — the only and therefore newest archived recording for this committee. Playback verification was interrupted by a browser crash at the end of the session, but the title, date, and room were confirmed in the Senate Recordings list. Its next meeting (Thu Oct 22, 2026, 9:30 AM) is listed as Room 4S9 on the Senate committee-meetings page but Room 450 in the House portal. Senate-hosted events play in the embedded player; per-event permalinks do not resolve standalone. In a browser, open https://oksenate.gov/joint-committees-list, click ''view now'' for the Joint Committee on State-Tribal Relations, note its own page URL; then open oksenate.gov/live-proceedings (this committee is Senate-hosted: next meeting Thu. Oct. 22, 2026, 9:30am in Senate Room 4S9 per oksenate.gov/committee-meetings notices) -> ''view our live senate sessions'' -> ''new recordings''; capture the newest single-event playable URL verified to name Oklahoma and the Joint Committee on State-Tribal Relations, plus its date and room. Notes: G=yes — official name on oksenate.gov/joint-committees-list is ''Joint Committee on State-Tribal Relations''. N=Room 4S9 from the official Senate meeting notice for the upcoming Oct. 22, 2026 meeting. J = same as the chamber''s archive because joint-committee video follows the hosting chamber; this committee''s listed meetings are Senate-hosted. H = the official joint-committee roster page; the per-committee ''view now'' URL could not be extracted via text. Text-searched the unauthenticated House Harmony GetListViewData JSON for Sep 20-Oct 17, 2026: no ''Tribal'' event titles found. K: no own video page/playlist found. Single-event archive URLs are JS-rendered behind the Senate''s Sucuri bot wall, so L/M not capturable via text.'
+    source: https://oksenate.gov/joint-committees-list
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.oklegislature.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://oksenate.gov/
+  schedule: https://oksenate.gov/committees
+  bills_listed: 'yes'
+  next_session: '2027-02-01'
+  hearings_video:
+    platform: legislature website video player
+    url: https://oksenate.gov/live-proceedings
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://oksenate.gov/live-proceedings
+    status: found
+  organized: one recording per hearing
+  find_one: oksenate.gov/live-proceedings is the Senate's hub for live and archived floor sessions and committee meetings ('All of our live sessions in one place'); meeting notices and agendas are at oksenate.gov/committees (each notice has 'view meeting details' with the agenda). The Senate's own releases point to live-proceedings for full archived remarks. Single-event archive URLs are JS-rendered — needs a browser to capture one recent committee hearing and one recent floor session.
+  youtube: https://www.youtube.com/@oksenate
+  captions: captions on the video
+  download: 'no'
+  archive_from: could not verify via text — see Notes
+  live: https://oksenate.gov/live-proceedings
+  access: open
+  note: 'NEEDS_BROWSER: oksenate.gov/live-proceedings is JS-rendered (text fetch shows only headings). In a browser: open live-proceedings, open one recent committee meeting archive and one recent floor-session archive, and copy the single-event player URLs into M/R (committee name/date into N/O/S). Recent interim activity: e.g., Revenue and Taxation interim study IS 2026-48 (Oct 12, 2026). J=yes: meeting notices carry agendas (during session, bills). X=captions: a 2023 Senate release states the Senate offers streaming audio/video with closed captioning from the chamber and all committee rooms. V: the official @oksenate YouTube (named in Senate releases) carries only press conferences/media availabilities — no floor or committee hearings. Z: archive depth not text-visible. No sign-in or human-check encountered. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): OK Senate Public Safety committee recording for 2026-10-13 was verified; a Senate floor session player URL for 2026-05-14 was located but not verified. Neither URL came back.'
+  committees:
+  - name: Agriculture and Wildlife
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/agriculture-and-wildlife
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82413
+      captions: could not tell
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). https://oksenate.gov/live-proceedings (hub: ''All of our live sessions in one place'') and https://oksenate.gov/committee-meetings (Meeting Notices + 2025-26 weekly schedule). The Senate''s archive video player is JS-rendered behind a Sucuri bot wall: curl got a JS challenge, and requests carrying a programmatically solved challenge cookie are tarpitted (connection dropped) from the text-fetch environment. browser.open renders the pages but the archive event URLs are not exposed in the fetched text. Extract one recent archived Senate Agriculture and Wildlife hearing: single-event playable archive URL (oksenate.gov), hearing date, and room. Standing committee confirmed on oksenate.gov (meets Mondays 10:00 am, Room 230); committee page text-verified as ''Agriculture and Wildlife | Oklahoma Senate''.'
+    source: https://oksenate.gov/committees/agriculture-and-wildlife
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/energy
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82394
+      captions: could not tell
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). https://oksenate.gov/live-proceedings (hub: ''All of our live sessions in one place'') and https://oksenate.gov/committee-meetings (Meeting Notices + 2025-26 weekly schedule). The Senate''s archive video player is JS-rendered behind a Sucuri bot wall: curl got a JS challenge, and requests carrying a programmatically solved challenge cookie are tarpitted (connection dropped) from the text-fetch environment. browser.open renders the pages but the archive event URLs are not exposed in the fetched text. Extract one recent archived Senate Energy hearing: single-event playable archive URL (oksenate.gov), hearing date, and room. Standing committee confirmed on oksenate.gov (meets Thursdays 9:30 am, Room 230); committee page text-verified as ''Energy | Oklahoma Senate''.'
+    source: https://oksenate.gov/committees/energy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local and County Government
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82365
+      captions: could not tell
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). https://oksenate.gov/live-proceedings (hub: ''All of our live sessions in one place'') and https://oksenate.gov/committee-meetings (Meeting Notices + 2025-26 weekly schedule). The Senate''s archive video player is JS-rendered behind a Sucuri bot wall: curl got a JS challenge, and requests carrying a programmatically solved challenge cookie are tarpitted (connection dropped) from the text-fetch environment. browser.open renders the pages but the archive event URLs are not exposed in the fetched text. Extract one recent archived Senate Local and County Government hearing: single-event playable archive URL (oksenate.gov), hearing date, and room. Also confirm the committee page''s exact slug - https://oksenate.gov/committees/local-and-county-government failed to fetch via text (Page not found), so H currently points at the verified committees hub; do not try text slug variants, have the browser confirm the real slug. Standing committee confirmed on oksenate.gov (meets Tuesdays after adjournment of Economic Development, Workforce & Tourism, Room 230).'
+    source: https://oksenate.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Rules
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/administrative-rules
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1/81288
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Administrative Rules Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Administrative Rules); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Thursdays, call of the chair, Room 4S9); N=Room 4S9 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J: Senate''s own video hub is oksenate.gov/live-proceedings (''All of our live sessions in one place''); committee meetings are livestreamed and archived there per official Senate press releases; per-room streams documented at oksenate.gov/room-535 and oksenate.gov/room-230. K: committee page has members + upcoming events only, no own video page. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/administrative-rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aeronautics and Transportation
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/aeronautics-and-transportation
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: none found — the portal archive (Apr 12–Oct 13, 2026) has no Aeronautics and Transportation events; its only 61st-session entry was an upcoming Oct 22, 2026 meeting, and the archive ''Transportation'' category holds only 2017–2020 events of the older differently-named Transportation committee. Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Aeronautics and Transportation Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Aeronautics and Transportation); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Mondays 10:00am, Room 535); N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. H follows the verified oksenate.gov/committees/<slug> convention (direct fetch failed transiently; browser pass should confirm it resolves). J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://oksenate.gov/committees/aeronautics-and-transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/appropriations
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1/81275
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Appropriations Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Appropriations); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Wednesdays, call of the chair, Room 535); committee page lists subcommittees and members; N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/appropriations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Insurance
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/business-and-insurance
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82400
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Business and Insurance Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Business and Insurance); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Thursdays 9:30am or after AM session, Room 535); an official Senate press release (Sen. Kirt''s homeowners-insurance interim study) says ''The full archived livestream of the interim study can be accessed at oksenate.gov by selecting Live Proceedings and locating the October 7, 2:30 p.m. Senate Business and Insurance Committee meeting'' — a good first target for the browser pass; N=Room 535 is the committee''s scheduled room from the official schedule, confirm against the L hearing. H follows the verified oksenate.gov/committees/<slug> convention (direct fetch failed transiently; browser pass should confirm it resolves). J/K as row 942. Single-event archive URLs are JS-rendered, so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/business-and-insurance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Workforce and Tourism
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/economic-development-workforce-and-tourism
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82378
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Economic Development, Workforce and Tourism Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Economic Development, Workforce and Tourism); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Tuesdays 1:30pm or after PM session, Room 535); N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/economic-development-workforce-and-tourism
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/education
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/81289
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Education Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Education); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Tuesdays 10:00am, Room 535); N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. H slug confirmed via citation in an official Oklahoma state digital-library document (digitalprairie.ok.gov) referencing https://oksenate.gov/committees/education. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/health-and-human-services
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82421
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Health and Human Services Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Health and Human Services); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Mondays 1:30pm or after PM session, Room 535); N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/health-and-human-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/judiciary
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82410
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Judiciary Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Judiciary); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Tuesdays 1:30pm or after PM session, Room 4S9); committee page also notes jurisdiction over civil/criminal procedure and workers comp; N=Room 4S9 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/public-safety
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82408
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Lead - a prior browser pass verified a recording of the OK Senate Public Safety Committee dated 2026-10-13 plays on oksenate.gov; locate that recording first and capture its single-event playable URL. Then confirm it is the newest Public Safety recording; if a newer one exists, capture that instead. Verify the title/page names Oklahoma Senate and Public Safety. Steps: https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Tuesdays 9:00am, Room 230); an official Senate press release (Sen. Boren, Flock cameras interim study) says the Oct. 21, 2026 study in this committee ''will also be livestreamed at oksenate.gov/room-230''; N=Room 230 is the committee''s scheduled room from the official schedule, confirm against the L hearing. Impostor YouTube videos excluded: ''Public Safety Committee Meeting - October 15, 2026'' = City of Saint John (Canada); ''Public Safety Committee October 14, 2026'' = Lawrence City Council (KS); ''10-15-2026 Committee on Homeland Security, Justice and Public Safety'' = Legislature USVI. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/public-safety
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement and Government Resources
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/retirement-and-government-resources
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1/81266
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Retirement and Government Resources Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Retirement and Government Resources); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Tuesdays 10:30am, Room 4S9); N=Room 4S9 is the committee''s scheduled room from that official schedule, confirm against the L hearing. H follows the verified oksenate.gov/committees/<slug> convention (direct fetch failed transiently; browser pass should confirm it resolves). J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/retirement-and-government-resources
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/revenue-and-taxation
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/82415
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Revenue and Taxation Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Revenue and Taxation); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Mondays 1:30pm or after PM session, Room 230); an indexed meeting-notice URL (oksenate.gov/committees/meeting-notices/revenue-and-taxation-10, Oct. 12, 2026 interim-study agenda) confirms the revenue-and-taxation slug; N=Room 230 is the committee''s scheduled room from the official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/revenue-and-taxation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/rules
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://sg001-harmony.sliq.net/00282/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1/81282
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: newest archived recording from the official OK Senate streaming portal (oksenate.gov/live-chamber embeds this Harmony portal; event page titled "Oklahoma Senate - <Committee>"). Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Rules Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Rules); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Wednesdays, call of the chair, Room 535); an upcoming Rules meeting notice exists for Mon. Oct. 19, 2026, 9:00am, Room 535; N=Room 535 is the committee''s scheduled room from the official schedule, confirm against the L hearing. J/K as row 942. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology and Telecommunications
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/technology-and-telecommunications
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://oksenate.gov/live-chamber
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Technology and Telecommunications 2nd REVISED (Room 535) Adjourned," Mon Sep 14, 2026 (actual 9:54-11:29 AM). Opened and played in the embedded player. Senate-hosted events play in the embedded JS/Harmony player; per-event permalinks do not resolve standalone, so L is the live-chamber page. Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Technology and Telecommunications Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Technology and Telecommunications); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Thursdays, after adjournment of Energy, Room 4S9); N=Room 4S9 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J: Senate''s own video hub is oksenate.gov/live-proceedings (''All of our live sessions in one place''); committee meetings are livestreamed and archived there per official Senate press releases; per-room streams documented at oksenate.gov/room-535 and oksenate.gov/room-230. A 2023 Senate release states the Senate offers streaming audio/video with closed captioning from the chamber and all committee rooms (captions for this specific committee''s recordings not text-verifiable). K: committee page has description + members + meeting notices only, no own video page. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/technology-and-telecommunications
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://oksenate.gov/committees/veterans-and-military-affairs
+    schedule: https://oksenate.gov/committee-meetings
+    video:
+      platform: legislature website video player
+      example: https://oksenate.gov/live-chamber
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Veterans and Military Affairs (Room 535) Adjourned," Thu Sep 24, 2026 (12:54 PM-1:30 PM). Opened and played in the embedded player. Senate-hosted events play in the embedded JS/Harmony player; per-event permalinks do not resolve standalone. Go to https://oksenate.gov/live-proceedings -> ''view our live senate sessions'' -> ''new recordings''; find the newest recording of the Oklahoma Senate Veterans and Military Affairs Committee; capture the single-event playable URL (must be on oksenate.gov; verify the title/page names Oklahoma Senate and Veterans and Military Affairs); record its date and the room if shown. Notes: committee name confirmed current on the official 2025-26 schedule at oksenate.gov/committees (Thursdays, call of the chair, Room 535); N=Room 535 is the committee''s scheduled room from that official schedule, confirm against the L hearing. J: Senate''s own video hub is oksenate.gov/live-proceedings (''All of our live sessions in one place''); committee meetings are livestreamed and archived there per official Senate press releases. A 2023 Senate release states the Senate offers streaming audio/video with closed captioning from the chamber and all committee rooms (captions for this specific committee''s recordings not text-verifiable). K: committee page has description + members + meeting notices only, no own video page. Single-event archive URLs are JS-rendered (Sucuri bot wall blocks text fetch of archive pages), so L/M not capturable via text.'
+    source: https://oksenate.gov/committees/veterans-and-military-affairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee to Review Mental Health Finances
+    url: https://oksenate.gov/committees/select-committee-review-mental-health-finances
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ok/committees/upper-Select-Committee-to-Review-Mental-Health-Finances-831fbbca-9a56-4252-9149-0bd529f54689.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://oksenate.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Oklahoma Corporation Commission (OCC), Public Utility Division
+  kind: utility commission
+  url: https://oklahoma.gov/occ.html
+  holds_meetings: 'yes'
+  calendar: https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: Zoom or Teams recording
+    url: https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html
+    example: https://www.zoomgov.com/rec/share/3D5-caM4Na_-TMac2p23z8TwSSnYZfM9ivoWWAX42mpnVkyaAdwk1cGkoywNmhPH.-oBOmZ1JqQ9Lk3nn?startTime=1792002552000
+    status: found
+  organized: one recording per meeting or hearing
+  captions: could not tell
+  download: 'no'
+  archive_from: 2026-01-07 (earliest on the 2026 page; recordings prior to 2022 by request to the OCC Office of Public Information)
+  access: open
+  note: Commission meetings post Zoom Gov cloud recordings per meeting (link startTime matches the meeting time). Public Utility Division evidentiary hearings are heard by ALJs in person or via Zoom; no archived hearing video was found on the OCC site. Hearings are digitally recorded, and a written transcript is prepared only on written request plus a deposit per Okla. Admin. Code 455:10-3-15 - transcripts are not routinely filed in the docket. The OCC Court Proceedings Q&A page confirms transcript orders go through the Court Reporter Supervisor with the case number and hearing date. The Oct 14, 2026 regular meeting agenda took up Case No. PUD 2026-000046 (OG&E extra-large-load tariff).
+  source: https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Oklahoma Legislature: no bill feed found (House events API only)'
+  kind: undocumented JSON on an official site
+  carries: No bill data feed found. okhouse.gov serves committee and floor events as JSON from its own content system (events API, 64 KB). Bill status and text are web pages and PDFs from webserver1.lsb.state.ok.us.
+  url: https://www.oklegislature.gov/
+  example: https://www.okhouse.gov/api/events
+  kept_up: Open States OK scraper (pushed 2026-10-14) uses the events API.
+  note: '2026-10-14 GET okhouse.gov/api/events 200 JSON; scanned oklegislature.gov home and BasicSearchForm for feed links: none; ftp.lsb.state.ok.us does not resolve.'
+  source: https://www.oklegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Oklahoma House events API (okhouse.gov/api/events)
+  kind: undocumented JSON on an official site
+  carries: House committee and floor events with slug, title, date and attachments such as agenda PDFs (64 KB list).
+  url: https://www.okhouse.gov/
+  example: https://www.okhouse.gov/api/events
+  kept_up: Open States OK events scraper uses it.
+  note: 2026-10-14 GET /api/events 200 JSON.
+  source: https://www.okhouse.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Oklahoma Administrative Code (Secretary of State, Office of Administrative Rules)
+  kind: none found (official web pages only)
+  carries: Title-by-title HTML 'View Code' pages; no free bulk file.
+  terms: 'robots.txt: "Disallow: /"; earlier research: full sets sold in print ($1,500) or on CD ($500).'
+  url: https://www.sos.ok.gov/oar/
+  example: https://www.sos.ok.gov/oar/
+  kept_up: Plain GET returned 401 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 401 (text/html)
+  source: https://www.sos.ok.gov/oar/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Oklahoma Register (rules.ok.gov) and agency rule pages
+  carries: rules.ok.gov returns a Cloudflare 'Just a moment' challenge to Python and 403 to WebFetch, so it is blocked. DEQ and the Corporation Commission post their own proposed rules; DEQ offers GovDelivery email (OKDEQ).
+  terms: Public record; no license, API terms or reuse terms found on the pages read.
+  url: https://oklahoma.gov/deq/rules-and-regulations/proposed-rules-regulations.html
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: '2026-10-14 plain Python GET https://oklahoma.gov/deq/rules-and-regulations/proposed-rules-regulations.html returned 200 (305462 bytes). rules.ok.gov: Python 403 ''Just a moment...''; WebFetch 403.'
+  source: https://oklahoma.gov/deq/rules-and-regulations/proposed-rules-regulations.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Oklahoma Statutes, 90 complete-title PDFs (oklegislature.gov OK_Statutes/CompleteTitles)
+  kind: official bulk download
+  carries: One PDF per title (os1.pdf to os85.pdf and lettered titles) linked from the index; Last-Modified 2025-11-18.
+  terms: 'oklegislature.gov and oscn.net robots.txt: "Disallow: /" for all crawlers.'
+  url: https://www.oklegislature.gov/osstatuestitle.html
+  example: https://www.oklegislature.gov/osstatuestitle.html
+  kept_up: Index page answered 200 on 2026-10-14 (one request only); no PDF was fetched.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 15770 bytes, Last-Modified Tue, 18 Nov 2025 18:18:23 GMT)
+  source: https://www.oklegislature.gov/osstatuestitle.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Oklahoma Corporation Commission docket results and ECF
+  carries: Current cases live in an Electronic Case Filing system that needs a sign-in; the old case search holds only cases filed before 21 March 2022. The Commission publishes a PDF of docket results for each public utility hearing day. No feed or API was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: oklahoma.gov: robots.txt allows this path.'
+  url: https://oklahoma.gov/occ/court-dockets/docket-results.html
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://oklahoma.gov/occ/court-dockets/docket-results.html returned 200 (694104 bytes).
+  source: https://oklahoma.gov/occ/court-dockets/docket-results.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

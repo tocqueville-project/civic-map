@@ -1,0 +1,681 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ak
+name: Alaska
+kind: state
+state: AK
+census:
+  geoid: '02'
+law:
+- what: statutes
+  name: Alaska Statutes
+  publisher: Alaska Legislature
+  url: https://www.akleg.gov/basis/statutes.asp
+  contents: https://www.akleg.gov/basis/statutes.asp
+  unit: chapter per page
+  link_pattern: https://www.akleg.gov/basis/folioproxy.asp?url=http://wwwjnu03.akleg.org/cgi-bin/folioisa.dll/STATTX{NN}/query=[jump!3A!27as{CODE}!27]/doc/{t{ID}}/pageitems={body}? — NN is an internal infobase number (e.g. STATTX97 for Title 38, STATTX93 for Title 44) and CODE is the AS chapter citation (e.g. as0605235, as4462000)
+  example: https://www.akleg.gov/basis/folioproxy.asp?url=http://wwwjnu03.akleg.org/cgi-bin/folioisa.dll/STATTX97/query=[jump!3A!27as0605235!27
+  pages: not stated on site
+  format: HTML
+  current_through: '"Alaska Statutes 2025" (stated on site)'
+  bulk:
+    status: none found
+  crawl_delay: none (robots.txt has no Crawl-delay)
+  note: 'The given address is DEPRECATED (''This page is no longer used please use www.akleg.gov'') but still lists all titles — correction: full statute text now lives in the folioproxy Infobases, and the pattern above was verified by opening Title 38 and Title 44 chapter pages showing real text. This is the legislature''s own system (not a commercial publisher).'
+  source: https://www.akleg.gov/basis/statutes.asp
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ak/as
+    sections: 18160
+    current_to: Legislature's print view of each title as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Alaska Administrative Code
+  publisher: Alaska Legislature
+  url: https://www.akleg.gov/basis/aac.asp
+  contents: https://www.akleg.gov/basis/aac.asp
+  unit: not determinable — AAC is no longer browsable in the legacy infobase
+  link_pattern: no working pattern found; old folioproxy AAC address (e.g. legis.state.ak.us/basis/folioproxy.asp?url=.../folioisa.dll/aac/query=[JUMP:'4 aac 52.125']/doc/{@1}?firsthit) is dead
+  example: https://www.akleg.gov/basis/folioproxy.asp?url=http://wwwjnu03.akleg.org/cgi-bin/folioisa.dll/aac/query=[jump!3A!274%20aac%2052.125!27
+  pages: not stated on site
+  format: not verified (no openable rule-text page found)
+  current_through: not stated on site
+  bulk:
+    status: none found
+  crawl_delay: none (robots.txt has no Crawl-delay)
+  blocks: the legacy AAC infobase returns 'No valid infobases found' on the new akleg server — AAC can no longer be browsed via folioproxy; the legislature's replacement is its JavaScript-driven BASIS search (could not be used via text fetch)
+  note: The AAC is published by LexisNexis (per the Alaska courts APL toolkit PDF at http://courts.alaska.gov/library/docs/apltoolkit.pdf) — LexisNexis is NOT verified as the state's official online publisher; it is the official publisher of the printed/online AAC per the court toolkit, but this claim should be double-checked before treating LexisNexis as 'official'. Check the legislature's live BASIS search or a live browser for this row.
+  source: https://www.akleg.gov/basis/aac.asp
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ak/aac
+    sections: 25889
+    current_to: Legislature's print view of each title of the Administrative Code as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Alaska
+  url: https://ltgov.alaska.gov/information/alaskas-constitution/
+  source: https://ltgov.alaska.gov/information/alaskas-constitution/
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ak/const
+    sections: 215
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Alaska Online Public Notices (OPNS) RSS feeds
+  url: https://aws.state.ak.us/OnlinePublicNotices/
+  example: https://aws.state.ak.us/OnlinePublicNotices/Feeds/RSS.aspx
+  source: https://aws.state.ak.us/OnlinePublicNotices/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.akleg.gov/
+  schedule: https://akleg.gov/index.php#tab2
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://vimeo.com/akltv/videos
+    example: https://vimeo.com/1185857880
+    status: found
+  floor_video:
+    platform: Vimeo
+    url: https://vimeo.com/akltv/videos
+    example: https://vimeo.com/1185589735
+    status: found
+  organized: one recording per hearing
+  find_one: 'One video per meeting on the Alaska Legislature''s Vimeo account (vimeo.com/akltv, linked from akleg.gov as ''our Vimeo site''), newest-first, titled ''Committee, M/D/YY, time''. E.g. House Energy 2026-04-23: https://vimeo.com/1185857880; Senate Finance 2026-05-07: https://vimeo.com/1190094155.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-04-21'
+  live: https://akleg.gov/index.php/audio/index.php
+  access: open
+  note: 'K picks updated 2026-10-17: the legislature''s video now lives on Gavel Alaska (KTOO public media) at ktoo.org/gavel/archive — akleg.gov says "For Archived Meetings, visit the Meetings tab or visit Gavel Alaska''s Archive". The legislature''s former Vimeo handle vimeo.com/akltv returns a genuine Vimeo 404 as of 2026-10-17 (account deleted/renamed), though old direct vimeo.com/<id> video URLs still resolve (spot-checked 200). 34th Legislature: 2nd Regular session 2026-01-20 to 2026-05-20, 2nd Special 05-21 to 06-19, 3rd Special 06-20 to 07-16, 4th Special 07-27 to 08-25. Floor sessions are also covered by Gavel Alaska (KTOO''s 360TV); ktoo.org was policy-blocked for text fetch. The per-meeting audio+video icons on akleg.gov BASIS Meeting/Detail pages are JS-driven.'
+  committees:
+  - name: Energy Special
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HENE
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1188063326
+      captions: could not tell
+      access: open
+    note: 'Official name: House Special Committee on Energy (HR 3, 34th Legislature). Video ''House Energy, 4/30/26, 1pm'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per 02/12/2026 committee minutes (''ENE AT 1:00 PM GRUENBERG 120'').'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HENE
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Resources
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HRES
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1192561470
+      captions: could not tell
+      access: open
+    note: 'Video ''House Resources, 5/15/26, 1pm'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/15/2026 1:00 PM BARNES 124).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HRES
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HCCM
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists on akleg.gov as ''House Committee On Committees'' (listed as an Other Committee) but posts no meetings; no video found. State public-affairs TV channel: Gavel Alaska (KTOO 360TV). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HCCM
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community and Regional Affairs
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HCRA
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1193232376
+      captions: could not tell
+      access: open
+    note: 'Video ''House Community & Regional Affairs, 5/18/26, 8am'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/18/2026 8:00 AM BARNES 124).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HCRA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HEDC
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1191884617
+      captions: could not tell
+      access: open
+    note: 'Video ''House Education, 5/13/26, 9:30am'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/13/2026 9:30 AM DAVIS 106).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HEDC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HFIN
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1200071396
+      captions: could not tell
+      access: open
+    note: 'Video ''House Finance, 6/10/26, 11am'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (06/10/2026 11:00 AM ADAMS 519).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HFIN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fisheries Special
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HFSH
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1185857865
+      captions: could not tell
+      access: open
+    note: 'Official name: House Special Committee on Fisheries. Video ''House Fisheries, 4/23/26, 10am'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per bill status pages (HFSH 04/23/2026 10:00 AM GRUENBERG 120).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HFSH
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Social Services
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HHSS
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1192561416
+      captions: could not tell
+      access: open
+    note: 'Video ''House Health & Social Services, 5/15/26, 8am'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/15/2026 8:00 AM GRUENBERG 120).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HHSS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HJUD
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1192561464
+      captions: could not tell
+      access: open
+    note: 'Video ''House Judiciary, 5/15/26, 1pm'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/15/2026 1:00 PM GRUENBERG 120).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HJUD
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Commerce
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HL_C
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-labor-commerce-committee-2026051229/
+      captions: captions on the video
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel carrying legislature meeting video. Video is the committee's own meeting (event ID 2026051229, player present on KTOO page; title 'House Labor & Commerce Committee'); same meeting listed on akleg.gov (HL&C 2026-05-19 08:00) with audio/video download links. Captions file (.vtt) attached to this event. Room from akleg committee page (JNUCAP124, meets M/W/F 3:15 PM).
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HL_C
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans' Affairs Special
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HMLV
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-military-veterans-affairs-special-committee-2026051045/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026051045, player present; title 'House Military & Veterans' Affairs Special Committee'). Room from akleg committee page (JNUCAP124, meets T/TH 10:15 AM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HMLV
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HRLS
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-rules-committee-2025051218/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Newest Gavel video of the committee's own meeting is 2025-05-17 (event ID 2025051218, player present; title 'House Rules Committee'); same meeting on akleg.gov (House RLS 05/17/2025, SB 152 airport naming) with audio + video download links. House Rules has no fixed schedule/room on its akleg page — meets on call; room from the 5/17/2025 meeting detail page (Gruenberg 120). No 2026 Rules videos found on KTOO; Rules meets infrequently. No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HRLS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HSTA
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-state-affairs-committee-2026051206/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026051206, player present; title 'House State Affairs Committee'). Room from akleg committee page (JNUCAP120, meets T/TH/SA 3:15 PM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HSTA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HTRA
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-transportation-committee-2026051046/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026051046, player present; title 'House Transportation Committee'). Room from akleg committee page (JNUCAP124, meets T/TH/SA 1:00 PM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HTRA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tribal Affairs Special
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=HTRB
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/house-tribal-affairs-special-committee-2026041245/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026041245, player present; title 'House Tribal Affairs Special Committee'). Room from akleg committee page (JNUCAP106, meets T/TH 8:00 AM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=HTRB
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://vimeo.com/akltv/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.akleg.gov/
+  schedule: https://akleg.gov/index.php#tab2
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://vimeo.com/akltv/videos
+    example: https://www.ktoo.org/video/gavel/legislative-council-2026061038/?eventID=2026061038
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'One video per meeting on the Alaska Legislature''s Vimeo account (vimeo.com/akltv, linked from akleg.gov as ''our Vimeo site''), newest-first, titled ''Committee, M/D/YY, time''. E.g. House Energy 2026-04-23: https://vimeo.com/1185857880; Senate Finance 2026-05-07: https://vimeo.com/1190094155.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-04-21'
+  live: https://akleg.gov/index.php/audio/index.php
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: Legislative Council (the joint House/Senate committee) 2026-06-17 8:00 AM found on Gavel Alaska (page title + date + player overlay "alaskalegislature.tv ... 06/17/26 ... Legislative Council" match). K picks updated 2026-10-17: the legislature''s video now lives on Gavel Alaska (KTOO public media) at ktoo.org/gavel/archive — akleg.gov says "For Archived Meetings, visit the Meetings tab or visit Gavel Alaska''s Archive". The legislature''s former Vimeo handle vimeo.com/akltv returns a genuine Vimeo 404 as of 2026-10-17 (account deleted/renamed), though old direct vimeo.com/<id> video URLs still resolve (spot-checked 200). open https://vimeo.com/akltv/videos, find the ''Joint Legislative Council, 6/17/26, 8am'' video and extract its direct vimeo.com URL for M. The video is listed on the legislature''s own Vimeo profile (title + 2026-06-17 verified via profile text) but its direct URL was not retrievable via text methods. 34th Legislature special-session calendar: 2nd Special 05-21 to 06-19, 3rd Special 06-20 to 07-16, 4th Special 07-27 to 08-25. Joint committee sessions also via Gavel Alaska (KTOO''s 360TV; ktoo.org policy-blocked for text fetch).'
+  committees:
+  - name: Armed Services
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SASC
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1190449301
+      captions: both
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Armed Services, 5/8/26, 8am (streamed May 8, 2026; newer than the documented 2026-02-11 meeting; the 2/11/26 recording also exists)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. check the Alaska Legislature''s live Vimeo channel and the akleg meeting detail page for Joint Armed Services (code ASC); grab the single-hearing own URL if one exists (check captions too). Last documented meeting 2026-02-11 at 5:34pm; no recording found by text search. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SASC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget and Audit
+    still_meets: 'yes'
+    url: https://akleg.gov/basis/Committee/List/34
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1185487524
+      captions: written transcript posted
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Budget & Audit, 4/22/26, 5:15pm (streamed Apr 22, 2026)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. find ''Joint Budget & Audit, 4/22/26, 5:15pm'' on the Alaska Legislature''s live Vimeo channel; grab the single-hearing own URL (check captions too). A Vimeo upload with that title was confirmed in search results but its own URL was not extractable by text methods. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://akleg.gov/basis/Committee/List/34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://lec.akleg.gov/index.php?tab2
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1221123116
+      captions: written transcript posted
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Legislative Council, 8/25/26, 11am (streamed Aug 25, 2026; newer than the documented 2026-02-11 meeting; the 2/11/26 5:15pm recording also exists)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. check the Alaska Legislature''s live Vimeo channel and the akleg meeting detail page for Legislative Council (code LEC); grab the single-hearing own URL if one exists (check captions too). Last documented meeting 2026-02-11 at 5:15pm, Room 519 (House Finance); no recording found by text search. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://lec.akleg.gov/index.php?tab2
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Legislative Ethics
+    still_meets: 'yes'
+    url: https://akleg.gov/ethics/committee.php
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1089053804
+      captions: written transcript posted
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Select Committee on Legislative Ethics, 5/30/25, 9am (streamed May 30, 2025)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. check the Alaska Legislature''s live Vimeo channel and the akleg meeting detail page for the Select Committee on Legislative Ethics (code ETH); grab the single-hearing own URL if one exists. Full committee and House subcommittee last met 2026-01-15 (State Capitol Room 106, teleconferenced, largely executive session — likely no public video); no recording found by text search. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://akleg.gov/ethics/committee.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Task Force on Education Funding
+    still_meets: 'yes'
+    url: https://akleg.gov/basis/Committee/List/34
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1185487508
+      captions: both
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Task Force on Education Funding, 4/22/26, 3:30pm (streamed Apr 22, 2026)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. find ''Joint Task Force on Education Funding, 4/22/26, 3:30pm'' on the Alaska Legislature''s live Vimeo channel; grab the single-hearing own URL (check captions too). A Vimeo upload with that title was confirmed in search results but its own URL was not extractable by text methods. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://akleg.gov/basis/Committee/List/34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://vimeo.com/akltv/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.akleg.gov/
+  schedule: https://akleg.gov/index.php#tab2
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://vimeo.com/akltv/videos
+    example: https://vimeo.com/1190094155
+    status: found
+  floor_video:
+    platform: Vimeo
+    url: https://vimeo.com/akltv/videos
+    example: https://www.ktoo.org/video/gavel/senate-floor-session-2026061044/?eventID=2026061044
+    status: found
+  organized: one recording per hearing
+  find_one: 'One video per meeting on the Alaska Legislature''s Vimeo account (vimeo.com/akltv, linked from akleg.gov as ''our Vimeo site''), newest-first, titled ''Committee, M/D/YY, time''. E.g. House Energy 2026-04-23: https://vimeo.com/1185857880; Senate Finance 2026-05-07: https://vimeo.com/1190094155.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-04-21'
+  live: https://akleg.gov/index.php/audio/index.php
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: Senate Floor Session 2026-06-17 11:00 AM found on Gavel Alaska (page title + date + player overlay "KTOO Wed 6/17/26 11:01 am" all match). K picks updated 2026-10-17: the legislature''s video now lives on Gavel Alaska (KTOO public media) at ktoo.org/gavel/archive — akleg.gov says "For Archived Meetings, visit the Meetings tab or visit Gavel Alaska''s Archive". The legislature''s former Vimeo handle vimeo.com/akltv returns a genuine Vimeo 404 as of 2026-10-17 (account deleted/renamed), though old direct vimeo.com/<id> video URLs still resolve (spot-checked 200). open https://vimeo.com/akltv/videos, find the ''Senate Floor Session, 6/17/26, 11am'' video and extract its direct vimeo.com URL for R. The video is listed on the legislature''s own Vimeo profile (title + 2026-06-17 verified via profile text) but its direct URL was not retrievable via text methods. 34th Legislature: 2nd Regular session 2026-01-20 to 2026-05-20, 2nd Special 05-21 to 06-19, 3rd Special 06-20 to 07-16, 4th Special 07-27 to 08-25. Floor sessions also via Gavel Alaska (KTOO''s 360TV; ktoo.org policy-blocked for text fetch).'
+  committees:
+  - name: Resources
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SRES
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1193232453
+      captions: could not tell
+      access: open
+    note: 'Video ''Senate Resources, 5/18/26, 3:30pm'' by Alaska Legislature on the legislature''s official Vimeo account vimeo.com/akleg; akleg.gov states meetings ''are archived to our Vimeo site.'' State public-affairs TV channel carrying live coverage: Gavel Alaska (KTOO 360TV). Room per committee meeting list (05/18/2026 3:30 PM BUTROVICH 205).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SRES
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SCCM
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/senate-committee-on-committees-2026011019/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Senate Committee on Committees exists and meets (Uniform Rule committee; adopted reports Jan 2025 and Jan 2026). Video is the committee's own meeting (event ID 2026011019, player present; title 'Senate Committee on Committees'), matching akleg.gov meeting (SCCM 2026-01-20 13:30, Senate Journal 1/20/2026 p.1466). Committee meets on call with no fixed room listed on akleg.gov. No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SCCM
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community and Regional Affairs
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SCRA
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/senate-community-regional-affairs-committee-2026051123/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026051123, player present; title 'Senate Community & Regional Affairs Committee'). Room from akleg committee page (JNUTSB105, meets T 1:30 PM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SCRA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SEDC
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/senate-education-committee-2026051189/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026051189, player present; title 'Senate Education Committee'). Room from akleg committee page (JNUTSB105, meets M/W/F 3:30 PM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SEDC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SFIN
+    schedule: https://www.akleg.gov/index.php?tab2#tab2
+    video:
+      platform: state public affairs TV channel
+      example: https://www.ktoo.org/video/gavel/senate-finance-committee-2026061056/
+      captions: neither
+      access: open
+    note: Gavel Alaska (KTOO) — Alaska public-media public-affairs TV channel. Video is the committee's own meeting (event ID 2026061056, player present; title 'Senate Finance Committee'; June 2026 special-session meeting). Room from akleg committee page (JNUCAP532, meets M-F 9:00 AM). No caption file or transcript on KTOO page.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SFIN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Social Services
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SHSS
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1189357809
+      captions: both
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Health & Social Services, 5/5/26, 3:30pm (Butrovich 205, HB 14 hearing)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. find ''Senate Health & Social Services, 5/5/26, 3:30pm'' on the Alaska Legislature''s live Vimeo channel; grab the single-hearing own URL (check captions too). A Vimeo upload with that title was confirmed in search results but its own URL was not extractable by text methods. SHSS met 2026-05-05 (Butrovich 205, HB 14 hearing); the akleg meeting detail page shows audio+video player icons (''Streamed live on AKL.tv''). vimeo.com/akltv is DEAD (verified HTTP 404 on 2026-10-18) — do not use. Per-meeting recordings now live on the Alaska Legislature''s own new Vimeo channel; Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SHSS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SJUD
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1189719949
+      captions: could not tell
+      access: open
+    note: vimeo.com/akltv is DEAD (verified HTTP 404 on 2026-10-18) — this is a NEW, re-verified own URL, not an old akltv URL. Page fetch confirmed 'by Alaska Legislature', published 2026-05-06; video title 'Senate Judiciary, 5/6/26, 1:30pm'. Per-meeting recordings now live on the Alaska Legislature's own Vimeo channel. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch). Captions status could not be confirmed by text.
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SJUD
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Commerce
+    still_meets: 'yes'
+    url: https://akleg.gov/basis/Committee/List/34
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1189719957
+      captions: could not tell
+      access: open
+    note: vimeo.com/akltv is DEAD (verified HTTP 404 on 2026-10-18) — this is a NEW, re-verified own URL, not an old akltv URL. Page fetch confirmed 'by Alaska Legislature', published 2026-05-06; video title 'Senate Labor & Commerce, 5/6/26, 1:30pm'. SL&C met 2026-04-20 (Beltz 105 TSBldg). Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch). Captions status could not be confirmed by text.
+    source: https://akleg.gov/basis/Committee/List/34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://akleg.gov/basis/Committee/List/34
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1080167570
+      captions: both
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Rules, 4/30/25, 12:30pm (BUTROVICH 205)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. check the Alaska Legislature''s live Vimeo channel and the akleg meeting schedule (akleg.gov/index.php#tab2) for the newest Senate Rules recording; grab the single-hearing own URL (check captions too). No 2026 Senate Rules recording found by text search. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Per-meeting recordings now live on the Alaska Legislature''s own new Vimeo channel; Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://akleg.gov/basis/Committee/List/34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Committee On Arctic Affairs
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SAAF
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1170657408
+      captions: written transcript posted
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Special Committee on Arctic Affairs, 3/5/26, 1:30pm (Beltz 105)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. check the Alaska Legislature''s live Vimeo channel and the akleg meeting detail page for the Special Committee on Arctic Affairs (code SAAF); grab the single-hearing own URL if one exists (check captions too). No Arctic Affairs recording found by text search. Last documented meeting 2026-03-05 (Beltz 105; the 2025-03-20 meeting was canceled per the legislative daybook). vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SAAF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=SSTA
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1189357814
+      captions: both
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate State Affairs, 5/5/26, 3:30pm (Beltz 105)'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. find ''Senate State Affairs, 5/5/26, 3:30pm'' on the Alaska Legislature''s live Vimeo channel; grab the single-hearing own URL (check captions too). A Vimeo upload with that title was confirmed in search results but its own URL was not extractable by text methods. SSTA met 2026-05-05 (Beltz 105 per minutes). vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch). NOTE: a newer recording ("Senate State Affairs, 5/16/26, 3:30pm") was observed on the account, but its single-video URL was not captured; the 5/5/26 video above is the verified newest playable URL on hand.'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=SSTA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.akleg.gov/basis/Committee/Details/34?code=STRA
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      example: https://vimeo.com/1185137993
+      captions: written transcript posted
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Transportation, 4/21/26, 1:30pm'' - found on vimeo.com/akleg (''Alaska Legislature'', the legislature''s official Vimeo account that akleg.gov links as its archive); opened as a single-video page and verified playable with a title naming the AK committee. find ''Senate Transportation, 4/21/26, 1:30pm'' (newest seen in text search) on the Alaska Legislature''s live Vimeo channel; grab the single-hearing own URL (check captions too). A Vimeo upload with that title was confirmed in search results but its own URL was not extractable by text methods. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch).'
+    source: https://www.akleg.gov/basis/Committee/Details/34?code=STRA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: World Trade Special
+    still_meets: 'yes'
+    url: https://akleg.gov/basis/Committee/List/34
+    schedule: https://akleg.gov/index.php#tab2
+    video:
+      platform: Vimeo
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: no Senate Special Committee on World Trade (SWTR) recording found on vimeo.com/akleg after searches for "World Trade", "Senate Special Committee on World Trade", "Senate World Trade Alaska", and quoted "World Trade Committee" Alaska. The akleg.gov Meetings tab for code SWTR shows an empty meetings table in both the 34th Legislature (2025-2026) and 33rd Legislature (2023-2024) - no last meeting date recorded in either session. vimeo.com/akltv is dead (verified HTTP 404) and was not used. Kept as none found. check the Alaska Legislature''s live Vimeo channel for a Special Committee on World Trade recording (code WTR) and the akleg meeting schedule for its last meeting date; grab the single-hearing own URL if one exists (check captions too). No World Trade recording found by text search. vimeo.com/akltv is DEAD (verified HTTP 404) — do not use. Gavel Alaska (KTOO) coverage could not be verified by text (ktoo.org blocked from text fetch). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://akleg.gov/basis/Committee/List/34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://vimeo.com/akltv/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Regulatory Commission of Alaska (RCA)
+  kind: utility commission
+  url: https://rca.alaska.gov/
+  holds_meetings: 'yes'
+  calendar: https://rca.alaska.gov/RCAWeb/RSS/NewsFeed.aspx?t=calendar&eventtype=PUBLICMEETING&startdt=1/27/2026&enddt=&matter=&entity=&utiltype=
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: audio only
+    url: https://rca.alaska.gov/RCAWeb/RSS/NewsFeed.aspx?t=calendar&eventtype=PUBLICMEETING&startdt=1/27/2026&enddt=&matter=&entity=&utiltype=
+    status: found
+  hearings_video:
+    platform: audio only
+    url: https://rca.alaska.gov/RCAWeb/RSS/NewsFeed.aspx?t=calendar&eventtype=ALL&startdt=10/21/2025&enddt=&matter=&entity=&utiltype=
+    status: found
+  organized: one recording per meeting or hearing
+  feed: https://rca.alaska.gov/RCAWeb/RSS/NewsFeed.aspx?t=calendar&eventtype=PUBLICMEETING&startdt=1/27/2026&enddt=&matter=&entity=&utiltype=
+  captions: written transcript filed in the case docket
+  download: 'yes'
+  access: human check (CAPTCHA or "verify you are human")
+  note: RCA records its meetings and hearings as audio only - an ALJ confirmed on-record in the U-25-028 transcript that 'it's only audio.' Audio files post on each meeting's detail page (downloadable .zip, For The Record format); court-reporter transcripts (ANP Transcriptions) are filed in dockets via ViewFile.aspx and go back at least to a 2017-05-10 Public Meeting. RCA Commission Public Meetings run roughly biweekly on Wednesdays (Tariff Action meetings on Thursdays); recent meeting evidence includes the Special Public Meeting 2025-11-05 transcript. rca.alaska.gov main and meeting-detail pages sit behind a DataDome JS/CAPTCHA interstitial (human check), so individual meeting audio links could not be opened; the RSS calendar feeds and ViewFile transcript documents remain openly accessible. Hearings run via Cisco Webex by email invitation - no public live-stream page.
+  source: https://rca.alaska.gov/RCAWeb/Documents/Help/GeneralHelp.pdf
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Alaska BASIS Public Service API (akleg.gov)
+  kind: official API
+  carries: Bills, members, committees, sessions and committee meetings for the Alaska Legislature, XML or JSON, selected by a request header. The tester page links a PDF manual (BasisPublicServiceAPI.pdf). The service asks callers to send header version 1.4.
+  url: http://www.akleg.gov/apptester.html
+  example: https://www.akleg.gov/publicservice/basis/bills?minifyresult=true&session=34
+  kept_up: Tester page last modified 2026-02-12 with update notes from 2019 to 2021; service answering on 2026-10-14. Open States AK scraper (pushed 2026-10-14) uses the meetings call.
+  note: 2026-10-14 GET /publicservice/basis/bills?session=34 with the query header returned 200 XML (a warning asked for header version 1.4); same for /meetings.
+  source: http://www.akleg.gov/apptester.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Alaska BASIS meetings call
+  kind: official API
+  carries: Committee and floor meetings with date, time, room, sponsor committee and agenda items, in XML; date filters across bienniums.
+  url: http://www.akleg.gov/apptester.html
+  example: https://www.akleg.gov/publicservice/basis/meetings?minifyresult=true&session=34
+  kept_up: Service answering; same API as the AK bill row.
+  note: 2026-10-14 GET /publicservice/basis/meetings?session=34 with the query header returned 200 XML.
+  source: http://www.akleg.gov/apptester.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Alaska Administrative Code print view (Legislative Affairs Agency)
+  kind: none found (official web pages only)
+  carries: Same print-view pattern as the statutes, with section ranges, for the Alaska Administrative Code.
+  url: https://www.akleg.gov/basis/aac.asp
+  example: https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.52.010&secEnd=3.52.010
+  kept_up: Answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.akleg.gov/basis/aac.asp
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Alaska Online Public Notices (OPNS) RSS feeds
+  kind: official feed
+  carries: RSS 2.0 for any notice search; category Regulations has sub-feeds. Newest 100 notices, each with title, date, deadline and the start of its text. Alaska has no register, so every agency posts proposed regulations here. The site also offers email subscriptions.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: aws.state.ak.us: robots.txt allows this path.'
+  url: https://aws.state.ak.us/OnlinePublicNotices/
+  example: https://aws.state.ak.us/OnlinePublicNotices/Feeds/RSS.aspx
+  kept_up: Feed showed notices dated 14 Oct 2026 (WebFetch)
+  note: 2026-10-14 plain Python GET https://aws.state.ak.us/OnlinePublicNotices/ returned 200 (25439 bytes). Plain Python GET of the RSS address returned 403 with a JavaScript challenge page on 14 Oct 2026; WebFetch returned the feed with items dated 14 Oct. The reader notes say OPNS rejected a script on 6 and 8 Oct, so treat it as unreliable from cloud servers.
+  source: https://aws.state.ak.us/OnlinePublicNotices/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Alaska Statutes print view (Legislative Affairs Agency)
+  kind: none found (official web pages only)
+  carries: Any range of sections can be returned as plain HTML in one request by setting secStart and secEnd, so a whole chapter needs one call.
+  url: https://www.akleg.gov/basis/statutes.asp
+  example: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.05.010&secEnd=42.05.999
+  kept_up: Print view answered 200 on 2026-10-14; robots.txt has no crawl delay.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.akleg.gov/basis/statutes.asp
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Regulatory Commission of Alaska (RCA) docket search and filings
+  carries: The RCA site refuses scripts (403). No API, feed, bulk export or docket alert was found. The Commission posts its public notices of tariff filings, applications and rulemakings to the state notice system (see the Alaska OPNS row) instead.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rca.alaska.gov: no robots.txt (HTTP 403).'
+  url: https://rca.alaska.gov/
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://rca.alaska.gov/ returned 403 with a captcha page; WebFetch also returned 403, so the site counts as blocked.
+  source: https://rca.alaska.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

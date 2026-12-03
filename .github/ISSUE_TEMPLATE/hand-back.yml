@@ -1,0 +1,46 @@
+name: Hand back what you mapped
+description: Paste what your AI produced from a Tocqueville task file. It is checked and reviewed automatically.
+title: "Hand-back: "
+labels: ["hand-back"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the YAML block your AI produced from a task file (the gap map's "Download task file" button makes
+        one). Each item names a government by its `id` and holds only what was found on official pages.
+
+        When you submit, the project's automatic job adds your findings to the files, credits them to your GitHub
+        name, reviews every fact against its source page, and opens a pull request. A person merges it. You will
+        get a comment here with the review.
+  - type: textarea
+    id: handback
+    attributes:
+      label: What your AI produced
+      description: The YAML list, exactly as your AI wrote it.
+      render: yaml
+      placeholder: |
+        - id: us-in/place-1810342
+          codes:
+          - what: code of ordinances
+            url: https://library.municode.com/in/carmel/codes/code_of_ordinances
+            host: municode
+            source: https://www.carmel.in.gov/government/city-code
+            checked: '2026-10-28'
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything a reviewer should know
+      description: Pages that would not open, a sign in or a bot check you met, two official pages that disagree.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The rules
+      options:
+        - label: Every fact comes from an official page, with that page as its source and the day it was read.
+          required: true
+        - label: Nothing here signed in, passed a bot check or worked around a site's refusal.
+          required: true
+        - label: No personal details of private people (no names of residents, no emails or telephone numbers).
+          required: true

@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ut/place-4920780
+name: Dutch John
+kind: town
+state: UT
+county_id: us-ut/county-49009
+census:
+  geoid: '4920780'
+  cog_id: '245500'
+  gnis: 02783906
+  census_name: Dutch John town
+  cog_name: TOWN OF DUTCH JOHN
+  lsad: '43'
+  funcstat: A
+  population: 135
+  population_year: 2025
+  lat: 40.92707
+  lon: -109.403119
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.dutchjohn.org
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-wi/place-5567320
+name: Rib Mountain
+kind: village
+state: WI
+county_id: us-wi/county-55073
+census:
+  geoid: '5567320'
+  cog_id: '209897'
+  gnis: 02831297
+  census_name: Rib Mountain village
+  cog_name: VILLAGE OF RIB MOUNTAIN
+  lsad: '47'
+  funcstat: A
+  population: 7280
+  population_year: 2025
+  lat: 44.896885
+  lon: -89.683423
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://www.ribmountainwi.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

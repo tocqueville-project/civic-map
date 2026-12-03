@@ -1,0 +1,611 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-va
+name: Virginia
+kind: state
+state: VA
+census:
+  geoid: '51'
+law:
+- what: statutes
+  name: Code of Virginia
+  publisher: Virginia Division of Legislative Services
+  url: https://law.lis.virginia.gov/vacode/
+  contents: https://law.lis.virginia.gov/vacode/
+  unit: section (one HTML page per section); whole-chapter full-text pages also at /vacodefull/
+  link_pattern: 'https://law.lis.virginia.gov/vacode/title{TITLE}/chapter{CHAPTER}/section{SECTION}/ — TITLE = title number as shown (e.g. 56, 2.2, 45.2), CHAPTER = chapter number, SECTION = section as cited (e.g. 56-585.5). Short form also works: https://law.lis.virginia.gov/vacode/{SECTION}/. Whole chapter: https://law.lis.virginia.gov/vacodefull/title{TITLE}/chapter{CHAPTER}/.'
+  example: https://law.lis.virginia.gov/vacode/title56/chapter23/section56-585.5/
+  pages: n/a — bulk download covers full code
+  format: HTML
+  current_through: not stated on site (pages dated 2026-10-14)
+  bulk:
+    url: https://law.lis.virginia.gov/law-library
+    status: found
+    format: Per-title PDF and CSV (pipe-delimited); no date shown on download page
+  terms:
+    text: none found (no dedicated terms/copyright page located on law.lis.virginia.gov)
+  crawl_delay: could not fetch robots.txt (https://law.lis.virginia.gov/robots.txt returns 404; https://lis.virginia.gov/robots.txt serves the LIS app homepage instead)
+  note: 'BULK LINK VERIFIED: https://law.lis.virginia.gov/law-library offers per-title PDF and CSV downloads of the full Code of Virginia (all 76 titles) plus Constitution, charters, compacts, uncodified acts — pipe-delimited CSVs of database records. The VAC (admin code) is NOT on that page.'
+  source: https://law.lis.virginia.gov/vacode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-va/code
+    sections: 33576
+    current_to: Code of Virginia data files as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Virginia Administrative Code
+  publisher: Virginia Division of Legislative Services
+  url: https://law.lis.virginia.gov/admincode/
+  contents: https://law.lis.virginia.gov/admincode/
+  unit: section (one HTML page per section); whole-chapter full-text pages also at /admincodefull/
+  link_pattern: 'https://law.lis.virginia.gov/admincode/title{TITLE}/agency{AGENCY}/chapter{CHAPTER}/section{SECTION}/ — TITLE = VAC title (1–24), AGENCY = agency number, CHAPTER = chapter number, SECTION = section number. Whole chapter: https://law.lis.virginia.gov/admincodefull/title{TITLE}/agency{AGENCY}/chapter{CHAPTER}/ (seen in search results for 20VAC5-330).'
+  example: https://law.lis.virginia.gov/admincode/title9/agency20/chapter81/section600/
+  pages: n/a — bulk download covers full code
+  format: HTML
+  current_through: not stated on site (pages dated 2026-10-14)
+  bulk:
+    status: none found
+    format: HTML, one page per section/chapter; per-chapter PDF via 'Creating a Report' only; no bulk file offered
+  terms:
+    text: none found (no dedicated terms/copyright page located on law.lis.virginia.gov)
+  crawl_delay: could not fetch robots.txt (see row 33)
+  note: No bulk download for the VAC — the law-library bulk page (row 33) covers the Code of Virginia only, not the Administrative Code.
+  source: https://law.lis.virginia.gov/admincode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-va/vac
+    sections: 34420
+    current_to: Virginia Administrative Code chapter pages as saved 14 Oct 2026 (printed 10/16/2026)
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Virginia
+  publisher: Virginia House of Delegates Clerk's Office
+  url: https://law.lis.virginia.gov/constitution.pdf
+  source: https://law.lis.virginia.gov/constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-va/const
+    sections: 131
+    current_to: Constitution of Virginia as issued January 2025 (amended through 5 Nov 2024, effective 1 Jan 2025)
+    built: '2026-10-26'
+- what: rules register
+  name: Virginia Register of Regulations RSS and Regulatory Town Hall
+  url: https://register.dls.virginia.gov/
+  example: https://register.dls.virginia.gov/rss.aspx
+  source: https://register.dls.virginia.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Delegates
+  website: https://vga.virginia.gov
+  schedule: https://virginiageneralassembly.gov/hc
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://vga.virginia.gov/hv
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://vga.virginia.gov/hv
+    status: found
+  organized: one recording per hearing
+  find_one: 'Per the House Clerk''s ''Viewing House Video'' guide, all House floor, committee and subcommittee video is on the calendar-driven interface at vga.virginia.gov/hv (also virginiageneralassembly.gov/hv): ''New Recordings'' shows the last 24 hours; ''Filter Video'' by calendar date or session year. Committee video is also linked from each committee''s agendas page (virginiageneralassembly.gov/hc -> committee -> Agendas, video column). Streams are backed by Sliq/Harmony (tenant 00304; alternate link on the hv page). Single-event player URLs are JS-rendered — needs a browser to capture one recent committee hearing and one recent floor session (most recent floor session was the June 29, 2026 special-session day; House recessed 12:39 p.m. that day).'
+  captions: could not tell
+  download: 'no'
+  archive_from: could not verify via text — see Notes
+  live: https://vga.virginia.gov/hv
+  access: open
+  note: 'NEEDS_BROWSER: the House video archive (vga.virginia.gov/hv and the 00304 Harmony portal) is JS-rendered — text fetch shows only the Now Playing header and no event links, so no single-event player URL could be extracted via text. In a browser: open vga.virginia.gov/hv, use Filter Video/New Recordings (or a committee''s Agendas page video column), open one recent committee hearing and one recent floor session, and copy the single-event player URLs into M/R (committee name/date into N/O/S). J=yes: agendas list bills and House video is searchable by bill number per the Clerk''s guide. The legacy Granicus House publisher (virginia-house.granicus.com) is stale — its archive ends Aug 2018. No official House YouTube channel found (the @VirginiaHouseofDelegates handle 404s). No sign-in or human-check encountered.'
+  committees:
+  - name: Agriculture, Chesapeake and Natural Resources
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H01
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1019/21476
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Agriculture, Chesapeake And Natural Resources" — Wed Feb 25, 2026 (actual 8:46 AM-10:21 AM), Adjourned. Verified by opening the constructed URL (from the recording link''s own href) and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links, so no single-hearing playable URL could be extracted via text. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Agriculture, Chesapeake and Natural Resources meeting (meets Wednesdays 9:00 a.m.; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. Per the House Clerk''s ''Viewing House Video'' guide, all committee video lives in this chamber Harmony archive; no official House YouTube channel exists. Room from the official committees listing (virginiageneralassembly.gov/hc).'
+    source: https://house.vga.virginia.gov/committees/H01
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Counties, Cities and Towns
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H07
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1034/21537
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Counties Cities and Towns" — Fri Mar 6, 2026 (actual 8:57 AM-9:05 AM), Adjourned. Verified by opening the constructed URL and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Counties, Cities and Towns meeting (meets Fridays 9:00 a.m.; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. All committee video is in the chamber''s Harmony archive per the House Clerk''s ''Viewing House Video'' guide; no official House YouTube channel exists. Room from virginiageneralassembly.gov/hc.'
+    source: https://house.vga.virginia.gov/committees/H07
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Commerce
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H14
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1062/21539
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Labor and Commerce" — Thu Mar 5, 2026 (actual 1:32 PM-2:10 PM), Adjourned. Verified by opening the constructed URL and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Labor and Commerce meeting (meets Tuesday/Thursday 1/2 hr after adjournment; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. All committee video is in the chamber''s Harmony archive per the House Clerk''s ''Viewing House Video'' guide; no official House YouTube channel exists. Room from virginiageneralassembly.gov/hc.'
+    source: https://house.vga.virginia.gov/committees/H14
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H02
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1023/21619
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Appropriations" — Wed Aug 19, 2026 (actual 9:17 AM-10:30 AM), Adjourned. Verified by opening the constructed URL and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Appropriations meeting (meets Mon/Wed/Fri 1/2 hr after adjournment; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. All committee video is in the chamber''s Harmony archive per the House Clerk''s ''Viewing House Video'' guide; no official House YouTube channel exists. Room from virginiageneralassembly.gov/hc.'
+    source: https://house.vga.virginia.gov/committees/H02
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Communications, Technology and Innovation
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H21
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1031/21547
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Communications, Technology and Innovation" — Mon Mar 9, 2026 (actual 9:50 AM-10:42 AM), Adjourned. Verified by opening the constructed URL and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Communications, Technology and Innovation meeting (meets Mondays 10:00 a.m.; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. All committee video is in the chamber''s Harmony archive per the House Clerk''s ''Viewing House Video'' guide; no official House YouTube channel exists. Room from virginiageneralassembly.gov/hc.'
+    source: https://house.vga.virginia.gov/committees/H21
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Courts of Justice
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H08
+    schedule: https://house.vga.virginia.gov/schedule/meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/1038/21555
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Virginia - Courts Of Justice" — Thu Mar 12, 2026 (actual 1:42 PM-1:45 PM), Adjourned. Verified by opening the constructed URL and confirming the player title names the Virginia House committee. House video archive (vga.virginia.gov/hv; Sliq/Harmony tenant 00304) is JS-rendered — text fetch shows only the chamber-status shell, no per-event player links. In a browser: open https://vga.virginia.gov/hv, use Filter Video / New Recordings for a recent Courts of Justice meeting (meets Mon/Wed/Fri upon adjournment; session meetings ran through Feb 2026), open one hearing, and copy the single-event player URL (verify the player page names the committee). Alternatively use the video column on the committee''s Agendas page. All committee video is in the chamber''s Harmony archive per the House Clerk''s ''Viewing House Video'' guide; no official House YouTube channel exists. Room from virginiageneralassembly.gov/hc.'
+    source: https://house.vga.virginia.gov/committees/H08
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H09
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H09
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20318&viewMode=2
+      captions: could not tell
+      access: open
+    note: 'Committee current under this name (Chair Rasoul; page verified 2026-10-17 on house.vga.virginia.gov). Archive per Clerk''s ''Viewing House Video'' guide: all committee video on vga.virginia.gov/hv (Sliq/Harmony tenant 00304); committee archives 2020-present. L is the ''Archived'' video link from this committee''s OWN official Agendas page for the 2026-03-04 9:00 AM meeting (26 meetings parsed, newest first; next row 03/02 was Cancelled). The Harmony player is JS-rendered and sg001-harmony.sliq.net times out under text fetch, so playback, player title and captions could not be confirmed via text; link is the single-event player (fk=20318, viewMode=2), not a channel/playlist. Room per agenda.'
+    source: https://house.vga.virginia.gov/committees/H09
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H10
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H10
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20330&viewMode=2
+      captions: could not tell
+      access: open
+    note: 'Committee current under this name (Chair Watts; page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the ''Archived'' video link from this committee''s OWN official Agendas page for the 2026-02-25 meeting (28 meetings parsed; the newer 03/04 and 03/02 rows are both Cancelled). JS-player caveat as row 972: playback/title/captions unconfirmed via text. Single-event player URL (fk=20330, viewMode=2). Room per agenda.'
+    source: https://house.vga.virginia.gov/committees/H10
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Laws
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H11
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H11
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20262&viewMode=2
+      captions: could not tell
+      access: open
+    note: Committee current under this name (Chair Krizek; page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the 'Archived' video link from this committee's OWN official Agendas page for the 2026-03-03 full-committee meeting (30 meetings parsed; agenda says '1/2 hour after adjournment of General Laws - Procurement/Open Government Subcommittee' = full committee after its subcommittee; newer 03/05 row Cancelled). JS-player caveat as row 972. Single-event player URL (fk=20262, viewMode=2). Room per agenda.
+    source: https://house.vga.virginia.gov/committees/H11
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H24
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H24
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20248&viewMode=2
+      captions: could not tell
+      access: open
+    note: 'Committee current under this name (Chair Willett; page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the ''Archived'' video link from this committee''s OWN official Agendas page for the 2026-03-05 8:30 AM meeting (30 meetings parsed, newest first). JS-player caveat as row 972: playback/title/captions unconfirmed via text. Single-event player URL (fk=20248, viewMode=2). Room per agenda.'
+    source: https://house.vga.virginia.gov/committees/H24
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Privileges and Elections
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H18
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H18
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=21468&viewMode=2
+      captions: could not tell
+      access: open
+    note: Committee current under this name (Chair Price; page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the 'Archived' video link from this committee's OWN official Agendas page for the 2026-06-22 9:00 AM meeting (28 meetings parsed, newest first) — a special-session-era meeting, one week before the House recessed 2026-06-29; also recorded 2026-03-13 (House Room 1) and 2026-03-12. JS-player caveat as row 972. Single-event player URL (fk=21468, viewMode=2). Room per agenda.
+    source: https://house.vga.virginia.gov/committees/H18
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H15
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H15
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20287&viewMode=2
+      captions: could not tell
+      access: open
+    note: 'Committee current under this name (Chair Simon; membership page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the ''Archived'' video link from this committee''s OWN official Agendas page for the 2026-03-06 8:15 AM meeting (16 meetings parsed, newest first). JS-player caveat as row 972: playback/title/captions unconfirmed via text. Single-event player URL (fk=20287, viewMode=2). Room per agenda.'
+    source: https://house.vga.virginia.gov/committees/H15
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H20
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H20
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=21063&viewMode=2
+      captions: could not tell
+      access: open
+    note: Committee current under this name (Chair Scott, meets on call of the chair; page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the 'Archived' video link from this committee's OWN official Agendas page for the 2026-03-06 8:00 AM meeting (6 meetings parsed, newest first; prior 2026-02-06, 2026-01-27 also archived). JS-player caveat as row 972. Single-event player URL (fk=21063, viewMode=2). Room per agenda.
+    source: https://house.vga.virginia.gov/committees/H20
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://house.vga.virginia.gov/committees/H19
+    schedule: https://house.vga.virginia.gov/committees/agendas?lis_id=H19
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00304/Harmony/en/PowerBrowser/PowerBrowserV2?fk=20233&viewMode=2
+      captions: could not tell
+      access: open
+    note: 'Committee current under this name (Chair Delaney; membership page verified 2026-10-17). Same chamber archive (vga.virginia.gov/hv, Sliq/Harmony 00304). L is the ''Archived'' video link from this committee''s OWN official Agendas page for the 2026-03-05 9:00 AM meeting (30 meetings parsed, newest first). JS-player caveat as row 972: playback/title/captions unconfirmed via text. Single-event player URL (fk=20233, viewMode=2). Room per agenda.'
+    source: https://house.vga.virginia.gov/committees/H19
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://vga.virginia.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://vga.virginia.gov
+  schedule: https://virginiageneralassembly.gov/hs
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: Granicus
+    url: http://virginia-senate.granicus.com/ViewPublisher.php?view_id=3
+    example: https://archive-video.granicus.com/virginia-senate/virginia-senate_93cf80c1-d08b-11f0-bb28-005056a89546.mp4
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Joint commissions and interim committees are archived in the same Senate Granicus table as standing committees (virginia-senate.granicus.com/ViewPublisher.php?view_id=3), each row named with date + commission + room — e.g., 'December 3, 2025 - Brown v. Board of Education Scholarship Committee - SR C (311) 12:00 pm', 'December 1, 2025 - Commission on Women's Health', 'November 19, 2025 - State Water Commission'. Upcoming interim/joint meetings are scheduled on the House Meeting Schedule page (virginiageneralassembly.gov/hs). Newer interim streams (Oct 2026) are on the Senate's YouTube channel (@SenateofVirginia), whose single-video URLs were not text-extractable.
+  youtube: https://www.youtube.com/@SenateofVirginia
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2017-01-11'
+  live: http://virginia-senate.granicus.com/ViewPublisher.php?view_id=3
+  access: open
+  note: 'Floor columns are not applicable on this joint/interim row. The M video is the newest joint-commission recording in the Granicus archive (Dec 3, 2025). The Senate''s YouTube channel (@SenateofVirginia, verified official) also streams interim commissions — e.g., ''Senate of Virginia: Behavioral Health Commission on 2026-10-06'', ''Energy Commission of Virginia on 2026-10-06'', ''Joint Commission on Health Care on 2026-09-23'' — but individual watch URLs were not text-extractable, so the verified Granicus MP4 is reported. House-side joint meetings (e.g., joint House-Senate meetings) stream on the House Harmony system (see row 53). J=yes: DLAS commission agendas list bills/topics. Y=yes: MP4 download links in the archive table. Direct MP4 links 403 on plain fetch (hotlink protection); they play via the archive page.'
+  source: https://vga.virginia.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://vga.virginia.gov
+  schedule: https://apps.senate.virginia.gov/Senator/CommitteeMeetings.php
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: Granicus
+    url: http://virginia-senate.granicus.com/ViewPublisher.php?view_id=3
+    example: https://archive-video.granicus.com/virginia-senate/virginia-senate_5136d339-b593-11f0-8df7-005056a89546.mp4
+    status: found
+  floor_video:
+    platform: Granicus
+    url: http://virginia-senate.granicus.com/ViewPublisher.php?view_id=3
+    example: https://archive-video.granicus.com/virginia-senate/virginia-senate_f2e028cd-b698-11f0-8df7-005056a89546.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open the Senate''s Granicus video archive (virginia-senate.granicus.com/ViewPublisher.php?view_id=3). The Archived Videos table lists every floor session, committee meeting and interim/joint commission meeting newest-first, each row named with date + committee/room (e.g., ''October 29, 2025 - Privileges and Elections - SR B''); click Video (player page) or MP4 Video (direct file). There is no URL pattern to construct — browse the table. Example committee hearing: Oct 29, 2025 Privileges and Elections. Example floor session: Oct 31, 2025 session.'
+  youtube: https://www.youtube.com/@SenateofVirginia
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2017-01-11'
+  live: http://virginia-senate.granicus.com/ViewPublisher.php?view_id=3
+  access: open
+  note: 'Current system note: the Senate''s current video system is YouTube — the official ''Senate YouTube Video Page'' link on apps.senate.virginia.gov/Senator/CommitteeMeetings.php resolves to https://www.youtube.com/@SenateofVirginia (channel description: ''Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly''; official Division of Legislative Automated Systems agendas link its /streams page; it carries interim commission/committee streams from Oct 2026, e.g., Behavioral Health Commission 2026-10-06). The Granicus archive above is the legacy archive and its newest entries are Dec 2025 — nothing from the 2026 session is posted there; K/P report the host of the verified M/R videos (Granicus). R caveat: the Oct 31, 2025 floor video is titled ''2024 Special Session I'' in the archive (likely a clerk labeling quirk; duration 3h33m, floor session). Direct MP4 links return 403 on plain fetch (hotlink protection) but play via the archive page''s Video/MP4 links. J=yes: LIS committee agendas/dockets list bills. Y=yes: each archive row offers an MP4 Video download link. Z=2017-01-11 is the oldest archive row seen (Jan 11, 2017 Regular Session). No impostor channels encountered.'
+  committees:
+  - name: Agriculture, Conservation and Natural Resources
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20261/committee-information/S01/committee-details
+    schedule: https://apps.senate.virginia.gov/Senator/CommitteeMeetings.php
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=i3EGjzTmolA
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: title ''Senate of Virginia: Agriculture, Conservation and Natural Resources on 2026-03-03 [Finished]'', author ''Senate of Virginia'' on the official @SenateofVirginia channel (the ''Senate YouTube Video Page'' linked from apps.senate.virginia.gov/Senator/CommitteeMeetings.php). This is the committee''s newest 2026 hearing video (March 2026 = special session). Senate''s current video system is YouTube; the legacy Granicus archive froze Dec 2025. No committee-specific playlist found. Room not named on the video; left ''none found'' rather than guessing.'
+    source: https://lis.virginia.gov/session-details/20261/committee-information/S01/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Labor
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20261/committee-information/S02/committee-details
+    schedule: https://apps.senate.virginia.gov/Senator/CommitteeMeetings.php
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=fVICmOLZLGc
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: title ''Senate of Virginia: Commerce and Labor on 2026-03-09 [Finished]'', author ''Senate of Virginia'' on the official @SenateofVirginia channel (linked as ''Senate YouTube Video Page'' from apps.senate.virginia.gov/Senator/CommitteeMeetings.php). This is the committee''s newest 2026 hearing video (March 2026 = special session). Senate''s current video system is YouTube; legacy Granicus archive froze Dec 2025. No committee-specific playlist found. Room not named on the video; left ''none found'' rather than guessing.'
+    source: https://lis.virginia.gov/session-details/20261/committee-information/S02/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20261/committee-information/S07/committee-details
+    schedule: https://apps.senate.virginia.gov/Senator/CommitteeMeetings.php
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=8WpKbdUjQwQ
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: title ''Senate of Virginia: Local Government on 2026-03-02 [Finished]'', author ''Senate of Virginia'' on the official @SenateofVirginia channel (linked as ''Senate YouTube Video Page'' from apps.senate.virginia.gov/Senator/CommitteeMeetings.php). This is the committee''s newest 2026 hearing video; later 2026 dated hits on the channel are other bodies (floor sessions, joint commissions), not this committee. Senate''s current video system is YouTube; legacy Granicus archive froze Dec 2025. No committee-specific playlist found. Room not named on the video; left ''none found'' rather than guessing.'
+    source: https://lis.virginia.gov/session-details/20261/committee-information/S07/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Courts of Justice
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S13/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S13/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=P6OaMgPUcA4
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Courts of Justice on 2026-03-09 [Finished]" (3:11:06, streamed ~7 months ago) on the verified official @SenateofVirginia channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"). Title names Virginia and the committee; the video page loaded with full player controls. capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Courts+of+Justice in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified via channel description ''Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly'' and the ''Senate YouTube Video Page'' link on https://apps.senate.virginia.gov/Senator/CommitteeMeetings.php) lists the [Finished] stream ''Senate of Virginia: Courts of Justice on 2026-03-09'' (newest of 12 session videos on the channel; 1,332 views; streamed ~7mo ago). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-03-09 in M. Text extraction renders YouTube search/channel/watch pages but exposes no watch URLs, so the URL could not be captured by text. Legacy Granicus archive (virginia-senate.granicus.com/ViewPublisher.php?view_id=3) holds 2025-and-earlier Courts of Justice recordings (e.g., Feb 17, 2026 session entries are YouTube-only; Granicus newest for this committee: Feb 17, 2025 and Feb 12, 2025).'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S13/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Health
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S04/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S04/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=1PQJrB7F9vM
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Education and Health on 2026-03-05 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Education and Health on 2026-03-05 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Education and Health on 2026-03-05 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Education+and+Health in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Education and Health on 2026-03-05'' (newest full-committee video; 654 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-03-05 in M. Subcommittee videos also on the channel (Public Education 2026-02-26, Health 2026-02-03, Health Professions 2026-01-30) - use the full-committee 2026-03-05 video, not a subcommittee one. Text extraction exposes no watch URLs. Committee meets Thursdays 8:30 a.m., Senate Room A (per LIS committee page).'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S04/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Appropriations
+    still_meets: 'yes'
+    url: http://sfac.virginia.gov
+    schedule: http://sfac.virginia.gov
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=JfbFhbpU2pE
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Senate Finance and Appropriations on 2026-09-23 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Finance and Appropriations on 2026-09-23 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Finance and Appropriations on 2026-09-23 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Senate+Finance+and+Appropriations in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Senate Finance and Appropriations on 2026-09-23'' (newest; interim meeting; 606 views; matches the SFAC calendar entry Sept 23, 2026, 9:00 a.m. at sfac.virginia.gov). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-09-23 in M. Text extraction exposes no watch URLs. SFAC has its own site (sfac.virginia.gov) with calendar + agendas; agendas state meetings are ''streamed and available for viewing on the Virginia Senate Live Session Video Stream Link''. Upcoming SFAC meetings per its calendar: Oct 20, 2026; Nov 19-20, 2026 annual meeting (Charlottesville); Dec 17, 2026 joint money committees. Legacy Granicus archive holds 2025-and-earlier SFAC recordings (e.g., Oct 14, 2025; Sept 16, 2025; Jun 18, 2025).'
+    source: http://sfac.virginia.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Laws and Technology
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S12/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S12/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=cYmjOp0Ex-w
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: General Laws and Technology on 2026-03-04 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: General Laws and Technology on 2026-03-04 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: General Laws and Technology on 2026-03-04 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+General+Laws+and+Technology in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: General Laws and Technology on 2026-03-04'' (newest; 404 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-03-04 in M. Text extraction exposes no watch URLs. Committee meets Wednesdays in Senate Room B, 30 min after adjournment (per LIS committee page).'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S12/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Privileges and Elections
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S08/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S08/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Ntk8Pu16I78
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Privileges and Elections on 2026-03-03 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Privileges and Elections on 2026-03-03 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Privileges and Elections on 2026-03-03 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Privileges+and+Elections in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Privileges and Elections on 2026-03-03'' (newest; 277 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-03-03 in M. Text extraction exposes no watch URLs. Committee meets Tuesdays in Senate Room B, 15 min after adjournment (per LIS committee page). Note: the channel also has a room-titled interim stream ''Senate of Virginia: General Assembly Building 306 (B) on 2026-10-13'' (watch?v=Cqx0LzNDat8, 646 views) - title does not name a committee, so it fails the title check; do not use it as this committee''s video without further verification. Legacy Granicus archive holds 2025-and-earlier P&E recordings (newest: Oct 29, 2025).'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S08/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rehabilitation and Social Services
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S09/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S09/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=2lUZBOh8_ZQ
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Rehabilitation and Social Services on 2026-03-06 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Rehabilitation and Social Services on 2026-03-06 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Rehabilitation and Social Services on 2026-03-06 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Rehabilitation+and+Social+Services in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Rehabilitation and Social Services on 2026-03-06'' (newest; 578 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-03-06 in M. Text extraction exposes no watch URLs. Committee name confirmed as ''Rehabilitation and Social Services'' (plural) on vga.virginia.gov/about/senate/committees/ and the LIS page - no rename. Room: Senate Room A (305) per the Feb 14, 2025 Granicus recording of this committee (''February 14, 2025 - Rehabilitation and Social Services - SR A (305)''); the 2027 LIS committee page lists no meeting room yet. Legacy Granicus archive also holds a Feb 2025 session recording for this committee.'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S09/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S10/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S10/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=-bYE1wSlq38
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Rules Committee on 2026-02-06 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Rules Committee on 2026-02-06 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Rules Committee on 2026-02-06 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Rules+committee in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Rules Committee on 2026-02-06'' (newest Rules video; 326 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-02-06 in M. Text extraction exposes no watch URLs. Committee meets upon call of the Chair, Senate Room C (per LIS committee page). Legacy Granicus archive holds 2025 Rules recordings (Apr 1, 2025; Feb 14, 2025).'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S10/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://lis.virginia.gov/session-details/20271/committee-information/S11/committee-details
+    schedule: https://lis.virginia.gov/session-details/20271/committee-information/S11/committee-details
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=BSLdrUrlPYI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Senate of Virginia: Transportation on 2026-02-26 [Finished]" — opened on the verified official @SenateofVirginia YouTube channel (channel description: "Welcome to the Senate of Virginia, the upper chamber of the Virginia General Assembly"); player playing, title names Virginia and the committee. the official @SenateofVirginia channel was verified and the video "Senate of Virginia: Transportation on 2026-02-26 [Finished]" was confirmed to exist in the channel search results, but the browser tool failed before its watch?v= URL was captured. L/M kept as placeholders — exact title to open: "Senate of Virginia: Transportation on 2026-02-26 [Finished]". capture the watch URL. Open https://www.youtube.com/results?search_query=Senate+of+Virginia+Transportation+committee in the live browser. The official channel ''Senate of Virginia'' (@SenateofVirginia; verified as above) lists the [Finished] stream ''Senate of Virginia: Transportation on 2026-02-26'' (newest; 652 views). Open it, confirm it plays and the title names Virginia + the committee, then record its https://www.youtube.com/watch?v= URL in L and 2026-02-26 in M. Text extraction exposes no watch URLs. Committee meets Thursdays in Senate Room B, 15 min after adjournment (per LIS committee page). Legacy Granicus archive holds a Feb 13, 2025 Transportation recording.'
+    source: https://lis.virginia.gov/session-details/20271/committee-information/S11/committee-details
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://vga.virginia.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: State Corporation Commission (SCC), Division of Public Utility Regulation
+  kind: utility commission
+  url: https://www.scc.virginia.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.scc.virginia.gov/pages/Webcasting
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: audio only
+    url: https://www.scc.virginia.gov/pages/Webcasting
+    status: found
+  hearings_video:
+    platform: audio only
+    url: https://www.scc.virginia.gov/pages/Webcasting
+    status: found
+  organized: live only, no recordings kept
+  captions: written transcript filed in the case docket
+  download: 'no'
+  live: https://www.scc.virginia.gov/pages/Webcasting
+  access: open
+  note: 'SCC decides cases through hearings and written orders, not televised voting meetings; public proceedings are audio-webcast live from Richmond courtrooms (no video). No archive of past webcasts found -- schedule lists upcoming hearings only (e.g., PUR-2026-00044 Appalachian Power base-rate hearing, 2026-10-19). Court-reporter transcripts are filed in the case docket: e.g., PUR-2025-00056 (Golden-Mars transmission) has public-witness transcripts Dec 15-17, 2025 and opening-statement transcript Dec 18, 2025. No SCC YouTube channel found.'
+  source: https://www.scc.virginia.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Virginia LIS API (lis.virginia.gov/developers) and credentialed FTP
+  kind: official API
+  carries: Bills, sessions, committees, members, votes and calendar through a keyed web API; also an FTP with credentials issued by the LIS help desk (per Open States docs).
+  key: free key, by request
+  terms: Access only by request to the agency. The survey brief records the LIS API as covering the 2025 session only, under personal and noncommercial terms; The developers page is a JavaScript app and could not be read.
+  url: https://lis.virginia.gov/developers
+  example: https://lis.virginia.gov/Session/api/GetSessionListAsync/
+  kept_up: Not checked.
+  note: '2026-10-14 not checked: needs a key and the terms page cannot be read by a plain request.'
+  source: https://lis.virginia.gov/developers
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: bills
+  name: Virginia LIS data files (CSV on lis.blob.core.windows.net)
+  kind: official bulk download
+  carries: 'Per session code (20261 is the 2026 regular session): BILLS.CSV, HISTORY.CSV (actions, 4.7 MB), VOTE.CSV (member votes, 3.9 MB), Members.csv, Sponsors.csv, Amendments.csv, FiscalImpactStatements.csv and Summaries.csv. Present for 2024 onward (20241 and 20251 answered; 20201 did not).'
+  terms: 'Terms not read: the Data Files page is a JavaScript app. The keyed LIS API is described in the survey brief as personal and noncommercial use only.'
+  url: https://lis.virginia.gov/data-files
+  example: https://lis.blob.core.windows.net/lisfiles/20261/BILLS.CSV
+  kept_up: BILLS.CSV dated 2026-10-14 00:00; VOTE.CSV 2026-10-14. Open States VA CSV scraper (pushed 2026-10-14) reads these files.
+  note: 2026-10-14 GET 20261/BILLS.CSV, HISTORY.CSV, VOTE.CSV, Members.csv 200 text/csv; 20251/BILLS.CSV and 20241/BILLS.CSV 200; 20201/BILLS.CSV 404.
+  source: https://lis.virginia.gov/data-files
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Virginia Members.csv (LIS data files)
+  kind: official bulk download
+  carries: House and Senate member numbers and names for the session, which key the VOTE.CSV and Sponsors.csv files (6.7 KB).
+  url: https://lis.virginia.gov/data-files
+  example: https://lis.blob.core.windows.net/lisfiles/20261/Members.csv
+  kept_up: Dated 2026-10-14.
+  note: 2026-10-14 GET 20261/Members.csv 200 text/csv.
+  source: https://lis.virginia.gov/data-files
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Virginia Administrative Code web services (law.lis.virginia.gov/api)
+  kind: official API
+  carries: AdministrativeCodeGetTitleListOfJson, ...AgencyList, ...ChapterList, ...SectionList and ...SectionDetails return the full VAC with body, authority and history.
+  url: https://law.lis.virginia.gov/developers/
+  example: https://law.lis.virginia.gov/api/AdministrativeCodeGetTitleListOfJson/
+  kept_up: Title list returned 200 JSON on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 1772 bytes)
+  source: https://law.lis.virginia.gov/developers/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Virginia Register of Regulations RSS and Regulatory Town Hall
+  kind: official feed
+  carries: RSS with 472 items, one per issue (Volume 43, Issue 04, 5 Oct 2026 is newest) linking each issue's contents page; the reader then reads the issue's entire-issue page. The Regulatory Town Hall home page advertises an RSS link (townhallrss.xml) that returns 404 at both /townhallrss.xml and /L/townhallrss.xml.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: register.dls.virginia.gov: no robots.txt (HTTP 404).'
+  url: https://register.dls.virginia.gov/
+  example: https://register.dls.virginia.gov/rss.aspx
+  kept_up: Newest issue 5 Oct 2026
+  note: 2026-10-14 plain Python GET https://register.dls.virginia.gov/ returned 200 (28176 bytes). GET of rss.aspx returned 200 text/xml, 133,997 bytes.
+  source: https://register.dls.virginia.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: 'Virginia Law Library: Code of Virginia as CSV and PDF per title'
+  kind: official bulk download
+  carries: Pipe or comma delimited CSV per title (Title 56 is 1.9 MB with title, chapter, article, section, name and HTML body) and a PDF per title; also constitution, charters, compacts and uncodified acts.
+  url: https://law.lis.virginia.gov/law-library/
+  example: https://law.lis.virginia.gov/CSV/CoVTitle_56.csv
+  kept_up: Title 56 CSV Last-Modified 2025-08-13.
+  note: 2026-10-14 GET example_call returned 200 (application/octet-stream, 1885305 bytes, Last-Modified Wed, 13 Aug 2025 15:12:58 GMT)
+  source: https://law.lis.virginia.gov/law-library/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Virginia Law web services (Code of Virginia, Constitution, charters, compacts, uncodified acts), JSON and XML
+  kind: official API
+  carries: REST operations at /jsonapi/ and /xmlapi/ (CoVTitlesGetListOfJson, CoVChaptersGetListOfJson, CoVSectionsGetListOfJson, CoVSectionsGetSectionDetailsJson and more); Vaquill warns the chapter and section list calls drop decimal chapters, so use the HTML for lists.
+  url: https://law.lis.virginia.gov/developers/
+  example: https://law.lis.virginia.gov/api/CoVTitlesGetListOfJson/
+  kept_up: Title list returned 200 JSON on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 6776 bytes)
+  source: https://law.lis.virginia.gov/developers/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Virginia SCC DocketSearch data service (Breeze OData)
+  kind: undocumented JSON on an official site
+  carries: 'OData-style JSON behind the DocketSearch page: cases established in a date range (cases_estabdate/GetCasesEstDate) and daily filings (dailyfilings/GetAllDailyFilings), with case caption and file name. The robots file asks programs to stay out. No docket alert was found on the pages read.'
+  terms: 'Public record; no license found. The site''s robots.txt asks programs to stay out; government affairs decided on 6 Oct 2026 that the team may read it politely (per the reader notes). Robots check 14 Oct 2026: www.scc.virginia.gov: robots.txt disallows this path for all agents.'
+  url: https://www.scc.virginia.gov/docketsearch
+  example: https://www.scc.virginia.gov/docketsearchapi/breeze/dailyfilings/GetAllDailyFilings?$filter=(DateFiled
+  kept_up: Returned PUR-2026-00018 filings dated 13 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.scc.virginia.gov/docketsearch returned 200 (8824 bytes). GET above returned 200 application/json.
+  source: https://www.scc.virginia.gov/docketsearch
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

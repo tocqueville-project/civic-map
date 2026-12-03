@@ -1,0 +1,73 @@
+# Every pull request that changes place files, state files or the vendor guides gets the automated review.
+#
+# It runs the base branch's own scripts and reads the pull request's files as data only (git show), so nothing from
+# a pull request ever runs, even one from a stranger's copy of the repository. places/review.py checks each place
+# file the pull request changes, fact by fact, against its source pages; check.py checks changed state files and
+# vendors.yaml. The review is posted as a comment and the pull request gets a label for the verdict. A person merges.
+name: Review place file changes
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "places/data/**"
+      - "places/vendors.yaml"
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the one library the scripts need
+        run: pip install pyyaml==6.0.2
+      - name: Fetch the pull request's files (as data, never run)
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: git fetch -q origin "pull/$PR/head:pr-head"
+      - name: Review
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          python -I places/review.py --base "$BASE_SHA" --head pr-head --author "$AUTHOR" \
+            --out "$RUNNER_TEMP/report.md" --json "$RUNNER_TEMP/result.json" || true
+          mkdir -p "$RUNNER_TEMP/check"
+          OTHERS=$(git diff --name-only --diff-filter=AMR "$BASE_SHA...pr-head" -- places/vendors.yaml 'places/data/*/state-*.yaml' 'places/data/US/*.yaml')
+          if [ -n "$OTHERS" ]; then
+            for f in $OTHERS; do git show "pr-head:$f" > "$RUNNER_TEMP/check/$(basename "$f")"; done
+            { echo; echo "### State files and vendor guides"; echo; echo '```'; \
+              python -I places/check.py "$RUNNER_TEMP"/check/*.yaml || true; echo '```'; } >> "$RUNNER_TEMP/report.md"
+          fi
+      - name: Post the review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          VERDICT=$(python -I -c "import json,os; p=os.path.join(os.environ['RUNNER_TEMP'],'result.json'); print(json.load(open(p))['verdict'] if os.path.exists(p) else 'nothing to review')")
+          case "$VERDICT" in
+            passed) LABEL="review passed" ;;
+            "needs a person") LABEL="needs a person" ;;
+            "changes needed") LABEL="changes needed" ;;
+            *) LABEL="" ;;
+          esac
+          gh label create "review passed" --color 1baf7a --description "Every fact confirmed against its source" --force
+          gh label create "needs a person" --color 2a78d6 --description "Some facts could not be confirmed by script" --force
+          gh label create "changes needed" --color eb6834 --description "Some facts did not hold up" --force
+          gh pr comment "$PR" --body-file "$RUNNER_TEMP/report.md"
+          gh pr edit "$PR" --remove-label "review passed" --remove-label "needs a person" --remove-label "changes needed" || true
+          if [ -n "$LABEL" ]; then gh pr edit "$PR" --add-label "$LABEL"; fi

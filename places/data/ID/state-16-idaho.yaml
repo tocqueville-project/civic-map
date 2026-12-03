@@ -1,0 +1,702 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-id
+name: Idaho
+kind: state
+state: ID
+census:
+  geoid: '16'
+law:
+- what: statutes
+  name: Idaho Statutes
+  publisher: Idaho Legislature
+  url: https://legislature.idaho.gov/statutesrules/idstat/
+  contents: https://legislature.idaho.gov/statutesrules/idstat/
+  unit: section as HTML page; whole-chapter PDFs also offered ('Download Entire Chapter (PDF)' on each title page)
+  link_pattern: https://legislature.idaho.gov/statutesrules/idstat/Title{TITLE}/T{TITLE}CH{CH}[/SECT{SEC}] — TITLE = 1 to 74; CH = chapter number within the title; SEC = section number as shown (e.g., 40-614)
+  example: https://legislature.idaho.gov/statutesrules/idstat/Title40/T40CH6/SECT40-614
+  pages: ~74 titles
+  format: HTML (chapter PDFs also available)
+  current_through: Idaho Statutes are updated to the website July 1 following the legislative session (stated on every page)
+  bulk:
+    status: none found
+    format: 'none found — the official online Idaho Code is published as HTML, one page per section, with per-chapter ''Download Entire Chapter (PDF)'' links (e.g., legislature.idaho.gov/statutesrules/idstat/Title28); no whole-code bulk file found. Vintage: ''current through the 2026 Legislative Session'' (no exact date shown).'
+  terms:
+    text: https://legislature.idaho.gov/site-disclaimer/ — 'Neither the state of Idaho nor any agency, official or employee of the state can be liable for the results of any actions arising from use of this information.' No restriction on copying, scraping, or redistribution was found on the official statutes site or on adminrules.idaho.gov.
+    url: https://legislature.idaho.gov/site-disclaimer/
+  crawl_delay: none (no Crawl-delay; no disallow of statute pages; only wp-admin/committee-calendar paths disallowed)
+  note: Outlink indices on legislature.idaho.gov pages map unreliably in text-fetch (one click landed on an unrelated House Staff page); both example URLs above were verified by direct open.
+  source: https://legislature.idaho.gov/statutesrules/idstat/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-id/code
+    sections: 22662
+    current_to: Idaho Legislature's chapter PDFs as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Idaho Administrative Code
+  publisher: Idaho Division of Financial Management
+  url: https://adminrules.idaho.gov/
+  contents: https://adminrules.idaho.gov/current-rules/
+  unit: rule chapter as one PDF (one PDF per IDAPA chapter)
+  link_pattern: https://adminrules.idaho.gov/rules/{EDITION}/{AGENCY}/{CHAPTER}.pdf — EDITION = year, sometimes with ' Archive' suffix (e.g., '2013', '2021 Archive'); AGENCY = IDAPA agency number (e.g., 16, 31); CHAPTER = chapter number with dots removed (e.g., 0112 = IDAPA 16.01.12, 316101 = IDAPA 31.61.01). Current-edition folder name not verified.
+  example: https://adminrules.idaho.gov/rules/2021
+  pages: dozens of agencies (agency list on the site's search page); hundreds of rule chapters
+  format: PDF
+  current_through: Annual editions; site labels current-year documents 'Current' (archives back to 1996); no single as-of date stated
+  bulk:
+    status: none found
+    format: none found — the Idaho Administrative Code is published as individual rule-chapter PDFs under adminrules.idaho.gov/rules/current/<IDAPA>/<rule>.pdf (e.g., /rules/current/11/110601.pdf), with annual archives under /rules/<year>/; no whole-code bulk file found. No whole-code date shown (each PDF carries its own effective dates, e.g., (7-1-26)).
+  terms:
+    text: https://legislature.idaho.gov/site-disclaimer/ — 'Neither the state of Idaho nor any agency, official or employee of the state can be liable for the results of any actions arising from use of this information.' No restriction on copying, scraping, or redistribution was found on the official statutes site or on adminrules.idaho.gov.
+    url: https://legislature.idaho.gov/site-disclaimer/
+  crawl_delay: could not fetch robots.txt (404)
+  note: 'Opened examples are archived-year PDFs (2021, 2013) confirming the per-chapter PDF unit; the site''s document search shows ''Year: Current'' documents in the same unit. The Current Rules hub page is image-menu driven; chapter PDFs are reached via the site''s document search.'
+  source: https://adminrules.idaho.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-id/idapa
+    sections: 9234
+    current_to: Idaho Administrative Code, current rules as of 1 Jul 2026 (files saved 16 Oct 2026)
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Idaho
+  url: https://legislature.idaho.gov/statutesrules/idconst/
+  source: https://legislature.idaho.gov/statutesrules/idconst/
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-id/const
+    sections: 234
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Idaho Administrative Bulletin (DFM), monthly PDF
+  url: https://adminrules.idaho.gov/latest-bulletins/
+  example: https://adminrules.idaho.gov/bulletin/2026/10.pdf
+  source: https://adminrules.idaho.gov/latest-bulletins/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://legislature.idaho.gov/
+  schedule: https://legislature.idaho.gov/committee-calendar/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: legislature website video player
+    url: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+    example: https://insession.idaho.gov/IIS/2026/House/Committee/State%20Affairs/260401_hsta_0900AM-Meeting.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+    example: https://insession.idaho.gov/IIS/2026/House/Chambers/HouseChambers04-02-2026.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'In the Idaho Legislature Media Archive (lso.legislature.idaho.gov/MediaArchive/MainMenu.do), select the year, then the category (House Standing Committees, Senate Standing Committees, House Chambers, Senate Chambers, or Interim, Task Force, and Special Committees), then the committee; each meeting row offers Agenda, Minutes, and a Download Audio/Video mp4 named YYMMDD_committeecode_time-Meeting.mp4. Examples: House State Affairs 2026-04-01 -> https://insession.idaho.gov/IIS/2026/House/Committee/State%20Affairs/260401_hsta_0900AM-Meeting.mp4 ; Senate State Affairs 2026-03-30 -> https://insession.idaho.gov/IIS/2026/Senate/Committee/State%20Affairs/260330_ssta_0300PM-Meeting.mp4'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2013-01-01'
+  live: https://www.idahoptv.org/shows/idahoinsession/Legislature/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: newest 2026 House floor session is Legislative Session Day 81, 2026-04-02 (single-meeting mp4 from the MediaArchive). Replaces unverified 2026-04-01 placeholder. https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do — open in a live browser, select year 2026, then category ''House Chambers'', and pull the newest House floor session: one single-meeting playable mp4 URL for R and its date for S. (The Chambers listing is a JS-driven Struts form; text fetch returns only the selectors, and the category POST hangs.) The S date above (2026-04-01) is an UNVERIFIED placeholder — replace with the actual video''s date. Committee side fully verified via text: M is a real 200-OK mp4. Agendas list bill numbers (e.g. House State Affairs 2026-02-03 agenda: HCR 25, RS 33112, H 504). Archive years run 2013-2026 (Z=2013-01-01 = earliest year offered; recordings preserved from the 2013 session per LSO). Closed captioning via the Idaho Public Television partnership (legislature.idaho.gov committee pages). No legislature YouTube channel found — video lives in the legislature''s own Media Archive; IdahoPTV''s ''Idaho in Session'' (idahoptv.org/shows/idahoinsession/Legislature/, the page the legislature''s own site points to for live streams) is the broadcast partner, used here for the live-stream link only. Committee calendar page offers a Subscribe/sync button but no recordings feed (W=none found).'
+  committees:
+  - name: Environment, Energy and Technology
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HENV/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HENV/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Environment%2C%20Energy%20%26%20Technology/260324_henv_0130PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW41 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HENV/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HLOC/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HLOC/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Local%20Government/260330_hloc_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW05 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HLOC/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Resources and Conservation
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HRES/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HRES/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Resources%20%26%20Conservation/260327_hres_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW40 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HRES/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agricultural Affairs
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAGR/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAGR/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Agricultural%20Affairs/260326_hagr_0130PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW42 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAGR/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAPP/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAPP/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Appropriations/260401_happ_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room C310 per newest minutes. Archive also lists JFAC joint meetings under this committee (jfac-named mp4s); used the April 1 House Appropriations-specific mp4 (260401_happ) for L.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HAPP/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HBUS/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HBUS/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Business/260331_hbus_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW41 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HBUS/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Human Resources
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HCOM/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HCOM/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Commerce%20%26%20Human%20Resources/260325_hcom_0130PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW05 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HCOM/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HEDU/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HEDU/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Education/260401_hedu_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW41 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HEDU/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and House Policy
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HETH/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HETH/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2025/House/Committee/Ethics%20and%20House%20Policy/250217_heth_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. No 2026 meeting in the archive; newest recording is 2025-02-17 (Agenda posted, No Minutes Posted).'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HETH/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HHEA/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HHEA/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Health%20%26%20Welfare/260401_hhea_0900AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page doubles as its schedule/agendas page (lists Date/Time, Agenda, Minutes per meeting). Media Archive: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do (2026 > House Standing Committees > committee); mp4s via insession.idaho.gov ''Idaho In Session''. Usual room EW20 per newest minutes.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HHEA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary, Rules and Administration
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HJUD/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/HJUD.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Judiciary%2C%20Rules%20%26%20Administration/260401_hjud_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Judiciary, Rules & Administration' holds 25 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HJUD/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HREV/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/HREV.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Revenue%20%26%20Taxation/260326_hrev_0900AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Revenue & Taxation' holds 28 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HREV/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HSTA/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/HSTA.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/State%20Affairs/260401_hsta_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - State Affairs' holds 49 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HSTA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Defense
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HTRA/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/HTRA.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Transportation%20%26%20Defense/260320_htra_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Transportation & Defense' holds 18 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HTRA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HWAY/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/HWAY.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/House/Committee/Ways%20%26%20Means/260327_hway_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Ways & Means' holds 22 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/HWAY/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legislature.idaho.gov/
+  schedule: https://legislature.idaho.gov/committee-calendar/
+  bills_listed: 'no'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: legislature website video player
+    url: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+    example: https://insession.idaho.gov/IIS/2026/Interim/Natural%20Resources%20Interim%20Committee/261013_natr_0900AM-Meeting.mp4
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'In the Idaho Legislature Media Archive (lso.legislature.idaho.gov/MediaArchive/MainMenu.do), select the year, then category ''Interim, Task Force, and Special Committees'', then the interim committee; each meeting row offers Agenda, Minutes, and a Download Audio/Video mp4. Example: Natural Resources Interim Committee 2026-10-13 -> https://insession.idaho.gov/IIS/2026/Interim/Natural%20Resources%20Interim%20Committee/261013_natr_0900AM-Meeting.mp4 ; Joint Millennium Fund Committee 2026-03-16 -> https://insession.idaho.gov/IIS/2026/Interim/Joint%20Millennium%20Fund%20Committee/260316_mill_0500PM-Meeting.mp4'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2013-01-01'
+  live: https://www.idahoptv.org/shows/idahoinsession/Legislature/
+  access: open
+  note: 'Interim hearing used (Natural Resources Interim Committee, 2026-10-13 — most recent 2026 interim meeting found in the archive; M verified 200-OK). J=no: interim meeting notices list study topics/presenters rather than bill numbers (e.g. 2021 Revenue and Select Water interim notices describe topics). Floor columns P/Q/R/S = not applicable (joint/interim row). NOTE FOR COORDINATOR: the compiler''s date check expects S as YYYY-MM-DD but the brief says ''not applicable'' for joint/interim rows — compiler may need a one-line exception for S on these rows.'
+  committees:
+  - name: Change in Employee Compensation
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/joint/cec/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/joint/cec/
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2025/Interim/Change%20in%20Employee%20Compensation%20Committee/250109_cec_0100PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Official name 'Change in Employee Compensation Committee' (joint committee page on legislature.idaho.gov). No 2026 meetings in the Digital Media Archive (2026 and 2027 'Interim, Task Force, and Special Committees' categories both empty for CEC); the 2025 archive holds 3 meetings (2024-12-20, 2025-01-07, 2025-01-09) and the newest, 2025-01-09 1:00 PM, is after 2025-01-01 so no stale flag. Direct mp4 verified HTTP 206 video/mp4. Committee's own joint page has agendas but no embedded video links, so K = none found; recordings live only in the central Media Archive.
+    source: https://legislature.idaho.gov/sessioninfo/2026/joint/cec/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Outlook and Revenue Assessment
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/joint/eora/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/joint/eora/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/joint/eora/
+      example: https://insession.idaho.gov/IIS/2026/Interim/Economic%20Outlook%20and%20Revenue%20Assessment%20Committee/260115_eora_0300PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Official name 'Economic Outlook and Revenue Assessment Committee' (joint committee page on legislature.idaho.gov). Digital Media Archive lists 2 archived 2026 hearings (2026-01-14 and 2026-01-15); newest is 2026-01-15 3:00 PM; direct mp4 verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links. Captions on the downloadable mp4 were not verified.
+    source: https://legislature.idaho.gov/sessioninfo/2026/joint/eora/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance-Appropriations
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/joint/jfac/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/joint/jfac/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/joint/jfac/
+      example: https://insession.idaho.gov/IIS/2026/Joint%20Finance-Appropriations%20Committee/260401_jfac_0800AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Official name 'Joint Finance-Appropriations Committee' (JFAC; joint standing committee page on legislature.idaho.gov; has its own archive category 'Joint Finance-Appropriations Committee (JFAC)'). 50 archived 2026 hearings (2026-01-13 through 2026-04-01); newest is 2026-04-01 8:00 AM; direct mp4 verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links. Captions on the downloadable mp4 were not verified.
+    source: https://legislature.idaho.gov/sessioninfo/2026/joint/jfac/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/joint/jloc/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/joint/jloc/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/joint/jloc/
+      example: https://insession.idaho.gov/IIS/2026/Interim/Joint%20Legislative%20Oversight%20Committee/260807_jloc_1100AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Official name 'Joint Legislative Oversight Committee' (joint committee page on legislature.idaho.gov). Digital Media Archive lists 2 archived 2026 hearings (2026-03-13 and 2026-08-07); newest is 2026-08-07 11:00 AM; direct mp4 verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links. Captions on the downloadable mp4 were not verified.
+    source: https://legislature.idaho.gov/sessioninfo/2026/joint/jloc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Millennium Fund
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/joint/mill/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/joint/mill/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/joint/mill/
+      example: https://insession.idaho.gov/IIS/2026/Interim/Joint%20Millennium%20Fund%20Committee/260316_mill_0500PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Official name ''Joint Millennium Fund Committee'' (joint committee page on legislature.idaho.gov). Digital Media Archive lists 4 archived 2026 hearings (2026-01-29 through 2026-03-16); newest is 2026-03-16 5:00 PM; direct mp4 verified HTTP 206 video/mp4. Committee''s own page embeds its own ''Download Audio/Video'' links. Note: committee page also shows a 2026-10-23 agenda posted (upcoming, no recording yet). Captions on the downloadable mp4 were not verified.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/joint/mill/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Health Transformation Program Task Force
+    still_meets: renamed (new name in Notes)
+    url: https://legislature.idaho.gov/sessioninfo/2026/interim/rhtc/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/interim/rhtc/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/interim/rhtc/
+      example: https://insession.idaho.gov/IIS/2026/Interim/Rural%20Health%20Transformation%20Committee/260925_rhtc_0930AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'G = renamed: the legislature''s official committee is the ''Rural Health Transformation Committee'' (created by HB 916 of 2026; its interim page, agendas, minutes and Media Archive listings all use this name). The Governor separately established an executive-branch ''Rural Health Transformation Task Force'' — the recording here is the legislature''s own committee, not the executive task force. Digital Media Archive lists 4 archived 2026 hearings (2026-04-22 through 2026-09-25); newest is 2026-09-25 9:30 AM; direct mp4 verified HTTP 206 video/mp4. Committee''s own interim page embeds its own ''Download Audio/Video'' links. Captions on the downloadable mp4 were not verified.'
+    source: https://legislature.idaho.gov/sessioninfo/2026/interim/rhtc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Protection Legislative Oversight
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/cplo/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Child-Protection-Legislative-Oversight-e72fb0ba-0461-411e-b0bf-3d51264032af.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Federalism
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/cof/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Federalism-149380d1-702d-4648-a393-ebf526edad64.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Indian Affairs Council
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/icia/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Indian-Affairs-Council-ce6af4e1-685f-4ea9-8f7b-09d5de92dfff.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Medicaid Review Panel
+    url: https://legislature.idaho.gov/sessioninfo/2026/interim/mrp
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Medicaid-Review-Panel-aa8ae522-bcfe-4877-8b2b-89f455e44863.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Natural Resources Interim
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/natr/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Natural-Resources-Interim-54293945-ada6-42bc-aa8b-c224baf1afc8.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Occupational and Professional Licensure Review
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/oplr/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Occupational-and-Professional-Licensure-Review-a396183b-2e67-48ff-b7e2-071d7a8b421e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rural Health Transformation
+    url: https://legislature.idaho.gov/sessioninfo/2026/interim/rhtc
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Rural-Health-Transformation-Program-Task-Force-f44d262f-7aab-43ff-9aea-759165f7f902.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Uniform Accounting and Transparency
+    url: https://legislature.idaho.gov/sessioninfo/2022/interim/uat/#hcode-tab-style2members
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/id/committees/legislature-Uniform-Accounting-and-Transparency-f18d46fe-b6e2-4bba-8c02-7fbfb18a4176.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legislature.idaho.gov/
+  schedule: https://legislature.idaho.gov/committee-calendar/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: legislature website video player
+    url: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+    example: https://insession.idaho.gov/IIS/2026/Senate/Committee/State%20Affairs/260330_ssta_0300PM-Meeting.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+    example: https://insession.idaho.gov/IIS/2026/Senate/Chambers/SenateChambers04-02-2026.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'In the Idaho Legislature Media Archive (lso.legislature.idaho.gov/MediaArchive/MainMenu.do), select the year, then the category (House Standing Committees, Senate Standing Committees, House Chambers, Senate Chambers, or Interim, Task Force, and Special Committees), then the committee; each meeting row offers Agenda, Minutes, and a Download Audio/Video mp4 named YYMMDD_committeecode_time-Meeting.mp4. Examples: Senate State Affairs 2026-03-30 -> https://insession.idaho.gov/IIS/2026/Senate/Committee/State%20Affairs/260330_ssta_0300PM-Meeting.mp4 ; House State Affairs 2026-04-01 -> https://insession.idaho.gov/IIS/2026/House/Committee/State%20Affairs/260401_hsta_0900AM-Meeting.mp4'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2013-01-01'
+  live: https://www.idahoptv.org/shows/idahoinsession/Legislature/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: newest 2026 Senate floor session is Legislative Session Day 81, 2026-04-02 (single-meeting mp4 from the MediaArchive). Replaces unverified 2026-04-01 placeholder. https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do — open in a live browser, select year 2026, then category ''Senate Chambers'', and pull the newest Senate floor session: one single-meeting playable mp4 URL for R and its date for S. (The Chambers listing is a JS-driven Struts form; text fetch returns only the selectors, and the category POST hangs.) The S date above (2026-04-01) is an UNVERIFIED placeholder — replace with the actual video''s date. Committee side fully verified via text: M is a real 200-OK mp4. Agendas list bill numbers (e.g. Senate State Affairs 2026-03-25 amended agenda: RS 33798, S 1422, H 889). Archive years 2013-2026; closed captioning via Idaho Public Television partnership; no legislature YouTube channel (see row 83 notes).'
+  committees:
+  - name: Local Government and Taxation
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SLGT/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SLGT/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SLGT/
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Local%20Government%20%26%20Taxation/260331_slgt_0100PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Senate Local Government and Taxation verified active on legislature.idaho.gov (2026 standing committees list, Room WW53). Digital Media Archive (lso.legislature.idaho.gov, legislature's own) lists 18 archived 2026 hearings; newest is the 2026-03-31 1:00 PM meeting; direct mp4 download verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links per meeting. Closed captioning is stated by the legislature only for live streams (Idaho Public Television partnership); captions on the downloadable mp4 were not verified.
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SLGT/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Resources and Environment
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SRE/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SRE/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SRE/
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Resources%20%26%20Environment/260326_sr%26e_1230PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Senate Resources and Environment verified active on legislature.idaho.gov (2026 standing committees list, Room WW55). Digital Media Archive lists 20 archived 2026 hearings; newest is the 2026-03-26 12:30 PM meeting; direct mp4 download verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links per meeting. Captions on the downloadable mp4 were not verified (captioning stated only for live streams via Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SRE/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SSTA/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SSTA/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SSTA/
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/State%20Affairs/260330_ssta_0300PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Senate State Affairs verified active on legislature.idaho.gov (2026 standing committees list, Room WW55). Digital Media Archive lists 31 archived 2026 hearings; newest is the 2026-03-30 3:00 PM meeting; direct mp4 download verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links per meeting. Captions on the downloadable mp4 were not verified (captioning stated only for live streams via Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SSTA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agricultural Affairs
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SAGA/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/SAGA.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Agricultural%20Affairs/260331_saga_0800AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Agricultural Affairs' holds 17 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SAGA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Human Resources
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SCHR/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/SCHR.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Commerce%20%26%20Human%20Resources/260324_schr_0100PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Commerce & Human Resources' holds 19 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SCHR/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SEDU/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/SEDU.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Education/260327_sedu_0800AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Education' holds 31 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SEDU/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SFIN/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/SFIN.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/Joint%20Finance-Appropriations%20Committee/260401_jfac_0800AM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: 'Site quirk: archive''s Senate list names committeeId 4 ''Finance'' (matches blue name), but selecting it serves the Joint Finance-Appropriations Committee 2026 table (51 meetings, 2026-01-13-2026-04-01) — the legislature''s own mapping (Senate Finance members sit as JFAC). JFAC agendas: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/jfac.pdf'
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SFIN/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SHW/
+    schedule: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/standingcommittees/SH%26W.pdf
+    video:
+      platform: legislature website video player
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Health%20%26%20Welfare/260326_sh%26w_0200PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Archive table 'Committee Meetings 2026 - Health & Welfare' holds 38 meetings; each row offers Agenda, Minutes, Download Audio/Video mp4 (served by Idaho In Session / Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SHW/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Rules
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SJR/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SJR/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SJR/
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Judiciary%20%26%20Rules/260401_sj%26r_other_meet_time-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Senate Judiciary and Rules verified active on legislature.idaho.gov (2026 standing committees list, Room WW54). Digital Media Archive lists 24 archived 2026 hearings; newest is the 2026-04-01 meeting (filed as 'other meet time'); direct mp4 download verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links per meeting. Captions on the downloadable mp4 were not verified (captioning stated only for live streams via Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SJR/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/STRA/
+    schedule: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/STRA/
+    video:
+      platform: legislature website video player
+      url: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/STRA/
+      example: https://insession.idaho.gov/IIS/2026/Senate/Committee/Transportation/260326_stra_0100PM-Meeting.mp4
+      captions: could not tell
+      access: open
+    note: Senate Transportation verified active on legislature.idaho.gov (2026 standing committees list, Room WW53). Digital Media Archive lists 13 archived 2026 hearings; newest is the 2026-03-26 1:00 PM meeting; direct mp4 download verified HTTP 206 video/mp4. Committee's own page embeds its own 'Download Audio/Video' links per meeting. Captions on the downloadable mp4 were not verified (captioning stated only for live streams via Idaho Public Television).
+    source: https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/STRA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://lso.legislature.idaho.gov/MediaArchive/MainMenu.do
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Idaho Public Utilities Commission
+  kind: utility commission
+  url: https://puc.idaho.gov
+  holds_meetings: 'yes'
+  calendar: https://puc.idaho.gov/PublicDocs/Agenda
+  dockets_listed: 'yes'
+  organized: live only, no recordings kept
+  captions: written transcript filed in the case docket
+  download: 'no'
+  access: open
+  note: 'Weekly decision meetings (usually Tuesdays 1:30 p.m. no recordings archive found on puc.idaho.gov. Recent meeting: decision meeting April 7, 2026 (minutes). Recent scheduled hearing: IPC-E-26-07 technical hearing Jan 19-21, 2026-09 (Idaho Power large-customer rate-setting methodology, Boise). YouTube iframe JS exists on the home page but embeds no videos.'
+  source: https://puc.idaho.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Idaho Legislature: no bill feed found'
+  carries: Bill and status tables are HTML pages (the sessioninfo/{year}/legislation/minidata/ page is an HTML table). The site RSS (legislature.idaho.gov/feed/) is general news. Committee agendas are by email subscription.
+  url: https://legislature.idaho.gov/
+  kept_up: Site current.
+  note: 2026-10-14 GET home 200 and /sessioninfo/2026/legislation/minidata/ 200 HTML; /rss redirects to /feed/ (news); /data, /api, /downloads returned 404.
+  source: https://legislature.idaho.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Idaho Administrative Code (IDAPA) chapter PDFs, with a site search JSON that lists them
+  kind: undocumented JSON on an official site
+  carries: Vaquill finds a WordPress REST call (POST /wp-json/dfm-document-display/fetch-documents, nonce taken from the page) that lists all 381 current chapters, each a PDF on files.dfm.idaho.gov.
+  url: https://adminrules.idaho.gov/rules/current/
+  example: https://adminrules.idaho.gov/rules/current/11/110601.pdf
+  kept_up: Example PDF Last-Modified 2026-07-01; the POST call was not made here.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 219657 bytes, Last-Modified Wed, 01 Jul 2026 19:16:25 GMT, redirected to https://files.dfm.idaho.gov/dfm-admin-website/rules/current/11/110601.pdf)
+  source: https://adminrules.idaho.gov/rules/current/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Idaho Administrative Bulletin (DFM), monthly PDF
+  kind: official bulk download
+  carries: One PDF per month at a predictable address, redirected to files.dfm.idaho.gov (4 MB for October 2026). The site's WordPress feed has no items; its REST API answers.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: adminrules.idaho.gov: no robots.txt (HTTP 404).'
+  url: https://adminrules.idaho.gov/latest-bulletins/
+  example: https://adminrules.idaho.gov/bulletin/2026/10.pdf
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://adminrules.idaho.gov/latest-bulletins/ returned 200 (198876 bytes). HEAD of bulletin/2026/10.pdf returned 200 application/pdf, 4,074,962 bytes.
+  source: https://adminrules.idaho.gov/latest-bulletins/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Idaho Statutes (legislature.idaho.gov), HTML title, chapter and section pages
+  kind: none found (official web pages only)
+  carries: Clean Title, Chapter, Section tree; Vaquill reports no bulk zip or JSON exists.
+  terms: robots.txt blocks only calendar and admin paths for general crawlers.
+  url: https://legislature.idaho.gov/statutesrules/idstat/
+  example: https://legislature.idaho.gov/statutesrules/idstat/Title61/T61CH3/
+  kept_up: Chapter page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://legislature.idaho.gov/statutesrules/idstat/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Idaho PUC RSS feeds (rss.puc.idaho.gov)
+  kind: official feed
+  carries: RSS 2.0 per industry (electric, gas, multi-utility, water, telephone, pipeline, rail) for recent cases (company, case number, date filed; 51 items) and for orders (date issued and PDF; 86 electric items), plus press releases. The model case for a commission feed.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: puc.idaho.gov: no robots.txt (HTTP 404); rss.puc.idaho.gov: no robots.txt (HTTP 404).'
+  url: https://puc.idaho.gov/RssPage
+  example: https://rss.puc.idaho.gov/rss/electricrecent/
+  kept_up: Feeds rebuilt 14 Oct 2026; newest order dated 8 Oct
+  note: 2026-10-14 plain Python GET https://puc.idaho.gov/RssPage returned 200 (32692 bytes). GET of electricrecent returned 200 application/rss+xml, 51 items; electricorders 86 items.
+  source: https://puc.idaho.gov/RssPage
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

@@ -1,0 +1,902 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-or
+name: Oregon
+kind: state
+state: OR
+census:
+  geoid: '41'
+law:
+- what: statutes
+  name: Oregon Revised Statutes
+  publisher: Oregon Legislature
+  url: https://www.oregonlegislature.gov/bills_laws/pages/ors.aspx
+  contents: https://www.oregonlegislature.gov/bills_laws/pages/ors.aspx
+  unit: chapter (whole chapter in one HTML file)
+  link_pattern: https://www.oregonlegislature.gov/bills_laws/ors/ors{CHAPTER}.html — CHAPTER = chapter number lowercased (469B → ors469b.html)
+  example: https://www.oregonlegislature.gov/bills_laws/ors/ors469.html
+  pages: ~140 chapters (rough)
+  format: HTML
+  current_through: 2025 Edition; excludes 2025 special session and 2026 regular session changes (reflected in 2027 Edition)
+  bulk:
+    status: none found
+    format: No bulk format; HTML one page per ORS chapter; 2025 Edition (excludes 2025 special and 2026 regular session changes); 2027 Edition expected online early 2028; no YYYY-MM-DD vintage date shown
+  terms:
+    text: none found. No copyright/terms-of-use statement located on the ORS page or the SOS administrative-rules pages accessible; the OARD portal itself links to 'Terms and Conditions of Use' but that page could not be opened (site cyber-security block). Noting 'none found' per the none-found rule, not a claim that no terms exist.
+  crawl_delay: 'none (only ''User-agent: MS Search 6.0 Robot / Disallow:'' with an empty value)'
+  note: 'Disclaimer: the online text is not the official text — the official text is the printed ORS.'
+  source: https://www.oregonlegislature.gov/bills_laws/pages/ors.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-or/ors
+    sections: 65580
+    current_to: Oregon Revised Statutes, 2025 edition (changes made by the 2026 session are not in it)
+    built: '2026-10-22'
+- what: agency rules
+  name: Oregon Administrative Rules
+  publisher: Oregon Secretary of State
+  url: https://secure.sos.state.or.us/oard/
+  bulk:
+    status: none found
+    format: No bulk format; HTML per rule in OARD (continuously updated); Oregon Bulletin published monthly; no whole-code bulk file or vintage date shown
+  terms:
+    text: none found. No copyright/terms-of-use statement located on the ORS page or the SOS administrative-rules pages accessible; the OARD portal itself links to 'Terms and Conditions of Use' but that page could not be opened (site cyber-security block). Noting 'none found' per the none-found rule, not a claim that no terms exist.
+  source: https://secure.sos.state.or.us/oard/
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-or/oar
+    sections: 40824
+    current_to: Oregon Administrative Rules Database, current rules as of 25 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Oregon
+  url: https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+  source: https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-or/const
+    sections: 259
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Oregon Bulletin (Secretary of State OARD)
+  url: https://secure.sos.state.or.us/oard/displayBulletins.action
+  source: https://secure.sos.state.or.us/oard/displayBulletins.action
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.oregonlegislature.gov
+  schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+    example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021032
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://olis.oregonlegislature.gov/liz/2026R1/2026-02-20
+    example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021181
+    status: found
+  organized: one recording per hearing
+  find_one: 'In OLIS (olis.oregonlegislature.gov), open Committees, choose the committee, then click a meeting date in the right-hand list — the recording icon opens that meeting''s video; chamber videos are listed with links on each day''s Session Details page. Direct pattern: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=<event id> — e.g. eventID=2026021032 (House Commerce and Consumer Protection, 2026-02-03) and eventID=2026021194 (Senate floor, 2026-02-20).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2015-01-01'
+  live: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+  access: open
+  note: 'Player page loads (''Oregon Legislative Video / Oregon State Legislature''); meeting identity (committee + 2026-02-03) comes from the official OLIS testimony citation. No official legislature YouTube channel found by search; third-party FastDemocracy mirrors Oregon videos — lead only, not official. W: OLIS offers e-Subscribe email alerts for bills/agendas; no recordings RSS/podcast/calendar feed found. X: captions on the archived player could not be verified via text; Legislative Media won an NCSL award for captioning/ASL/language-access services (lead). Y: no video download observed (recording-log PDFs are downloadable). Z: oldest confirmed playable recording is from 2015 (SB 631 testimony cites eventID=2015051250); 01-01 is a placeholder since the exact 2015 date was not text-verifiable. Per the State Law Library guide, OLIS recordings go back to 2007.'
+  committees:
+  - name: Agriculture, Land Use, Natural Resources and Water
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HALNRW
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091003
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms the committee name and date. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HALNRW, click the 2026-09-08 meeting date in the right-hand meeting list, then click the recording icon to capture the OLIS mediaplayer eventID URL (pattern https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=NNNNNNNNNN). Official name per OLIS: ''House Interim Committee On Agriculture, Land Use, Natural Resources, and Water'' (task list omits ''House Interim Committee On''). Met 2026-09-08 11:30 AM, HR 40 (Legislative Days; oregonlegislature.gov schedule).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HALNRW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Climate, Energy and Environment
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCEE
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091020
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms the committee name and date. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCEE, click the 2026-09-08 meeting date in the right-hand meeting list, then click the recording icon to capture the OLIS mediaplayer eventID URL (pattern https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=NNNNNNNNNN). Official name per OLIS: ''House Interim Committee On Climate, Energy, and Environment'' (task list omits ''House Interim Committee On''); chaired by Rep. Mark Gamba. Met 2026-09-08 2:30 PM, HR 60 (Legislative Days; oregonlegislature.gov schedule).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCEE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Behavioral Health
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HBH
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091011
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms the committee name and date. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HBH, click the 2026-09-09 meeting date in the right-hand meeting list, then click the recording icon to capture the OLIS mediaplayer eventID URL (pattern https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=NNNNNNNNNN). Official name per OLIS: ''House Interim Committee On Behavioral Health'' (task list omits ''House Interim Committee On''). Met 2026-09-09 11:30 AM, HR F (Legislative Days; oregonlegislature.gov schedule).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HBH
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Consumer Protection Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091031
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms the committee name and date. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP, click the 2026-09-09 meeting date in the right-hand meeting list, then click the recording icon to capture the OLIS mediaplayer eventID URL (pattern https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=NNNNNNNNNN). Official name per OLIS/Speaker appointment memo 12/12/2025: ''House Interim Committee On Commerce and Consumer Protection'' (task list: ''Commerce and Consumer Protection Interim''). Met 2026-09-09 11:30 AM, HR 60 (Legislative Days); agenda confirmed on OLIS (informational meeting on affordability in retail pricing/privacy and insurance). The 2026R1 session version of this committee met 2026-02-03 (eventID 2026021032, per wave 1) if the session meeting is preferred.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conduct
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCOND
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCOND
+    video:
+      platform: same as the chamber's archive
+      url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCOND
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCOND — newest meeting in the right-hand list is 2025-08-14 12:00 PM (virtual; official agenda https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HCOND/2025-08-14-12-00, ''This is a virtual meeting''); open that meeting page, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the House Committee on Conduct. Check whether any 2026 meeting exists (none found via text). OLIS name is ''House Committee On Conduct'' — standing name retained, not reformed as an interim committee, so the listed name still applies. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page in OLIS lists its meetings, each linking its recording in the Legislature''s media player (on Invintus).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCOND
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Childhood and Human Services
+    still_meets: merged or gone
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECHS
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECHS
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: OLIS lists this committee as 'House Interim Committee On Early Childhood and Human Services (Inactive)' — no meetings scheduled, no recordings; its subject area is now covered by the separate active 'House Interim Committee On Early Childhood' (met 9/8/2026 8:30 AM HR E) and 'House Interim Committee On Human Services' (met 9/9/2026 5:30 PM HR D), per the official legislature 'Today's Events at the Capitol' schedules. Last active meetings were as the 2025R1 standing committee (e.g., 2025-05-20 8:00 AM HR E, official agenda https://olis.oregonlegislature.gov/liz/2025r1/Downloads/CommitteeAgenda/HECHS/2025-05-20-08-00/1). No interim video exists — no browser lookup needed.
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Small Business and Trade
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECDSB
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECDSB
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECDSB — newest meeting is 2026-09-08 11:30 AM (official legislature ''Today''s Events at the Capitol'' for 9/8/2026 lists this committee, HR F); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECDSB/2026-09-08-11-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Economic Development, Small Business, and Trade'' (reformed as interim committee). Earlier 2026 interim meeting: 2026-01-12 (LC 189/197 summary memo, https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeMeetingDocument/311339).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HECDSB
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HED
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HED
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HED — newest meeting is 2026-09-08 8:30 AM (official legislature events list for 9/8/2026, HR E); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HED/2026-09-08-08-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Education'' (reformed as interim committee). Earlier interim meetings: 2026-06-15 (testimony ''OKR June 15 2026 OR House Interim Education Committee hearing'', https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeMeetingDocument/316723), 2026-01-13 (LC 77/132).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HED
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Management and Veterans
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV — newest meeting is 2026-09-09 11:30 AM (official legislature events list for 9/9/2026, HR C); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV/2026-09-09-11-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Emergency Management and Veterans'' (reformed as interim committee). Earlier interim meeting: 2026-01-14 (ODOE fuel emergency planning presentation).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC — newest meeting is 2026-09-09 2:30 PM (official legislature events list for 9/9/2026, HR C; meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC/2026-09-09-14-30 verified live, Revision 3 posted 9/9/2026); click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Health Care'' (reformed as interim committee). Agenda topics: West Coast Health Alliance overview, H.R. 1 implementation impacts on Oregon''s health system, CCO contract rates update.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education and Workforce Development
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED — newest meeting is 2026-09-10 12:30 PM (official legislature events list for 9/10/2026, HR C); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED/2026-09-10-12-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Higher Education'' — dropped ''and Workforce Development'' vs the standing-committee name. Agenda: Legacy Success Project report, Workforce Pell implementation, HB 4124 (2026) update, science of reading in educator preparation.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Homelessness
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH — newest meeting is 2026-09-09 2:30 PM (official legislature events list for 9/9/2026, HR 40); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH/2026-09-09-14-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Housing and Homelessness'' (reformed as interim committee).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD — newest meeting is 2026-09-09 8:30 AM (official legislature events list for 9/9/2026, HR 50); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD/2026-09-09-08-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Judiciary'' (reformed as interim committee). Earlier interim meetings: 2026-06-16 8:30 AM HR 60 (Sunshine Committee report; official agenda https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HJUD/2026-06-16-08-30), 2026-01-13 2:30 PM.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Workforce Development Interim
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD
+    video:
+      platform: same as the chamber's archive
+      url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD — newest meeting is 2026-09-09 8:30 AM (official legislature events list for 9/9/2026, HR E; topic per official press release: intro to Oregon''s workforce development system); open meeting page https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD/2026-09-09-08-30, click the recording icon, record the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the committee. Current OLIS name: ''House Interim Committee On Labor and Workforce Development'' — matches the listed interim name. Earlier interim meetings: 2026-01-13 (LC 141/144/145; https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeMeetingDocument/311336), 2025-11-18 11:30 AM HR E. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page in OLIS lists its meetings, each linking its recording in the Legislature''s media player (on Invintus).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HREV/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HREV/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026031015
+      captions: captions on the video
+      access: open
+    note: 'Meeting page names ''House Committee On Revenue'', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page; mediaplayer page loads with this eventID. Regular meeting schedule: Mon/Wed 3:00 PM, HR A.'
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HREV/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HRULES/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HRULES/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026031032
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'House Committee On Rules', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page; mediaplayer page loads with this eventID.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HRULES/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HCT/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HCT/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021165
+      captions: captions on the video
+      access: open
+    note: Listed as 'Transportation Interim'; current OLIS name is 'Transportation' (HCT) — same name in both the 2026R1 session and 2025I1 interim committee lists. Meeting page names 'House Committee On Transportation' (impostor check passed). Video link is the recording icon on the official OLIS meeting page; 2/16/2026 is the latest meeting with a recording (2/18, 2/23, 2/25 meetings have no recording icon).
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/HCT/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Childhood
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEC/Overview
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/or/committees/lower-Early-Childhood-74c80f3e-8620-427c-97cd-053b946c1fdd.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Higher Education
+    url: https://olis.oregonlegislature.gov/liz/2023R1/Committees/HHED/CommitteeMembers
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/or/committees/lower-Higher-Education-7573c8a0-b767-46b3-9e6d-3879dce29f81.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Human Services
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHS/Overview
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/or/committees/lower-Human-Services-ccc91cf2-0c22-4be3-acd9-5af82f9bfc8e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.oregonlegislature.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.oregonlegislature.gov
+  schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+    example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091046
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint and interim committee videos use the same OLIS mediaplayer: open Committees in OLIS, choose the joint/interim committee, click a meeting date for its recording. Direct pattern: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=<event id> — e.g. eventID=2023031181 (Joint Ways and Means Subcommittee on Transportation and Economic Development, cited in official OLIS testimony).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2015-01-01'
+  live: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: 2026-09-10 Joint Committee on Information Management and Technology interim hearing (Legislative Days, Oregon Cyber Preparedness) replaces the 2023 placeholder; player title names the committee. Found via the official OLIS 2025I1 interim meeting page. replace M with a 2026 interim-committee hearing video and confirm its date — OLIS committee pages are JS-rendered. Current M is a verified official joint-committee video (cited in official OLIS testimony) but from the 2023 session, so O is ''none found''. 2026 interim candidates: Legislative Days Sept 8-10, 2026 joint committee meetings (e.g., Joint Emergency Board, Joint Committee on Information Management and Technology, per the oregonlegislature.gov homepage events listing). Interim hearings are also announced on the oregonlegislature.gov/commdays page. Floor columns are not applicable for this row.'
+  committees:
+  - name: Conduct
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCOND/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCOND/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026061048
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Joint Committee On Conduct (verified on its OLIS overview page, 2025-2026 Interim; code JCOND, distinct from the Senate Conduct committee SCOND). Only one 2025-2026 interim meeting on its OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCOND/CommitteeTree): 6/15/2026 2:30 PM with recording (eventID 2026061048; date-prefix 20260615 matches). Room HR A from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCOND/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Management and Technology
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091046
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Joint Committee On Information Management and Technology (verified on its OLIS overview page, 2025-2026 Interim; OLIS code JLCIMT). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/CommitteeTree) lists a recording for the 9/10/2026 8:30 AM meeting (eventID 2026091046; date-prefix 20260910 matches). Room HR G from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate 5 Bridge
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JI5B/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JI5B/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091050
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Joint Interim Committee On Interstate 5 Bridge (verified on its OLIS overview page, 2025-2026 Interim; code JI5B). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/JI5B/CommitteeTree) lists a recording for the 9/17/2026 1:00 PM meeting (eventID 2026091050; date-prefix 20260917 matches). Meeting location listed as ''Offsite'' in OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JI5B/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Administration
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAC/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAC/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026011050
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Joint Committee On Legislative Administration (verified on its OLIS overview page, 2025-2026 Interim; OLIS code JLAC). Only one 2025-2026 interim meeting on its OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAC/CommitteeTree): 1/14/2026 5:30 PM with recording (eventID 2026011050; date-prefix 20260114 matches). Room HR F from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAC/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audits
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091032
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms "Joint Committee On Legislative Audits 09/10/2026 12:30 PM" (video, 1:22:30, not audio-only). open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD/2026-09-10-12-30, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm the player names the Joint Committee On Legislative Audits. Official OLIS name: ''Joint Committee On Legislative Audits'' (task list omits ''Joint Committee On''). Newest interim meeting 2026-09-10 12:30 PM, HR 30 (official agenda). Video confirmed in the official legislature archive for the 2026-06-17 12:30 meeting (''Joint Committee On Legislative Audits 06/17/2026 12:30 PM'', duration 01h 12m; oregonlegislature.gov/Pages/mobile-recent-archive.aspx); the 2026-09-10 video is not yet in that listing (listing lags). Earlier interim meetings: 2025-10-01, 2026-06-17.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Counsel
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCC/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCC/Overview
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: Meetings panels on the official OLIS overview pages for sessions 2025I1, 2026R1 and 2025R1 were expanded and showed no meeting rows in any session — the empty listing is genuine, not a rendering miss (the same panel correctly rendered meeting rows for other committees). Kept as none found. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCC (also check the 2026R1 and 2025R1 session versions of this OLIS page) — the meeting list is JS-rendered and no interim meetings were found via text (2025I1 RSS feed http://feeds.oregonlegislature.gov/rss/Committees/JLCC is empty). Find the newest meeting with a recording, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the Joint Committee On Legislative Counsel. Official OLIS name: ''Joint Committee On Legislative Counsel'' (task list omits ''Joint Committee On''). Statutory committee; meets at call of chair.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCC/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Policy and Research
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLPR/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLPR/Overview
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: Meetings panels on the official OLIS overview pages for sessions 2025I1, 2026R1 and 2025R1 were expanded and showed no meeting rows in any session — the empty listing is genuine, not a rendering miss (the same panel correctly rendered meeting rows for other committees). Kept as none found. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLPR (also check the 2026R1 and 2025R1 session versions of this OLIS page) — the meeting list is JS-rendered and no interim meetings were found via text (2025I1 RSS feed http://feeds.oregonlegislature.gov/rss/Committees/JLPR is empty). Find the newest meeting with a recording, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the Joint Committee On Legislative Policy and Research. Official OLIS name: ''Joint Committee On Legislative Policy and Research'' (task list omits ''Joint Committee On''). Statutory committee; meets at call of chair.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLPR/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipal Solid Waste in the Willamette Valley Interim Task Force
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026101002
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Task Force On Municipal Solid Waste in the Willamette Valley" (2:57:08) opened from the committee meeting page on official OLIS; player displayed the committee name.  open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/2026-10-09-13-00, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the task force. Official OLIS name: ''Joint Task Force On Municipal Solid Waste in the Willamette Valley'' (task list reorders/omits ''Joint''). Newest meeting 2026-10-09 1:00 PM, HR 50 (official agenda). Videos confirmed in the official legislature archive: 08/14/2026 (02h 23m), 07/10/2026 (02h 46m), 06/12/2026 (02h 47m), 05/15/2026, 04/10/2026, 03/20/2026 — all titled ''Joint Task Force On Municipal Solid Waste in the Willamette Valley'' (oregonlegislature.gov/Pages/mobile-recent-archive.aspx).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oregon-China Sister State
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOCSS/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOCSS/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026061049
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Committee On Oregon-China Sister State" (1:06:46) opened from the committee meeting page on official OLIS; player displayed the committee name.  open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOCSS/2026-06-15-11-30, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the committee. Official OLIS name: ''Joint Committee On Oregon-China Sister State'' (task list omits ''Joint Committee On''). Only 2025-2026 interim meeting: 2026-06-15 11:30 AM, HR 50. Video confirmed in the official legislature archive: ''Joint Committee On Oregon-China Sister State 06/15/2026 11:30 AM'', duration 01h 07m.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOCSS/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Education Appropriation
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JPEA/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JPEA/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026011019
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Public Education Appropriation" (1:02:04) opened from the committee meeting page on official OLIS; player displayed the committee name.  open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JPEA/2026-01-15-14-30, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the committee. Official OLIS name: ''Joint Public Education Appropriation'' (task list omits ''Joint''). Newest meeting 2026-01-15 2:30 PM, HR D (earlier interim meetings: 2025-09-30, 2025-10-22, 2025-11-19).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JPEA/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regional Behavioral Health Accountability Task Force
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBHA/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBHA/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2025111001
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Task Force On Regional Behavioral Health Accountability" (1:47:21) opened from the committee meeting page on official OLIS; player displayed the committee name. A recording exists despite the task force being concluded. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBHA/2025-11-03-13-00 and check whether a recording exists (meeting was virtual — agenda says ''Virtual HR D'' and that a livestream could be watched at the Capitol); if a recording exists, click the recording icon and capture the single mediaplayer URL (?clientID=4879615486&eventID=...). Official OLIS name: ''Joint Task Force On Regional Behavioral Health Accountability'' (task list reorders/omits ''Joint''). Newest meeting 2025-11-03 1:00 PM adopted the final task-force recommendations/report — the task force appears concluded; no 2026 meetings (earlier: 2025-07-07, 2025-08-04, 2025-09-08, 2025-10-06).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBHA/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Committee On Referendum Petition 2026-302
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/JSRP/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/JSRP/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021185
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Special Committee On Referendum Petition 2026-302" (51:01) opened from the committee meeting page on official OLIS; player displayed the committee name. This is the newest of the three listed meetings (2/12, 2/11, 2/9); the 2/11 recording log''s "digital audio recording" note applies to that separate meeting, not this one. open https://olis.oregonlegislature.gov/liz/2026R1/Committees/JSRP, open the newest meeting (2026-02-12; time TBD on the page — the 2/9 and 2/11 meetings were 1:00 PM, HR 50), click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...), confirm it names the committee, and confirm whether the recording is video or audio-only (the official 2026-02-11 recording log says ''refer to the digital audio recording''). Official OLIS name: ''Joint Special Committee On Referendum Petition 2026-302'' (task list omits ''Joint''). Met 2/9, 2/11, 2/12/2026 on SB 1599 (moving the HB 3991 transportation-tax referendum to the May 2026 primary); the 2/11 agenda points to the Legislative-Video page for livestream/recordings.'
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/JSRP/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Task Force on Blue Economy
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091053
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Task Force On Blue Economy" (1:43:06) opened from the committee meeting page on official OLIS; player displayed the committee name.  open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/2026-09-29-10-00, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the task force. Official OLIS name: ''Joint Task Force On Blue Economy'' (established by SB 1525, 2026; task list omits ''Joint''). Newest meeting 2026-09-29 10:00 AM — virtual (''Virtual HR 40''; agenda: livestream watchable at the State Capitol). Earlier meetings: 2026-09-02 1:00 PM, 2026-09-29 9:00 AM.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Funding Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCTF/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCTF/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2025081010
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Interim Committee On Transportation Funding" (3:03:07) opened from the committee meeting page on official OLIS; player displayed the committee name. A recording exists. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCTF/2025-08-25-15-00 and check whether a recording exists for this meeting; if so, click the recording icon and capture the single mediaplayer URL (?clientID=4879615486&eventID=...). Official OLIS name: ''Joint Interim Committee On Transportation Funding'' (task list shortens to ''Transportation Funding Interim''). Only meeting found: 2025-08-25 3:00 PM, HR F (organizational meeting + LC 2 public hearing).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JCTF/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Oversight Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091018
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Interim Committee On Transportation Oversight" (1:27:54) opened from the committee meeting page on official OLIS; player displayed the committee name.  open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/2026-09-09-17-30, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the committee. Official OLIS name: ''Joint Interim Committee On Transportation Oversight'' (task list shortens to ''Transportation Oversight Interim''). Newest meeting 2026-09-09 5:30 PM, HR F. Video confirmed in the official legislature archive for the 2026-06-16 5:30 meeting (''Joint Interim Committee On Transportation Oversight 06/16/2026 05:30 PM'', duration 02h 26m). Earlier meetings: 2025-11-18, 2026-01-14.'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JWM/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JWM/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026031019
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Committee On Ways and Means" (1:31:08) opened from the committee meeting page on official OLIS; player displayed the committee name. The 2026R1 session version was checked; 3/3/2026 3:00 PM is the newest meeting with a recording, newer than the 2025I1 2026-01-15 form. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/JWM/2026-01-15-11-00, click the recording icon, capture the single mediaplayer URL (?clientID=4879615486&eventID=...) and confirm it names the committee. Also check the 2026R1 session version (https://olis.oregonlegislature.gov/liz/2026R1/Committees/JWM) — the Joint Committee On Ways and Means met through Feb 2026 in session (e.g., 2/3 and 2/5 hearings, HR 40); use the newest recorded hearing of either form. Official OLIS name: ''Joint Interim Committee On Ways and Means'' (task list omits ''Joint Interim Committee On''). Newest interim meeting 2026-01-15 11:00 AM, HR 40 (earlier interim meetings: 2025-09-29, 2025-10-01, 2025-11-19).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JWM/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oregon-Ireland Sister State
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOISS/Overview
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/or/committees/legislature-Oregon-Ireland-Sister-State-77bcec01-f46d-4234-9fcc-8705a2f3214c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.oregonlegislature.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.oregonlegislature.gov
+  schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+    example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021043
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://olis.oregonlegislature.gov/liz/2026R1/2026-02-20
+    example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021194
+    status: found
+  organized: one recording per hearing
+  find_one: 'In OLIS (olis.oregonlegislature.gov), open Committees, choose the Senate committee, then click a meeting date in the right-hand list — the recording icon opens that meeting''s video; chamber videos are listed with links on each day''s Session Details page. Direct pattern: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=<event id> — e.g. eventID=2026021194 (Senate floor, 2026-02-20).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2015-01-01'
+  live: https://www.oregonlegislature.gov/citizen_engagement/Pages/Legislative-Video.aspx
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: 2026-02-03 Senate Human Services hearing (SB 1532/SB 1534) plays in the OLIS mediaplayer; player title names the committee. Found via the official OLIS 2026R1 committee meeting page. find a 2026 Senate standing-committee hearing video on OLIS and record its mediaplayer URL (?clientID=4879615486&eventID=...), committee name, and date — OLIS committee meeting pages are JS-rendered, so no Senate committee eventID was text-verifiable. Leads: Senate Committee on Human Services 2026-02-03 hearing on SB 1532, and Senate Committee on Natural Resources and Wildfire 2026-02-19 5:00 PM (both described on third-party FastDemocracy video-details pages; lead only). R verified on the OLIS Session Details page for 2026-02-20. Same system/notes as the House row otherwise (no official YouTube; no recordings feed; captions unverifiable via text; oldest confirmed recording 2015, 01-01 placeholder).'
+  committees:
+  - name: Energy and Environment
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SEE
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091048
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: mediaplayer URL captured from the recording icon on the official OLIS meeting page; player heading confirms the committee name and date. open https://olis.oregonlegislature.gov/liz/2025I1/Committees/SEE, click the 2026-09-08 meeting date in the right-hand meeting list, then click the recording icon to capture the OLIS mediaplayer eventID URL (pattern https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=NNNNNNNNNN). Official name per OLIS: ''Senate Interim Committee On Energy and Environment'' (task list omits ''Senate Interim Committee On''). Met 2026-09-08 2:30 PM, HR C (Legislative Days; oregonlegislature.gov schedule).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SEE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Wildfire
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SNRW
+    schedule: http://olis.oregonlegislature.gov/liz/committees/meeting/list
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091044
+      captions: could not tell
+      access: open
+    note: 'Official name per OLIS: ''Senate Interim Committee On Natural Resources and Wildfire''. Video URL is the official OLIS mediaplayer with eventID 2026091044, cited as this committee''s meeting recording in a 9/22/2026 Thrive Hood River letter to DLCD (thrivehoodriver.org) quoting Senator Golden''s RAC-membership questions ''at approximately 2:19:20'' of that video. Committee met 2026-09-09 11:30 AM, HR D (Legislative Days; oregonlegislature.gov schedule) - the only September 2026 meeting found, matching the eventID''s 202609 prefix. Player page loads as ''Oregon Legislative Video'' (meeting title is JS-rendered, not in text).'
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SNRW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and General Government Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCGG/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCGG/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021266
+      captions: captions on the video
+      access: open
+    note: Listed as 'Commerce and General Government Interim'; current OLIS name is 'Commerce and General Government' (SCGG) — same name in both the 2026R1 session and 2025I1 interim committee lists. Meeting page names 'Senate Committee On Commerce and General Government' (impostor check passed). Video link is the recording icon on the official OLIS meeting page.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCGG/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conduct
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCOND/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCOND/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021269
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Conduct', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page. Only one 2026R1 meeting held (2/25/2026 5:00 PM); recording present.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SCOND/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Childhood and Behavioral Health
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SECBH/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SECBH/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021299
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Early Childhood and Behavioral Health', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SECBH/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SED/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SED/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021249
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Education', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SED/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Revenue
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SFR/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SFR/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026031022
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Finance and Revenue', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page (3/2/2026 5:00 PM meeting).
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SFR/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHC/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHC/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021296
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Health Care', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHC/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Development
+    still_meets: 'yes'
+    url: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHDEV/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHDEV/CommitteeTree
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026021257
+      captions: captions on the video
+      access: open
+    note: Meeting page names 'Senate Committee On Housing and Development', 2026 Regular Session (impostor check passed). Video link is the recording icon on the official OLIS meeting page.
+    source: https://olis.oregonlegislature.gov/liz/2026R1/Committees/SHDEV/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091022
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Human Services (interim form of the standing committee; verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the right of the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/CommitteeTree) lists a recording for the 9/9/2026 2:30 PM meeting (eventID 2026091022; eventID date-prefix 20260909 matches), so it is this committee''s own recording. Room HR 60 from the OLIS meeting details page. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SJUD/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SJUD/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091023
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Judiciary (verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SJUD/CommitteeTree) lists a recording for the 9/8/2026 11:30 AM meeting (eventID 2026091023; date-prefix 20260908 matches). Room HR 50 from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SJUD/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Business
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SLB/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SLB/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091035
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Labor and Business (verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SLB/CommitteeTree) lists a recording for the 9/8/2026 11:30 AM meeting (eventID 2026091035; date-prefix 20260908 matches). Room HR 60 from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SLB/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Executive Appointments
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SRULES/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SRULES/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091005
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Rules and Executive Appointments (verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SRULES/CommitteeTree) lists a recording for the 9/8/2026 8:30 AM meeting (eventID 2026091005; date-prefix 20260908 matches). Room HR B from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SRULES/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Interim
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SCT/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SCT/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091041
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Transportation (the ''Transportation Interim'' listing is the same committee in its interim form; verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SCT/CommitteeTree) lists a recording for the 9/9/2026 11:30 AM meeting (eventID 2026091041; date-prefix 20260909 matches). Room HR E from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SCT/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Emergency Management, Federal and World Affairs
+    still_meets: renamed (new name in Notes)
+    url: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overview
+    schedule: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overview
+    video:
+      platform: same as the chamber's archive
+      example: https://olis.oregonlegislature.gov/liz/mediaplayer/?clientID=4879615486&eventID=2026091033
+      captions: captions on the video
+      access: open
+    note: 'New name in OLIS: Senate Interim Committee On Veterans, Emergency Management, Federal and World Affairs (verified on its OLIS overview page, 2025-2026 Interim). Hearing schedule/agendas: the meeting list on the committee''s OLIS overview page links each meeting''s agenda and materials. Recording: the committee''s own OLIS meeting tree (https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/CommitteeTree) lists a recording for the 9/9/2026 11:30 AM meeting (eventID 2026091033; date-prefix 20260909 matches). Room HR B from OLIS meeting details. Official legislature committee schedules state: ''Closed captioning is available for live and recorded meetings.'''
+    source: https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overview
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Executive Appointments Special Session
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/or/committees/upper-Rules-and-Executive-Appointments-Special-Session-05e9cb09-48f2-4805-aa21-54d6c0031117.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.oregonlegislature.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Utility Commission of Oregon
+  kind: utility commission
+  url: https://www.oregon.gov/puc
+  holds_meetings: 'yes'
+  calendar: https://www.oregon.gov/puc/news-events/Pages/default.aspx
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: Granicus
+    url: https://www.oregon.gov/puc/news-events
+    example: https://oregonpuc.granicus.com/player/clip/1621?view_id=2&redirect=true
+    status: found
+  hearings_video:
+    platform: Granicus
+    url: https://www.oregon.gov/puc/news-events
+    example: https://oregonpuc.granicus.com/player/clip/1344?view_id=2&redirect=true
+    status: found
+  organized: one recording per meeting or hearing
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2019-02-14'
+  access: open
+  note: Newest Granicus clip I could verify is the March 5, 2026 WMP Special Public Meeting (more than six months old); the archived-events listing is script-driven and not readable via text fetch, so newer recordings may exist that could not be verified - cannot confirm whether the PUC stopped posting video after March 2026. 2019 clip found (Feb 14, 2019 regular public meeting comments, clip 370); older clips may exist on Granicus. Public comment hearings commonly have a court reporter, and oral arguments are recorded if held by Zoom (not live-streamed) - transcripts land in eDockets.
+  source: https://www.oregon.gov/puc
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Oregon Legislature OLIS OData service (api.oregonlegislature.gov)
+  kind: official API
+  carries: 'OData v3 service with 20 entity sets: Measures (catch line), MeasureDocuments, MeasureAnalysisDocuments, MeasureHistoryActions, MeasureSponsors, MeasureVotes, Committees, CommitteeMeetings, CommitteeAgendaItems, CommitteeVotes, CommitteePublicTestimonies, Legislators, LegislativeSessions and more, back to 2007; JSON or Atom.'
+  url: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  example: https://api.oregonlegislature.gov/odata/odataservice.svc/Measures?$top=5&$format=json
+  kept_up: Open States OR scraper (pushed 2026-10-14) uses it; data page updated 2026-10-14.
+  note: 2026-10-14 GET /odata/odataservice.svc/ 200 XML service document; Measures, CommitteeMeetings, Legislators and LegislativeSessions each 200 JSON.
+  source: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Oregon OLIS Legislators entity
+  kind: official API
+  carries: Legislator code, name, chamber, party, district, capitol address and phone, email and web page by session back to 2007.
+  url: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  example: https://api.oregonlegislature.gov/odata/odataservice.svc/Legislators?$top=5&$format=json
+  kept_up: Same service as the OR bills row.
+  note: 2026-10-14 GET Legislators 200 JSON.
+  source: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Oregon OLIS CommitteeMeetings entity
+  kind: official API
+  carries: Committee meetings by session with date, location, status and agenda link back to 2007, filterable by OData queries; a CommitteeAgendaItems entity lists the bills on each agenda.
+  url: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  example: https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeMeetings?$top=5&$format=json
+  kept_up: Same service as the OR bill row.
+  note: 2026-10-14 GET CommitteeMeetings 200 JSON.
+  source: https://www.oregonlegislature.gov/citizen_engagement/Pages/data.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Oregon Administrative Rules database (Secretary of State, OARD)
+  kind: none found (official web pages only)
+  carries: Chapter pages list every rule of a chapter (example chapter 860, Public Utility Commission); the Archives page covers the Oregon Bulletin.
+  url: https://sos.oregon.gov/archives/Pages/oregon_administrative_rules.aspx
+  example: https://secure.sos.state.or.us/oard/displayChapterRules.action?selectedChapter=860
+  kept_up: Chapter page answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://sos.oregon.gov/archives/Pages/oregon_administrative_rules.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Oregon Bulletin (Secretary of State OARD)
+  carries: 'Published on the first of each month: one table of notices of proposed rulemaking (chapter, agency, caption, link to a PDF) and another of rules filed. The reader notes say a security page stood in front of scripts on 6 Oct. No feed was found.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: secure.sos.state.or.us: no robots.txt (HTTP 200).'
+  url: https://secure.sos.state.or.us/oard/displayBulletins.action
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://secure.sos.state.or.us/oard/displayBulletins.action returned 200 (38138 bytes).
+  source: https://secure.sos.state.or.us/oard/displayBulletins.action
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Oregon Revised Statutes, one static HTML file per chapter (oregonlegislature.gov/bills_laws/ors)
+  kind: none found (official web pages only)
+  carries: Chapter files ors001.html to about ors838.html (ORS 757 shown); the ORS page also links preface, tables and a general index as PDFs; the Oregon Legislature OData API covers measures, not ORS.
+  url: https://www.oregonlegislature.gov/bills_laws/pages/ors.aspx
+  example: https://www.oregonlegislature.gov/bills_laws/ors/ors757.html
+  kept_up: ors757.html Last-Modified 2026-06-11 (2025 edition); ors.aspx 200 Last-Modified 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Thu, 11 Jun 2026 23:25:21 GMT); ors.aspx and ors001.html also 200
+  source: https://www.oregonlegislature.gov/bills_laws/pages/ors.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Oregon PUC eDockets
+  carries: 'Plain HTML pages: a date search lists dockets filed since a date, and each docket lists its filings. Docket email updates are by request (a distribution list the PUC adds on an emailed request; rulemaking notice lists work the same way). No RSS or API was found.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: apps.puc.state.or.us: robots.txt allows this path.'
+  url: https://apps.puc.state.or.us/edockets/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.puc.state.or.us/edockets/ returned 200 (66764 bytes).
+  source: https://apps.puc.state.or.us/edockets/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

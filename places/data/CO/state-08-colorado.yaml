@@ -1,0 +1,864 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-co
+name: Colorado
+kind: state
+state: CO
+census:
+  geoid: 08
+law:
+- what: statutes
+  name: Colorado Revised Statutes
+  publisher: Colorado Office of Legislative Legal Services
+  url: https://leg.colorado.gov/laws/colorado-revised-statutes
+  contents: https://leg.colorado.gov/laws/colorado-revised-statutes
+  unit: n/a (official code pages could not be opened)
+  link_pattern: n/a (official code pages could not be opened)
+  example: http://www.lexisnexis.com/hottopics/colorado/
+  pages: n/a (official code pages could not be opened)
+  format: n/a (official code pages could not be opened)
+  current_through: n/a (official code pages could not be opened)
+  bulk:
+    status: none found
+    format: No whole-code ZIP/XML/JSON/API. Per-section DOCX, PDF, or HTM downloads only (personal use), via the LexisNexis-hosted public access site; no date shown (page references the 2025 edition)
+  terms:
+    text: 'https://www.coloradosos.gov/pubs/info_center/terms.html and https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes — statutes downloads are ''for personal use''; CCR/SOS site prohibits robots/data mining: ''Use of computerized "robots" or "data mining" of the information and images presented here is prohibited.'' Automated collection only via special request form; ''Any attempted data mining from the public website without permission will be blocked.'''
+    url: https://www.coloradosos.gov/pubs/info_center/terms.html
+  crawl_delay: none (no Crawl-delay; leg.colorado.gov/robots.txt disallows admin/download paths only)
+  blocks: The actual code pages are hosted by LexisNexis, which requires accepting a clickwrap terms dialog ('I Agree'); lexisnexis.com is policy-blocked for text fetch — needs live-browser verification by a capable agent.
+  note: 'The leg.colorado.gov page only links out: ''Click here to access the Colorado Revised Statutes hosted by LexisNexis.'' Official-publisher status VERIFIED via the CO Secretary of State (sos.state.co.us/pubs/info_center/laws/index.html): ''LexisNexis Legal Resources, the official publisher of the Colorado Revised Statutes.'' Could not open the LexisNexis pages because lexisnexis.com is policy-blocked for text fetch; delegate to a live-browser-capable agent for verification of the actual statute pages.'
+  source: https://leg.colorado.gov/laws/colorado-revised-statutes
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-co/crs
+    sections: 35089
+    current_to: Colorado Revised Statutes 2026, files dated 2026-10-02
+    built: '2026-10-22'
+- what: agency rules
+  name: Code of Colorado Regulations
+  publisher: Colorado Secretary of State
+  url: https://www.sos.state.co.us/CCR/Welcome.do
+  contents: https://www.sos.state.co.us/CCR/Welcome.do
+  unit: rule, one document-list page per rule
+  link_pattern: https://www.sos.state.co.us/CCR/DisplayRule.do?action=ruleinfo&ruleId={RULEID} — RULEID = numeric rule id from browse/search (e.g., 2334, 3314)
+  example: https://www.sos.state.co.us/CCR/DisplayRule.do?action=ruleinfo&ruleId=2334
+  pages: hundreds of rules (exact count not published)
+  format: PDF (official version) + DOCX alternative
+  current_through: 2026-04-13 ('current with administrative rules effective on or before 04/13/2026')
+  bulk:
+    status: none found
+    format: 'No whole-code file or API. HTML browse/search interface with one PDF per rule; vintage: ''current with administrative rules effective on or before 04/13/2026'''
+  terms:
+    text: 'https://www.coloradosos.gov/pubs/info_center/terms.html and https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes — statutes downloads are ''for personal use''; CCR/SOS site prohibits robots/data mining: ''Use of computerized "robots" or "data mining" of the information and images presented here is prohibited.'' Automated collection only via special request form; ''Any attempted data mining from the public website without permission will be blocked.'''
+    url: https://www.coloradosos.gov/pubs/info_center/terms.html
+  crawl_delay: none (no Crawl-delay; note robots.txt disallows /CCR/KeywordSearch.do, /CCR/Rule.do, /CCR/NumericalSubDocList.do but not the DisplayRule document pages)
+  blocks: rule-PDF download links are JavaScript-driven (URLs not exposed in text fetch); list pages fetch fine
+  source: https://www.sos.state.co.us/CCR/Welcome.do
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-co/ccr
+    sections: 1156
+    current_to: Current version of each rule as the Secretary of State listed it on 19 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Colorado Constitution
+  publisher: Colorado Office of Legislative Legal Services
+  url: https://olls.info/crs/crs2026-htm.zip
+  source: https://olls.info/crs/crs2026-htm.zip
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-co/const
+    sections: 392
+    current_to: Colorado Revised Statutes 2026, files dated 2026-10-02
+    built: '2026-10-22'
+- what: rules register
+  name: Colorado Register (Secretary of State)
+  url: https://www.sos.state.co.us/CCR/RegisterHome.do
+  source: https://www.sos.state.co.us/CCR/RegisterHome.do
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://leg.colorado.gov/
+  schedule: https://leg.colorado.gov/watch-listen
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://leg.colorado.gov/watch-listen
+    example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/12/18882
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://coloradochannel.net
+    example: https://www.youtube.com/watch?v=t2ZwzHhAFuY
+    status: found
+  organized: one recording per hearing
+  find_one: From leg.colorado.gov/watch-listen, select the chamber to open its Sliq/Harmony calendar, then choose a date to see that day's committee audio recordings. Floor sessions air on the Colorado Channel; its YouTube channel posts each day as 'Colorado House/Senate 2026 Legislative Day NNN' — e.g. https://www.youtube.com/user/ColoradoChannel165 and https://www.youtube.com/watch?v=-tKjqwSu3V0.
+  youtube: https://www.youtube.com/user/ColoradoChannel165
+  captions: could not tell
+  download: 'no'
+  live: https://leg.colorado.gov/watch-listen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee audio is House Appropriations 2026-05-12 (Sliq PowerBrowser); 2026 floor video is Colorado House Legislative Day 086 (2026-04-09) on the official Colorado Channel, date verified against Sliq chamber archive. Open the House Sliq/Harmony portal (col M URL) in a live browser to select a specific archived House committee audio recording; capture its single-event URL, committee name, and date for cols M/N/O. Also find a 2026 House floor session video on the Colorado Channel YouTube (col V) to replace the 2025 placeholder in col R and set col S. Committee audio is via Sliq/Harmony (historically audio-only; a video pilot for interim committees ran Aug 1–Oct 31, 2026 per CFOIC). Floor video is via the Colorado Channel (state public affairs TV channel; the GA site links to it). Oldest archive described as ''dating back to 2008'' (Senate Republicans page); exact oldest date not verified. YouTube copies carry auto-captions (col X). Public cannot download footage per Channel Authority (col Y).'
+  committees:
+  - name: Agriculture, Water and Natural Resources
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/AgricultureWaterNaturalResources
+    schedule: https://leg.colorado.gov/committees/2026A/house/AgricultureWaterNaturalResources
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/32
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select ''House Committees of Reference'' to reach the chamber''s Sliq/Harmony calendar, pick a 2026-session date when this committee met, and find its audio event (event title names the committee + date, e.g. PowerBrowserV3 URL). Put that single event URL in L and its date in M. Committee page (above) shows it is a current 2026A House Committee of Reference meeting Mon 1:30 PM and Thu upon adjournment in HCR 0107; its ''Committee Audio'' link goes to Sliq UpcomingEvents (no upcoming events post-session) — the archived audio is only reachable via the JS calendar. J = audio only per the chamber''s Sliq/Harmony archive (Legislative Council audio; committee video was only a 2025 interim pilot in select rooms, not committed for the 2026 session per CFOIC). No per-committee playlist exists — K = none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/32. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/house/AgricultureWaterNaturalResources
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Environment
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/EnergyEnvironment
+    schedule: https://leg.colorado.gov/committees/2026A/house/EnergyEnvironment
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/26
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select ''House Committees of Reference'' to reach the chamber''s Sliq/Harmony calendar, pick a 2026-session date when this committee met (e.g. Thu 1:30 PM), and find its audio event (event title names the committee + date, e.g. PowerBrowserV3 URL). Put that single event URL in L and its date in M. Committee page (above) shows it is a current 2026A House Committee of Reference meeting Wed upon adjournment and Thu 1:30 PM in the Old State Library; its ''Committee Audio'' link goes to Sliq UpcomingEvents (no upcoming events post-session) — the archived audio is only reachable via the JS calendar. J = audio only per the chamber''s Sliq/Harmony archive. No per-committee playlist exists — K = none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/26. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/house/EnergyEnvironment
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Housing and Local Government
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/TransportationHousingLocalGovernment
+    schedule: https://leg.colorado.gov/committees/2026A/house/TransportationHousingLocalGovernment
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/34
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select ''House Committees of Reference'' to reach the chamber''s Sliq/Harmony calendar, pick a 2026-session date when this committee met (Tue upon adjournment / Tue 1:30 PM / Wed 1:30 PM), and find its audio event (event title names the committee + date, e.g. PowerBrowserV3 URL). Put that single event URL in L and its date in M. Committee page (above) shows it is a current 2026A House Committee of Reference meeting in LSB A; its ''Committee Audio'' link goes to Sliq UpcomingEvents (no upcoming events post-session) — the archived audio is only reachable via the JS calendar. J = audio only per the chamber''s Sliq/Harmony archive. No per-committee playlist exists — K = none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/34. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/house/TransportationHousingLocalGovernment
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/Appropriations
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/24
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260512/12/18882
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Appropriations'' id 24; GetListViewData newest first): ''House Appropriations [May 12, 2026 - Upon Adjournment]'', event id 18882, actual 2026-05-12 15:39-16:01, Old State Library, PublishStatus 2. Event page title verified ''Colorado - House Appropriations [May 12, 2026 - Upon Adjournment]''. Committee page confirms name and room (Fri 7:30 AM, Old State Library). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/Appropriations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business Affairs and Labor
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/BusinessAffairsLabor
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/25
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260506/12/18746
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Business Affairs & Labor'' id 25; GetListViewData newest first): ''House Business Affairs & Labor [May 06, 2026 - Upon Adjournment]'', event id 18746, actual 2026-05-06 17:33-21:40, HCR 0112, PublishStatus 2. Committee page confirms name (''Business Affairs & Labor'') and room (Wed upon adjournment + Thu 1:30 PM, HCR 0112). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/BusinessAffairsLabor
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/Education
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/13
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260506/12/18792
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Education'' id 13; GetListViewData newest first): ''House Education [May 06, 2026 - Upon Adjournment]'', event id 18792, actual 2026-05-06 17:39-20:49, HCR 0107, PublishStatus 2. Committee page confirms name and room (Thu 1:30 PM + Wed upon adjournment, HCR 0107). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/Education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/104
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/104
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/104
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://sg001-harmony.sliq.net/00327/Harmony/en/api/Data/GetListViewData?categoryId=104 in a live browser, take the newest event''s Title, event Id, ActualStart date and Location, then open its PowerBrowserV3 single-event page (pattern https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/<yyyymmdd>/46/<eventId>) to verify it plays, and fill L/M/N. Text fetch of that API endpoint timed out twice (category page itself opens fine, so the ''Ethics Committees'' archive category exists under ''Other Committees''). Committee verified active: the House Ethics Committee held 2026 proceedings (probable-cause review meetings reported in 2026 news; legislature''s hearing summary with timestamps). No dedicated leg.colorado.gov committee page found (404), so H is the committee''s own archive page on the legislature''s official Sliq/Harmony system. J is audio only per the chamber-archive rule; Colorado Channel YouTube is floor video only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its own page in the archive. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/104
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/Finance
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/27
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260512/12/18879
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Finance'' id 27; GetListViewData newest first): ''House Finance [May 12, 2026 - Upon Adjournment]'', event id 18879, actual 2026-05-12 13:43-14:12, HCR 0112, PublishStatus 2. Committee page confirms name and room (Mon 1:30 PM + Thu upon adjournment, HCR 0112). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/Finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/HealthHumanServices
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/28
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260508/12/18836
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Health & Human Services'' id 28; GetListViewData newest first): ''House Health & Human Services [May 08, 2026 - Upon Adjournment]'', event id 18836, actual 2026-05-08 09:32-10:53, HCR 0112, PublishStatus 2. Committee page confirms name and room (Tue/Wed, HCR 0112). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/HealthHumanServices
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/Judiciary
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/29
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260511/12/18856
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''Judiciary'' id 29; GetListViewData newest first): ''House Judiciary [May 11, 2026 - Upon Adjournment]'', event id 18856, actual 2026-05-11 19:33-22:03, HCR 0107, PublishStatus 2. Committee page confirms name and room (Tue/Wed, HCR 0107). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/Judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State, Civic, Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/house/StateCivicMilitaryVeteransAffairs
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/33
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260512/12/18873
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''House Committees'' > ''State, Civic, Military and Veterans Affairs'' id 33; GetListViewData newest first): ''House State, Civic, Military, & Veterans Affairs [May 12, 2026 - Upon Adjournment]'', event id 18873, actual 2026-05-12 14:06-15:34, HCR 0107, PublishStatus 2. Committee page confirms name; usual room LSB A (Mon 1:30 PM + Thu upon adjournment) though the newest recording was in HCR 0107. Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/house/StateCivicMilitaryVeteransAffairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workplace Harassment
+    still_meets: 'yes'
+    url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/175
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/175
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/175
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://sg001-harmony.sliq.net/00327/Harmony/en/api/Data/GetListViewData?categoryId=175 in a live browser, take the newest event''s Title, event Id, ActualStart date and Location, then open its PowerBrowserV3 single-event page (pattern https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/<yyyymmdd>/46/<eventId>) to verify it plays, and fill L/M/N. Text fetch of that API endpoint timed out twice (category page itself opens fine, so the ''House Workplace Harassment'' archive category exists under ''Other Committees''). Committee verified active: House Rule 25(f.5) establishes the 6-member House Workplace Harassment Committee; it met 2026-08-21 and 2026-09-17 (unanimous votes on complaints, reported 2026-09-17/18 in Colorado news). Note: per House Rule 25(f.5)(3) and CRS 24-6-402(3)(a)(III) its meetings may occur in executive session, so a public recording may not exist. No dedicated leg.colorado.gov committee page found, so H is the committee''s own archive page on the legislature''s official Sliq/Harmony system. J is audio only per the chamber-archive rule; Colorado Channel YouTube is floor video only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its own page in the archive. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/175
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://leg.colorado.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://leg.colorado.gov/
+  schedule: https://leg.colorado.gov/watch-listen
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://leg.colorado.gov/watch-listen
+    example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/67/18572
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: From leg.colorado.gov/watch-listen, select the interim/joint committee category to open its Sliq/Harmony calendar; choose a date to see that day's recordings — e.g. https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/67 (Legislative Audit Committee, 2026-10-19).
+  youtube: https://www.youtube.com/user/ColoradoChannel165
+  captions: could not tell
+  download: 'no'
+  live: https://leg.colorado.gov/watch-listen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: the 2026-10-19 Legislative Audit Committee hearing had not occurred yet (event status Not Started), so M is the most recent archived LAC hearing audio, 2026-08-10. The col M URL is the Legislative Audit Committee Sliq event page for Oct 19, 2026 (upcoming as of 2026-10-17); open it in a live browser after the meeting to capture the archived audio URL. Joint/interim row: floor columns P/Q/R/S are not applicable.'
+  committees:
+  - name: Artificial Intelligence Impact Task Force
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/sites/default/files/images/ai_impact_task_force_charge_memo_0.pdf
+    video:
+      platform: Sliq or Harmony
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/167
+      captions: neither
+      access: open
+    note: 'Task force still exists under this name: created by HB24-1468 (26 members), report to Joint Technology Committee/governor due Feb 1, 2025, repeal Sept 1, 2027 (extended by HB26-1332, 2026 session); statute says it ''may meet as necessary'' after the report. No dedicated committee page on leg.colorado.gov (only the official charge memo PDF) and no meeting schedule or recordings found on the GA site or in the Harmony archive; no 2026 meetings evidenced. Charge memo notes meeting dates/times are posted on the GA website, but no such page was found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its page on leg.colorado.gov (https://leg.colorado.gov/committees/2026A/interim/ArtificialIntelligenceImpactTaskForce). Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/sites/default/files/images/ai_impact_task_force_charge_memo_0.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Black Coloradan Racial Equity Study Commission
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/BlackColoradanRacialEquityStudyCommission
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/BlackColoradanRacialEquityStudyCommission
+    video:
+      platform: Sliq or Harmony
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/178
+      captions: neither
+      access: open
+    note: 'Commission still active under this name (SB24-053; max 6 meetings/year, Sept 6 2024-Sept 5 2028). 2026A committee page lists Committee Activity dates 07/08/2026, 08/19/2026, 09/30/2026 and one upcoming meeting. No ''Listen Live''/Committee Audio link on its committee page (neither 2025A nor 2026A) and no Harmony archive event found for its meetings; pages checked: committee page both sessions, Harmony archive search via event IDs around Sep 30, 2026. Working on its final report per 2026 interim coverage. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/178. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/BlackColoradanRacialEquityStudyCommission
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/JointBudgetCommittee
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/JointBudgetCommittee
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/17/18777
+      captions: could not tell
+      access: open
+    note: '2026A page confirms Joint Budget Committee as year-round joint committee (studies state agency fiscal needs; meets throughout the year). Audio-only archive; no committee YouTube playlist. Most recent Harmony audio found: Apr 30, 2026, ''Colorado - Joint Budget Committee [Apr 30, 2026 - Upon Adjournment]'', actual 10:05 AM-5:13 PM, location JBC. Note: JBC meets year-round; the interim-committees Harmony calendar shows an upcoming event Tue Nov 10, 2026 9:00 AM-1:00 PM (event title did not render in text fetch; may be a JBC interim budget hearing) - a browser check could confirm and supply a newer URL.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/JointBudgetCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Development
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/CapitalDevelopmentCommittee
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/CapitalDevelopmentCommittee
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/17/18800
+      captions: could not tell
+      access: open
+    note: '2026A page confirms Capital Development Committee as statutory year-round joint committee (reviews capital construction funding requests, recommends to JBC). Audio-only archive; no committee YouTube playlist. Most recent completed Harmony audio: May 6, 2026, ''Colorado - Capital Development Committee [May 06, 2026]'', actual 10:46 AM-11:08 AM, SCR 357. Note: CDC meets year-round; a future Dec 17, 2026 event exists in Harmony (not yet held); 2026 interim coverage says next meeting was scheduled Dec 16, 2026.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/CapitalDevelopmentCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Building Advisory
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/CapitolBuildingAdvisoryCommittee
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/CapitolBuildingAdvisoryCommittee
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/50
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal (https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/10); select the ''Capitol Building Advisory Committee'' category (Sliq category id 50, verified via the legislature''s public Harmony JSON API GetCategoryList); navigate the calendar to 2026-09-17 (most recent meeting, SCR 357, per committee hearing summary https://leg.colorado.gov/committee_meeting_hearing_summary/31454); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room). | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee verified active year-round (met 2026-09-17, SCR 357; page shows ''Upcoming Schedule: 1 meeting''). No committee-owned YouTube playlist found; committee video is not posted to the Colorado Channel (floor proceedings only per CFOIC). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/50. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/CapitolBuildingAdvisoryCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Committee of the Legislative Council
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/53
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Executive Committee of the Legislative Council'' category (Sliq category id 53, verified via GetCategoryList); navigate the calendar to 2026-09-03 (most recent meeting per the committee page''s Committee Activity: Blue Book fiscal info for Initiative 195, legislative email transition, administrator of legislative safety, aide badge program); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room). | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee verified active year-round. No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/53. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/ExecutiveCommitteeoftheLegislativeCouncil
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Insurance Exchange Oversight
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/ColoradoHealthInsuranceExchangeOversightCommittee
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/ColoradoHealthInsuranceExchangeOversightCommittee
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/52
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Colorado Health Insurance Exchange Oversight Committee'' category (Sliq category id 52, verified via GetCategoryList); the committee was suspended during the 2025 interim (SB 25-199) and the 2026 interim (HB 26-1331), so find the NEWEST archived event (likely 2024; a 2024 final report exists); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room); if the newest recording is before 2025-01-01 add ''stopped posting video after (that date)'' to Notes. | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee still exists as a statutory body (10-22-107 C.R.S.) but its page states it ''will not meet during the 2026 interim''; HB 26-1331 (https://leg.colorado.gov/bills/HB26-1331) prohibits its 2026 interim meetings. No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/52. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/ColoradoHealthInsuranceExchangeOversightCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legal Services
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/CommitteeonLegalServices
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/CommitteeonLegalServices
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/66
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Legal Services'' category (Sliq category id 66, verified via GetCategoryList); navigate the calendar to 2026-10-12 (most recent meeting, HCR 0112, retention of counsel in Buttrey v. Lieder, per https://leg.colorado.gov/committee_meeting_hearing_summary/31482); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room). | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Official name ''Committee on Legal Services'' (oversight committee for the Office of Legislative Legal Services; reviews executive branch agency rules). No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/66. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/CommitteeonLegalServices
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/LegislativeAuditCommittee
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/LegislativeAuditCommittee
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/67
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Legislative Audit'' category (Sliq category id 67, verified via GetCategoryList); navigate the calendar to 2026-08-10 (most recent ARCHIVED meeting, Old Supreme Court, PERA annual audit hearing per OSA minutes); do NOT use the 2026-10-19 upcoming event page (https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/67/18572) since that hearing had not occurred as of 2026-10-17; capture the 2026-08-10 single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room). | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee verified active (meets at least quarterly per 2-3-101 C.R.S.; 2026 meetings Feb 11, Mar 25, Apr 1, Jun 15, Aug 10 per OSA minutes). No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/67. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/LegislativeAuditCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/year-round/LegislativeCouncil
+    schedule: https://leg.colorado.gov/committees/2026A/year-round/LegislativeCouncil
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/68
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Legislative Council'' category (Sliq category id 68, verified via GetCategoryList); check the committee page''s Committee Activity / ''Choose a date'' for the most recent COMPLETED meeting date (recent review-and-comment hearings on 2026 ballot initiatives; e.g. a Review and Comment Hearing for Initiative #7 was upcoming 2026-10-21 in HCR 0109 — use the newest one that has already occurred); navigate the Sliq calendar to that date; capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room). | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee verified active year-round (legislative oversight committee for Legislative Council Staff). No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/68. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/year-round/LegislativeCouncil
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Emergency Preparedness, Response and Recovery
+    still_meets: merged or gone
+    url: https://leg.colorado.gov/committees/2025A/year-round/LegislativeEmergencyPreparednessResponseandRecovery
+    schedule: https://leg.colorado.gov/committees/2025A/year-round/LegislativeEmergencyPreparednessResponseandRecovery
+    video:
+      platform: audio only
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Year-Round Committees Sliq portal; select the ''Legislative Emergency Preparedness, Response, and Recovery'' category (Sliq category id 69, verified via GetCategoryList); the committee was REPEALED in 2026 by HB 26-1331 (https://leg.colorado.gov/bills/HB26-1331) and was suspended during the 2025 interim (SB 25-199), so find the NEWEST archived event (likely 2024 or earlier); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room); if the newest recording is before 2025-01-01 add ''stopped posting video after (that date)'' to Notes. | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. REPEALED 2026 — no 2026A committee page exists; page lives only under the 2025A session (''You are viewing a previous session'', ''No hearing dates available''). No committee-owned YouTube playlist found.'
+    source: https://leg.colorado.gov/committees/2025A/year-round/LegislativeEmergencyPreparednessResponseandRecovery
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight Committee Concerning Colorado Jail Standards
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningColoradoJailStandards
+    schedule: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningColoradoJailStandards
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/166
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Interim Committees Sliq portal (https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/17); select the ''Legislative Oversight Committee Concerning Colorado Jail Standards'' category (Sliq category id 166, verified via GetCategoryList); the committee was suspended during the 2025 interim (SB 25-199) and the 2026 interim (HB 26-1331), so find the NEWEST archived event (likely 2024; the 2024 final report was released 2026-01-22); capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room); if the newest recording is before 2025-01-01 add ''stopped posting video after (that date)'' to Notes. | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee still exists (2-3-1901 C.R.S., sunset 2033; adopted jail standards 2023, jails must comply by 2026-07-01) but its page states it ''will not meet during the 2026 interim''; HB 26-1331 (https://leg.colorado.gov/bills/HB26-1331) prohibits 2026 interim meetings. No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/166. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningColoradoJailStandards
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight Committee Concerning Tax Policy and Task Force
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningTaxPolicyTaskForce
+    schedule: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningTaxPolicyTaskForce
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/163
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Interim Committees Sliq portal (https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/17); select the ''Legislative Oversight Committee Concerning Tax Policy & Task Force'' category (Sliq category id 163, verified via GetCategoryList); the committee was suspended during the 2025 interim (SB 25-199) and the 2026 interim (HB 26-1331); its 2024 interim meetings were 2024-07-29, 2024-08-15, 2024-09-27 (per the 2024 LCS charge memorandum), so the newest archived event is likely 2024-09-27 — confirm in the Sliq calendar; capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the committee and that the recording plays; fill L (URL), M (date), N (room); if the newest recording is before 2025-01-01 add ''stopped posting video after (that date)'' to Notes. | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Committee still exists (39-21-401 C.R.S., extended to 2031) but its page states it ''will not meet during the 2026 interim''; HB 26-1331 (https://leg.colorado.gov/bills/HB26-1331) prohibits 2026 interim meetings. No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/163. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/interim/LegislativeOversightCommitteeConcerningTaxPolicyTaskForce
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pension Review Commission
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/interim/PensionReviewCommission
+    schedule: https://leg.colorado.gov/committees/2026A/interim/PensionReviewCommission
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/18
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen -> Interim Committees Sliq portal (https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/17); select the ''Pension Review Commission'' category (Sliq category id 18, verified via GetCategoryList); the commission and subcommittee were suspended during the 2025 interim (SB 25-199) and the 2026 interim (HB 26-1331) and last met in summer 2024 (per CPR 2026-06-16 reporting), so find the NEWEST archived event; capture the single-event PowerBrowserV3 URL, verify the page names Colorado + the commission and that the recording plays; fill L (URL), M (date), N (room); if the newest recording is before 2025-01-01 add ''stopped posting video after (that date)'' to Notes. | Notes: the chamber''s Sliq/Harmony archive serves committee hearings as audio only. Commission still exists (24-51.1-101 C.R.S.) but its page states it ''will not meet during the 2026 interim''; HB 26-1331 (https://leg.colorado.gov/bills/HB26-1331) prohibits 2026 interim meetings (see 24-51.1-101(8) C.R.S.). No committee-owned YouTube playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/18. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/interim/PensionReviewCommission
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sales and Use Tax Simplification Task Force
+    still_meets: merged or gone
+    url: http://leg.colorado.gov/committees/2025A/interim/SalesandUseTaxSimplificationTaskForce
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      captions: could not tell
+      access: no video found
+    note: Committee repealed in 2026. The 2025 interim committee memo (Legislative Council Staff) lists the Sales and Use Tax Simplification Task Force with expiration July 1, 2026 (C.R.S. 39-26-802); the 2026 interim committee information memo (June 2026) lists it among committees that 'repeal in 2026'; HB26-1331 (approved by the Governor 2026-06-02) prohibited its meetings during the 2026 interim. The committee's own page stated 'The Sales and Use Tax Simplification Task Force will not be meeting during the 2025 interim' and showed 'No hearing dates available.' Last active interim was 2024.
+    source: http://leg.colorado.gov/committees/2025A/interim/SalesandUseTaxSimplificationTaskForce
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Statewide Health Care Review
+    still_meets: merged or gone
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      captions: could not tell
+      access: no video found
+    note: Permanently repealed by HB26-1331 (Modify 2026 Interim Committees), approved by the Governor 2026-06-02 and effective 2026-06-02; the 2026 interim committee information memo (Legislative Council Staff, June 2026) lists the Statewide Health Care Review Committee among committees that 'repeal in 2026.' The committee no longer exists; no current committee page or recordings.
+    source: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Statutory Revision
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/70
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Year-Round Committees to open the Sliq/Harmony calendar; find the Statutory Revision Committee''s most recent meeting (known 2026 meetings on 2026-02-12 and 2026-02-19 per Colorado General Assembly meeting records) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: year-round committee; the 2026 interim committee information memo lists it as meeting during the 2026 interim. The chamber''s Sliq/Harmony archive serves committee hearings as audio only (2026 session meetings may also have video in Sliq - verify). H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its page on leg.colorado.gov (https://leg.colorado.gov/committees/2026A/year-round/StatutoryRevisionCommittee). Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/65
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Year-Round Committees to open the Sliq/Harmony calendar; find the Joint Technology Committee''s most recent meeting (it heard executive-agency technology reports during the 2026 interim; next meeting scheduled 9:00 AM 2026-12-16) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: official name is Joint Technology Committee (year-round, C.R.S. 2-3-1702); the chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page (https://leg.colorado.gov/committees/2026A/year-round/JointTechnologyCommittee) links its list in Colorado''s Harmony archive. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Legislation Review
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/20
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Interim Committees to open the Sliq/Harmony calendar; find the Transportation Legislation Review Committee''s most recent meeting (2025 interim - it considered agency reports and submitted 2 bills: Electronic Vehicle Records and Clean Fleet Enter Replace Aging Diesel Trucks) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: committee still exists but is suspended for FY 2026-27 (no meetings or activities) per HB26-1331, approved 2026-06-02. The chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its page on leg.colorado.gov (https://leg.colorado.gov/committees/2026A/interim/TransportationLegislationReviewCommittee). Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/76
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Interim Committees to open the Sliq/Harmony calendar; find the most recent meeting of the Legislative Oversight Committee Concerning the Treatment of Persons with Behavioral Health Disorders in the Criminal and Juvenile Justice Systems (2025 interim - it submitted 3 bills: Youthful Offender System Updates, Treating People with Behavioral Health Disorder, Modifications to Defense of Not Guilty by Reason of Insanity) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: committee still exists (repeals July 1, 2027) but its meetings are prohibited during the 2026 interim per HB26-1331, approved 2026-06-02. The chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its page on leg.colorado.gov (https://leg.colorado.gov/committees/2026A/interim/TreatmentofPersonswithBehavioralHealthDisordersintheCriminalandJuvenileJusticeSystems). Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Uniform State Laws Commission
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/51
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Year-Round Committees to open the Sliq/Harmony calendar; find the Colorado Commission on Uniform State Laws'' most recent meeting and capture: (1) the commission''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: year-round commission (C.R.S. 2-3-601), meets at least annually at the call of the chair; the 2026 interim committee information memo lists it as meeting during the 2026 interim. The chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page (https://leg.colorado.gov/committees/2026A/year-round/ColoradoCommissiononUniformStateLaws) links its list in Colorado''s Harmony archive. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Resources and Agriculture Review
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/21
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Interim Committees to open the Sliq/Harmony calendar; find the Water Resources and Agriculture Review Committee''s most recent meeting (2025 interim) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: committee still exists but is suspended for FY 2026-27 (no meetings or activities) per HB26-1331, approved 2026-06-02. The chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s list in Colorado''s Harmony archive, from its page on leg.colorado.gov (https://leg.colorado.gov/committees/2026A/year-round/WaterResourcesandAgricultureReviewCommittee). Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildfire Matters Review
+    still_meets: merged or gone
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      captions: could not tell
+      access: no video found
+    note: Repealed September 1, 2025 (C.R.S. 2-3-1602, as extended by SB18-039). SB26-089 (Recreate Wildfire Matters Interim Committee) was deemed lost in the Senate Appropriations Committee on 2026-05-14 (final fiscal note, Legislative Council Staff, 2026-08-04); the committee was not recreated and does not exist in 2026. Last meetings were the 2025 interim (2025-06-16, 2025-06-25 field trip, 2025-07-15, 2025-08-26).
+    source: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Youth Advisory Council
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees
+    schedule: https://content.leg.colorado.gov/sites/default/files/2026-06/r26-567-2026-interim-committee-information-accessible.pdf
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/87
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select Interim Committees to open the Sliq/Harmony calendar; find the Colorado Youth Advisory Council Review Committee''s most recent meeting (2025 interim - it met once to consider the COYAC 2024-25 Policy Recommendations) and capture: (1) the committee''s own page URL, (2) its hearing schedule/agendas URL, (3) one single-hearing playable Sliq audio URL with its date and room. Notes: official name is the Representative Hugh McKean Colorado Youth Advisory Council Review Committee; it still exists (repeals Sept 1, 2028) but its bill-drafting authority was repealed by SB25-199 and it is prohibited from meeting or presenting bills during the 2026 interim. The chamber''s Sliq/Harmony archive serves committee hearings as audio only. H is the official committees index because the per-committee page is JS-rendered and its direct URL could not be captured via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page (https://leg.colorado.gov/committees/2026A/interim/ColoradoYouthAdvisoryCouncilCommittee) links its list in Colorado''s Harmony archive. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commission on Medicaid
+    url: https://leg.colorado.gov/committees/2026A/interim/CommissiononMedicaid
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/co/committees/legislature-Commission-on-Medicaid-4c9585c5-3032-4388-b711-8969a907f9aa.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://leg.colorado.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://leg.colorado.gov/
+  schedule: https://leg.colorado.gov/watch-listen
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://leg.colorado.gov/watch-listen
+    example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/14/18984
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://coloradochannel.net
+    example: https://www.youtube.com/watch?v=4PaNvAaIr-Y
+    status: found
+  organized: one recording per hearing
+  find_one: From leg.colorado.gov/watch-listen, select the Senate to open its Sliq/Harmony calendar, then choose a date to see that day's committee audio recordings. Floor sessions air on the Colorado Channel; its YouTube channel posts each day as 'Colorado Senate 2026 Legislative Day NNN' — e.g. https://www.youtube.com/user/ColoradoChannel165.
+  youtube: https://www.youtube.com/user/ColoradoChannel165
+  captions: could not tell
+  download: 'no'
+  live: https://leg.colorado.gov/watch-listen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee audio is Senate Judiciary 2026-09-29 (Sliq PowerBrowser); 2026 floor video is Colorado Senate Legislative Day 038 (2026-02-20) on the official Colorado Channel, date verified against Sliq chamber archive. Open leg.colorado.gov/watch-listen in a live browser to reach the Senate Sliq/Harmony portal; select a specific archived Senate committee audio recording and capture its single-event URL, committee name, and date for cols M/N/O. Also find a 2026 Senate floor session video on the Colorado Channel YouTube (col V) for cols R/S. Committee audio is via Sliq/Harmony (historically audio-only; video pilot for interim committees Aug 1–Oct 31, 2026 per CFOIC). Floor video via the Colorado Channel (state public affairs TV channel). Archive ''dating back to 2008''; exact oldest date not verified.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/AgricultureNaturalResources
+    schedule: https://leg.colorado.gov/committees/2026A/senate/AgricultureNaturalResources
+    video:
+      platform: audio only
+      url: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/36
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://leg.colorado.gov/watch-listen, select ''Senate Committees of Reference'' to reach the chamber''s Sliq/Harmony calendar, pick a 2026-session date when this committee met (Thu 1:30 PM, occasionally Wed upon adjournment), and find its audio event (event title names the committee + date, e.g. PowerBrowserV3 URL). Put that single event URL in L and its date in M. Committee page (above) shows it is a current 2026A Senate Committee of Reference meeting in SCR 352 (Senate Committee Room 352); its ''Committee Audio'' link goes to Sliq UpcomingEvents (no upcoming events post-session) — the archived audio is only reachable via the JS calendar. J = audio only per the chamber''s Sliq/Harmony archive. No per-committee playlist exists — K = none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on leg.colorado.gov links its list in Colorado''s Harmony archive, https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261112/36. Sliq''s hosts close themselves to programs, so the list was not opened by script.'
+    source: https://leg.colorado.gov/committees/2026A/senate/AgricultureNaturalResources
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government and Housing
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/LocalGovernmentHousing
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/43
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260506/14/18798
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''Senate Committees'' > ''Local Government & Housing'' id 43; GetListViewData newest first): ''Senate Local Government & Housing [May 06, 2026 - Upon Adjournment]'', event id 18798, actual 2026-05-06 14:58-14:59, SCR 357, PublishStatus 2. Event page title verified ''Colorado - Senate Local Government & Housing [May 06, 2026 - Upon Adjournment]''. Note: this newest session ran ~1 minute (procedural upon-adjournment); the prior full hearing was 2026-04-30 (event 18711). Committee page confirms name and room (Wed upon adjournment + Thu 1:30 PM, SCR 357). Chamber archive serves committee hearings as audio only; YouTube check: the Colorado Channel posts House/Senate floor video only, no committee-hearing video (CO provides audio-only webcasting of committee hearings per NCSL/CFOIC).'
+    source: https://leg.colorado.gov/committees/2026A/senate/LocalGovernmentHousing
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Energy
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/TransportationEnergy
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/45
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260512/14/18872
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''Senate Committees'' > ''Transportation & Energy'' id 45; GetListViewData newest first): ''Senate Transportation & Energy [May 12, 2026 - Upon Adjournment]'', event id 18872, actual 2026-05-12 14:35-15:36, SCR 352, PublishStatus 2. Committee page confirms name and room (Mon/Tue/Wed, SCR 352). Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only, no committee-hearing video.'
+    source: https://leg.colorado.gov/committees/2026A/senate/TransportationEnergy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/Appropriations
+    schedule: https://sg001-harmony.sliq.net/00327/Harmony/en/View/UpcomingEvents/20261017/37
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20260512/14/18881
+      captions: could not tell
+      access: open
+    note: 'Newest event from the legislature''s official Sliq/Harmony JSON API (GetCategoryList -> ''Senate Committees'' > ''Appropriations'' id 37; GetListViewData newest first): ''Senate Appropriations [May 12, 2026 - Upon Adjournment]'', event id 18881, actual 2026-05-12 15:45-16:11, SCR 357, PublishStatus 2. Committee page confirms name; usual room LSB B (Fri 7:30 AM) though the newest recording was in SCR 357. Chamber archive serves committee hearings as audio only; Colorado Channel YouTube is floor video only.'
+    source: https://leg.colorado.gov/committees/2026A/senate/Appropriations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business, Labor and Technology
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/BusinessLaborTechnology
+    schedule: https://leg.colorado.gov/committees/2026A/senate/BusinessLaborTechnology
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/38/18797
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate Business, Labor, & Technology Committee of Reference; meeting days Tue 2:00 PM and Thu upon adjournment, SCR 352. CO committee hearings are audio-only by design (per CFOIC/GA: Legislative Council handles committee audio; Colorado Channel covers floor video only), so J=audio only; no committee YouTube playlist exists. Most recent Harmony audio: May 5, 2026, event titled ''Colorado - Senate Business, Labor, & Technology [May 05, 2026]'', actual 2:05 PM-6:21 PM. Player offers Audio stream + Search Text + Download Media.'
+    source: https://leg.colorado.gov/committees/2026A/senate/BusinessLaborTechnology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/Education
+    schedule: https://leg.colorado.gov/committees/2026A/senate/Education
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/16/18774
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate Education Committee of Reference; meeting days Mon 1:30 PM, Tue upon adjournment, Wed 1:30 PM, SCR 357. Audio-only archive; no committee YouTube playlist. Most recent Harmony audio: Apr 29, 2026, ''Colorado - Senate Education [Apr 29, 2026]'', actual 1:35 PM-2:41 PM, SCR 357.'
+    source: https://leg.colorado.gov/committees/2026A/senate/Education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/Finance
+    schedule: https://leg.colorado.gov/committees/2026A/senate/Finance
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/39/18769
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate Finance Committee of Reference; meeting days Tue 2:00 PM and Thu upon adjournment, SCR 357. Audio-only archive; no committee YouTube playlist. Most recent Harmony audio: Apr 30, 2026, ''Colorado - Senate Finance [Apr 30, 2026 - Upon Adjournment]'', actual 12:18 PM-5:27 PM, SCR 357.'
+    source: https://leg.colorado.gov/committees/2026A/senate/Finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/HealthHumanServices
+    schedule: https://leg.colorado.gov/committees/2026A/senate/HealthHumanServices
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/40/18772
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate Health and Human Services Committee of Reference; meeting days Wed upon adjournment and Thu 1:30 PM, Old Supreme Court chamber. Audio-only archive; no committee YouTube playlist. Most recent Harmony audio: May 7, 2026, ''Colorado - Senate Health & Human Services [May 07, 2026]'', actual 1:32 PM-3:06 PM, Old Supreme Court.'
+    source: https://leg.colorado.gov/committees/2026A/senate/HealthHumanServices
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/Judiciary
+    schedule: https://leg.colorado.gov/committees/2026A/senate/Judiciary
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/41/18984
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate Judiciary Committee of Reference; meeting days Mon 1:30 PM, Tue upon adjournment, Wed 1:30 PM, Old Supreme Court (this hearing met in SCR 354). Audio-only archive; no committee YouTube playlist. Most recent Harmony audio: Sep 29, 2026, ''Colorado - Senate Judiciary [Sep 29, 2026 - Upon Adjournment]'', actual 9:15 AM-9:20 AM, SCR 354 (post-session meeting).'
+    source: https://leg.colorado.gov/committees/2026A/senate/Judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State, Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://leg.colorado.gov/committees/2026A/senate/StateVeteransMilitaryAffairs
+    schedule: https://leg.colorado.gov/committees/2026A/senate/StateVeteransMilitaryAffairs
+    video:
+      platform: audio only
+      example: https://sg001-harmony.sliq.net/00327/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/44/18780
+      captions: could not tell
+      access: open
+    note: 'Committee page (2026A) confirms Senate State, Veterans, & Military Affairs Committee of Reference; meeting days Tue 2:00 PM and Thu upon adjournment, Old Supreme Court chamber. Audio-only archive; no committee YouTube playlist. Most recent Harmony audio: May 5, 2026, ''Colorado - Senate State, Veterans, & Military Affairs [May 05, 2026]'', actual 2:05 PM-5:14 PM, Old Supreme Court.'
+    source: https://leg.colorado.gov/committees/2026A/senate/StateVeteransMilitaryAffairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workplace Harassment
+    url: https://leg.colorado.gov/committees/2026A/other/SenateWorkplaceHarassmentCommittee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/co/committees/upper-Workplace-Harassment-81bd7413-0a2b-49b5-81ac-95911fbe0f4c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://leg.colorado.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Colorado Public Utilities Commission (Department of Regulatory Agencies)
+  kind: utility commission
+  url: https://puc.colorado.gov
+  holds_meetings: 'yes'
+  calendar: https://puc.colorado.gov/puccalendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@COPublicUtilitiesCommission/
+    example: https://www.youtube.com/watch?v=wyPYXEaC8HI
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@COPublicUtilitiesCommission/
+    example: https://www.youtube.com/@COPublicUtilitiesCommission/
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@COPublicUtilitiesCommission/
+  captions: captions on the video
+  download: 'no'
+  live: https://www.youtube.com/@COPublicUtilitiesCommission/
+  access: open
+  note: 'CORRECTED 2026-10-17: the earlier "CWM - October 21, 2026" and "26F-0260EG ... 10-22-26" entries were scheduled upcoming streams, not completed meetings, so the most recent completed voting meeting is "CWM - October 7, 2026 - HRA" (streamed 10d ago on the official channel); its watch URL came from the outlink in thebadger.news coverage of the Oct 7 PUC meeting (boulder.thebadger.news/articles/2026-10-10-colorado-puc-denver-ambient-loop-engineering), cross-checked against the channel title. Most recent completed hearing video is "Show Cause Hearing _ 10-14-26 - HRB" (streamed 3d ago, 170 views) on the official channel; a per-video watch URL could not be extracted (PUC public-meeting-broadcasts page returned HTTP 403 on direct fetch; YouTube watch pages rate-limited at 429), so the channel URL is given and the exact video title is the lookup key. Weekly Commissioners Weekly Meetings (CWM) stream Wednesdays 9am and votes are adopted there (see Decisions C25-0839, C25-0850). Could not tell whether written transcripts are filed for hearings.'
+  source: https://puc.colorado.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Colorado General Assembly: no API, feed or download found'
+  carries: Bill pages (leg.colorado.gov/bills/HB26-1362) and committee agenda PDFs only. The home page links a Transparency Online Project on data.colorado.gov, whose open data portal holds lobbyist datasets but no bill datasets (a catalog search for 'general assembly' returned none).
+  url: https://leg.colorado.gov/
+  kept_up: Site current.
+  note: '2026-10-14 GET home 200; scanned links for rss, feed, xml, api, json, csv, download, data: none. /open-data, /rss, /data, /api paths returned 404. Web search of the domain found no developer page.'
+  source: https://leg.colorado.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: 'Colorado open data (Socrata): professional lobbyists, clients, expenditures, bills lobbied'
+  kind: official API
+  carries: Directory of professional lobbyists (yk7f-aegj), clients, expenditures, income, bills each lobbyist reported, and officials, updated daily.
+  terms: Colorado open data terms; Socrata app token optional.
+  url: https://data.colorado.gov/
+  example: https://data.colorado.gov/resource/yk7f-aegj.json?$limit=5
+  kept_up: Updated 2026-10-14.
+  note: 2026-10-14 GET yk7f-aegj.json 200 JSON.
+  source: https://data.colorado.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of Colorado Regulations (Secretary of State)
+  kind: none found (official web pages only)
+  carries: Browse by department and agency; every rule set is a separate PDF or Word file; no bulk file, API or feed.
+  url: https://www.sos.state.co.us/CCR/Welcome.do
+  example: https://www.sos.state.co.us/CCR/Welcome.do
+  kept_up: Page not changed by date; Colorado Register is on the same site.
+  note: 2026-10-14 plain Python GET returned 403; WebFetch of the same page returned 200 with no download links
+  source: https://www.sos.state.co.us/CCR/Welcome.do
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Colorado Register (Secretary of State)
+  carries: Issues on the 10th and 25th, with a notice of proposed rulemaking list that includes the PUC and the Department of Public Health and Environment. Each notice is a Word file. WebFetch read the page (49 CR 19, Oct 10); plain Python got a Cloudflare 403.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.sos.state.co.us: no robots.txt (HTTP 403).'
+  url: https://www.sos.state.co.us/CCR/RegisterHome.do
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.sos.state.co.us/CCR/RegisterHome.do returned 403 (5489 bytes). WebFetch loaded the page and listed issues through 10 Oct 2026; plain Python returned 403 'Attention Required'.
+  source: https://www.sos.state.co.us/CCR/RegisterHome.do
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Colorado Revised Statutes 2026, whole-code zips (Office of Legislative Legal Services)
+  kind: official bulk download
+  carries: Whole-code zips in HTML (37 MB), PDF and Word, plus one file per title (crs2026-title-40.htm) and an index; current with the 2026 regular session.
+  terms: 'olls.info robots.txt: only /crs-archive/ is disallowed.'
+  url: https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download
+  example: https://olls.info/crs/crs2026-htm.zip
+  kept_up: HTM zip Last-Modified 2026-10-02; the download page itself was modified 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/zip, 37300543 bytes, Last-Modified Fri, 02 Oct 2026 22:59:18 GMT)
+  source: https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Colorado PUC E-Filings system and legacy docket data archive
+  kind: official bulk download
+  carries: E-Filings (Oracle PL/SQL) searches answer plain reads unless a reCAPTCHA is shown. The archive page offers PDF and ZIP reports of docket activity from Aug 2000 to about 2010 and says the PUC is moving that data to E-Filing; the 'last year' ZIP link now returns 404. puc.colorado.gov returns 403 to scripts. No docket alert was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.dora.state.co.us: robots.txt allows this path.'
+  url: https://www.dora.state.co.us/PUC/DocketsDecisions/DocketsDataArchive.htm
+  example: https://www.dora.state.co.us/pls/efi/EFI_Search_UI.search
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.dora.state.co.us/pls/efi/EFI_Search_UI.search returned 200 (77959 bytes). HEAD of DocketACTIVITY2009.zip returned 404; puc.colorado.gov returned 403 to Python and to WebFetch.
+  source: https://www.dora.state.co.us/PUC/DocketsDecisions/DocketsDataArchive.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

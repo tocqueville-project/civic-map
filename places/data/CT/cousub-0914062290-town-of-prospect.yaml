@@ -1,0 +1,46 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0914062290
+name: Town of Prospect
+kind: town
+state: CT
+county_id: us-ct/county-09140
+census:
+  geoid: 0914062290
+  cog_id: '124058'
+  gnis: 00213493
+  census_name: Prospect town
+  cog_name: TOWN OF PROSPECT
+  funcstat: A
+  population: 9638
+  population_year: 2025
+  lat: 41.499247
+  lon: -72.975634
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://townofprospect.gov/
+  source: https://github.com/cisagov/dotgov-data/blob/main/current-full.csv
+  checked: '2026-11-13'
+  by: CISA .gov domain list (CC0), 2026-11-13
+  note: The federal .gov registry lists this address for Town of Prospect. Matched by state, name and kind; confirm from the site that it is this government's own.
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://townofprospect.gov/agendas-minutes/
+  platform: own site
+  access: open
+  source: https://townofprospect.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

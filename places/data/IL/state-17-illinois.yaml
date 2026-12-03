@@ -1,0 +1,1301 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-il
+name: Illinois
+kind: state
+state: IL
+census:
+  geoid: '17'
+law:
+- what: statutes
+  name: Illinois Compiled Statutes
+  publisher: Illinois General Assembly
+  url: https://www.ilga.gov/Legislation/ILCS/Chapters
+  contents: https://www.ilga.gov/Legislation/ILCS/Chapters
+  unit: act as one printable HTML page (Print=True renders the whole act's sections in one page)
+  link_pattern: https://www.ilga.gov/Legislation/ILCS/Articles?ActID={ACTID}&ChapterID={CHAPTERID}&Print=True — ChapterID is ILGA's internal chapter index (36 = Ch. 415, 15 = Ch. 70); ActID = act number
+  example: https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1605&ChapterID=36&Print=True
+  pages: 68 chapters
+  format: HTML
+  current_through: updated on an ongoing basis; site states recent Public Acts may not yet be incorporated
+  bulk:
+    status: none found
+  terms:
+    text: https://www.illinois.gov/about/privacy.html - 'Access to the State of Illinois websites is provided subject to the following terms and conditions.' / 'The user expressly agrees that use of the State's web site is at the user's sole risk.' No explicit restriction on copying, scraping, or redistribution of code text was found; the page disclaims warranties and liability only.
+    url: https://www.illinois.gov/about/privacy.html
+  crawl_delay: could not fetch robots.txt (HTTP 500)
+  note: Very large acts (e.g. Public Utilities Act, ActID=1277) return server 500 on Print=True — use per-article pages instead.
+  source: https://www.ilga.gov/Legislation/ILCS/Chapters
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-il/ilcs
+    sections: 73481
+    current_to: General Assembly's ILCS database as saved 16 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Illinois Administrative Code
+  publisher: Illinois Joint Committee on Administrative Rules
+  url: https://ilga.gov/commission/jcar/admincode/
+  contents: https://www.ilga.gov/agencies/JCAR/AdminCode
+  unit: section (one page per section)
+  link_pattern: https://www.ilga.gov/commission/jcar/admincode/{TTT}/{TTT}{PPPPP}{SSSSSSS}R.html — TTT = 3-digit zero-padded title (e.g. 011001000003900R = Title 11, Part 100, §100.390; appendices e.g. 08300280ZZ9996cR)
+  example: http://www.ilga.gov/commission/jcar/admincode/011/011001000003900R.html
+  pages: 33 titles
+  format: HTML
+  current_through: database maintained/updated weekly by ILGA (per disclaimer)
+  bulk:
+    status: none found
+  terms:
+    text: https://www.illinois.gov/about/privacy.html - 'Access to the State of Illinois websites is provided subject to the following terms and conditions.' / 'The user expressly agrees that use of the State's web site is at the user's sole risk.' No explicit restriction on copying, scraping, or redistribution of code text was found; the page disclaims warranties and liability only.
+    url: https://www.illinois.gov/about/privacy.html
+  crawl_delay: could not fetch robots.txt (HTTP 500)
+  note: 'Site disclaimer: the database is NOT the official text — the official copy is from the SOS Index Department. The old /commission/jcar/admincode/ TOC path 500s but section-level URLs under it still resolve.'
+  source: https://ilga.gov/commission/jcar/admincode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-il/iac
+    sections: 55016
+    current_to: Illinois Administrative Code as the Joint Committee on Administrative Rules served it on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Illinois
+  url: https://lrb.ilga.gov/Commission/lrb/conent.htm
+  source: https://lrb.ilga.gov/Commission/lrb/conent.htm
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-il/const
+    sections: 145
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+legislature:
+- body: House of Representatives
+  website: https://www.ilga.gov
+  schedule: https://www.ilga.gov/House/Schedules
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.ilga.gov/House/AudioVideo
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.ilga.gov/House/AudioVideo
+    status: found
+  organized: live only, no recordings kept
+  find_one: 'No archive exists — watch live only. Open the chamber''s Audio/Video page while a hearing or session is scheduled; a ''Live'' button appears next to the room feed when it is active (per the Schedules page note). Example hubs: https://www.ilga.gov/House/AudioVideo (House chamber + committee rooms 114/115/118/122 + 6 virtual rooms) and https://www.ilga.gov/Senate/AudioVideo (Senate chamber + 6 virtual rooms). Hearing details listing the bills to be heard are on the Schedules pages (e.g., https://www.ilga.gov/House/Schedules).'
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://www.ilga.gov/House/AudioVideo
+  access: open
+  note: 'Illinois posts no committee-hearing or session recordings online — live feeds only. HB4383 (introduced 2026-01-14) would require committee recordings to be posted for at least 30 days, confirming none are posted now. The House keeps audio recordings of committee hearings available from the House Clerk on request (not posted online); Senate committees keep no public recordings (per ACLU-IL legislature FAQ). Floor sessions are recorded to DVD by the Clerk; copies available for a fee, not posted. ''Illinois Lawmakers'' (capitolnewsillinois.com) is journalism, not the legislature — not counted. Next session activity: 104th GA veto session Nov-Dec 2026 (per Schedules page).'
+  committees:
+  - name: Agriculture and Conservation
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: House Committees listing (ilga.gov/House/Committees — ''Agriculture & Conservation'' HAGC still listed, Sonya M. Harper chair); House Audio/Video hub (ilga.gov/House/AudioVideo — video feeds: chamber + committee rooms 114/115/118/122 + 6 virtual rooms, live only); House Schedules page (no scheduled hearings for today/week/month; ''Live will appear to the left of the listing location'' confirms feeds activate only during hearings); 2026 bill statuses show the committee meets in Room 115 Capitol (e.g. HB3648 Mar 18 2026, HB3221 Mar 24 2026). H uses the official chamber committee listing (names the committee, code, chair) — ilga.gov exposes no separate per-committee page reachable without guessing URLs. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Counties and Townships
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: House Committees listing (ilga.gov/House/Committees — ''Counties & Townships'' HCOT still listed, Aarón M. Ortíz chair); House Audio/Video hub (ilga.gov/House/AudioVideo — live-only video feeds incl. committee rooms 114/115/118/122); House Schedules page. Official House Hearing Details page shows the committee met 3/26/2026 10:00 AM in Room 115 Capitol Building Springfield, IL (ilga.gov/House/hearings/details/3091/22670); House calendar May 7 2026 also lists it in Room 115. One 2/19/2026 hearing met in Stratton Building Room D-1 (audio-only room). H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Environment
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: House Committees listing (ilga.gov/House/Committees — ''Energy & Environment'' HENG still listed, Carol Ammons chair); House Audio/Video hub (ilga.gov/House/AudioVideo — live-only feeds); House Schedules page. 2026 bill statuses show the committee meets in Room 114 Capitol Building Springfield, IL (e.g. HB5479 and HB5195 — Mar 24 and Mar 26 2026 hearings); House calendar May 12 2026 lists it in Room 114 + Virtual Room 1. H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Utilities
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: House Committees listing (ilga.gov/House/Committees — ''Public Utilities'' HPUB still listed); House Audio/Video hub (ilga.gov/House/AudioVideo — live-only feeds); House Schedules page. House calendar May 5 and May 12 2026 lists Public Utilities in Room 114 Capitol Building Springfield, IL; 2026 bill statuses (HB4781, HB4823 Mar 18 2026) show Room 114. One 2/24/2026 hearing met in Stratton Building Room D-1 (audio-only room). H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Adoption and Child Welfare
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Adoption & Child Welfare'', code HACW, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; ''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Elementary and Secondary Education'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-Elementary & Secondary Educ'', code HAPE, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: General Services'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-General Service'', code HAPG, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Health and Human Services'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-Health and Human Services'', code HAPH, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Higher Education'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-Higher Education'', code HAPI, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Pensions and Personnel'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-Pensions & Personnel'', code HAPS, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Public Safety and Infrastructure'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Approp-Public Safety & Infrastruct'', code HAPP, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Care Accessibility and Early Childhood
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Child Care Access & Early Childhood'', code HCEC, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cities and Villages
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Cities & Villages'', code HCIV, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Consumer Protection'', code HCON, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cybersecurity, Data Analytics and IT
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Cybersecurity, Data Analytics, & IT'', code HCDA, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Opportunity and Equity
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Economic Opportunity & Equity'', code HECO, hearings ''Not Scheduled'') and the House Schedules page (hearing details/bills to be heard; no hearings currently scheduled). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (committee listed as ''Education Policy'', code HELM, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled Today/Week/Month; ''Live'' button appears next to a room feed only while active); House Audio/Video page (live-only feeds; per the Legislative Materials Act proceedings are recorded and archived on DVD by the House Clerk — copies for a fee, not posted online). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 122 per official ilga.gov records (HB5488 bill status: hearing 2026-04-15 8:00AM Room 122; House calendar 2026-05-06 and 2026-05-13). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Elementary and Secondary Education: Administration, Licensing and Charter Schools'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Elem Sec Ed: Adm., Lic. & Charter'', code HELO — same committee; Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled; ''Live'' appears only while active); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 115 per official House calendars (2026-05-21 2:00PM; 2025-02-19 2:30PM). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and Elections
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (committee listed as ''Ethics & Elections'', code SHEE, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled Today/Week/Month); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 114 (+ Virtual Room 1) per official House calendar for the Ethics & Elections / Gun Violence Prevention joint hearing (HB 34, early May 2026). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Executive'', code HEXC, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: official House calendar 2026-05-21 lists Executive Committee 10:00AM in Room 114 (recessed); 2026-05-13 was Room 122 (room change noted). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions and Licensing
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Financial Institutions & Licensing'', code HFIN, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 122 per official ilga.gov hearing records (hearings 2026-02-17, 2026-02-24, 2026-03-18 all 4:00PM–5:00PM Room 122; 2026-03-24 Room 122 + Virtual Room 3; see ilga.gov House hearings details for this committee). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Gaming'', code HOGC, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 413, Stratton Building per official House calendar 2026-05-06 (Gaming Committee 4:00PM, HB 3729 HFA 1–3). Room 413 is audio-only on the live-feed system. The 2026-03-19 room-118 streaming listing seen online is from a third-party vendor (Advanced Digital Media), not the legislature — not counted. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gun Violence Prevention
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Gun Violence Prevention'', code HGVP, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 118 per official House calendars (2026-05-13 2:00PM, SB 3329; 2025-02-19 2:30PM). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care Availability and Accessibility
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Health Care Availability & Access'', code HHCA — same committee; Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room C-1, Stratton Building per official House calendar (104th GA, 4:00PM hearing, SB 1274). Room C-1 is audio-only on the live-feed system. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care Licenses
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Health Care Licenses'', code HHCL, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room D-1, Stratton Building per official House calendars (2026-05-13, 2026-05-21, 2025-02-19 — consistently 10:00AM). Room D-1 is audio-only on the live-feed system. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Higher Education'', code HHED, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 122 per official House calendar 2026-05-06 (Higher Education Committee 4:00PM). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Housing'', code SHOU, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room 118 + Virtual Room 2 per official House calendars (2026-05-06 and 2026-05-13 — ''Room Change and Virtual Added'', subject ''Addressing Illinois'' Housing Shortage''). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (introduced 2026-01-14, not law) would require 30-day posting. Pages checked: House committees list (listed as ''Human Services'', code HHSV, Hearing ''Not Scheduled''); House Schedules page (no hearings scheduled); House Audio/Video page (live-only feeds; proceedings archived on DVD by the House Clerk, copies for a fee, not posted). Per-committee detail pages are linked from the committees list (text fetch does not expose those hrefs). Usual room: Room C-1, Stratton Building per official House calendars (2026-05-06, 2025-05-21, 2025-02-19 — consistently 8:00AM); 2026-05-13 was Room 118 + Virtual Room 2. Room C-1 is audio-only on the live-feed system. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Immigration and Human Rights
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Immigration & Human Rights'', code SIHR, hearings ''Scheduled''), the House Schedules page (hearing details/bills to be heard; ''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. Usual room: official House roll-call PDF on lig.ilga.gov shows Mar 12, 2025 hearing in ''Room 122B Capitol Building''; 2026 hearings were posted for Room 122. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Insurance'', code HINS, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), the House Audio/Video hub, and the committee''s ilga.gov members page (Members/3105; Chair Thaddeus Jones). Usual room: official ilga.gov ''House Insurance Committee Hearing Details'' posting for 4/08/2025 lists ''Location: Room C-1 Stratton Building Springfield, IL''. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: International Relations, Tourism and Trade
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Int Relations, Tourism, & Trade'', code HIRT, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Judiciary: Civil'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Judiciary - Civil'', code HJUA, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No single usual room: 2026 postings seen for both Room 114 and Room 118 (Capitol Building). Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Judiciary: Criminal'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Judiciary - Criminal'', code HJUC, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Commerce
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Labor & Commerce'', code HLBR, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. Usual room: official House roll-call PDF on lig.ilga.gov shows Mar 12, 2025 hearing in ''Room 114 Capitol Building''; 2026 hearings were posted for Room 114 (Capitol Building, sometimes with a virtual room). Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health and Addiction
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Mental Health & Addiction'', code HMEH, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. Usual room: official House roll-call PDF on lig.ilga.gov shows Mar 20, 2025 hearing in ''Room 413 Stratton Building''; 2026 hearing posted for Room 413 Stratton Building. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Museum, Arts, Culture and Entertainment
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Museum, Arts, Culture, & Entertain'', code HMAC, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Personnel and Pensions
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Personnel & Pensions'', code HPPN, hearings ''Not Scheduled''), the House Schedules page (no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Police and Fire
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Police & Fire Committee'', code SHPF, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Prescription Drug Affordability and Accessibility
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Prescription Drug Affordability'', code HPDA, hearings ''Not Scheduled''), the House Schedules page (no hearings currently scheduled), and the House Audio/Video hub. The ilga.gov display name is a shortened form of the September 2026 list name; same committee. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Public Health'', code HPHE, hearings ''Scheduled''), the House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled), and the House Audio/Video hub. No official posting identifying a usual hearing room found. Live-only-by-design holds for this committee. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Restorative Justice and Public Safety
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Restorative Justice & Public Safety'', code SHRJ, active in 104th GA); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Recent 2026 hearing met 2026-05-21 in Room 122 + Virtual Room 3, Capitol Building (also Room 115 used) — rooms vary, so N = none found. Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Finance
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Revenue & Finance'', code HREF, active in 104th GA); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). 2026 hearings met in Room D-1, Stratton Building (e.g. 2026-03-26, 2026-05-21) — room may vary, so N = none found. Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Rules'', code HRUL, active in 104th GA); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business, Technology Innovation and Entrepreneurship
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (active in 104th GA under short name ''Small Business, Tech Innovation'', code SBTE; full name includes ''Technology Innovation and Entrepreneurship'' per committee email slug on ilga.gov — not a rename); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government Administration
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''State Government Administration'', code HSGA, active in 104th GA); a 2026-04-08 hearing details page on ilga.gov (Room C-1, Stratton Building) and bill pages showing multiple 2026 hearings (2026-02-25, 2026-03-19, 2026-03-25, 2026-03-26) all in Room C-1 — usually Room C-1 but varies, so N = none found; House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Hearing pages carry witness slips and vote details only, no video. Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Transportation: Regulation, Roads and Bridges'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Trans: Regulation, Roads & Bridges'', code HTRR, active in 104th GA); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Transportation: Vehicles and Safety'
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as ''Transportation: Vehicles & Safety'', code HVES, active in 104th GA, bills assigned in 2026); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans' Affairs
+    still_meets: 'yes'
+    url: https://www.ilga.gov/House/Committees
+    schedule: https://www.ilga.gov/House/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video (https://www.ilga.gov/House/AudioVideo: chamber + committee rooms 114/115/118/122 + 6 virtual rooms; a ''Live'' button appears next to a room feed only while active); HB4383 (introduced 2026-01-14, not law) would require committee recordings to be posted for at least 30 days, confirming none are posted now. Checked: ilga.gov House Committees page (listed as "Veterans'' Affairs", code HVET, active in 104th GA); House Schedules page (''When a hearing begins, Live will appear to the left of the listing location''; no hearings currently scheduled — out of session). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the House''s audio and video page (https://ilga.gov/House/AudioVideo) streams committee rooms live and says proceedings are archived on DVD by the House Clerk, with copies sold by the Clerk for a fee.'
+    source: https://www.ilga.gov/House/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.ilga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.ilga.gov
+  schedule: https://www.ilga.gov/House/Schedules
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.ilga.gov/House/AudioVideo
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: live only, no recordings kept
+  find_one: No archive exists — watch live only. Joint/interim committee hearings held in wired Capitol rooms appear as Live feeds on the chamber Audio/Video pages (e.g., https://www.ilga.gov/House/AudioVideo); hearing details with bills are on the Schedules pages (https://www.ilga.gov/House/Schedules).
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://www.ilga.gov/House/AudioVideo
+  access: open
+  note: Joint/interim committee hearings use the same ilga.gov live-feed system; no recordings are posted. No dedicated joint-committee schedule page found via text — joint hearings appear in the chamber Schedules hearing lists when scheduled (best judgment). Suggest a live-browser spot-check of where Joint Committee on Administrative Rules hearings are listed/streamed. Floor columns are not applicable for this row.
+  committees:
+  - name: Committee on Administrative Rules
+    still_meets: 'yes'
+    url: https://www.ilga.gov/commission/jcar/
+    schedule: https://www.ilga.gov/commission/jcar/
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video. Joint Committee on Administrative Rules (JCAR) still meets under this name; a joint House-Senate bipartisan oversight committee created in 1977, per ilga.gov/commission/jcar/. JCAR''s hearings are listed and streamed through ilga.gov''s channels: the JCAR page posts meeting-agenda and meeting-minutes PDFs (next meeting 2026-10-20, 11:00 AM, Bilandic Building Room C-600, Chicago; prior meetings alternated with Stratton Building Room C-1, Springfield, e.g., 2026-03-24 and 2025-05-13 agendas). When in session, chamber Schedules list hearings and the chamber Audio/Video pages carry the live feeds; no JCAR archive or recordings list found — meeting minutes serve as the written record. No playable archived hearing found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.ilga.gov/commission/jcar/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Office of the Legislative Ethics Commission
+    url: https://ilga.gov/agencies/LEC
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/il/committees/legislature-Office-of-the-Legislative-Ethics-Commission-7d060166-5590-4f29-ada7-2783921b7523.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.ilga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.ilga.gov
+  schedule: https://www.ilga.gov/Senate/Schedules
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.ilga.gov/Senate/AudioVideo
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.ilga.gov/Senate/AudioVideo
+    status: found
+  organized: live only, no recordings kept
+  find_one: 'No archive exists — watch live only. Open the Senate Audio/Video page (https://www.ilga.gov/Senate/AudioVideo) while a hearing or session is scheduled; a ''Live'' button appears next to the room feed when it is active. Feeds: Senate chamber (Springfield + Chicago-Bilandic), 6 virtual rooms for committee hearings, plus audio-only feeds for rooms 212/400/409/A-1. Hearing details listing the bills to be heard are on https://www.ilga.gov/Senate/Schedules.'
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://www.ilga.gov/Senate/AudioVideo
+  access: open
+  note: 'Same live-only situation as the House: no recordings posted online. Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide); only the live virtual-room feeds exist during hearings. Floor sessions recorded to DVD by the Secretary of the Senate/Clerk process; copies for a fee, not posted. Next session activity: veto session Nov-Dec 2026.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: Senate Committees listing (ilga.gov/Senate/Committees — ''Agriculture'' SAGR still listed); Senate Audio/Video hub (ilga.gov/Senate/AudioVideo — video feeds: chamber + 6 virtual rooms only; rooms 212/400/409/A-1 are audio-only feeds); Senate Schedules page. Official Senate Hearing Details pages show the committee met in ''400 Capitol Springfield, IL'' (e.g. 2/26/2026 9:00 AM, Doris Turner chair — ilga.gov/Senate/hearings/details/3069/22503; 4/04/2025 and 5/01/2025). Room 400 is audio-only per the Senate hub, so live coverage of this committee''s hearings is audio-only. H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Public Utilities
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: Senate Committees listing (ilga.gov/Senate/Committees — ''Energy and Public Utilities'' SENE still listed); Senate Audio/Video hub (ilga.gov/Senate/AudioVideo — rooms 212/400/409/A-1 are audio-only feeds); Senate Schedules page. Official Senate Hearing Details pages show the committee met in ''212 Capitol Springfield, IL'' (e.g. 3/26/2026 and 3/05/2026 10:30 AM, Steve Stadelman chair — ilga.gov/Senate/hearings/details/3087/22679); 2026 bill statuses (SB3104, SB3272 Mar 12 2026 hearings) also list Capitol 212. Room 212 is audio-only per the Senate hub, so live coverage of this committee''s hearings is audio-only; occasional hearings use Virtual Room 1 (video). H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Conservation
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: Senate Committees listing (ilga.gov/Senate/Committees — ''Environment and Conservation'' SNVR still listed); Senate Audio/Video hub (ilga.gov/Senate/AudioVideo — rooms 212/400/409/A-1 are audio-only feeds); Senate Schedules page. 2026 sources show the committee meets in ''400 Capitol Springfield, IL'': SB3101 hearing Mar 5 2026 10:30AM; Senate calendars Feb 19 2026 (SBs 2980, 3026, 3229) and Feb 26 2026 (subject matter: groundwater); 2025 committee vote PDFs (e.g. SB2311 Mar 20 2025). Room 400 is audio-only per the Senate hub, so live coverage of this committee''s hearings is audio-only. H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; HB4383 (not law) would require 30-day posting. Checked: Senate Committees listing (ilga.gov/Senate/Committees — ''Local Government'' SLGV still listed); Senate Audio/Video hub (ilga.gov/Senate/AudioVideo — rooms 212/400/409/A-1 are audio-only feeds); Senate Schedules page. Official Senate Hearing Details pages show the committee met in ''409 Capitol Springfield, IL'' (e.g. 3/11/2026 3:00 PM, Adriane Johnson chair — ilga.gov/Senate/hearings/details/3076/22543; 2/25/2026 3:30 PM); Senate calendars Feb 18 and Feb 26 2026 and SB3951/SB3565 bill statuses (Mar 25, Feb 25 2026 hearings) also list Capitol 409. Room 409 is audio-only per the Senate hub, so live coverage of this committee''s hearings is audio-only. H uses the official chamber committee listing — no separate per-committee page found on ilga.gov. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (committee listed as Appropriations, code SAPP, ''Not Scheduled''); Senate Schedules page (no hearings scheduled for Today/Week/Month); Senate Audio/Video hub says feeds activate only when a hearing begins. Hearing details pages say hearings are ''broadcast live on the General Assembly website'' — no archive links. N = none found: no hearings currently scheduled and rooms vary per hearing. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations-Education
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (committee listed as ''Approp- Ed'', code APED, ''Not Scheduled'' — same committee); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations-Health and Human Services
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (committee listed as ''Approp- Health and Human'', code APHH, ''Not Scheduled'' — same committee); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations-Public Safety and Infrastructure
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (committee listed as ''Approp- Pub Safety & Infrastructure'', code APSI, ''Not Scheduled'' — same committee); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Assignments
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (committee listed as ''Assignments * Reports'', code SCOA, ''Not Scheduled'' — same committee); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Behavioral and Mental Health
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Behavioral and Mental Health, code SBMH, ''Not Scheduled''); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Child Welfare, code SCHW, ''Not Scheduled''); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Commerce, code SCOM, ''Not Scheduled''); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Consumer Protection, code SCPR, ''Not Scheduled''); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Law
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Criminal Law, code SCRL, ''Not Scheduled''; its two subcommittees are out of scope); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Education, code SESE, ''Not Scheduled''; its three subcommittees are out of scope); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video; Senate committees keep no public recordings. Checked: official Senate Committees list page (Executive, code SEXC, ''Not Scheduled''; its 15 subcommittees are out of scope); Senate Schedules page (no hearings scheduled); Senate Audio/Video hub (feeds activate only when a hearing begins — live only). No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Appointments
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Rights
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensed Activities
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://www.ilga.gov/senate/Committees
+    schedule: https://www.ilga.gov/Senate/Schedules
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online - live feeds only on the ilga.gov Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo: chamber + 6 virtual rooms + audio-only rooms 212/400/409/A-1, a ''Live'' button appears next to a room feed only while active); Senate committees keep no public audio/video records at all (per ACLU-IL legislature FAQ and NIU legislative-history guide, verified at chamber level). Checked: ilga.gov Senate Committees page (lists all committees with ''Hearings: Not Scheduled'' column) and the ilga.gov Senate Schedules page (hearing details/bills to be heard). Live-only-by-design holds for this committee too. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/senate/schedules/
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video. Committee still meets under this name in the 104th General Assembly (SGOA; listed on the Senate Committees page with "Not Scheduled", page current as of 2026-10-17). Checked: Senate Committees list, Senate Schedules page (Committee Schedules section for hearing agendas), and the Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo) — it shows live video/audio feeds activated only when session or a hearing actually begins, with no archive or recordings list. State Government typically meets in Room 409 in the 104th GA (2:00PM in 409 on the May 2026 calendar PDF; "State Government in Room 409" in the 10/29/2025 Senate transcript). No playable archived hearing found. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism Special
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/senate/schedules/
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video. Committee still meets under this name in the 104th General Assembly (listed as "Special Committee on Tourism", code SSCT, with "Not Scheduled" on the Senate Committees page, current as of 2026-10-17). Checked: Senate Committees list, Senate Schedules page (Committee Schedules section), and the Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo) — live feeds only, activated when session or a hearing actually begins; no archive, no per-committee playlist. No archived hearing plays; no usual room determinable (not currently scheduled). No playable archived hearing found. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/senate/schedules/
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video. Committee still meets under this name in the 104th General Assembly (STRN; listed on the Senate Committees page with "Not Scheduled", page current as of 2026-10-17). Checked: Senate Committees list, Senate Schedules page (Committee Schedules section), and the Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo) — live feeds only, activated when session or a hearing actually begins; no archive, no per-committee playlist. No archived hearing plays; room assignment has varied across GAs so no usual room recorded. No playable archived hearing found. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs
+    still_meets: 'yes'
+    url: https://www.ilga.gov/Senate/Committees
+    schedule: https://www.ilga.gov/senate/schedules/
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'Illinois posts no committee-hearing recordings online — live feeds only on ilga.gov Audio/Video. Committee still meets under this name in the 104th General Assembly (SVET; listed on the Senate Committees page with "Not Scheduled", page current as of 2026-10-17). Checked: Senate Committees list, Senate Schedules page (Committee Schedules section), and the Senate Audio/Video hub (https://www.ilga.gov/Senate/AudioVideo) — live feeds only, activated when session or a hearing actually begins; no archive, no per-committee playlist. No archived hearing plays; no usual room determinable (not currently scheduled). No playable archived hearing found. No online recordings, checked 12 Nov 2026 by Tocqueville Project hearing tools: the Senate''s audio and video page (https://ilga.gov/Senate/AudioVideo) offers live feeds of the chamber and its committee rooms and no archive of past meetings.'
+    source: https://www.ilga.gov/Senate/Committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.ilga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Illinois Commerce Commission (ICC)
+  kind: utility commission
+  url: https://icc.illinois.gov/
+  holds_meetings: 'yes'
+  calendar: https://icc.illinois.gov/meetings/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    status: none found
+  organized: one recording per meeting or hearing
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2022-04-27'
+  live: https://multimedia.illinois.gov/icc/icc-live.html
+  access: open
+  note: 'The ICC livestreams Regular Open Meetings, Special Open Meetings and oral arguments via its ICC Live player on the State of Illinois multimedia portal (multimedia.illinois.gov/icc/icc-live.html; confirmed still in use for the Apr 2026 open meeting). Archived recordings are posted per meeting on multimedia.illinois.gov/icc/ (e.g. ''Icc 080124 Rom'', the Aug 1 2024 ROM, with a .vtt caption file), but there is no browsable archive page (directory listing returned 403) and the newest indexed recording is the Aug 1 2024 ROM; stopped posting video after 2024-08-01. No ICC YouTube channel found. Evidentiary hearings are not streamed; court-reporter transcripts are filed in the case dockets (e-Docket), e.g. Docket 25-0140 ''Transcript - February 17, 2026''. Open meeting agendas are posted as cover letters (e.g. Feb 17 2026 Regular Open Meeting: https://icc.illinois.gov/efiling/agenda/print/coverletter?agid=22145) and reference docket numbers.'
+  source: https://icc.illinois.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Illinois General Assembly file server (ilga.gov/ftp)
+  kind: official bulk download
+  carries: 'Web view of the legislature''s FTP: legislation/{GA}/ (BillStatus XML, full text by type HB, SB, HR, SR and others, amendments), Members, Committees, Digest, Public Acts and ILCS (the compiled statutes), with folders from the 93rd General Assembly. Also a JSON call at ilga.gov/API/Legislation/GetGeneralAssemblies.'
+  url: https://www.ilga.gov/ftp/
+  example: https://ilga.gov/ftp/legislation/104/BillStatus/
+  kept_up: HB and HR folders modified 2026-10-14. Open States IL scraper (pushed 2026-10-14) reads the site.
+  note: 2026-10-14 GET /ftp/ /ftp/legislation/ /ftp/legislation/104/ and /ftp/Members/ 200 directory listings; ftp.ilga.gov itself timed out (the web view works).
+  source: https://www.ilga.gov/ftp/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Illinois ILGA FTP Members and Committees folders
+  kind: official bulk download
+  carries: Member lists by General Assembly (files from the 100th on) and committee rosters under /ftp/Committees.
+  url: https://www.ilga.gov/ftp/
+  example: https://ilga.gov/ftp/Members/
+  kept_up: Folder modified 2025-01-15 (Committees 2025-01-23).
+  note: 2026-10-14 GET /ftp/Members/ 200 directory listing.
+  source: https://www.ilga.gov/ftp/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: Illinois lobbying registrations (Socrata, Secretary of State)
+  kind: official API
+  carries: Active lobbying entities with their exclusive lobbyists (6nxu-giap) and contractual lobbyists (66ef-btra), updated daily.
+  terms: Illinois open data terms.
+  url: https://illinois-edp.data.socrata.com/
+  example: https://illinois-edp.data.socrata.com/resource/6nxu-giap.json?$limit=5
+  kept_up: Updated 2026-10-14.
+  note: 2026-10-14 GET 6nxu-giap.json 200 JSON.
+  source: https://illinois-edp.data.socrata.com/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Illinois Administrative Code static file repository (ftp.ilga.gov/JCAR/AdminCode and AdminCodeDoc)
+  kind: official bulk download
+  carries: Title folders 001 to 095 (33 titles in all) with one HTML file per section (title 014 listing is 181 KB) plus DOCX copies of each part under AdminCodeDoc.
+  terms: Same robots.txt guidance and 10 second crawl delay as the ILCS repository.
+  url: https://ftp.ilga.gov/JCAR/
+  example: https://ftp.ilga.gov/JCAR/AdminCode/014/
+  kept_up: Title folders dated 2026-07 through 2026-10-09 in the listing.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 181144 bytes)
+  source: https://ftp.ilga.gov/JCAR/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Illinois Compiled Statutes static file repository (ftp.ilga.gov/ILCS, also www.ilga.gov/ftp/ILCS)
+  kind: official bulk download
+  carries: One HTML file per section, organized Ch/Act folders, with a Section Sequence.txt manifest (1.3 MB); the readme says it holds all Public Acts through P.A. 104-433 (updated 11/21/2025) and is refreshed each fall.
+  terms: 'ilga.gov robots.txt: "Automated / bulk data retrieval: https://ftp.ilga.gov/ ... Automated systems should prefer the file repository above instead of repeatedly crawling the interactive website"; the same file sets Crawl-delay 10.'
+  url: https://ftp.ilga.gov/
+  example: https://ftp.ilga.gov/ILCS/aReadMe/aReadMe.txt
+  kept_up: Readme Last-Modified 2025-11-24; repository states nightly sync of files, but the ILCS folder is only rebuilt yearly.
+  note: '2026-10-14 GET example_call returned 200 (text/plain, 3551 bytes, Last-Modified Mon, 24 Nov 2025 20:11:43 GMT); Python needed the Windows certificate store (default bundle fails: server omits intermediate certificate)'
+  source: https://ftp.ilga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Illinois Commerce Commission e-Docket
+  carries: Case search, document search and the daily new cases list sit behind an 'I'm not a robot' check under the words 'Please, no robots or crawlers beyond this point'. No API, feed or subscription is mentioned. An open source scraper for the ICC exists (see the open-pucs row).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: icc.illinois.gov: robots.txt allows this path.'
+  url: https://icc.illinois.gov/docket
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://icc.illinois.gov/docket returned 200 (24183 bytes). WebFetch of the page also showed the robot check text, so the source counts as blocked.
+  source: https://icc.illinois.gov/docket
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

@@ -1,0 +1,76 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-mt/place-3011397
+name: Butte-Silver Bow
+kind: consolidated government
+state: MT
+county_id: us-mt/county-30093
+census:
+  geoid: '3011397'
+  cog_id: '108124'
+  gnis: 02409652
+  census_name: Butte-Silver Bow (balance)
+  cog_name: CITY AND COUNTY OF BUTTE-SILVER BOW
+  lsad: '00'
+  funcstat: F
+  population: 35469
+  population_year: 2025
+  lat: 45.896232
+  lon: -112.660071
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.bsb.mt.gov
+  source: http://www.bsb.mt.gov
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'yes'
+  how_sure: confirmed
+  quote: The Butte-Silver Bow Municipal Code, Chapter 17, Zoning, shall guide the use of all land within all areas under the jurisdiction of the Zoning Ordinance.
+  source: https://co.silverbow.mt.us/DocumentCenter/View/180/Subdivision-Regulations-2009
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+codes:
+- what: other
+  url: http://mt-buttesilverbow2.civicplus.com/DocumentCenter/View/31908
+  host: other
+  source: http://mt-buttesilverbow2.civicplus.com/DocumentCenter/View/31908
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning research (14 Oct 2026)'
+boards:
+- name: Council of Commissioners
+  kind: governing
+  url: https://co.silverbow.mt.us/agendacenter
+  source: https://co.silverbow.mt.us/agendacenter
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+- name: Planning or zoning board
+  kind: planning
+  url: https://www.co.silverbow.mt.us/AgendaCenter/Planning-Board-11
+  source: https://www.co.silverbow.mt.us/AgendaCenter/Planning-Board-11
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+  note: Its name was not recorded; its agendas are at this page.
+agendas:
+  url: https://co.silverbow.mt.us/agendacenter
+  platform: CivicPlus
+  source: https://co.silverbow.mt.us/agendacenter
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  url: https://www.youtube.com/playlist?list=PLmS2jmLAYm7oonFDIf4S8-lrtBATJKK1V
+  platform: YouTube
+  status: found
+  access: open
+  source: https://www.co.silverbow.mt.us/2149/Streaming
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: 'Newest recording seen: 2026-10-16'
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

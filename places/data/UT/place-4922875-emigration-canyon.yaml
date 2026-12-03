@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ut/place-4922875
+name: Emigration Canyon
+kind: city
+state: UT
+county_id: us-ut/county-49035
+census:
+  geoid: '4922875'
+  cog_id: '248443'
+  gnis: 02708943
+  census_name: Emigration Canyon city
+  cog_name: CITY OF EMIGRATION CANYON
+  lsad: '25'
+  funcstat: A
+  population: 1417
+  population_year: 2025
+  lat: 40.788573
+  lon: -111.741398
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://emigration.utah.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

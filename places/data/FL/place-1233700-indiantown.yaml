@@ -1,0 +1,44 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-fl/place-1233700
+name: Indiantown
+kind: village
+state: FL
+county_id: us-fl/county-12085
+census:
+  geoid: '1233700'
+  cog_id: '247653'
+  gnis: 02791523
+  census_name: Indiantown village
+  cog_name: VILLAGE OF INDIANTOWN
+  lsad: '47'
+  funcstat: A
+  population: 6826
+  population_year: 2025
+  lat: 27.040018
+  lon: -80.488219
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://www.indiantown.org/p/2/home
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://indiantownfl.new.swagit.com/
+  source: https://indiantownfl.new.swagit.com/
+  checked: '2026-10-14'
+  by: 'earlier research: town agenda pages noted during county research (Oct 2026)'
+  note: Recorded during county research as this government's agenda page, matched by the name in the address. Confirm it from the government's own site.
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

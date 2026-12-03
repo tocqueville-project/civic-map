@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-oh/place-3908859
+name: Brinkhaven
+kind: village
+state: OH
+county_id: us-oh/county-39083
+census:
+  geoid: '3908859'
+  cog_id: '172474'
+  gnis: 02398942
+  census_name: Brinkhaven village
+  cog_name: VILLAGE OF BRINKHAVEN
+  lsad: '47'
+  funcstat: A
+  population: 110
+  population_year: 2025
+  lat: 40.46972
+  lon: -82.190431
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://www.brinkhaven.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

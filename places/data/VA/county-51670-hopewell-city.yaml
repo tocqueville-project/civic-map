@@ -1,0 +1,24 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-va/county-51670
+name: Hopewell city
+kind: county
+state: VA
+county_id:
+has_government: false
+governed_by: us-va/place-5138424
+census:
+  geoid: '51670'
+  cog_id:
+  gnis: 01498428
+  census_name: Hopewell city
+  population: 23261
+  population_year: 2025
+  lat: 37.29101
+  lon: -77.298944
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+notes:
+- This county has no separate county government; the government recorded in us-va/place-5138424 governs it. Fill in that file instead.
+updated: '2026-11-12'

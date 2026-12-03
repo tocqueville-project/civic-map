@@ -1,0 +1,997 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ma
+name: Massachusetts
+kind: state
+state: MA
+census:
+  geoid: '25'
+law:
+- what: statutes
+  name: General Laws of Massachusetts
+  publisher: Massachusetts Legislature
+  url: https://malegislature.gov/Laws/GeneralLaws
+  contents: https://malegislature.gov/Laws/GeneralLaws
+  unit: section
+  link_pattern: https://malegislature.gov/Laws/GeneralLaws/Part{PART}/Title{TITLE}/Chapter{CHAPTER}/Section{SECTION} — PART = I–V (e.g. PartI, PartV); TITLE = Roman numeral; CHAPTER = chapter number/letter (e.g. 25c, 93H); SECTION = section number
+  example: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter25c/Section1
+  pages: not stated on site
+  format: HTML
+  current_through: all amendments passed before May 31, 2026 (stated on site)
+  bulk:
+    status: none found
+  terms:
+    text: http://malegislature.gov/StateHouse/TermsAndConditions — 'the General Court forbids any copying or use other than fair use under the Copyright Act' of material copyrighted by the General Court (site design/layout/features); statute text itself is not addressed.
+    url: http://malegislature.gov/StateHouse/TermsAndConditions
+  crawl_delay: 'none (robots.txt is ''User-agent: * / Disallow:'' — empty disallow, no Crawl-delay)'
+  note: 'IMPORTANT: the site itself states this is NOT the official version — the official version is the biennial printed General Laws. This legislature site is the de facto official online source. Each section page shows full text plus amendment history.'
+  source: https://malegislature.gov/Laws/GeneralLaws
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ma/gl
+    sections: 26201
+    current_to: Legislature's General Laws pages as saved 14 to 17 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Code of Massachusetts Regulations
+  publisher: Massachusetts Trial Court Law Libraries
+  url: https://www.mass.gov/regulations
+  contents: https://www.mass.gov/regulations
+  unit: one page per CMR chapter (page shows HTML summary; full rule text is in a downloadable PDF linked from the page)
+  link_pattern: https://www.mass.gov/regulations/{REG}-{slug} — REG is the chapter designation like 225-CMR-2200; slug is the title-derived text (e.g. /regulations/225-CMR-2200-massachusetts-stretch-code-...-low-rise-residential...)
+  example: https://www.mass.gov/regulations/225-CMR-2200-massachusetts-stretch-code-for-low-rise-residential-buildings
+  pages: not stated on site
+  format: HTML (pages); PDF (full rule text)
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: http://malegislature.gov/StateHouse/TermsAndConditions — 'the General Court forbids any copying or use other than fair use under the Copyright Act' of material copyrighted by the General Court (site design/layout/features); statute text itself is not addressed.
+    url: http://malegislature.gov/StateHouse/TermsAndConditions
+  crawl_delay: none (robots.txt has no Crawl-delay)
+  blocks: the /regulations listing page returned 403 to the text fetcher twice (bot protection); individual regulation pages open normally
+  note: The publisher of the CMR is the Secretary of the Commonwealth (verified on the sec.state.ma.us bookstore page). Given address is correct; use individual regulation pages (all public, no login) rather than the listing page for automated reading.
+  source: https://www.mass.gov/regulations
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ma/cmr
+    sections: 19571
+    current_to: Code of Massachusetts Regulations as the Trial Court Law Libraries posted it on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Massachusetts
+  url: https://malegislature.gov/Laws/Constitution
+  source: https://malegislature.gov/Laws/Constitution
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ma/const
+    sections: 162
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Massachusetts Register via the State Library's DSpace repository
+  url: https://archives.lib.state.ma.us/
+  source: https://archives.lib.state.ma.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://malegislature.gov/
+  schedule: https://malegislature.gov/Events/Search
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://malegislature.gov/Events/Search
+    example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/House/May/29.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://malegislature.gov/Events/Search
+    example: https://prodarchivevideo.blob.core.windows.net/video/2025/Sessions/House/June/26.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'Search the Events archive at malegislature.gov/Events/Search by date or keyword; each hearing/session detail page (Events/Hearings/Detail/<id>, Events/Sessions/Detail/<id>) links a direct .mp4 webcast. Examples: https://malegislature.gov/Events/Hearings/Detail/5180 (House Federal Funding hearing, 2025-05-29); https://malegislature.gov/Events/Sessions/Detail/7487 (Formal House Session 58, 2025-06-26).'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2007-04-01'
+  live: https://malegislature.gov/
+  access: open
+  note: 'House Rules require formal/informal sessions be livestreamed on the General Court website with recordings posted. No official legislature YouTube channel found. Z: mass.gov State Library guide says the Events archive goes back to April 2007. Filenames include ''(Caption)'' indicating captions. The Events search returned only older House formal sessions (newest found: Formal House Session 58, 2025-06-26); more recent House session videos may exist but were not surfaced by text search.'
+  committees:
+  - name: Bills in the Third Reading
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H36/194
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Bills%20in%20the%20Third%20Reading
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official All Committees and House Committees pages (Thomas P. Walsh, chair). Events archive search for the exact committee name returned only 2 unrelated Senate sessions; no committee hearings found in the archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H36/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Climate Action and Sustainability
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H51
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Climate%20Action%20and%20Sustainability
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official All Committees and House Committees pages (Tram Nguyen, chair; newly renamed for the 194th from Global Warming and Climate Change). Events archive search returned 13 results, all unrelated chamber sessions; no committee hearings in the archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H51
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H38
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Ethics
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official All Committees and House Committees pages (Kate Lipper-Garabedian, chair). Events archive search returned 1 unrelated Senate session; no Ethics hearings in the archive (committee proceedings are confidential per House Rule 16). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H38
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal Funding, Policy and Accountability
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H54/194
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Federal%20Funding%20Policy%20and%20Accountability
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/House/July/15.mp4
+      captions: could not tell
+      access: open
+    note: 'Detail page: https://malegislature.gov/Events/Hearings/Detail/5276 (Informational Hearing: Impacts on Tourism, Arts and Cultural Development, 3h25m, Kathleen R. LaNatra chair). Archive lists 3 events: newest (2025-11-06) was canceled; 2025-05-29 also archived (Detail/5180).'
+    source: https://malegislature.gov/Committees/Detail/H54/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Resources and Employee Engagement
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H45
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Human%20Resources%20and%20Employee%20Engagement
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official pages (Brian W. Murray, chair). Committee's public meetings are mandatory ethics/harassment trainings for House staff and members (Gardner Auditorium, A-1/A-2), not recorded hearings; one training was canceled. No archived hearing video found (events-archive filtered search hit transient site errors; web search corroborates trainings-only activity). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H45
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intergovernmental Affairs
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/Hxx
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Intergovernmental%20Affairs
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official All Committees and House Committees pages (Angelo Puppolo Jr., chair), but its official detail URL is a stub containing placeholder code 'Hxx' with no content. Only archive event found was a canceled Oct 2026 meeting (Events/Hearings/Detail/5697, Room 437). Committee received no bills in 2025-26 and holds discussion meetings only (StateAffairs); no archived video found (filtered archive search hit transient site errors). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/Hxx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Operations, Facilities and Security
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H53/194
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Operations%20Facilities%20and%20Security
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official pages (John Barrett III, chair). Events archive search returned 68 fuzzy results; page 1 showed only unrelated chamber sessions and web search found no committee hearings. No recorded hearings found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H53/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Post Audit and Oversight
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H46
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Post%20Audit%20and%20Oversight
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official pages (John J. Mahoney, chair; Adam Scanlon, vice chair). Sole archive event is the 2025-03-26 introductory meeting held virtually via Microsoft Teams with no archived video. Media Gallery holds only 2012-era drug-lab oversight videos. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H46
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H33/194
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Rules
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official pages (William C. Galvin, chair). Exact-phrase events archive search returned no results; no House Rules committee hearings in the archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H33/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Steering, Policy and Scheduling
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H52
+    schedule: https://malegislature.gov/Events/Search?searchTerms=House%20Committee%20on%20Steering%20Policy%20and%20Scheduling
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee verified on official pages (Kevin G. Honan, chair). Events archive search returned 'No results were found'; no hearings in the archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/H52
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/H34/194
+    schedule: https://malegislature.gov/Events/Search?searchTerms=%22House%20Committee%20on%20Ways%20and%20Means%22
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2023/Hearings/House/October/10.mp4
+      captions: could not tell
+      access: open
+    note: 'Detail page: https://malegislature.gov/Events/Hearings/Detail/4741 (public hearing on H.D4607 firearms bill, 6h35m, Aaron Michlewitz chair). Stopped posting video after 2023-10-10: exact-phrase archive search found only 3 House-only events (2023-10-10 archived; 2020-07-17 written-testimony-only; 2011 Joint Education impostor). 2025-26 budget hearings are held by the Joint Committee on Ways and Means, a different body (excluded per impostor rule).'
+    source: https://malegislature.gov/Committees/Detail/H34/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://malegislature.gov/Events/Hearings/Detail/5180
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://malegislature.gov/
+  schedule: https://malegislature.gov/Events/Search
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://malegislature.gov/Events/Search
+    example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/March/18Joint%20Committee%20on%20Public%20Safety%20and%20Homeland%20Security%203-18-2026.mp4
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Search the Events archive at malegislature.gov/Events/Search by date or keyword; each joint-hearing detail page (Events/Hearings/Detail/<id>) links a direct .mp4 webcast. Example: https://malegislature.gov/Events/Hearings/Detail/5604 (Joint Committee on Public Safety and Homeland Security, 2026-03-18).'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2007-04-01'
+  live: https://malegislature.gov/
+  access: open
+  note: 'Joint/interim row: most MA committees are joint committees, and the Events archive organizes their recordings under the Joint category (e.g., detail page 5604: Joint Committee on Public Safety and Homeland Security, 2026-03-18, 03:31:59, with bills H.4697, S.2635, S.2680, S.2681, H.5158 listed). No official legislature YouTube channel found. Z: mass.gov State Library guide says the Events archive goes back to April 2007. ''(Caption)'' in session filenames indicates captions.'
+  committees:
+  - name: Agriculture and Fisheries
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J45
+    schedule: https://malegislature.gov/Committees/Detail/J45/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/September/16_2.mp4
+      captions: could not tell
+      access: open
+    note: 'Most recent hearing 2025-11-18 was written-testimony only (no webcast); newest video hearing is 2025-09-16 public hearing. Detail page: https://malegislature.gov/Events/Hearings/Detail/5348. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J45
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Natural Resources
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J21
+    schedule: https://malegislature.gov/Committees/Detail/J21/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/July/22Joint%20Committee%20on%20Environment%20and%20Natural%20Resources%20-%207-22-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest non-written-testimony hearing (9/30/2026) was written testimony only; newest video is 7/22/2026 Late Files hearing. Detail page: https://malegislature.gov/Events/Hearings/Detail/5744. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J21
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipalities and Regional Government
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J10
+    schedule: https://malegislature.gov/Committees/Detail/J10/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/July/22Joint%20Committee%20on%20Municipalities%20and%20Regional%20Government%20-%207-22-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest entry 9/28/2026 (''Late filed local matters'', written-testimony style) has no webcast; newest video is 7/22/2026 ''Local matters'' hearing. Detail page: https://malegislature.gov/Events/Hearings/Detail/5741. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J10
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Telecommunications, Utilities and Energy
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J37
+    schedule: https://malegislature.gov/Committees/Detail/J37/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/November/13_5.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing 7/1/2026 (H.5161 utility services) has no webcast posted; newest video is 11/13/2025 ''Heating Fuels and Late Filed legislation'' hearing. Detail page: https://malegislature.gov/Events/Hearings/Detail/5467. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J37
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Advanced Information Technology, the Internet and Cybersecurity
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J33
+    schedule: https://malegislature.gov/Committees/Detail/J33/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/September/11_2.mp4
+      captions: could not tell
+      access: open
+    note: 'Only 3 hearings listed on committee page; newest (9/11/2025 public hearing) has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5349. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J33
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging and Independence
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J46
+    schedule: https://malegislature.gov/Committees/Detail/J46/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/May/11Joint%20Committee%20on%20Aging%20and%20Independence%20-%205-11-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest of 2 hearings listed; 5/11/2026 hearing has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5686. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J46
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Bonding, Capital Expenditures and State Assets
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J32
+    schedule: https://malegislature.gov/Committees/Detail/J32/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/July/02Joint%20Committee%20on%20Bonding%2C%20Capital%20Expenditures%20and%20State%20Assets%20-%207-2-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing (7/2/2026, H5527 investment/talent/innovation bill) has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5729. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J32
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cannabis Policy
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J50
+    schedule: https://malegislature.gov/Committees/Detail/J50/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/July/22_2.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest of 4 hearings listed (''Hearing 4''); 7/22/2025 hearing has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5292. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J50
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children, Families and Persons with Disabilities
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J13
+    schedule: https://malegislature.gov/Committees/Detail/J13/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/July/01Joint%20Committee%20on%20Children%2C%20Families%20and%20Persons%20with%20Disabilities%20-%207-1-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing (7/1/2026 ''Misc 2'') has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5728. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Development and Small Businesses
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J47
+    schedule: https://malegislature.gov/Committees/Detail/J47/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/May/07Joint%20Committee%20on%20Community%20Development%20and%20Small%20Businesses%20-%205-7-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing (5/7/2026 ''Community Development'') has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5636. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J47
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection and Professional Licensure
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J17
+    schedule: https://malegislature.gov/Committees/Detail/J17/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/June/23Joint%20Committee%20on%20Consumer%20Protection%20and%20Professional%20Licensure%20-%206-23-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Several newer 2026 hearings are local-alcohol-petition written-testimony-only entries with no webcast; newest video is 6/23/2026 ''Late-filed Matters'' hearing. One entry dated 10/26/2026 (future) marked Completed on committee page. Detail page: https://malegislature.gov/Events/Hearings/Detail/5720. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J17
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Emerging Technologies
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J12
+    schedule: https://malegislature.gov/Committees/Detail/J12/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/May/19Joint%20Committee%20on%20Economic%20Development%20and%20Emerging%20Technologies%20-%205-19-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'The 6/30/2026 and 6/1/2026 hearings have no webcast posted; newest video is 5/19/2026 ''Economic Development-Mass Wins Act'' hearing. Detail page: https://malegislature.gov/Events/Hearings/Detail/5691. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J14
+    schedule: https://malegislature.gov/Committees/Detail/J14/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/May/05Joint%20Committee%20on%20Education%20-%205-5-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing (5/5/2026, ''Miscellaneous'', virtual) has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5681. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J14
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Election Laws
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J15
+    schedule: https://malegislature.gov/Committees/Detail/J15/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/September/15Joint%20Committee%20on%20Election%20Laws%20-%209-15-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Newest hearing (9/15/2026 ''Late File Legislation'') has video. Detail page: https://malegislature.gov/Events/Hearings/Detail/5775. mp4 verified HTTP 200 (video/mp4) on 2026-10-18.'
+    source: https://malegislature.gov/Committees/Detail/J15
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Preparedness and Management
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J52
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/October/22_1.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee page confirms ''Joint Committee on Emergency Preparedness and Management''. Newest hearing with a verified playable video: 10/22/2025 ''Matters relating to Emergency Preparedness and Management'' (1:50:16, detail page https://malegislature.gov/Events/Hearings/Detail/5383; .mp4 HEAD 200). A second hearing on 11/20/2025 (''Federal Funding and Policy Impacts on Emergency Preparedness, Management, and Recovery'') exists but its detail page (Detail/5384) could not be opened to verify a video. No 2026 hearings posted.'
+    source: https://malegislature.gov/Committees/Detail/J52
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Services
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J11
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/June/22Joint%20Committee%20on%20Financial%20Services%20-%206-22-2026.mp4
+      captions: could not tell
+      access: open
+    note: Detail page https://malegislature.gov/Events/Hearings/Detail/5721 names 'Joint Committee on Financial Services - 6-22-2026' (2:28:37). Direct .mp4 HEAD 200. Newest 2026 hearing; earlier archived hearings 1/13 and 2/24/2026.
+    source: https://malegislature.gov/Committees/Detail/J11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care Financing
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J24
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5521
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: Detail/5521 verified in the browser: Joint Committee on Health Care Financing, Thursday January 15, 2026, 11:00 AM; webcast IS posted ("Joint Committee on Health Care Financing - 1-15-2025", start 1/15/2026 11:00 AM, 01:00:26, working play control). The direct Azure .mp4 URL is injected by the site JavaScript and not extractable from any link or page text, so L uses the single-hearing official detail page. open https://malegislature.gov/Events/Hearings/Detail/5521 (Joint Committee on Health Care Financing, 1/15/2026, listed in the legislature''s joint hearings list with an Archived video) and capture the direct .mp4 link from the Webcast row; replace L with the .mp4. The detail page failed to load twice during text research (transient network errors), so the exact .mp4 URL was not confirmed; the hearing is the committee''s only 2026 hearing and the legislature''s own list marks it as having an archived video.'
+    source: https://malegislature.gov/Committees/Detail/J24
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J29
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/March/19Joint%20Committee%20on%20Higher%20Education%20-%203-19-2026.mp4
+      captions: could not tell
+      access: open
+    note: Detail page https://malegislature.gov/Events/Hearings/Detail/5592 names 'Joint Committee on Higher Education - 3-19-2026' (0:56:15). Direct .mp4 HEAD 200. Only 2026 hearing in the archive.
+    source: https://malegislature.gov/Committees/Detail/J29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J28
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/June/18Joint%20Committee%20on%20Housing%20-%206-18-2026.mp4
+      captions: could not tell
+      access: open
+    note: Detail page https://malegislature.gov/Events/Hearings/Detail/5718 names 'Joint Committee on Housing - 6-18-2026' (0:27:34). Direct .mp4 HEAD 200. Later June/July 2026 entries for this committee were written-testimony-only (no video).
+    source: https://malegislature.gov/Committees/Detail/J28
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Initiative Petitions Special
+    still_meets: merged or gone
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/March/31Special%20Joint%20Committee%20On%20Initiative%20Petitions%20-%203-31-2026%201.mp4
+      captions: could not tell
+      access: open
+    note: 'Official name on malegislature.gov: ''Special Joint Committee on Initiative Petitions''. Temporary body created by House Order H5011 (2/2026, 194th General Court) to consider the 11 initiative petitions; held public hearings throughout March 2026 (newest 3/31/2026 2:00 PM, Detail/5632, 2:46:42) and voted its recommendations 5/4/2026. No standing committee page on malegislature.gov (establishment announced at https://Malegislature.gov/PressRoom/Detail?pressReleaseId=328); no hearings since 3/31/2026 — mandate complete. Direct .mp4 HEAD 200.'
+    source: https://malegislature.gov/Events/Hearings/Joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J19
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/July/31Joint%20Committee%20on%20the%20Judiciary%20-%207-31-2026.mp4
+      captions: could not tell
+      access: open
+    note: Detail page https://malegislature.gov/Events/Hearings/Detail/5756 names 'Joint Committee on the Judiciary - 7-31-2026' (0:22:12). Direct .mp4 HEAD 200. Newest 2026 hearing; earlier archived hearing 4/7/2026.
+    source: https://malegislature.gov/Committees/Detail/J19
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Workforce Development
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J43
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5679
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: Detail/5679 verified in the browser: Joint Committee on Labor and Workforce Development, Wednesday April 29, 2026, 11:00 AM; webcast IS posted ("Joint Committee on Labor and Workforce Development - 4-29-2026", start 4/29/2026 11:00 AM, 00:29:57). The direct Azure .mp4 URL is injected by the site JavaScript and not extractable, so L uses the single-hearing official detail page. open https://malegislature.gov/Events/Hearings/Detail/5679 (Joint Committee on Labor and Workforce Development, 4/29/2026 11:00 AM, listed in the legislature''s joint hearings list with an Archived video) and capture the direct .mp4 link from the Webcast row; replace L with the .mp4. The detail page failed to load twice during text research (transient network errors), so the exact .mp4 URL was not confirmed; this is the committee''s only 2026 hearing and the legislature''s own list marks it as having an archived video.'
+    source: https://malegislature.gov/Committees/Detail/J43
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health, Substance Use and Recovery
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J18
+    schedule: https://malegislature.gov/Events/Hearings/Joint
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/September/15_3.mp4
+      captions: could not tell
+      access: open
+    note: Detail page https://malegislature.gov/Events/Hearings/Detail/5328 names 'Joint Committee on Mental Health, Substance Use and Recovery - 9-15-2025' (Harm Reduction, 6:00:08). Direct .mp4 HEAD 200. Later 2025 hearings (10/6, 10/14, 11/3, 11/10/2025) have no posted video, and the committee has no 2026 hearings in the archive.
+    source: https://malegislature.gov/Committees/Detail/J18
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J16
+    schedule: https://malegislature.gov/Committees/Detail/J16/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5628
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: NEWER RECORDING FOUND: Detail/5628 verified in the browser - Joint Committee on Public Health, Monday March 23, 2026, 10:00 AM ("Public Health Late Files"); webcast IS posted ("Joint Committee on Public Health - 3-23-2026", start 3/23/2026 10:00 AM, 01:00:27) - newer than the 2025-09-10 recording previously on file, so L/M updated to this one. The direct Azure .mp4 URL is injected by the site JavaScript and not extractable, so L uses the single-hearing official detail page. https://malegislature.gov/Events/Hearings/Detail/5628 (2026-03-23 Public Health hearing ''Public Health Late Files'') - the text fetch failed, so it could not be verified whether a webcast .mp4 is posted there; if one is, it is newer than the 2025-09-10 recording in L. Committee verified as ''Joint Committee on Public Health'' (J16) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5360) is titled ''Hearing Details - Joint Committee on Public Health'', item name ''Joint Committee on Public Health - 9-10-2025'', duration 03:25:31. Newest hearing with a posted webcast found is 2025-09-10; the 2026-01-27 hearing (ID 5532) opened with bills and attendance only, no webcast link posted. Room B-2 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Homeland Security
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J22
+    schedule: https://malegislature.gov/Committees/Detail/J22/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/April/15Joint%20Committee%20on%20Public%20Safety%20and%20Homeland%20Security%20-%204-15-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Public Safety and Homeland Security'' (J22) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5638) titled ''Hearing Details Joint Committee on Public Safety and Homeland Security'', item name ''Joint Committee on Public Safety and Homeland Security - 4-15-2026'', duration 00:48:09. Newest posted webcast; direct Azure-blob .mp4 linked from the official hearing detail page. Room B-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J22
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Service
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J23
+    schedule: https://malegislature.gov/Committees/Detail/J23/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/April/14_3.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Public Service'' (J23) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5134) titled ''Hearing Details Joint Committee on Public Service'', item name ''Joint Committee on Public Service - 4-14-2025'', duration 00:39:09, with a hearing-packet PDF also posted. Newest posted webcast found is 2025-04-14; detail pages checked for the 2025-10-15 (ID 5415), 2026-04-14 (ID 5658), 2026-06-03 (ID 5701) and 2026-09-09 (ID 5770) hearings all show bills and attendance but no webcast link, and the 2026-07-14 detail page (ID 5732) would not load in the fetch - so no webcast posted after 2025-04-14 among pages checked. Room A-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J23
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Racial Equity, Civil Rights and Inclusion
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J34
+    schedule: https://malegislature.gov/Committees/Detail/J34/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/March/31Joint%20Committee%20on%20Racial%20Equity%2C%20Civil%20Rights%2C%20and%20Inclusion%20-%203-31-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Racial Equity, Civil Rights, and Inclusion'' (J34) on the official Joint committees listing (official name uses a serial comma after ''Rights''; Open States lists it without - not a rename). Hearing in L is the committee''s own: detail page (ID 5574) titled ''Hearing Details - Joint Committee on Racial Equity, Civil Rights, and Inclusion'', item name ''Joint Committee on Racial Equity, Civil Rights, and Inclusion - 3-31-2026'', duration 03:21:40, titled ''The Impact of Federal Policy on the Racial Wealth Gap''. Newest posted webcast; direct Azure-blob .mp4 linked from the official hearing detail page. Room A-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J26
+    schedule: https://malegislature.gov/Committees/Detail/J26/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/February/12Joint%20Committee%20on%20Revenue%20-%202-12-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Revenue'' (J26) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5549) titled ''Hearing Details - Joint Committee on Revenue'', item name ''Joint Committee on Revenue - 2-12-2026.mp4'', duration 01:54:28, on H.4975 (An Act to manage federal tax changes in Massachusetts). Newest posted webcast; direct Azure-blob .mp4 linked from the official hearing detail page. Room A-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J26
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J40
+    schedule: https://malegislature.gov/Committees/Detail/J40/Hearings
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists and is current: the official Joint committees listing names it ''Joint Committee on Rules'' (J40) and its detail page loads. Its official Hearings page lists zero hearings, and no hearing detail pages exist for it, so there are no hearing recordings to post - firm none found. Like the other MA joint committees its archive would be the legislature''s Events/Hearings archive if it ever held recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://malegislature.gov/Committees/Detail/J40
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Administration and Regulatory Oversight
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J25
+    schedule: https://malegislature.gov/Committees/Detail/J25/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/September/24Joint%20Committee%20on%20State%20Administration%20and%20Regulatory%20Oversight%20-%209-24-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on State Administration and Regulatory Oversight'' (J25) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5786) titled ''Hearing Details - Joint Committee on State Administration and Regulatory Oversight'', item name ''Joint Committee on State Administration and Regulatory Oversight - 9-24-2026'', duration 00:09:36, on late files. Newest posted webcast; direct Azure-blob .mp4 linked from the official hearing detail page. A ''9.24.26 SARO Hearing Bill Summaries.pdf'' is also posted on the detail page (bill summaries, not a hearing transcript - O stays could not tell). Room B-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J25
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism, Arts and Cultural Development
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J30
+    schedule: https://malegislature.gov/Committees/Detail/J30/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/October/21_3.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Tourism, Arts and Cultural Development'' (J30) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5430) titled ''Hearing Details - Joint Committee on Tourism, Arts and Cultural Development'', item name ''Joint Committee on Tourism, Arts and Cultural Development - 10-21-2025'', duration 01:19:40, on ''Arts, Culture, and Tourism Related Matters''. This is the committee''s only listed hearing in the current session; direct Azure-blob .mp4 linked from the official hearing detail page. Room B-2 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J27
+    schedule: https://malegislature.gov/Committees/Detail/J27/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Joint/May/28Joint%20Committee%20on%20Transportation%20-%205-28-2026.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Transportation'' (J27) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5694) titled ''Hearing Details Joint Committee on Transportation'', item name ''Joint Committee on Transportation - 5-28-2026'', duration 02:48:22, on micromobility and late files. Newest posted webcast; direct Azure-blob .mp4 linked from the official hearing detail page. Room A-1 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J27
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Federal Affairs
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J31
+    schedule: https://malegislature.gov/Committees/Detail/J31/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://prodarchivevideo.blob.core.windows.net/video/2025/Hearings/Joint/October/28.mp4
+      captions: could not tell
+      access: open
+    note: 'Committee verified as ''Joint Committee on Veterans and Federal Affairs'' (J31) on the official Joint committees listing. Hearing in L is the committee''s own: detail page (ID 5444) titled ''Hearing Details Joint Committee on Veterans and Federal Affairs'', item name ''Joint Committee on Veterans and Federal Affairs'', start 10/28/2025 1:00 PM, duration 00:15:46, on ''Tax and Annuity Adjustments''. Newest posted webcast found is 2025-10-28; the committee''s newest hearing (2025-11-13, ID 5469, ''Federal, Overseas and Late File Legislation'') opened with bills only and no webcast link posted. Direct Azure-blob .mp4 linked from the official hearing detail page. Room A-2 from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/J39
+    schedule: https://malegislature.gov/Committees/Detail/J39/Hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5594
+      captions: captions on the video
+      access: open
+    note: 'Committee verified as ''Joint Committee on Ways and Means'' (J39) on the official Joint committees listing. Hearing is the committee''s own: detail page (ID 5594) titled ''Hearing Details Joint Committee on Ways and Means'', the FY 2027 Budget Hearing on 2026-03-31, posted as 3 archived video parts (Part 1 12:00 PM 01:59:43, Part 2 2:00 PM 02:06:37, Part 3 4:00 PM 02:07:51). L is the detail page (single-hearing page linking all 3 parts) rather than one .mp4, since the hearing spans 3 separately archived parts; the Part 3 archive file is named ''31Ways and Means 033126 PT-3 (Caption).mp4'', indicating captions on the video. Direct links live under prodarchivevideo.blob.core.windows.net. Newest posted webcast. Room Gardner Auditorium from the official hearings table.'
+    source: https://malegislature.gov/Committees/Detail/J39
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Black and Latino Caucus
+    url: https://www.mbllc.org
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ma/committees/legislature-Legislative-Black-and-Latino-Caucus-67602c0f-f408-4622-9caa-7a743bba8d51.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://malegislature.gov/Events/Hearings/Detail/5604
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://malegislature.gov/
+  schedule: https://malegislature.gov/Events/Search
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://malegislature.gov/Events/Search
+    example: https://prodarchivevideo.blob.core.windows.net/video/2026/Hearings/Senate/February/04Senate%20Committee%20on%20Intergovernmental%20Affairs%20-%202-4-2026.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://malegislature.gov/Events/Search
+    example: https://prodarchivevideo.blob.core.windows.net/video/2026/Sessions/Senate/July/23Session%20072426%20%28Caption%29%20PT-5.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'Search the Events archive at malegislature.gov/Events/Search by date or keyword; each hearing/session detail page (Events/Hearings/Detail/<id>, Events/Sessions/Detail/<id>) links a direct .mp4 webcast. Examples: https://malegislature.gov/Events/Hearings/Detail/5519 (Senate Intergovernmental Affairs hearing, 2026-02-04); https://malegislature.gov/Events/Sessions/Detail/7751 (Senate formal session, 2026-07-23).'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2007-04-01'
+  live: https://malegislature.gov/
+  access: open
+  note: 'Detail page 5519 confirms the 2026-02-04 Senate Intergovernmental Affairs hearing with its .mp4; detail page 7751 confirms the July 23, 2026 Senate formal session webcast (the linked file is Part 5 of that session). Senate Rules require sessions be live webcast on the General Court website. No official legislature YouTube channel found. Z: mass.gov State Library guide says the Events archive goes back to April 2007. Session filenames include ''(Caption)'' indicating captions. Hearing detail pages list the bills heard (e.g., H 4619, H 4621 on page 5519).'
+  committees:
+  - name: Bills in the Third Reading
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S31
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Bills%20in%20the%20Third%20Reading
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee verified on official Senate committees list. Events archive search returns no committee hearings (only Senate sessions); committee meets to screen bills for third reading, no public webcasts posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/S31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Census
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S65
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20the%20Census
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5785
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: Senate Committee on the Census detail page captured (S65). Hearing Detail/5785 ("Federal Changes to the 2030 Census Part I: Residency Criteria", 2:04:14) has a webcast posted on its official detail page; the direct Azure .mp4 URL is injected by the site JavaScript and not extractable, so L uses the single-hearing official detail page. open https://malegislature.gov/Committees/Senate and click ''Senate Committee on the Census'' to capture its /Committees/Detail/Sxx URL for col H (S-code not located via text methods). Hearing ''Federal Changes to the 2030 Census Part I: Residency Criteria'' (2:04:14) with direct Azure .mp4 on detail page.'
+    source: https://malegislature.gov/Committees/Detail/S65
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Climate Change and Global Warming
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S51
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Climate%20Change%20Global%20Warming%20Senate
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5690
+      captions: could not tell
+      access: open
+    note: Hearing 'The Value of the Mass Save Program' (2:02:50) with direct Azure .mp4 on detail page. Committee holds virtual hearings.
+    source: https://malegislature.gov/Committees/Detail/S51
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S56
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Ethics
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee verified on official Senate committees list. Events archive search returns no Ethics committee hearings (only Senate sessions); ethics proceedings are confidential by rule, no public webcasts posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/S56
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intergovernmental Affairs
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S55
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Intergovernmental%20Affairs
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5676
+      captions: could not tell
+      access: open
+    note: Hearing 'Ollie's Law' (1:06:57) was a joint hearing with the Senate Committee on Post Audit and Oversight (video file named 'Intergov. Affairs and Post Audit and Oversight - 5-5-2026.mp4'); detail page is titled for Intergovernmental Affairs. Direct Azure .mp4 on page.
+    source: https://malegislature.gov/Committees/Detail/S55
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Juvenile and Emerging Adult Justice
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S66
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Juvenile%20and%20Emerging%20Adult%20Justice
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5446
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: Senate Committee on Juvenile and Emerging Adult Justice detail page captured (S66). Detail/5446 webcast verified; the direct Azure .mp4 URL is injected by the site JavaScript and not extractable, so L uses the single-hearing official detail page. open https://malegislature.gov/Committees/Senate and click ''Senate Committee on Juvenile and Emerging Adult Justice'' to capture its /Committees/Detail/Sxx URL for col H (S-code not located via text methods). A more recent hearing (Jul 7, 2026, ''Informational Hearing on Juvenile Justice Policy and Data Board 2025 Annual Report'') is listed as Archived but its detail page (Detail/5734) failed to load via text fetch; using verified Nov 5, 2025 hearing (1:52:20) with direct Azure .mp4.'
+    source: https://malegislature.gov/Committees/Detail/S66
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Personnel and Administration
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S53
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Personnel%20and%20Administration
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee verified on official Senate committees list. Events archive search returns no committee hearings (only Senate sessions); personnel matters are internal, no public webcasts posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://malegislature.gov/Committees/Detail/S53
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Post Audit and Oversight
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S48
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Post%20Audit%20and%20Oversight
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5794
+      captions: could not tell
+      access: open
+    note: Hearing 'Massachusetts Distracted Driving and Roadway Safety' (2:20:55) with direct Azure .mp4 on detail page.
+    source: https://malegislature.gov/Committees/Detail/S48
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S29
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate+Rules+Committee
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: Senate Committee on Rules detail page captured (S29). No Rules committee hearings in the Events archive (only Senate sessions) - no public webcasts posted; kept as none found. open https://malegislature.gov/Committees/Senate and click ''Senate Committee on Rules'' to capture its /Committees/Detail/Sxx URL for col H (S-code not located via text methods). Committee verified on official list; Events archive search returns no Rules committee hearings (only Senate sessions), no public webcasts posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://malegislature.gov/Committees/Detail/S29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Steering and Policy
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S50
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Steering%20and%20Policy
+    video:
+      platform: same as the chamber's archive
+      example: https://malegislature.gov/Events/Hearings/Detail/5184
+      captions: could not tell
+      access: open
+    note: Only one archived hearing found ('Senate Committee on Steering and Policy Hearing', 1:16:46) with direct Azure .mp4 on detail page.
+    source: https://malegislature.gov/Committees/Detail/S50
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://malegislature.gov/Committees/Detail/S30
+    schedule: https://malegislature.gov/Events/Search?searchTerms=Senate%20Committee%20on%20Ways%20and%20Means
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on official Senate committees list. No Senate-only video hearings in Events archive: Apr 3, 2025 budget hearing was the Joint Committee on Ways and Means (different body); Dec 11, 2025 ''Municipal property taxes'' event was written-testimony-only. Senate W&M does not post separate webcasts. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://malegislature.gov/Committees/Detail/S30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://malegislature.gov/Events/Hearings/Detail/5519
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Department of Public Utilities (DPU)
+  kind: utility commission
+  url: https://www.mass.gov/orgs/department-of-public-utilities
+  holds_meetings: 'yes'
+  calendar: https://www.mass.gov/orgs/department-of-public-utilities/events?_page=1
+  dockets_listed: 'yes'
+  organized: other
+  captions: written transcript filed in the case docket
+  download: 'no'
+  access: no video found
+  note: The DPU commission decides cases through written orders in adjudicated dockets; it does not hold regular public voting sessions and no recordings of commission open meetings were found. Per-docket Zoom public hearings are held (e.g. D.P.U. court-reporter transcripts are filed in the case docket.
+  source: https://www.mass.gov/orgs/department-of-public-utilities/events?_page=1
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Massachusetts Legislature Public API (malegislature.gov/api)
+  kind: official API
+  carries: Bills (Documents), amendments, history actions, committee votes, roll calls, hearings, committees, legislative members, journals, session laws and the General Laws (Parts, Chapters, Sections), as JSON.
+  terms: API terms link to the site's Terms and Conditions, which say the General Court 'forbids any copying or use other than fair use' of material it copyrights (site design and features). Bill text as public record is not addressed; review before bulk reuse.
+  url: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  example: https://malegislature.gov/api/GeneralCourts/194/Documents/H4
+  kept_up: Swagger spec v1 live; Open States MA scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET /api/Hearings 200 JSON (310 KB); /api/GeneralCourts/194/Documents/H4 200; /api/Chapters 200; /api/GeneralCourts/194/LegislativeMembers 200.
+  source: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Massachusetts LegislativeMembers API
+  kind: official API
+  carries: Every member of the 194th General Court (member code and detail link); each detail record has party, district, room, phone, email and the bills sponsored and cosponsored. Branch leadership has its own call.
+  url: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  example: https://malegislature.gov/api/GeneralCourts/194/LegislativeMembers
+  kept_up: Same API as the MA bills row.
+  note: 2026-10-14 GET /api/GeneralCourts/194/LegislativeMembers 200 JSON (27 KB).
+  source: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Massachusetts Legislature API hearings and sessions
+  kind: official API
+  carries: Committee hearings (event id, details link) with location, time and the bills heard, plus Sessions and SpecialEvents; JSON. About 310 KB listing.
+  terms: See the MA bills row; site terms forbid use of copyrighted site material beyond fair use.
+  url: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  example: https://malegislature.gov/api/Hearings
+  kept_up: Swagger v1 live.
+  note: 2026-10-14 GET /api/Hearings 200 JSON (310,113 bytes).
+  source: https://malegislature.gov/api/swagger/index.html?url=/api/swagger/v1/swagger.json
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of Massachusetts Regulations on mass.gov
+  kind: none found (official web pages only)
+  carries: CMR browse pages by chapter; no bulk file or API found.
+  url: https://www.mass.gov/regulations
+  example: https://www.mass.gov/regulations
+  kept_up: Blocked 2026-10-14.
+  note: 2026-10-14 plain Python GET returned 403 'Not allowed'; WebFetch also returned 403
+  source: https://www.mass.gov/regulations
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Massachusetts Register via the State Library's DSpace repository
+  kind: official API
+  carries: The State Library deposits each biweekly Register issue, and its DSpace search and item services answer JSON. The Secretary of State's own pages return an Incapsula shell. The file server shows a 'Human Verification' captcha after a few downloads, so reading stops there.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: archives.lib.state.ma.us: robots.txt allows this path.'
+  url: https://archives.lib.state.ma.us/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.sec.state.ma.us/divisions/pubs-regs/about-register.htm returned 200 (212 bytes). WebFetch of the Secretary of State page returned an empty page. GET of the DSpace root (server/api) and of a Register search first returned 429 Too Many Requests on 14 Oct 2026; one retry about an hour later returned 200 JSON (DSpace 7.6.3).
+  source: https://archives.lib.state.ma.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Massachusetts General Laws (malegislature.gov), one page per section
+  kind: none found (official web pages only)
+  carries: Parts, titles, chapters and sections as web pages; the guessed /api/GeneralLaws/Parts path returned 404 and no API for laws was found.
+  terms: 'Site notice: this is not the official version; later laws are in the session laws.'
+  url: https://malegislature.gov/Laws/GeneralLaws
+  example: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter164/Section1
+  kept_up: Section page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://malegislature.gov/Laws/GeneralLaws
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Massachusetts DPU File Room data service
+  kind: undocumented JSON on an official site
+  carries: JSON lists of dockets opened in a date range and of filings made in a range (a week of filings is about 365 KB); file links go to fileservice.eea.comacloud.net. The DPU pages on mass.gov return 403 to scripts. An open source scraper for this File Room exists (open-pucs/scrapers).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: eeaonline.eea.state.ma.us: no robots.txt (HTTP 404).'
+  url: https://eeaonline.eea.state.ma.us/DPU/Fileroom
+  example: https://eeaonline.eea.state.ma.us/dpu/fileroom/api/search/filings/
+  kept_up: Returned filings dated 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://eeaonline.eea.state.ma.us/DPU/Fileroom returned 200 (1923 bytes). POST above returned 200 JSON; mass.gov/orgs/department-of-public-utilities returned 403 to Python and to WebFetch.
+  source: https://eeaonline.eea.state.ma.us/DPU/Fileroom
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

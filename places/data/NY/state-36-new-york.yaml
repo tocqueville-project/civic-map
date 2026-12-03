@@ -1,0 +1,1855 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ny
+name: New York
+kind: state
+state: NY
+census:
+  geoid: '36'
+law:
+- what: statutes
+  name: 136 codes
+  url: https://www.nysenate.gov/legislation/laws/ENV
+  contents: https://www.nysenate.gov/legislation/laws/ENV
+  unit: law (one consolidated-law chapter) as one HTML page
+  link_pattern: https://www.nysenate.gov/legislation/laws/{CODE} — CODE = 3-letter law code (e.g. ENV, PSL)
+  example: https://www.nysenate.gov/legislation/laws/ENV
+  pages: ~90 consolidated laws (+ a few non-consolidated chapters such as STL, LEG)
+  format: HTML
+  current_through: not stated on the pages opened
+  bulk:
+    url: https://legislation.nysenate.gov/
+    status: found
+    format: JSON API plus data feeds in XML, CSV, JSON; near-real-time updates; no single vintage date shown
+  terms:
+    text: https://www.nysenate.gov/about-new-york-state-senate — 'All data and other content used in NYSenate.gov and Open Legislation is licensed under Creative Commons copyright, and is published as data feeds in open standards formats such as XML, CSV, and JSON. There is also a freely available Application Programming Interface (API).' No state terms govern the NYCRR Westlaw site (commercial Thomson Reuters property); the State's own open data portal explicitly labels that online version 'unofficial.'
+    url: https://www.nysenate.gov/about-new-york-state-senate
+  crawl_delay: none (no Crawl-delay; law pages not disallowed)
+  blocks: 'pages render via JavaScript: text-fetch of law pages is flaky — the PSL page twice returned only a senator-lookup widget with no law text, and the master law index page requires JS'
+  note: 'Example = Environmental Conservation Law (article TOC). nysenate.gov is the official NY Senate site. BULK: the Open Legislation JSON API at legislation.nysenate.gov lists ''NYS Laws'' among data types delivered near-real-time from the Legislative Bill Drafting Commission, but it requires a free API key — full-code bulk coverage could not be verified without one, so bulk_verified is false and per-page fields are filled.'
+  source: https://www.nysenate.gov/legislation/laws/ENV
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ny/abc
+    - us-ny/abp
+    - us-ny/aca
+    - us-ny/acg
+    - us-ny/agm
+    - us-ny/bat
+    - us-ny/bnk
+    - us-ny/bsc
+    - us-ny/bsw
+    - us-ny/bvo
+    - us-ny/cal
+    - us-ny/can
+    - us-ny/cca
+    - us-ny/cco
+    - us-ny/cct
+    - us-ny/cma
+    - us-ny/cms
+    - us-ny/cnt
+    - us-ny/com
+    - us-ny/cor
+    - us-ny/cpl
+    - us-ny/crc
+    - us-ny/ctc
+    - us-ny/cvp
+    - us-ny/cvr
+    - us-ny/cvs
+    - us-ny/dcd
+    - us-ny/dea
+    - us-ny/dom
+    - us-ny/dpn
+    - us-ny/edn
+    - us-ny/edp
+    - us-ny/ehc
+    - us-ny/eld
+    - us-ny/eln
+    - us-ny/eml
+    - us-ny/eng
+    - us-ny/env
+    - us-ny/ept
+    - us-ny/erl
+    - us-ny/etp
+    - us-ny/exc
+    - us-ny/fct
+    - us-ny/fdc
+    - us-ny/fea
+    - us-ny/fis
+    - us-ny/gas
+    - us-ny/gbs
+    - us-ny/gcm
+    - us-ny/gcn
+    - us-ny/gct
+    - us-ny/gmu
+    - us-ny/gob
+    - us-ny/hay
+    - us-ny/hhc
+    - us-ny/ind
+    - us-ny/isc
+    - us-ny/jud
+    - us-ny/lab
+    - us-ny/leg
+    - us-ny/leh
+    - us-ny/lfn
+    - us-ny/lie
+    - us-ny/llc
+    - us-ny/lsa
+    - us-ny/mcf
+    - us-ny/mdw
+    - us-ny/mha
+    - us-ny/mhr
+    - us-ny/mhy
+    - us-ny/mil
+    - us-ny/mre
+    - us-ny/nav
+    - us-ny/nny
+    - us-ny/npc
+    - us-ny/nyp
+    - us-ny/nyw
+    - us-ny/pab
+    - us-ny/par
+    - us-ny/pba
+    - us-ny/pbb
+    - us-ny/pbg
+    - us-ny/pbh
+    - us-ny/pbl
+    - us-ny/pbo
+    - us-ny/pbs
+    - us-ny/pcm
+    - us-ny/pen
+    - us-ny/pep
+    - us-ny/pml
+    - us-ny/pny
+    - us-ny/poa
+    - us-ny/ppd
+    - us-ny/ptr
+    - us-ny/pvh
+    - us-ny/rat
+    - us-ny/rco
+    - us-ny/rel
+    - us-ny/rla
+    - us-ny/rpa
+    - us-ny/rpp
+    - us-ny/rpt
+    - us-ny/rrd
+    - us-ny/rss
+    - us-ny/sap
+    - us-ny/scc
+    - us-ny/scp
+    - us-ny/sct
+    - us-ny/slg
+    - us-ny/snh
+    - us-ny/sos
+    - us-ny/stf
+    - us-ny/stl
+    - us-ny/stt
+    - us-ny/swc
+    - us-ny/tax
+    - us-ny/tcp
+    - us-ny/tra
+    - us-ny/try
+    - us-ny/tsf
+    - us-ny/twn
+    - us-ny/ucc
+    - us-ny/uct
+    - us-ny/uda
+    - us-ny/udc
+    - us-ny/udg
+    - us-ny/udr
+    - us-ny/ujc
+    - us-ny/vat
+    - us-ny/vaw
+    - us-ny/vet
+    - us-ny/vil
+    - us-ny/vol
+    - us-ny/wkc
+    - us-ny/yfa
+    - us-ny/yts
+    sections: 40302
+    current_to:
+    - Open Legislation law version active 2014-09-22
+    - Open Legislation law version active 2015-02-20
+    - Open Legislation law version active 2016-12-09
+    - Open Legislation law version active 2017-05-05
+    - Open Legislation law version active 2017-07-07
+    - Open Legislation law version active 2018-07-06
+    - Open Legislation law version active 2019-12-20
+    - Open Legislation law version active 2021-07-09
+    - Open Legislation law version active 2022-12-16
+    - Open Legislation law version active 2022-12-23
+    - Open Legislation law version active 2023-04-28
+    - Open Legislation law version active 2023-11-26
+    - Open Legislation law version active 2024-02-16
+    - Open Legislation law version active 2024-05-03
+    - Open Legislation law version active 2024-09-20
+    - Open Legislation law version active 2024-10-04
+    - Open Legislation law version active 2024-10-18
+    - Open Legislation law version active 2024-12-20
+    - Open Legislation law version active 2025-01-17
+    - Open Legislation law version active 2025-05-16
+    - Open Legislation law version active 2025-05-23
+    - Open Legislation law version active 2025-07-04
+    - Open Legislation law version active 2025-08-15
+    - Open Legislation law version active 2025-11-14
+    - Open Legislation law version active 2025-11-28
+    - Open Legislation law version active 2025-12-12
+    - Open Legislation law version active 2025-12-19
+    - Open Legislation law version active 2025-12-26
+    - Open Legislation law version active 2026-01-09
+    - Open Legislation law version active 2026-01-16
+    - Open Legislation law version active 2026-02-06
+    - Open Legislation law version active 2026-02-13
+    - Open Legislation law version active 2026-02-20
+    - Open Legislation law version active 2026-02-27
+    - Open Legislation law version active 2026-03-20
+    - Open Legislation law version active 2026-03-27
+    - Open Legislation law version active 2026-04-03
+    - Open Legislation law version active 2026-04-10
+    - Open Legislation law version active 2026-04-17
+    - Open Legislation law version active 2026-05-01
+    - Open Legislation law version active 2026-05-08
+    - Open Legislation law version active 2026-05-15
+    - Open Legislation law version active 2026-05-29
+    - Open Legislation law version active 2026-06-12
+    - Open Legislation law version active 2026-06-19
+    - Open Legislation law version active 2026-06-26
+    - Open Legislation law version active 2026-07-03
+    - Open Legislation law version active 2026-07-24
+    - Open Legislation law version active 2026-07-31
+    - Open Legislation law version active 2026-08-07
+    - Open Legislation law version active 2026-08-21
+    - Open Legislation law version active 2026-08-28
+    - Open Legislation law version active 2026-09-04
+    - Open Legislation law version active 2026-09-11
+    - Open Legislation law version active 2026-09-18
+    - Open Legislation law version active 2026-09-25
+    - Open Legislation law version active 2026-10-02
+    - Open Legislation law version active 2026-10-09
+    - Open Legislation law version active 2026-10-16
+    built: '2026-10-22'
+- what: agency rules
+  url: https://govt.westlaw.com/nycrr
+  contents: https://govt.westlaw.com/nycrr
+  unit: could not verify (site blocks automated access)
+  link_pattern: could not verify (site blocks automated access)
+  example: https://govt.westlaw.com/nycrr
+  pages: ~23 titles (per secondary source only; not verified on official site due to block)
+  format: could not verify
+  current_through: could not verify
+  bulk:
+    status: none found
+    format: HTML browse/search database on commercial Westlaw site (govt.westlaw.com/nycrr redirected to an 'Object moved' page and could not be read); official compilation is an 84-volume loose-leaf print supplemented semi-monthly; no date shown
+  terms:
+    text: https://www.nysenate.gov/about-new-york-state-senate — 'All data and other content used in NYSenate.gov and Open Legislation is licensed under Creative Commons copyright, and is published as data feeds in open standards formats such as XML, CSV, and JSON. There is also a freely available Application Programming Interface (API).' No state terms govern the NYCRR Westlaw site (commercial Thomson Reuters property); the State's own open data portal explicitly labels that online version 'unofficial.'
+    url: https://www.nysenate.gov/about-new-york-state-senate
+  crawl_delay: could not fetch robots.txt (403)
+  blocks: 403 access-denied/bot protection on text fetch; rule pages likely require JavaScript and/or a session
+  note: Official-publisher claim NOT verifiable from here. Secondary source (Wikipedia) lists the NYCRR publisher as the NY State Department of State, compiled by the DOS Division of Administrative Rules; the commonly cited arrangement is that DOS contracts Thomson Reuters/Westlaw for the free online NYCRR at govt.westlaw.com/nycrr, but I could not confirm the contract language on any official page and could not open a single Westlaw page (403). Recommend a live-browser check to verify the TOC, pattern, and publisher claim.
+  source: https://govt.westlaw.com/nycrr
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: no free official copy
+    note: The only full copies online are on Westlaw or LexisNexis.
+- what: constitution
+  name: New York State Constitution
+  url: https://legislation.nysenate.gov/api/3/laws/CNS?full=true
+  source: https://legislation.nysenate.gov/api/3/laws/CNS?full=true
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ny/const
+    sections: 202
+    current_to: Open Legislation law version active 2026-06-05
+    built: '2026-10-22'
+- what: rules register
+  name: New York State Register (Department of State weekly PDF)
+  url: https://dos.ny.gov/state-register
+  source: https://dos.ny.gov/state-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: Assembly
+  website: https://nyassembly.gov/
+  schedule: https://nyassembly.gov/leg/?sh=agen
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www2.nyassembly.gov/av/search/
+    example: https://nyassembly.gov/mem/?ad=110&sh=video&video=27663
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www2.nyassembly.gov/av/session/
+    example: https://nyassembly.gov/mem/?ad=115&sh=video&video=8076
+    status: found
+  organized: other (say how in Notes)
+  find_one: 'Use the A/V archive search at www2.nyassembly.gov/av/search (JS) or browse a member''s video tab, which follows the pattern https://nyassembly.gov/mem/?ad=<district>&sh=video&video=<id>. Two real examples: video 27663 (AD-110, 2026-02-10 budget hearing clip, mp4 20260210.mp4) and video 8076 (AD-115, 2026-05-20 session clip, mp4 20260520.mp4).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2019-05-29'
+  live: https://www2.nyassembly.gov/av/session/
+  access: open
+  note: The Assembly's central A/V archive (www2.nyassembly.gov/av/search, 'Search Archived Video') and session proceedings page (www2.nyassembly.gov/av/session) are JS-driven; single video URLs are not extractable via text, so M and R use the legislature's own per-member video clips (verified playable mp4 URLs). Member clips are short segments per speaker/testifier, not full hearings; the A/V archive holds the full gavel-to-gavel recordings. No Assembly-wide YouTube channel found (only individual members' channels, e.g. @OfficeofDanaLevenberg, which are not the body's channel). The example clip is from the joint budget hearing on Health and Medicaid of 2026-02-10. Z=2019-05-29 is the oldest member clip seen (filenames like 20190529c.mp4); the A/V archive may go further back but exact oldest date was not captured.
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=2
+    schedule: https://nyassembly.gov/comm/?id=2&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9193
+      captions: written transcript posted
+      access: open
+    note: Newest committee hearing 'Emerging Farmers' (Oct 28, 2025) on the committee's own hearings page; Granicus title '10-28-25 Assembly Public Hearing on Emerging Farmers'.
+    source: https://nyassembly.gov/comm/?id=2
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=14
+    schedule: https://nyassembly.gov/comm/?id=14&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9191
+      captions: written transcript posted
+      access: open
+    note: Newest committee hearing 'Protecting Residential Ratepayers from Certain Increased Energy Costs' (Oct 23, 2025) on the committee's own hearings page; Granicus title '10-23-25 Assembly Public Hearing on Protecting Residential Ratepayers from Certain Increased Energy Costs'.
+    source: https://nyassembly.gov/comm/?id=14
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Conservation
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=15
+    schedule: https://nyassembly.gov/comm/?id=15&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9210
+      captions: written transcript posted
+      access: open
+    note: Newest committee hearing 'Lead Service Line Replacement Programs' (Nov 20, 2025) on the committee's own hearings page; Granicus title '11-20-25 Assembly Public Hearing on Lead Service Line Replacement Programs'.
+    source: https://nyassembly.gov/comm/?id=15
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Governments
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=27
+    schedule: https://nyassembly.gov/comm/?id=27&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9204
+      captions: written transcript posted
+      access: open
+    note: Newest committee hearing 'Local Government Procurement' (Nov 12, 2025) on the committee's own hearings page; Granicus title '11-12-25 Assembly Public Hearing on Local Government Procurement'.
+    source: https://nyassembly.gov/comm/?id=27
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Regulations Review Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=44
+    schedule: https://nyassembly.gov/comm/?id=44&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5645
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2020-08-12. Newest recording is 'COVID-19 and Hospitals' (Aug 12, 2020), a joint virtual hearing, Part 1 of 2 (Part 2 = clip 5646). Assembly directory lists the body as 'Administrative Regulations Review' (a Legislative Commission, id=44).
+    source: https://nyassembly.gov/comm/?id=44
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=1
+    schedule: https://nyassembly.gov/comm/?id=1&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9232
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 'Adult Protective Services and Elder Financial Exploitation' (Dec 2, 2025) is a joint hearing listed on both the Aging and Banks committees' own hearings pages; Granicus title '12-2-25 Assembly Public Hearing on Adult Protective Services and Elder Financial Exploitation'.
+    source: https://nyassembly.gov/comm/?id=1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alcoholism and Drug Abuse
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=3
+    schedule: https://nyassembly.gov/comm/?id=3&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9243
+      captions: written transcript posted
+      access: open
+    note: Newest committee hearing 'Behavioral Health Workforce' (Dec 10, 2025) on the committee's own hearings page; Granicus title '12-10-25 Assembly Public Hearing on the Behavioral Health Workforce'.
+    source: https://nyassembly.gov/comm/?id=3
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Asian Pacific American Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=149
+    schedule: https://nyassembly.gov/comm/?id=149&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5473
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2020-05-18. Only hearing listed is 'Exploring solutions to the disproportionate impact of COVID-19 on minority communities' (May 18, 2020), a joint virtual hearing; Granicus title '5-18-20 Joint Virtual Public Hearing Exploring Solutions to the Disproportionate Impact of COVID-19 on Minority Communities'.
+    source: https://nyassembly.gov/comm/?id=149
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banks
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=4
+    schedule: https://nyassembly.gov/comm/?id=4&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9232
+      captions: written transcript posted
+      access: open
+    note: Newest playable video is the joint hearing 'Adult Protective Services and Elder Financial Exploitation' (Dec 2, 2025), listed on both the Banks and Aging committees' own hearings pages (Granicus title '12-2-25 Assembly Public Hearing on Adult Protective Services and Elder Financial Exploitation'). The newest listed hearing, 'Federal Lending Changes in Higher Education', is dated 2026-10-20 (future-dated, no video link).
+    source: https://nyassembly.gov/comm/?id=4
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Black Legislative Task Force
+    still_meets: renamed (new name in Notes)
+    url: https://nyassembly.gov/comm/?id=173
+    schedule: https://nyassembly.gov/comm/?id=173&sec=hearings
+    video:
+      platform: legislature website video player
+      url: https://nyassembly.gov/comm/?id=173&sec=video
+      example: https://nyassembly.gov/write/upload/comm/173/videos/20250404.mp4
+      captions: could not tell
+      access: open
+    note: 'Renamed: Assembly site lists it as ''Black Task Force'' (id=173), not ''Black Legislative Task Force''. Its hearings page shows no hearing entries; its own video page (K) hosts a direct mp4 (HTTP 200, posted 2025-04-04) of the task force''s advocacy day (Mar 17, 2025) event video — the body''s own recording, though not a formal hearing. Only Granicus rows carry transcripts, so O = could not tell for this mp4.'
+    source: https://nyassembly.gov/comm/?id=173
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=5
+    schedule: https://www2.nyassembly.gov/comm/?id=5&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9339
+      captions: written transcript posted
+      access: open
+    note: Joint hearing with the Assembly Standing Committee on Education (same video listed on both committees' pages; notice names chairs of both committees).
+    source: https://www2.nyassembly.gov/comm/?id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cities
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=6
+    schedule: https://www2.nyassembly.gov/comm/?id=6&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9204
+      captions: written transcript posted
+      access: open
+    note: 'Newest video: 11-12-25 Assembly Public Hearing on Local Government Procurement; verified playable on nystateassembly.granicus.com.'
+    source: https://www2.nyassembly.gov/comm/?id=6
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Codes
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=7
+    schedule: https://www2.nyassembly.gov/comm/?id=7&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=7762
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2023-11-30
+    source: https://www2.nyassembly.gov/comm/?id=7
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Affairs and Protection
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=8
+    schedule: https://www2.nyassembly.gov/comm/?id=8&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9163
+      captions: written transcript posted
+      access: open
+    note: Newest entries on the committee page are future-dated hearing notices ('Concession Pricing Fairness,' Nov 10, 2026 and Sep 15, 2026) with no video yet; newest video with a link is the Oct 14, 2025 hearing.
+    source: https://www2.nyassembly.gov/comm/?id=8
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corporations, Authorities and Commissions
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=9
+    schedule: https://www2.nyassembly.gov/comm/?id=9&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9309
+      captions: written transcript posted
+      access: open
+    note: 'Newest video: 1-8-26 Assembly Public Hearing on ConnectALL; verified playable on nystateassembly.granicus.com.'
+    source: https://www2.nyassembly.gov/comm/?id=9
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Correction
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=10
+    schedule: https://www2.nyassembly.gov/comm/?id=10&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9058
+      captions: written transcript posted
+      access: open
+    note: Joint public hearing with the Senate (Sen. Julia Salazar and Assembly Member Erik Martin Dilan co-chairing); listed on the Assembly Correction committee's hearings page.
+    source: https://www2.nyassembly.gov/comm/?id=10
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Job Creation, Commerce and Industry
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=11
+    schedule: https://www2.nyassembly.gov/comm/?id=11&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9213
+      captions: written transcript posted
+      access: open
+    note: 'Newest video: 11-21-25 Assembly Public Hearing on New York''s Horse Racing Industry; verified playable on nystateassembly.granicus.com.'
+    source: https://www2.nyassembly.gov/comm/?id=11
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=12
+    schedule: https://www2.nyassembly.gov/comm/?id=12&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9339
+      captions: written transcript posted
+      access: open
+    note: Joint hearing with the Assembly Standing Committee on Children and Families (same video listed on both committees' pages).
+    source: https://www2.nyassembly.gov/comm/?id=12
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Election Law
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=13
+    schedule: https://www2.nyassembly.gov/comm/?id=13&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=6345
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2021-07-19
+    source: https://www2.nyassembly.gov/comm/?id=13
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and Guidance
+    still_meets: 'yes'
+    url: https://www2.nyassembly.gov/comm/?id=16
+    schedule: https://www2.nyassembly.gov/comm/?id=16&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Ethics and Guidance is a confidential ethics committee; No hearing recordings or transcripts exist. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www2.nyassembly.gov/comm/?id=16
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Food, Farm and Nutrition Policy Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=62
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5692
+      captions: captions on the video
+      access: open
+    note: 'stopped posting video after 2020-12-02. 12-2-20 Virtual Public Hearing: Oversight of the SFY 2020-2021 State Budget as It Relates to Supporting the NYS Agricultural Industry (joint with Assembly Agriculture, Economic Development and Small Business committees); the official hearing notice names ''ASSEMBLY TASK FORCE ON FOOD'' and is posted on the task force''s own page (Notice of Public Hearing, Nov 13, 2020 story). Archive: the Assembly''s own Granicus channel ''A - Committee Hearings View'' at https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8 (941 events checked). No newer task-force hearing in the archive. The video page''s Agenda tab carries the official hearing notice and the player has a captions track; no speaker-by-speaker written transcript is attached to this event page.'
+    source: https://nyassembly.gov/comm/?id=62
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Administration Legislative Commission
+    still_meets: 'yes'
+    url: https://assembly.ny.gov/comm/?id=49
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5233
+      captions: captions on the video
+      access: open
+    note: 'stopped posting video after 2019-10-29. 10-29-19 Joint Public Hearing on New York State''s Response to Federal Government Shutdowns (joint with Assembly Governmental Operations and Senate Investigations and Government Operations); the official notice names ''LEGISLATIVE COMMISSION ON GOVERNMENT ADMINISTRATION'' and is on the commission''s page (Oct 18, 2019 story; notice PDF gives the NYC room). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. No newer commission hearing in the archive. Agenda tab carries the official hearing notice only; player has a captions track.'
+    source: https://assembly.ny.gov/comm/?id=49
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Employees
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=17
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9248
+      captions: captions on the video
+      access: open
+    note: '12-17-25 Assembly Public Hearing on the Impact of Artificial Intelligence on New York''s Workforce (joint with Assembly Labor and Assembly Science and Technology); the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON GOVERNMENTAL EMPLOYEES'' and is on the committee''s page (Notice of Public Hearing, Dec 10, 2025 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Agenda tab carries the official hearing notice; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=17
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Operations
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=18
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=8762
+      captions: captions on the video
+      access: open
+    note: '1-23-25 Assembly Public Hearing on the Minority and Women-Owned Business Enterprise (MWBE) Program (joint with Assembly Small Business, the Assembly Subcommittee on Oversight of MWBEs, and the Assembly Task Force on Women''s Issues); the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON GOVERNMENTAL OPERATIONS'' and is on the committee''s page (Notice of Public Hearing, Jan 16, 2025 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Agenda tab carries the official hearing notice; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=18
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Great Lakes Watershed Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=169
+    schedule: https://nyassembly.gov/comm/?id=169&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Task force exists (chair Patrick Burke, AD-142) but its own hearings tab states 'There is no hearing information to display at this time'; zero Great Lakes events in the Assembly's Granicus archive (all 941 events in 'A - Committee Hearings View' at https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8 checked). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nyassembly.gov/comm/?id=169
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=19
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9210
+      captions: captions on the video
+      access: open
+    note: '11-20-25 Assembly Public Hearing on Lead Service Line Replacement Programs (joint with Assembly Oversight, Analysis and Investigation and Assembly Environmental Conservation); the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON HEALTH'' and is on the committee''s page (Notice of Public Hearing, Nov 13, 2025 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Agenda tab carries the official hearing notice; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=19
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=20
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9188
+      captions: captions on the video
+      access: open
+    note: '10-21-25 Assembly Public Hearing on Virtual Learning in Higher Education; the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON HIGHER EDUCATION'' and is on the committee''s page (Notice of Public Hearing, Sep 25, 2025 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Note: the committee has a joint hearing with Banks on Federal Lending Changes scheduled Oct 20, 2026 (hearing calendar) — not yet archived. Agenda tab carries the official hearing notice; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=20
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=22
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9189
+      captions: captions on the video
+      access: open
+    note: '10-21-25 Assembly Public Hearing on Rent Stabilization Outside of New York City; the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON HOUSING'' and is on the committee''s page (Notice of Public Hearing, Sep 26, 2025 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Agenda tab carries the official hearing notice; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=22
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=23
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9246
+      captions: captions on the video
+      access: open
+    note: '12-16-25 Assembly Public Hearing on the Use of Artificial Intelligence Systems in the Underwriting and Pricing of Insurance Policies (joint with Assembly Science and Technology); the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON INSURANCE'' and is on the committee''s page (Notice of Public Hearing, Dec 8, 2025 story; notice confirms Tuesday Dec 16, 2025, 10:00 AM, Hearing Room C, LOB, Albany NY 12210). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. Agenda tab carries the official hearing notice; player has a captions track (captions.vtt returns HTTP 200).'
+    source: https://nyassembly.gov/comm/?id=23
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=24
+    schedule: https://nyassembly.gov/leg/?sh=hear
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=8690
+      captions: captions on the video
+      access: open
+    note: 'stopped posting video after 2024-12-16. 12-16-24 Assembly Public Hearing on Supervised Visitation Programs in New York State (joint with Assembly Children and Families); the official hearing notice names ''ASSEMBLY STANDING COMMITTEE ON JUDICIARY'' and is on the committee''s page (Notice of Public Hearing, Dec 9, 2024 story). Archive: https://nystateassembly.granicus.com/ViewPublisher.php?view_id=8. No newer Judiciary hearing in the archive. Agenda tab carries the official hearing notice only; player has a captions track.'
+    source: https://nyassembly.gov/comm/?id=24
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=25
+    schedule: https://nyassembly.gov/comm/?id=25&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9248
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-12-17 'Impact of Artificial Intelligence on New York's Workforce' (notice PDF confirms date; held jointly with Governmental Employees and Science & Technology committees). Full speaker-by-speaker transcript on the Granicus video page; captions file also verified present. No per-committee playlist; hearings use the Assembly-wide Granicus Committee Hearings portal.
+    source: https://nyassembly.gov/comm/?id=25
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=48
+    schedule: https://nyassembly.gov/comm/?id=48&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Assembly page titles it 'Legislative Commission on Legislative Ethics' (co-chair Karen McMahon listed); its hearings page states 'There is no hearing information to display at this time.' No clips for it in the Assembly Granicus archive; commission proceedings are confidential, so none expected. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nyassembly.gov/comm/?id=48
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Libraries and Education Technology
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=26
+    schedule: https://nyassembly.gov/comm/?id=26&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9162
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-10-14 'The Future of Libraries and Their Integration of Electronic Materials' (notice PDF confirms date and room). Full transcript on Granicus video page.
+    source: https://nyassembly.gov/comm/?id=26
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=29
+    schedule: https://nyassembly.gov/comm/?id=29&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9243
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-12-10 'Behavioral Health Workforce' (notice PDF confirms; held jointly with Alcoholism and Drug Abuse committee, NYC location not Albany). Full transcript on Granicus video page.
+    source: https://nyassembly.gov/comm/?id=29
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: New Americans Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=83
+    schedule: https://nyassembly.gov/comm/?id=83&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=1607
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2014-09-16. Newest hearing 'Public Hearing on New York State's Role in Addressing the Influx of Migrant Youth from Central American Countries' (clip 1607; captions verified, transcript on Granicus page). Only two hearings ever listed (2014, 2013); task force appears dormant.
+    source: https://nyassembly.gov/comm/?id=83
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: New York Canada Relations Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=167
+    schedule: https://nyassembly.gov/comm/?id=167&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Task Force on New York Canada Relations page is live but its hearings page shows no hearing information and no clips for it exist in the Assembly Granicus archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nyassembly.gov/comm/?id=167
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight, Analysis and Investigation
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=30
+    schedule: https://nyassembly.gov/comm/?id=30&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9210
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-11-20 'Lead Service Line Replacement Programs' (notice PDF confirms; held jointly with Environmental Conservation and Health committees). Full transcript on Granicus video page.
+    source: https://nyassembly.gov/comm/?id=30
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: People with Disabilities
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=158
+    schedule: https://nyassembly.gov/comm/?id=158&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9198
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-11-03 'Access to Residential Placements for New Yorkers with Intellectual and Developmental Disabilities' (notice PDF confirms). Full transcript on Granicus video page.
+    source: https://nyassembly.gov/comm/?id=158
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Puerto Rican and Hispanic Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=67
+    schedule: https://nyassembly.gov/comm/?id=67&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5473
+      captions: written transcript posted
+      access: open
+    note: stopped posting video after 2020-05-18. Newest listed hearing '5-18-20 Joint Virtual Public Hearing Exploring Solutions to the Disproportionate Impact of COVID-19 on Minority Communities' (clip 5473; held virtually; same joint hearing also listed on Labor's page). Assembly page titles the body 'Puerto Rican/Hispanic Task Force'.
+    source: https://nyassembly.gov/comm/?id=67
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Racing and Wagering
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=31
+    schedule: https://nyassembly.gov/comm/?id=31&sec=hearings
+    video:
+      platform: Granicus
+      example: https://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9213
+      captions: written transcript posted
+      access: open
+    note: Newest hearing 2025-11-21 "New York's horse racing industry" (notice PDF confirms; held jointly with Economic Development committee). Full transcript on Granicus video page.
+    source: https://nyassembly.gov/comm/?id=31
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Real Property Taxation
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=32
+    schedule: https://nyassembly.gov/comm/?id=32&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5323
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). stopped posting video after (2020-01-14). Newest hearing ''Real Property Taxation Budget Implementation Hearing'' (Jan 14, 2020) on the committee''s own hearings page; Granicus title ''1-14-20 Public Hearing on Real Property Taxation Budget Implementation Hearing''. No committee hearings posted since 2020-01-14.'
+    source: https://nyassembly.gov/comm/?id=32
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=33
+    schedule: https://nyassembly.gov/comm/?id=33&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Assembly page 'Standing Committee on Rules' is live; its hearings page states 'There is no hearing information to display at this time.' No clips for Rules in the Assembly Granicus archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nyassembly.gov/comm/?id=33
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Resources Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=47
+    schedule: https://nyassembly.gov/comm/?id=47&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5207
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). stopped posting video after (2019-09-17). Newest hearing ''Rural Broadband'' (Sept 17, 2019) on the commission''s own hearings page; L is Part 1 of 2 (Part 2 also linked there); Granicus title ''9-17-19 Joint Public Hearing on Rural Broadband - Part 1'' (joint with the Senate rural-resources commission; commission chair Angelo Santabarbara in the transcript).'
+    source: https://nyassembly.gov/comm/?id=47
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science and Technology
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=159
+    schedule: https://nyassembly.gov/comm/?id=159&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9248
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). Newest hearing 2025-12-17 ''Impact of Artificial Intelligence on New York''s Workforce'' on the committee''s own hearings page; Granicus title ''12-17-25 Assembly Public Hearing on the Impact of Artificial Intelligence on New York''s Workforce''. Science & Technology chair Steven Otis leads the transcript; also attended by Governmental Employees and Economic Development members.'
+    source: https://nyassembly.gov/comm/?id=159
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Skills Development and Career Education Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=52
+    schedule: https://nyassembly.gov/comm/?id=52&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=3292
+      captions: could not tell
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). stopped posting video after (2016-05-23). Newest hearing ''Pre-Apprenticeship and Work Preparation Programs in New York State'' (May 23, 2016); Granicus title ''5-23-16 Public Hearing on Pre-Apprenticeship and Work Preparation Programs in New York State''. Granicus page offers Video Download/Audio Download links; transcript/caption status not verifiable via text.'
+    source: https://nyassembly.gov/comm/?id=52
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=34
+    schedule: https://nyassembly.gov/comm/?id=34&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9159
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). Newest hearing 2025-10-09 ''The impact and effectiveness of economic development programs funded in the enacted 2025-26 State Budget'' on the committee''s own hearings page; Granicus title ''10-9-25 Assembly Public Hearing on the Impact and Effectiveness of Economic Development Programs Funded in the Enacted 2025-26 State Budget''. Small Business chair Marianne Buttenschon leads the transcript.'
+    source: https://nyassembly.gov/comm/?id=34
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Services
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=35
+    schedule: https://nyassembly.gov/comm/?id=35&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9185
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). Newest hearing 2025-10-15 ''Administrative Challenges in the Reimbursement System for Domestic Violence Shelters'' on the committee''s own hearings page; Granicus title ''10-15-25 Assembly Public Hearing on Administrative Challenges in the Reimbursement System for Domestic Violence Shelters''. Social Services chair Maritza Davila leads the transcript.'
+    source: https://nyassembly.gov/comm/?id=35
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Solid Waste Management Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=53
+    schedule: https://nyassembly.gov/comm/?id=53&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=3093
+      captions: could not tell
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). stopped posting video after (2016-02-24). Newest hearing ''Electronic Waste (E-Waste)'' (Feb 24, 2016); Granicus title ''2-24-16 Public Hearing on Electronic Waste (E-Waste)''. Granicus page offers Video Download/Audio Download links; transcript/caption status not verifiable via text.'
+    source: https://nyassembly.gov/comm/?id=53
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Federal Relations
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=36
+    schedule: https://nyassembly.gov/comm/?id=36&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5550
+      captions: written transcript posted
+      access: open
+    note: 'J normalized to "Granicus" at consolidation for wave-16 consistency (identical setup: Assembly hearings on nystateassembly.granicus.com). stopped posting video after (2020-06-24). Assembly page titles it ''Office of State-Federal Relations'' (chair Demond Meeks). Newest hearing ''The federal response to the economic impact of the COVID-19 pandemic on small businesses in New York State'' (June 24, 2020); Granicus title ''6-24-20 Virtual Public Hearing on the Federal Response to the Economic Impact of the COVID-19 Pandemic on Small Businesses in NYS - New York City''.'
+    source: https://nyassembly.gov/comm/?id=36
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Local Relations Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=54
+    schedule: https://nyassembly.gov/comm/?id=54&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Assembly page 'Legislative Commission on State-Local Relations' is live; its hearings page lists 2 hearings ('Western New York Beaches' 2015-09-22; 'Invasive Species and Pathogens' 2007-08-24), both Notice only — no video links, and no clips for it in the Assembly Granicus archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nyassembly.gov/comm/?id=54
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism, Parks, Arts and Sports Development
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=38
+    schedule: https://nyassembly.gov/comm/?id=38&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9045
+      captions: captions on the video
+      access: open
+    note: Name verified on nyassembly.gov committee list. Newest hearing 2025-05-09 'Live entertainment event ticketing practices and enforcement' (Granicus title '5-9-25 Assembly Public Hearing on Live Entertainment Event Ticketing Practices and Enforcement'). captions.vtt verified HTTP 200 (174KB). No full transcript on Granicus page (HTML has no transcript text). Room/time from official notice PDF.
+    source: https://nyassembly.gov/comm/?id=38
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Toxic Substances and Hazardous Wastes Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=56
+    schedule: https://nyassembly.gov/comm/?id=56&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=3093
+      captions: captions on the video
+      access: open
+    note: 'Official title ''Legislative Commission on Toxic Substances and Hazardous Wastes'' (sheet wording ''Toxic Substances and Hazardous Wastes Legislative Commission'' is the same body). Newest hearing 2016-02-24 ''Electronic Waste (E-Waste)'' (Granicus title ''2-24-16 Public Hearing on Electronic Waste (E-Waste)''), held jointly with Environmental Conservation, Solid Waste Management commission and DEC oversight subcommittee. captions.vtt verified HTTP 200 (463KB). STALE: stopped posting video after 2016-02-24 — only 3 hearings listed on its page (2016, 2004 x2).'
+    source: https://nyassembly.gov/comm/?id=56
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=39
+    schedule: https://nyassembly.gov/comm/?id=39&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9340
+      captions: captions on the video
+      access: open
+    note: Name verified on nyassembly.gov committee list. Newest hearing 2026-01-22 'The Use and Impact of Electric Bicycles and Electric Scooters' (Granicus title '1-22-26 Assembly Public Hearing on the Use and Impact of Electric Bicycles and Electric Scooters'). captions.vtt verified HTTP 200 (367KB). Room/time (10:00 AM) from official notice PDF.
+    source: https://nyassembly.gov/comm/?id=39
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans' Affairs
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=40
+    schedule: https://nyassembly.gov/comm/?id=40&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9206
+      captions: captions on the video
+      access: open
+    note: Name verified on nyassembly.gov committee list. Newest hearing 2025-11-12 'Increasing Veteran Access to Mental Health Services' (Granicus title '11-12-25 Assembly Public Hearing on Increasing Veteran Access to Mental Health Services'), held jointly with the Mental Health committee and the Subcommittee on Women Veterans. captions.vtt verified HTTP 200 (422KB). Room/time (11 a.m.) from official notice PDF (Long Island location, not Albany).
+    source: https://nyassembly.gov/comm/?id=40
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=41
+    schedule: https://nyassembly.gov/comm/?id=41&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=9422
+      captions: captions on the video
+      access: open
+    note: Name verified on nyassembly.gov committee list. Newest posted hearing 2026-02-26 '2026 Joint Legislative Budget Hearing - Economic Development / Arts' (Granicus title '2-26-26 Joint Legislative Budget Hearing - Economic Development / Arts'); the committee posts the joint Assembly Ways and Means + Senate Finance budget-hearing series as its hearings (no Ways-and-Means-only videos). captions.vtt verified HTTP 200 (591KB); written testimony PDFs posted on the Transcript/Testimony page, full transcript pending. Room/time (9:30 AM) from testimony page.
+    source: https://nyassembly.gov/comm/?id=41
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Women's Issues Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=69
+    schedule: https://nyassembly.gov/comm/?id=69&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=8762
+      captions: captions on the video
+      access: open
+    note: Official title 'Task Force on Women's Issues' (sheet wording 'Women's Issues Task Force' is the same body), chaired by Jessica Gonzalez-Rojas. Newest hearing 2025-01-23 'The Minority and Women-Owned Business Enterprise (MWBE) Program' (Granicus title '1-23-25 Assembly Public Hearing on the Minority and Women-Owned Business Enterprise (MWBE) Program'), held jointly with Governmental Operations, Small Business and the MWBE oversight subcommittee. captions.vtt verified HTTP 200 (287KB). Room/time (9:00 am) from official notice PDF.
+    source: https://nyassembly.gov/comm/?id=69
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://nyassembly.gov/mem/?ad=110&sh=video
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.nysenate.gov/
+  schedule: https://www.nysenate.gov/events
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NYSenate/videos
+    example: https://www.youtube.com/watch?v=lYvduf-nEps
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint/interim hearings are posted alongside Senate hearings: nysenate.gov/events filtered to public hearings, per-committee pages with ''Archived Video'', and the @NYSenate YouTube channel (titles include ''Joint'' and date). Example: ''New York State Senate Joint Public Hearing - 10/01/2026'' -> https://www.youtube.com/watch?v=lYvduf-nEps. Public-hearing event pages follow https://www.nysenate.gov/calendar/public-hearings/<month>-<day>-<year>/<slug>.'
+  youtube: https://www.youtube.com/@NYSenate
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2021-01-11'
+  live: https://www.nysenate.gov/events
+  access: open
+  note: 'The video title/description for M (''New York State Senate Joint Public Hearing - 10/01/2026'') does not name the participating committees (description is generic nysenate.gov promo text); the nysenate.gov event page for this hearing was not found via text, so N is descriptive. A fully-documented alternative: the joint legislative budget hearing of 2026-02-11 at https://www.nysenate.gov/calendar/public-hearings/february-11-2026/joint-legislative-public-hearing-2026-executive-budget (video https://youtu.be/isOxjg1uMR0, with witness list). Same channel/archive notes as row 78; @nysenateuncut excluded as legacy.'
+  committees:
+  - name: Black, Puerto Rican, Hispanic and Asian Legislative Caucus
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=58
+    schedule: https://nyassembly.gov/comm/?id=58&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5473
+      captions: captions on the video
+      access: open
+    note: 'Official title ''Black, Puerto Rican, Hispanic & Asian Legislative Caucus'' (sheet uses ''and'' for ''&''; same body). Newest hearing 2020-05-18 ''Exploring solutions to the disproportionate impact of COVID-19 on minority communities'' (Granicus title ''5-18-20 Joint Virtual Public Hearing Exploring Solutions to the Disproportionate Impact of COVID-19 on Minority Communities''); same video also listed on the Women''s Issues Task Force page (joint hearing). captions.vtt verified HTTP 200 (1.1MB). STALE: stopped posting video after 2020-05-18. Videos live on the Assembly''s Granicus channel (checked Senate side too; nothing there).'
+    source: https://nyassembly.gov/comm/?id=58
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Demographic Research and Reapportionment Task Force
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=60
+    schedule: https://nyassembly.gov/comm/?id=60&sec=hearings
+    video:
+      platform: Granicus
+      example: http://nystateassembly.granicus.com/MediaPlayer.php?view_id=8&clip_id=5577
+      captions: captions on the video
+      access: open
+    note: 'Official title ''Legislative Task Force on Demographic Research and Reapportionment'' (sheet wording ''Demographic Research and Reapportionment Task Force'' is the same body). Newest hearing 2020-07-15 ''Evaluating Constitutional Provisions Impacting Redistricting in 2022'' (Granicus title ''7-15-20 Joint Virtual Public Hearing Evaluating Constitutional Provisions Impacting Redistricting in 2022''), held jointly with the Senate Judiciary committee and Assembly Governmental Operations; official notice says ''NOTICE OF ONLINE PUBLIC HEARING''. captions.vtt verified HTTP 200 (270KB). STALE: stopped posting video after 2020-07-15.'
+    source: https://nyassembly.gov/comm/?id=60
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Future of the Long Island Power Authority Legislative Commission
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=168
+    schedule: https://nyassembly.gov/comm/?id=168&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: searched the official @NYSenate YouTube channel (UCqymxn3jgsjd80LOoUZNS3g) with "LIPA", "Long Island Power Authority", "public power", "Kevin Thomas", "LIPA commission", "Future of the Long Island Power", plus date-restricted Sept-Dec 2023 searches — no commission video found (only 2011-2013 LIPA clips and unrelated 2023 hearings). Kept as none found. scroll the @NYSenate YouTube channel Videos tab (channel UCqymxn3jgsjd80LOoUZNS3g, oEmbed-verified as the official channel) back to Sept-Dec 2023 uploads and look for any video titled with ''LIPA'', ''Long Island Power Authority'' or ''public power'' (e.g. a commission public hearing recording). --- Official title ''Legislative Commission on Future of the Long Island Power Authority'' (Legislative Law 83-N; bicameral, co-chaired by Sen. Kevin Thomas and AM Fred Thiele Jr.). Assembly hearings page lists NO hearings. The commission held virtual hearings Nov 29 + Dec 15/16, 2022 and four in-person public hearings in Sept 2023 (Suffolk, Nassau, Rockaways, East End) per its final report (lipower.org PDF) and the commission''s own site nylipa.gov (written comments only, no video). Checked nysenate.gov events (public-hearings filter), global YouTube search (20 results, none LIPA) and channel-restricted @NYSenate search (thin render, no match) — no official video found anywhere. If the browser check finds nothing, keep ''no video found''. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://nyassembly.gov/comm/?id=168
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Women's Caucus
+    still_meets: 'yes'
+    url: https://nyassembly.gov/comm/?id=85
+    schedule: https://nyassembly.gov/comm/?id=85&sec=hearings
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Name verified: ''Legislative Women''s Caucus'', bicameral and bipartisan, chaired by Chantel Jackson (Assembly side). Assembly hearings page states ''There is no hearing information to display at this time.'' Senate side has no caucus hearing videos (only Women''s History Month press releases/events). The caucus holds an annual Women''s History Month celebration and end-of-session dinner, not public hearings — no video archive exists on any official source. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://nyassembly.gov/comm/?id=85
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics Commission
+    url: https://legethics.ny.gov
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ny/committees/legislature-Legislative-Ethics-Commission-eed13302-f891-4db2-894d-296cf565e138.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.youtube.com/@NYSenate/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.nysenate.gov/
+  schedule: https://www.nysenate.gov/events
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NYSenate/videos
+    example: https://www.youtube.com/watch?v=0hU_33FChXo
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NYSenate/videos
+    example: https://www.youtube.com/watch?v=GP0DtHp-Dx4
+    status: found
+  organized: one recording per hearing
+  find_one: 'Use nysenate.gov/events (filter by public hearings/meetings); per-committee pages list meetings with ''Archived Video''. URL patterns: https://www.nysenate.gov/calendar/meetings/<committee>/<month>-<day>-<year>/<slug> and https://www.nysenate.gov/calendar/sessions/<month>-<day>-<year>/session-<MM>-<DD>-<YYYY>. YouTube @NYSenate video titles include committee name and date. Two real examples: the 2026-06-03 Finance meeting page and the 2026-06-04 session page (see AC).'
+  youtube: https://www.youtube.com/@NYSenate
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2021-01-11'
+  live: https://www.nysenate.gov/events
+  access: open
+  note: 'Impostor/legacy channel excluded: @nysenateuncut (legacy channel with 2010-era videos); the current official channel is @NYSenate (verified via oEmbed/RSS 2026-10-17; description ''This is the official channel of the NY State Senate''). The 2026-06-03 meeting was a joint meeting of Finance, Transportation and Corporations (MTA nominations), still Senate-only. Both M and R verified via YouTube oEmbed 2026-10-17 (author NYSenate). Live streams appear on nysenate.gov (homepage/events) during session; AA uses the events page which shows ''Streaming Live Now''.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/agriculture
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=k09YhfRoGIk
+      captions: could not tell
+      access: open
+    note: 'Video verified via YouTube oEmbed as @NYSenate: ''Senate Standing Committee on Agriculture - 05/07/2026''. Meeting page marks it ''Archived Video''; no per-committee playlist on nysenate.gov.'
+    source: https://www.nysenate.gov/committees/agriculture
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Telecommunications
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/energy-and-telecommunications
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=7QfbXeOa0aw
+      captions: could not tell
+      access: open
+    note: 'Video verified via YouTube oEmbed as @NYSenate: ''Senate Standing Committee on Energy and Telecommunications - 05/13/2026''. (A 2026-05-20 meeting was listed as postponed.)'
+    source: https://www.nysenate.gov/committees/energy-and-telecommunications
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Conservation
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/environmental-conservation
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=z58ghCU8Xl4
+      captions: could not tell
+      access: open
+    note: 'Video verified via YouTube oEmbed as @NYSenate: ''Senate Standing Committee on Environmental Conservation - 05/20/2026''.'
+    source: https://www.nysenate.gov/committees/environmental-conservation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/local-government
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=-HuGW5XuuNc
+      captions: could not tell
+      access: open
+    note: 'Video verified via YouTube oEmbed as @NYSenate: ''Senate Standing Committee on Local Government - 05/19/2026''.'
+    source: https://www.nysenate.gov/committees/local-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Regulations Review Commission
+    still_meets: 'yes'
+    url: https://www.NYSenate.gov/issues/administrative-regulatory-review-commission
+    schedule: https://www.NYSenate.gov/issues/administrative-regulatory-review-commission
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Joint legislative commission created by Legislative Law Section 86 (not a Senate standing committee); Senate appoints members and a co-chair. Senate issues page Quick Facts: 0 bills, 4 news stories, 0 meetings or public hearings. No ARRC-titled video in the official @NYSenate channel''s recent-500 listing; the regulatory-reform hearings it co-sponsored date to 2013. Assembly chair Jonathan Rivera per 2025-10-07 DPS letter; Simcha Felder was Senate chair (2020 Senate release). No Senate-posted video exists to check. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.NYSenate.gov/issues/administrative-regulatory-review-commission
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/aging
+    schedule: https://www.nysenate.gov/committees/aging
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=xwLq43RZ9jo
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Aging - 04/21/2026' on the official @NYSenate channel (channel id UCVJzgJ1u9YANbvHDHryZO2g; description 'This is the official channel of the NY State Senate' — impostor check passed). Committee page lists Aging Meeting April 21, 2026 as newest. Playback not separately testable via text (YouTube 429 on direct fetch; yt-dlp metadata hit bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/aging
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alcoholism and Substance Use Disorders
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/alcoholism-and-substance-use-disorders
+    schedule: https://www.nysenate.gov/issues/alcoholism-and-substance-use-disorders
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Z3SLvaHYZGM
+      captions: could not tell
+      access: open
+    note: 'Video title ''Senate Standing Committee on Alcoholism and Substance Use Disorders - 05/21/2026'' on the official @NYSenate channel (impostor check passed). Issues page lists 21 May 2026 meeting as newest. Naming: 2025 annual report uses ''Alcoholism and Substance Abuse Committee'' variant; current official usage (issues page + video titles) is ''Alcoholism and Substance Use Disorders''. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.'
+    source: https://www.nysenate.gov/issues/alcoholism-and-substance-use-disorders
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banks
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/banks
+    schedule: https://www.nysenate.gov/committees/banks
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0laFk5aHI3Y
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Banks - 05/12/2026' on the official @NYSenate channel (impostor check passed). Committee page lists Banks Meeting May 12, 2026 as newest. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/banks
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget and Revenue
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/budget-and-revenue
+    schedule: https://www.nysenate.gov/committees/budget-and-revenue
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=WGqQm-PkXfU
+      captions: could not tell
+      access: open
+    note: 'Video title ''Senate Standing Committee on Budget and Revenue - 02/10/2026'' on the official @NYSenate channel (impostor check passed). NOTE: committee page lists a later meeting May 20, 2026 (AOPA testimony letter dated 2026-05-19 re S.9911 confirms it met), but no video for the May 20, 2026 meeting is posted on the official channel; newest posted video is 2026-02-10. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.'
+    source: https://www.nysenate.gov/committees/budget-and-revenue
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/children-and-families
+    schedule: https://www.nysenate.gov/committees/children-and-families
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=bJzT0SfSC_Q
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Children and Families - 05/19/2026' on the official @NYSenate channel (impostor check passed). Committee page lists Children and Families Meeting May 19, 2026 as newest; chair Jabari Brisport. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/children-and-families
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cities 1
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/cities-1
+    schedule: https://www.nysenate.gov/committees/cities-1
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=SkZAqJvZVTE
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Cities 1 - 05/19/2026' on the official @NYSenate channel (impostor check passed). Committee page lists Cities 1 Meeting May 19, 2026 as newest; chair Erik Bottcher (District 47). Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/cities-1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cities 2
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/cities-2
+    schedule: https://www.nysenate.gov/committees/cities-2
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=o5EqHOAcIYo
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Cities 2 - 05/18/2026' on the official @NYSenate channel (impostor check passed). The nysenate.gov committees/cities-2 page is JS-rendered (no meeting list in text), but the committee is current per its 2025 annual report (chair Christopher J. Ryan; met once in 2025, reported six bills). Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/cities-2
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Service and Pensions
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/civil-service-and-pensions
+    schedule: https://www.nysenate.gov/committees/civil-service-and-pensions
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XkgNVD_YYYw
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Civil Service and Pensions - 05/18/2026' on the official @NYSenate channel (impostor check passed). Committee page lists Civil Service and Pensions Meeting May 18, 2026 as newest; chair Robert Jackson. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/civil-service-and-pensions
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Codes
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/codes
+    schedule: https://www.nysenate.gov/committees/codes
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=D3OLR-469JA
+      captions: could not tell
+      access: open
+    note: Video title 'Senate Standing Committee on Codes - 05/18/2026' on the official @NYSenate channel (impostor check passed). Committee page lists Codes Meeting May 18, 2026 as newest; chair Zellnor Myrie. Playback not separately testable via text (YouTube 429; yt-dlp bot-check) but video is publicly listed. Captions could not be inspected. No committee-specific playlist/archive found.
+    source: https://www.nysenate.gov/committees/codes
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce, Economic Development and Small Business
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/commerce-economic-development-and-small-business
+    schedule: https://www.nysenate.gov/committees/commerce-economic-development-and-small-business
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=LQpJSX71apE
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Commerce, Economic Development and Small Business - 05/20/2026'', author ''NYSenate''). Open https://www.nysenate.gov/calendar/meetings/commerce-economic-development-and-small-business/may-20-2026/commerce-economic (Commerce, Economic Development and Small Business Meeting, 2026-05-20, 124 CAP, 9:30 AM; listed with Archived Video at nysenate.gov/events/week?date[min]=2026-05-17&date[max]=2026-05-23) and extract the YouTube video ID from the embedded player. The video is on the official @NYSenate channel titled ''Senate Standing Committee on Commerce, Economic Development and Small Business - 05/20/2026'' (confirmed via YouTube search of the channel). Committee meets under this name in the 2025-2026 session (chair April Baskin).'
+    source: https://www.nysenate.gov/committees/commerce-economic-development-and-small-business
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/consumer-protection
+    schedule: https://www.nysenate.gov/issues/consumer-protection
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=PDJYYWXMEPw
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Consumer Protection - 05/20/2026'', author ''NYSenate''). Open https://www.nysenate.gov/calendar/meetings/consumer-protection/may-20-2026/consumer-protection-meeting (Consumer Protection Meeting, 2026-05-20, 804 LOB, 10:30 AM; listed with Archived Video) and extract the YouTube video ID from the embedded player. The video is on the official @NYSenate channel titled ''Senate Standing Committee on Consumer Protection - 05/20/2026'' (confirmed via YouTube search of the channel). Chair Rachel May.'
+    source: https://www.nysenate.gov/issues/consumer-protection
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corporations, Authorities and Commissions
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/authorities-and-commissions
+    schedule: https://www.nysenate.gov/issues/authorities-and-commissions
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=2DVM3tJ8BbU
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Corporations, Authorities and Commissions - 05/19/2026'', author ''NYSenate''). Newest meeting with a posted video is 2026-05-19 (912 LOB, 11:30 AM): open https://www.nysenate.gov/calendar/meetings/corporations-authorities-and-commissions/may-19-2026/corporations-authorities-and and extract the YouTube video ID from the embedded player. Video on official @NYSenate titled ''Senate Standing Committee on Corporations, Authorities and Commissions - 05/19/2026'' (confirmed via YouTube search). A 2026-06-03 meeting is listed on the committee page but no video was found for it. Chair Leroy Comrie.'
+    source: https://www.nysenate.gov/issues/authorities-and-commissions
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Crime Victims, Crime and Correction
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/crime-victims-crime-and-correction
+    schedule: https://www.nysenate.gov/committees/crime-victims-crime-and-correction
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=44AC6J3fRIY
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Crime Victims, Crime and Correction - 05/20/2026'', author ''NYSenate''). Caveat: an ''06/03/2026'' video appeared in one search but noembed returned 400 for it (unverifiable/deleted) — newest VERIFIABLE video is 05/20/2026. Newest video on official @NYSenate is ''Senate Standing Committee on Crime Victims, Crime and Correction - 06/03/2026'' (confirmed via YouTube search of the @NYSenate channel). Find the 2026-06-03 Crime Victims, Crime and Correction meeting page on nysenate.gov (via nysenate.gov/events week of 2026-06-01) and extract the YouTube video ID from the embedded player. Chair Julia Salazar.'
+    source: https://www.nysenate.gov/committees/crime-victims-crime-and-correction
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cultural Affairs, Tourism, Parks and Recreation
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/cultural-affairs-tourism-parks-and-recreation
+    schedule: https://www.nysenate.gov/committees/cultural-affairs-tourism-parks-and-recreation
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XlNRLeKotzM
+      captions: captions on the video
+      access: open
+    note: 'Video is the joint meeting of Finance and Cultural Affairs, Tourism, Parks and Recreation (considering nomination of Kathleen Moser, Commissioner of Parks, Recreation & Historic Preservation), titled ''Joint Standing Committee on Finance and Cultural Affairs, Tourism, Parks and Recreation - 06/02/26'' on the official @NYSenate channel (verified via noembed: author NYSenate). A single-committee video ''Senate Standing Committee on Cultural Affairs, Tourism, Parks and Recreation - 05/19/2026'' also exists on @NYSenate. Chair Jose M. Serrano.'
+    source: https://www.nysenate.gov/committees/cultural-affairs-tourism-parks-and-recreation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Disabilities
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/disabilities
+    schedule: https://www.nysenate.gov/issues/disabilities
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CUJTt5Z9Ggg
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Disabilities - 05/11/2026'', author ''NYSenate''). Open https://www.nysenate.gov/calendar/meetings/disabilities/may-11-2026/disabilities-meeting (Disabilities Meeting, 2026-05-11, 709 LOB, 11:30 AM; listed with Archived Video) and extract the YouTube video ID from the embedded player. Video on official @NYSenate titled ''Senate Standing Committee on Disabilities - 05/11/2026'' (confirmed via YouTube search of the channel). Chair Patricia Fahy.'
+    source: https://www.nysenate.gov/issues/disabilities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/education
+    schedule: https://www.nysenate.gov/issues/education
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=aVxt0rCqx0Y
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Education - 05/19/2026'', author ''NYSenate''). Video ID extracted from the nysenate.gov 05/19/2026 meeting page''s embedded player. Open https://www.nysenate.gov/calendar/meetings/may-19-2026/education-meeting (Education Meeting, 2026-05-19, 510 LOB, 10:00 AM; listed with Archived Video) and extract the YouTube video ID from the embedded player. Video on official @NYSenate titled ''Senate Standing Committee on Education - 05/19/2026'' (confirmed via YouTube search of the channel). Chair Shelley Mayer.'
+    source: https://www.nysenate.gov/issues/education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/elections
+    schedule: https://www.nysenate.gov/issues/elections
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XVDORLJEhew
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Elections - 05/20/2026'', author ''NYSenate''). Video ID extracted from the nysenate.gov 05/20/2026 meeting page''s embedded player; the 02/26/2026 meeting was postponed. Newest meeting is 2026-05-20 (123 CAP, 11:00 AM): open https://www.nysenate.gov/calendar/meetings/elections/may-20-2026/elections-meeting and extract the YouTube video ID from the embedded player. A video titled ''Senate Standing Committee on Elections - 02/26/2026'' exists on official @NYSenate (the 02/26/2026 meeting was marked POSTPONED on nysenate.gov). Chair Kristen Gonzalez.'
+    source: https://www.nysenate.gov/issues/elections
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and Internal Governance
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/ethics-and-internal-governance
+    schedule: https://www.nysenate.gov/committees/ethics-and-internal-governance
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=55jEOgJi5G0
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via Invidious frontend search of the official @NYSenate channel (noembed-verified title ''Senate Standing Committee on Ethics and Internal Governance - 04/28/2026'', author ''NYSenate''). Newest video on official @NYSenate is ''Senate Standing Committee on Ethics and Internal Governance - 04/28/2026'' (confirmed via YouTube search of the @NYSenate channel). Find the 2026-04-28 Ethics and Internal Governance meeting page on nysenate.gov (via nysenate.gov/events) and extract the YouTube video ID from the embedded player. Chair Shelley Mayer.'
+    source: https://www.nysenate.gov/committees/ethics-and-internal-governance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/finance
+    schedule: https://www.nysenate.gov/issues/finance
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0hU_33FChXo
+      captions: captions on the video
+      access: open
+    note: 'Video is the joint meeting of Finance, Transportation and Corporations titled ''Joint Senate Standing Committee on Finance, Transportation and Corporations - 06/03/2026'' on the official @NYSenate channel (verified via noembed: author NYSenate; same video used for the NY Senate chamber row). Chair Liz Krueger.'
+    source: https://www.nysenate.gov/issues/finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/health
+    schedule: https://www.nysenate.gov/committees/health
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=GhnNIsX7xio
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/health/may-19-2026/health-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Health - 05/19/2026'', official NYSenate channel. Committee page is the official schedule (lists upcoming events + recent meetings; no separate per-committee agenda index exists). Page location field names only NYS Capitol Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/higher-education
+    schedule: https://www.nysenate.gov/committees/higher-education
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=jeJcIuLYw64
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/higher-education/may-05-2026/higher-education-meeting. Newest listed meeting (May 20, 2026) was POSTPONED and has no video; using the newest meeting with video (May 5, 2026). Video verified via YouTube oEmbed: title ''Senate Standing Committee on Higher Education - 05/05/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only NYS Capitol Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/higher-education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing, Construction and Community Development
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/housing-construction-and-community-development
+    schedule: https://www.nysenate.gov/committees/housing-construction-and-community-development
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=eD24WdddiCQ
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/housing-construction-and-community-development/may-18-2026/housing-construction. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Housing, Construction, and Community Development - 05/18/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only Legislative Office Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/housing-construction-and-community-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/insurance
+    schedule: https://www.nysenate.gov/committees/insurance
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=g0D9l_saYXg
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/insurance/may-18-2026/insurance-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Insurance - 05/18/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only NYS Capitol Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/insurance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Internet and Technology
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/internet-and-technology
+    schedule: https://www.nysenate.gov/committees/internet-and-technology
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=yyVJrOqsnxg
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/internet-and-technology/may-21-2026/internet-and-technology-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Internet and Technology - 05/21/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/internet-and-technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Investigations and Government Operations
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/investigations-and-government-operations
+    schedule: https://www.nysenate.gov/committees/investigations-and-government-operations
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CA434Tp5t_k
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/investigations-and-government-operations/may-18-2026/investigations-and. Newest listed meeting (June 2, 2026) was a JOINT meeting with the Finance Committee (''Joint Standing Committee on Finance Investigations and Government Operations'') — not this committee''s own recording; using the newest committee-only meeting (May 18, 2026). Video verified via YouTube oEmbed: title ''Senate Standing Committee on Investigations and Government Operations - 05/18/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only Legislative Office Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/investigations-and-government-operations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/judiciary
+    schedule: https://www.nysenate.gov/committees/judiciary
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=A1evdB0nD7g
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/judiciary/june-03-2026/judiciary-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Judiciary - 06/03/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/labor
+    schedule: https://www.nysenate.gov/committees/labor
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wyT5XkQAHvM
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/labor/may-20-2026/labor-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Labor - 05/20/2026'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only NYS Capitol Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/labor
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Libraries
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/libraries
+    schedule: https://www.nysenate.gov/committees/libraries
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=c7lKGgR6HVg
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/libraries/april-28-2026/libraries-meeting. Video verified via YouTube oEmbed: title ''Senate Standing Committee on Libraries - 04/28/2026'', official NYSenate channel. (Embed uses youtu.be format on the meeting page.) Committee page is the official schedule (no separate agenda index). Page location field names only Legislative Office Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/libraries
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/mental-health
+    schedule: https://www.nysenate.gov/committees/mental-health
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=PQxIRNliK5k
+      captions: could not tell
+      access: open
+    note: 'Meeting page: https://www.nysenate.gov/calendar/meetings/mental-health/may-21-2025/mental-health-meeting. Committee''s newest listed meeting is 2025-05-21 (only two meetings listed on the committee page; none in 2026). Video verified via YouTube oEmbed: title ''Senate Standing Committee on Mental Health - 05/21/2025'', official NYSenate channel. Committee page is the official schedule (no separate agenda index). Page location field names only Legislative Office Building (no room). No transcript found on the meeting page; caption status could not be verified via text methods (YouTube watch page rate-limited), so O=''could not tell''.'
+    source: https://www.nysenate.gov/committees/mental-health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: New York City Education
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/new-york-city-education
+    schedule: https://www.nysenate.gov/committees/new-york-city-education
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=p8MQ3sypQ4A
+      captions: could not tell
+      access: open
+    note: Committee page verified under this name; chair John C. Liu; meetings listed May 19 2026 (latest), May 27 2025, May 21 2024. Video is this committee's own recording on the official @NYSenate YouTube channel (title names committee + date; 6:15, 60 views); found via Invidious search of the official channel since nysenate.gov meeting pages need JS for the video block.
+    source: https://www.nysenate.gov/committees/new-york-city-education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Procurement and Contracts
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/procurement-and-contracts
+    schedule: https://www.nysenate.gov/committees/procurement-and-contracts
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=iNaL6lDQgUc
+      captions: could not tell
+      access: open
+    note: Committee page verified; chair Jeremy J. Zellner in 2026 (Jeremy Cooney chaired through 2025 per official news). Latest meeting May 18 2026, 123 CAP, 3:30 PM per official issues page; meeting page https://www.nysenate.gov/calendar/meetings/procurement-and-contracts/may-18-2026/procurement-and-contracts-meeting. Video on official @NYSenate, title names committee + date (6:04, 33 views).
+    source: https://www.nysenate.gov/committees/procurement-and-contracts
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Racing, Gaming and Wagering
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/racing-gaming-and-wagering
+    schedule: https://www.nysenate.gov/committees/racing-gaming-and-wagering
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CIg5aMS20V4
+      captions: could not tell
+      access: open
+    note: Committee page verified; chair Joseph P. Addabbo Jr.; meetings May 20 2026 (latest), Mar 17 2026, Feb 10 2026. Video on official @NYSenate, title names committee + date (5:27, 60 views). Legacy 'nysenateuncut' channel results excluded (not the current official channel per wave-1 rule).
+    source: https://www.nysenate.gov/committees/racing-gaming-and-wagering
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/rules
+    schedule: https://www.nysenate.gov/committees/rules
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=LvOr_d0Kf_8
+      captions: could not tell
+      access: open
+    note: Committee page verified; chair Andrea Stewart-Cousins; meetings listed Jun 5 / Jun 4 / Jun 3 / Jun 2 / Jun 1 2026. No video found for the Jun 5 2026 meeting; newest posted video is Jun 4 2026 (8:14, 76 views; a second '10:30 PM' video was also posted that day). Official @NYSenate channel, title names committee + date.
+    source: https://www.nysenate.gov/committees/rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Resources Legislative Commission
+    still_meets: renamed (new name in Notes)
+    url: https://www.nysenate.gov/newsroom/press-releases/2025/rachel-may/commission-rural-resources-releases-2025-2026-nys-budget
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=3Nku2ZpwKno
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name is ''Legislative Commission on Rural Resources'' — a JOINT Senate-Assembly commission (chairs Sen. Rachel May + AM Anna Kelles; active: FY 2025-26 budget summary Jun 2025, Winter 2026 newsletter), not a Senate-only committee. No dedicated nysenate.gov committee page (committees/ URL timed out; issues/rural-resources 404s); H is the official press release confirming the commission. Newest video on official @NYSenate is the commission''s 2020-02-25 public hearing (3:03:56); stopped posting video after 2020-02-25.'
+    source: https://www.nysenate.gov/newsroom/press-releases/2025/rachel-may/commission-rural-resources-releases-2025-2026-nys-budget
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Majority Task Force on Diversity in the Judiciary
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/senators/jamaal-bailey/about
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Task force confirmed active under this exact name via official nysenate.gov senator bio pages (Sen. Bailey about page; also listed on Sen. Parker official press releases). No dedicated nysenate.gov committee page (committees/ slug 404s); no meetings or hearings listed anywhere on nysenate.gov; no videos of this task force on the official @NYSenate YouTube channel (Invidious search of the official channel returns nothing relevant). H is the official bio page confirming membership. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.nysenate.gov/senators/jamaal-bailey/about
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Majority Task Force on Minority and Women-Owned Business Enterprises
+    still_meets: 'yes'
+    url: https://www.NYSenate.gov/newsroom/press-releases/2025/kevin-s-parker/senator-kevin-parker-calls-immediate-restoration-us
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Task force confirmed active under this exact name via official nysenate.gov pages (Sen. Parker press releases list it among his standing committee assignments; also on Sen. Ramos/Gounardes bios). No dedicated nysenate.gov committee page; no meetings or hearings listed; no videos of this task force on the official @NYSenate YouTube channel. H is an official nysenate.gov press release confirming the task force. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.NYSenate.gov/newsroom/press-releases/2025/kevin-s-parker/senator-kevin-parker-calls-immediate-restoration-us
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Senate Opioids, Addiction and Overdose Prevention Task Force
+    still_meets: renamed (new name in Notes)
+    url: https://www.nysenate.gov/senators/jamaal-bailey/about
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=2DN9qemdcC4
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name is ''Joint Senate Task Force on Opioids, Addiction and Overdose Prevention'' (per Sen. Bailey official nysenate.gov bio; video titles read ''Joint Senate Task Force on Opioids, Addiction and Overdose''). No dedicated nysenate.gov committee page; H is the official bio confirming it. Newest video on official @NYSenate: ''New York State Senate Joint Task Force on Opioids, Addiction and Overdose - 10/20/21'' (5:23:13, 745 views); stopped posting video after 2021-10-20.'
+    source: https://www.nysenate.gov/senators/jamaal-bailey/about
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Services
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/social-services
+    schedule: https://www.nysenate.gov/committees/social-services
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=lyCBvr4GTxk
+      captions: could not tell
+      access: open
+    note: Committee page verified; chair Roxanne J. Persaud; meetings May 12 2026 (latest), Apr 20 2026, Feb 10 2026. Video on official @NYSenate, title names committee + date (7:27, 47 views). Legacy 'nysenateuncut' and third-party 'Digital Democracy' re-uploads excluded.
+    source: https://www.nysenate.gov/committees/social-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Native American Relations
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/committees/state-native-american-relations
+    schedule: https://www.nysenate.gov/committees/state-native-american-relations
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page exists under this name (chair Joseph P. Addabbo Jr.) but the committee is dormant: latest listed events are a 2013-04-15 summit and a 2011-09-21 public hearing. No videos on the official @NYSenate channel; the only videos found are 2011/2013 items on the legacy ''nysenateuncut'' channel, excluded per the wave-1 impostor/legacy-channel rule. J/L = none found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.nysenate.gov/committees/state-native-american-relations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://nysenate.gov/issues/transportation
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0hU_33FChXo
+      captions: could not tell
+      access: open
+    note: Committee still meets under this name (2026 session). Video is the joint Finance/Transportation/Corporations committee meeting of 2026-06-03 -- the Transportation committee's own meeting, held jointly (playback verified in wave-1 browser check). No standalone 2026 Transportation committee meeting video found on nysenate.gov; the issues page's Latest Transportation Video section was empty on 2026-10-17. Archive = chamber archive (nysenate.gov/events; official YouTube @NYSenate).
+    source: https://nysenate.gov/issues/transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Homeland Security and Military Affairs
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/issues/veterans
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=-cqL5Zd-FK8
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: the committee meeting page on nysenate.gov (https://www.nysenate.gov/calendar/meetings/veterans-homeland-security-and-military-affairs/june-02-2026/veterans-homeland) shows an ARCHIVED VIDEO YouTube embed titled "Joint Standing Committee on Finance - Veterans Homeland Security and Military Affairs - 06/02/26" — a genuine committee-meeting recording (joint Finance/Veterans committee, considering the Division of Homeland Security & Emergency Services commissioner nomination), not the senator press video excluded during text research. Most recent of the 2026 meetings (2/3, 3/17, 4/28, 5/18, 6/2). open the committee page https://www.nysenate.gov/committees/veterans-homeland-security-and-military-affairs (JS-rendered) and check the 2026 meeting pages (2/3, 3/17, 4/28, 5/18, 6/2 — agendas/votes exist, no Archived Video markers visible via text) for any archived committee-meeting video; capture single watch URL + date. Text-method check 2026-10-17: the nysenate.gov issues page''s ''Latest Veterans Video'' (IktuOQbfS9E) is a senator press video (''Sen. Helming Proposes Eliminating Sporting License Fees for Honorably Discharged Disabled Veterans''), NOT a committee meeting — excluded per the own-recording rule. open https://www.nysenate.gov/issues/veterans and confirm the ''Latest Veterans Video'' (currently https://www.youtube.com/watch?v=IktuOQbfS9E) is a Veterans, Homeland Security and Military Affairs committee meeting -- record its title and meeting date, set M to that date, and check captions for O. Committee met 2/3, 3/17, 4/28, 5/18 and 6/2 in 2026 with agendas/votes posted on nysenate.gov but no ''Archived Video'' markers on the meeting pages retrievable via text (2026-10-17 check). Archive = chamber archive.'
+    source: https://www.nysenate.gov/issues/veterans
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Women's Issues
+    still_meets: 'yes'
+    url: https://www.nysenate.gov/calendar/meetings/womens-issues/february-25-2026/womens-issues-meeting
+    schedule: https://www.nysenate.gov/events
+    video:
+      platform: same as the chamber's archive
+      example: https://youtu.be/S-w8QgQjMxY
+      captions: could not tell
+      access: open
+    note: Stopped posting video after 2024-05-15 -- the 2024-05-15 committee meeting is the newest archived video found; the 2026-02-25 meeting page shows no archived video via text. Committee still meets under this name in the 2026 session (Sen. Lea Webb, chair). Archive = chamber archive (nysenate.gov/events; official YouTube @NYSenate).
+    source: https://www.nysenate.gov/calendar/meetings/womens-issues/february-25-2026/womens-issues-meeting
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.nysenate.gov/calendar/meetings/finance/june-03-2026/finance-meeting
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Service Commission, staffed by the Department of Public Service (DPS)
+  kind: utility commission
+  url: https://dps.ny.gov/
+  holds_meetings: 'yes'
+  calendar: https://dps.ny.gov/public-service-commission-sessions
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://dps.ny.gov/past-dps-events?f%5B0%5D=event_filter_term_block%3A106&page=0
+    example: https://www.youtube.com/watch?v=6p4vkVX7hYk
+    status: found
+  hearings_video:
+    url: https://dps.ny.gov/calendar-hearings-0
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/channel/UCY-VjX78sdCqyAqepg9-FzQ
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCY-VjX78sdCqyAqepg9-FzQ
+  captions: captions and a written transcript
+  download: 'no'
+  archive_from: '2018-01-18'
+  live: https://dps.ny.gov/public-service-commission-sessions
+  access: open
+  note: The old webcast archive page referenced in hearing notices (dps.ny.gov/Webcasts.html) now returns a 404; webcasts have moved to YouTube, embedded one-per-session on each session's event page. The sessions page states 'Webcasts with Closed Captioning will be available within 5-days after the event is over' and that each past session page includes agenda, transcript and video. Sessions are monthly (Oct 15, Nov 19, Dec 17, 2026 upcoming). Session agendas (final and consent) list matter/case numbers. Links verified via curl text fetch only; video playback was not verified in a browser.
+  source: https://dps.ny.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: New York Senate Open Legislation API v3 (legislation.nysenate.gov/api/3)
+  kind: official API
+  carries: Bills and resolutions (Senate and Assembly; 2009 forward per the project, not verified here), Senate calendars and agendas, committees, the consolidated NYS Laws, Senate floor and hearing transcripts, members, aggregate updates and search.
+  key: free key, self sign-up
+  terms: 'Docs: ''You will need to sign up for a free API key''. No formal terms or rate limits stated on the docs page.'
+  url: https://legislation.nysenate.gov/static/docs/html/index.html
+  example: https://legislation.nysenate.gov/api/3/bills/2025/S1?key=YOUR_KEY
+  kept_up: nysenate/OpenLegislation repo pushed 2026-10-06, 552 stars, license NOASSERTION; docs page last modified 2025-04-10.
+  note: 2026-10-14 GET /api/3/bills/2025 and /api/3/laws with no key returned 401 JSON 'A valid API key is needed' (service is up). Not called with a key.
+  source: https://legislation.nysenate.gov/static/docs/html/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: New York Senate Open Legislation agendas and calendars
+  kind: official API
+  carries: Senate agendas, committee meeting notices, calendars and hearing transcripts.
+  key: free key, self sign-up
+  url: https://legislation.nysenate.gov/static/docs/html/index.html
+  example: https://legislation.nysenate.gov/api/3/agendas/2026?key=YOUR_KEY
+  kept_up: Repo pushed 2026-10-06.
+  note: 2026-10-14 not called (needs a key); NY API answered 401 without one.
+  source: https://legislation.nysenate.gov/static/docs/html/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: 'New York State open data (Socrata): campaign finance and lobbying'
+  kind: official API
+  carries: Campaign finance disclosure reports from 1999 (e9ss-239a), lobbyist and client registrations and bimonthly reports from 2019 (se5j-cmbb, t9kf-dqbc, 8bmh-tuz3).
+  terms: NY open data terms; Socrata app token optional.
+  url: https://data.ny.gov/
+  example: https://data.ny.gov/resource/e9ss-239a.json?$limit=5
+  kept_up: Campaign finance updated 2026-10-14; lobbying files July 2026.
+  note: 2026-10-14 GET e9ss-239a.json 200 JSON; se5j-cmbb.json 200 JSON.
+  source: https://data.ny.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: New York State Register (Department of State weekly PDF)
+  kind: official bulk download
+  carries: The page links the latest ten issues; each is one PDF of about 90 pages. DOS offers GovDelivery email sign-up (NYSDOS). No feed was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: dos.ny.gov: robots.txt allows this path.'
+  url: https://dos.ny.gov/state-register
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://dos.ny.gov/state-register returned 200 (75825 bytes).
+  source: https://dos.ny.gov/state-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: 'NY Senate Open Legislation API: consolidated laws (api/3/laws)'
+  kind: official API
+  carries: 134 laws (consolidated, unconsolidated, court acts, rules); GET /api/3/laws/{lawId}?full=true returns a law's whole tree with text, and date= gives past versions.
+  key: free key, self sign-up
+  terms: API answers 401 'A valid API key is needed'; the code is GPL/BSD licensed (github nysenate/OpenLegislation).
+  url: https://legislation.nysenate.gov/static/docs/html/laws.html
+  example: https://legislation.nysenate.gov/api/3/laws?limit=2
+  kept_up: Docs page Last-Modified 2026-05-22; repo pushed 2026-10-06.
+  note: 2026-10-14 GET example_call returned 401 (application/json); not called with a key (never use a key)
+  source: https://legislation.nysenate.gov/static/docs/html/laws.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: 'NY Open Data: Utility Base Rate Change, Delivery Rates Beginning 1998 (data.ny.gov ddrw-g9a6)'
+  kind: open dataset
+  carries: 'Socrata dataset from the NY Public Service Commission: company, electric or gas, case number, date effective, change in dollars and percent, comment (for example CASE 22-E-0317, NYSEG, 1 Jul 2025, +$52.6 million). Last updated 29 Jul 2026. Similar NY datasets cover customer service and typical bills.'
+  terms: 'NY Open Data terms of use; no key needed (a Socrata app token is optional). Robots check 14 Oct 2026: data.ny.gov: robots.txt allows this path; asks for a 1 second pause between requests.'
+  url: https://data.ny.gov/d/ddrw-g9a6
+  example: https://data.ny.gov/resource/ddrw-g9a6.json?$limit=2
+  kept_up: Updated 2026-07-29
+  note: 2026-10-14 GET of the JSON and of /api/views/ddrw-g9a6.json returned 200.
+  source: https://data.ny.gov/d/ddrw-g9a6
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: New York DPS Document and Matter Management (DMM) data services
+  kind: undocumented JSON on an official site
+  carries: 'The results pages call two JSON services: matters opened since a date and documents filed in a window (about 1,800 documents, 7 MB, for 15 days). DMM emails subscribers when a filing is made in a case (Subscribe to Service List) or when new cases matching criteria start (New Cases); both need a NY.gov ID.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: documents.dps.ny.gov: no robots.txt (HTTP 404).'
+  url: https://documents.dps.ny.gov/public/common/search.html
+  example: https://documents.dps.ny.gov/public/CaseMaster/MatterExternal/17-02256?MC=1&SDF=10%2F12%2F2026
+  kept_up: Returned matters opened 12 to 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://documents.dps.ny.gov/public/common/search.html returned 200 (64402 bytes). GET above returned 200 application/json, 18 KB.
+  source: https://documents.dps.ny.gov/public/common/search.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

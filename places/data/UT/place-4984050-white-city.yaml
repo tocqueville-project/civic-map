@@ -1,0 +1,53 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ut/place-4984050
+name: White City
+kind: city
+state: UT
+county_id: us-ut/county-49035
+census:
+  geoid: '4984050'
+  cog_id: '248444'
+  gnis: 02708950
+  census_name: White City city
+  cog_name: CITY OF WHITE CITY
+  lsad: '25'
+  funcstat: A
+  population: 5146
+  population_year: 2025
+  lat: 40.568742
+  lon: -111.862641
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://whitecity.utah.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes:
+- what: code of ordinances
+  url: https://whitecity.municipalcodeonline.com/
+  host: municipal code online
+  source: https://whitecity.municipalcodeonline.com/book?type=ordinances
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current code.
+boards: []
+agendas:
+  url: https://whitecity.utah.gov/council-meeting
+  platform: own site
+  access: open
+  source: https://whitecity.utah.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

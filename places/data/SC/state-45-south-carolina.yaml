@@ -1,0 +1,610 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-sc
+name: South Carolina
+kind: state
+state: SC
+census:
+  geoid: '45'
+law:
+- what: statutes
+  name: South Carolina Code of Laws
+  publisher: South Carolina Legislative Services Agency
+  url: https://www.scstatehouse.gov/code/statmast.php
+  contents: https://www.scstatehouse.gov/code/statmast.php
+  unit: chapter as one HTML page (Word version also linked per chapter)
+  link_pattern: https://www.scstatehouse.gov/code/title{TITLE}.php for the title page; chapters at https://www.scstatehouse.gov/code/t{TITLE}c{CHAPTER}.php — TITLE = title number, CHAPTER = chapter number zero-padded to 3 digits
+  example: https://www.scstatehouse.gov/code/t49c033.php
+  pages: ~63 titles
+  format: HTML (+Word)
+  current_through: 2025 Session
+  bulk:
+    status: none found
+    format: HTML, one page per title (65 titles); current through the 2025 Session — no exact date shown
+  terms:
+    text: 'Disclaimer at https://www.scstatehouse.gov/code/statmast.php: ''The South Carolina Code, consisting only of Code text, numbering, history, and Effect of Amendment, Editor''s, and Code Commissioner''s notes may be copied from this website at the reader''s expense and effort without need for permission.'' Archived official versions add a commercial restriction: ''The State of South Carolina owns the copyright to the Code of Laws of South Carolina, 1976... may not be reproduced in whole or in part in any form or for inclusion in any material which is offered for sale or lease without the express written permission of the Chairman of the South Carolina Legislative Council or the Code Commissioner'' (https://www.scstatehouse.gov/Archives/CodeofLaws2002/t02c011.php). No separate terms-of-use page found.'
+    url: 'https://www.scstatehouse.gov/code/statmast.php:'
+  note: The site's own disclaimer says the website version is NOT official — the official Code is the print annotated edition. First example = Title 49 chapter 33;
+  source: https://www.scstatehouse.gov/code/statmast.php
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-sc/code
+    sections: 31531
+    current_to: Legislative Services Agency chapter pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: South Carolina Code of Regulations
+  publisher: South Carolina Legislative Services Agency
+  url: https://www.scstatehouse.gov/coderegs/statmast.php
+  contents: https://www.scstatehouse.gov/coderegs/statmast.php
+  unit: chapter as one PDF/Word file
+  link_pattern: https://www.scstatehouse.gov/getfile.php?TYPE=CODEOFREGS&CHAPTER={CHAPTER} — CHAPTER = regulation chapter number as listed on the TOC
+  pages: ~120 chapters
+  format: PDF/Word
+  current_through: State Register Volume 50, Issue 3, effective March 27, 2026
+  bulk:
+    status: none found
+    format: Word/PDF per chapter (~140 chapters); current through State Register Volume 50, Issue 3, effective 2026-03-27
+  terms:
+    text: 'Disclaimer at https://www.scstatehouse.gov/code/statmast.php: ''The South Carolina Code, consisting only of Code text, numbering, history, and Effect of Amendment, Editor''s, and Code Commissioner''s notes may be copied from this website at the reader''s expense and effort without need for permission.'' Archived official versions add a commercial restriction: ''The State of South Carolina owns the copyright to the Code of Laws of South Carolina, 1976... may not be reproduced in whole or in part in any form or for inclusion in any material which is offered for sale or lease without the express written permission of the Chairman of the South Carolina Legislative Council or the Code Commissioner'' (https://www.scstatehouse.gov/Archives/CodeofLaws2002/t02c011.php). No separate terms-of-use page found.'
+    url: 'https://www.scstatehouse.gov/code/statmast.php:'
+  blocks: chapter files are binary PDF/Word via getfile.php; the tooling returned no extractable text and must not be retried — content unrecoverable with the text-fetch tool
+  note: TOC page opened and verified (lists chapters with title/part). Per-chapter file URLs follow the getfile.php pattern above, but the two example fetches returned no readable content, so examples could not be verified.
+  source: https://www.scstatehouse.gov/coderegs/statmast.php
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-sc/regs
+    sections: 6939
+    current_to: Legislative Services Agency's Code of Regulations chapter files as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of South Carolina
+  url: https://www.scstatehouse.gov/scconstitution/SCConstitution.pdf
+  source: https://www.scstatehouse.gov/scconstitution/SCConstitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-sc/const
+    sections: 213
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: South Carolina State Register (Legislative Council monthly PDF)
+  url: https://www.scstatehouse.gov/state_register.php
+  source: https://www.scstatehouse.gov/state_register.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.scstatehouse.gov/
+  schedule: https://www.scstatehouse.gov/meetings.php?chamber=H&archiveweek=1
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseRegulationsAndAdministrativeProceduresCommittee
+    example: https://www.scstatehouse.gov/video/archives.php?key=16536&part=1
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.scetv.org/news/live-streams
+    example: https://www.youtube.com/watch?v=BxTrposaF7Q
+    status: found
+  organized: one recording per day
+  find_one: On scstatehouse.gov, open a committee's page and click its 'Video Archives' listing to find dated meeting videos; each plays at video/archives.php?key=N&part=1 (e.g., House Judiciary Constitutional Laws Subcommittee on H.5683/H.5684, 2026-05-08, at archives.php?key=16536&part=1). For floor sessions, SCETV's 'State House Today' posts one YouTube video per session day (e.g., 2026-05-26 at youtube.com/watch?v=BxTrposaF7Q).
+  youtube: https://www.youtube.com/@scetvnews
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2022-02-03'
+  live: https://www.scstatehouse.gov/video/schedule.php
+  access: open
+  note: 'K/P: South Carolina ETV (SCETV), the state''s public educational broadcasting network, which the legislature site links for streaming; per SCETV, in collaboration with the Legislative Services Agency it livestreams daily activity from the House and Senate chambers, four Senate committee rooms and 15 House committee rooms, and archives committee meetings. J=yes: schedules list bills (e.g., ''Full Judiciary Committee on H.3021, H.3049...'') and agendas are posted. Y=yes: each archive entry on scstatehouse.gov has a ''Download Video'' icon linking to video.scstatehouse.gov. Z: oldest dated archive seen on the House Regulations committee page (2022-02-03); committee pages move items older than two years to committee archive pages. W: no RSS/podcast feed of recordings found; the South Carolina Lede is a weekly news podcast, not a recordings feed. R is SCETV''s full-day ''State House Today'' broadcast covering both chambers'' sessions. No impostor channels encountered.'
+  committees:
+  - name: Agriculture, Natural Resources and Environmental Affairs
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseAgriculture/
+    schedule: https://www.scstatehouse.gov/CommitteeInfo/HouseAgriculture/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16520&part=1
+      captions: could not tell
+      access: open
+    note: 'Verified on official SC legislature site: committee page lists ''Scheduled Meetings'' and ''Video Archives'' (subcommittee videos included there). SCETV (SC''s public broadcasting network, linked from the legislature site) livestreams and archives legislature committee meetings; SCETV named here per job rule. Newest full-committee recording: Agriculture, Natural Resources and Environmental Affairs Committee, Tuesday May 5, 2026 (0:13:33); archive page title names the committee and date and plays at the given archives.php link. ''Scheduled Meetings as of 10/17/2026: No scheduled meetings found.'' Download Video icon on the committee page links each archive entry to video.scstatehouse.gov.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseAgriculture/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Commerce and Industry
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseLCI/
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16469&part=1
+      captions: could not tell
+      access: open
+    note: 'SCETV is the state''s public-affairs TV network linked from scstatehouse.gov; per chamber row it streams and archives House committee meetings. Newest meeting on the committee''s Video Archives listing: L.C.I. Real Estate Subcommittee, 2026-05-06 (Blatt Room 403); newest full committee meeting 2026-04-30. Archive page header names ''House Labor, Commerce and Industry Committee Video Archives'' (South Carolina Legislature). Each entry has a Download Video icon linking to video.scstatehouse.gov.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseLCI/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Public Works
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseEducation
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16532&part=1
+      captions: could not tell
+      access: open
+    note: 'SCETV (South Carolina ETV, state''s public-affairs TV network linked from scstatehouse.gov) streams/archives House committee meetings. Newest meeting on the committee''s Video Archives listing: E.P.W. Full Committee, 2026-05-07, Blatt Room 433; archive page header names ''House Education and Public Works Committee Video Archives''. Each entry has a Download Video icon (video.scstatehouse.gov).'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseEducation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseEthicsCommittee
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16629&part=1
+      captions: could not tell
+      access: open
+    note: 'SCETV (South Carolina ETV, state''s public-affairs TV network linked from scstatehouse.gov) streams/archives House committee meetings. Newest meeting on the committee''s Video Archives listing: House Legislative Ethics Committee, 2026-08-11, Blatt Room 516 (''Immediately upon adjournment of the House''). Page''s official name is ''House Legislative Ethics Committee'' (index lists it as ''Ethics'', matching sheet). Each entry has a Download Video icon (video.scstatehouse.gov).'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseEthicsCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php
+    schedule: https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Name verified on official page ('Interstate Cooperation Committee', House Members/Senate Members). The committee's 'Video Archives' section is empty and its committee archives page has no entries ('Information will be posted on this page as it is archived'). 'Scheduled Meetings as of 10/17/2026' shows none. Committee page serves as its own schedule link (I). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Invitations and Memorial Resolutions
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseInvitations
+    schedule: https://www.scstatehouse.gov/CommitteeInfo/HouseInvitations
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Name verified on official page. Committee page explicitly states 'No archives available.' under Video Archives and 'No scheduled meetings found.'; its committee archives page is empty. Committee page serves as its own schedule link (I). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseInvitations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseJudiciaryCommittee
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16548&part=1
+      captions: could not tell
+      access: open
+    note: 'SCETV (South Carolina ETV, state''s public-affairs TV network linked from scstatehouse.gov) streams/archives House committee meetings; chairman''s message confirms ''Our meetings stream online and are archived on the General Assembly''s website.'' Newest meeting on the committee''s Video Archives listing: Judiciary Constitutional Laws Subcommittee on H.3039, 2026-05-13, Blatt Room 516. Each entry has a Download Video icon (video.scstatehouse.gov).'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseJudiciaryCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseLegislativeOversightCommittee
+    schedule: https://www.scstatehouse.gov/CommitteeInfo/HouseLegislativeOversightCommittee
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16655&part=1
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official current name is ''Government Efficiency and Legislative Oversight Committee'' (page title); committeeinfo.php index also lists it under this name. SCETV (South Carolina ETV, state''s public-affairs TV network linked from scstatehouse.gov) streams/archives meetings. Newest meeting on the committee''s Video Archives listing: Economic Development, Transportation and Natural Resources Subcommittee, 2026-10-09, Blatt Room 427. Next meeting scheduled Friday 2026-10-23, 10:30am, Blatt Room 110, with ''Agenda Available''. Each entry has a Download Video icon (video.scstatehouse.gov).'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseLegislativeOversightCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medical, Military, Public and Municipal Affairs
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/House3MCommittee
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16498&part=1
+      captions: could not tell
+      access: open
+    note: 'SCETV (South Carolina ETV, state''s public-affairs TV network linked from scstatehouse.gov) streams/archives House committee meetings. Newest meeting on the committee''s Video Archives listing: 3-M Full Committee on S.160, S.453, S.695, S.819, S.868 and S.894, 2026-05-05, Blatt Room 427; archive page header names ''House Medical, Military, Public and Municipal Affairs Committee Video Archives''. Each entry has a Download Video icon (video.scstatehouse.gov).'
+    source: https://www.scstatehouse.gov/CommitteeInfo/House3MCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Operations and Management
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseO&MCommittee
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Name verified on official page. Committee page lists members only with no Video Archives entries (an older crawl shows an empty 'Video Archives' section) and its committee archives page states 'Information will be posted on this page as it is archived' with no entries. No videos posted by this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseO&MCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulations, Administrative Procedures, Artificial Intelligence and Cybersecurity
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseRegulationsAndAdministrativeProceduresCommittee
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16314&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry on the committee''s Video Archives listing: 2026-04-02 ''Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity Committee'' (39:09); download .mp4 names the committee. Listing shows subcommittee meetings too (e.g., 2026-03-31 Education and Administrative Subcommittee). Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseRegulationsAndAdministrativeProceduresCommittee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseRules
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16524&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry: 2026-05-06 ''House Rules Committee'' (0:07:48); download .mp4 names the committee. The Video Archives listing also carries older ''Rules Review Committee'' entries (2022), which are a different body and were excluded. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseRules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/HouseWaysandMeans
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=H
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16531&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry: 2026-05-07 ''Full Ways and Means Committee'' (0:05:46); download .mp4 names the committee. Listing includes subcommittee meetings (e.g., Revenue Policy Legislative Subcommittee, Property Tax Subcommittee). Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/HouseWaysandMeans
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.scetv.org/scstatehouse
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.scstatehouse.gov/
+  schedule: https://www.scstatehouse.gov/meetings.php?chamber=B
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.scstatehouse.gov/meetings.php?chamber=B
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: other (say how in Notes)
+  find_one: Use the Joint Committee Meeting Schedule (meetings.php?chamber=B); recent joint hearings are listed with live-broadcast status (e.g., Joint Citizens and Legislative Committee on Children 2026-10-14, Public Utilities Review Committee 2026-10-15, Joint Bond Review Committee 2026-10-06). SCETV carries the streams and archives select meetings on scetv.org.
+  youtube: https://www.youtube.com/@scetvnews
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://www.scstatehouse.gov/video/schedule.php
+  access: open
+  note: 'NEEDS_BROWSER: archive URL for a recent joint committee hearing (e.g., Joint Citizens and Legislative Committee on Children 2026-10-14 or Public Utilities Review Committee 2026-10-15) -- SCETV''s archive listing at scetv.org/news/live-streams is JS-rendered. T=''other'': joint committee meetings are broadcast live via SCETV per the joint schedule''s ''Scheduled for Live Broadcast'' notes; archive organization could not be determined via text. Z=''live only'' is the closest allowed value; SCETV archives may exist on its JS platform. K: South Carolina ETV (SCETV). No impostor channels encountered.'
+  source: https://www.scstatehouse.gov/meetings.php?chamber=B
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.scstatehouse.gov/
+  schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.scstatehouse.gov/meetings.php?chamber=S
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.scetv.org/news/live-streams
+    example: https://www.youtube.com/watch?v=BxTrposaF7Q
+    status: found
+  organized: one recording per day
+  find_one: The Senate meeting schedule (meetings.php?chamber=S) lists each meeting with its live-broadcast status ('Scheduled for Live Broadcast'); SCETV streams and archives select Senate committee meetings on scetv.org. For floor sessions, use SCETV's 'State House Today' one-video-per-day YouTube archive (e.g., 2026-05-26 at youtube.com/watch?v=BxTrposaF7Q).
+  youtube: https://www.youtube.com/@scetvnews
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-05-19'
+  live: https://www.scstatehouse.gov/video/schedule.php
+  access: open
+  note: 'NEEDS_BROWSER: locate a specific recent Senate committee-hearing archive URL -- SCETV archives Senate committee meetings at scetv.org/news/live-streams but that listing page is JS-rendered and no dated archive URL could be extracted via text. Senate committee pages on scstatehouse.gov list only special-event videos under ''Video Archives'' (e.g., State of the DOT/Port), not dated regular hearings. K: South Carolina ETV (SCETV); per SCETV, four Senate committee rooms are wired for HD web streaming via its partnership with the Legislative Services Agency. Z: oldest ''State House Today'' video seen in the scetv.org listing (May 19, 2026). No impostor channels encountered.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senateagri.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      url: https://www.scstatehouse.gov/CommitteeInfo/senateagri.php
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams -- locate one dated archived Senate Agriculture and Natural Resources committee hearing (single playable URL + date), also check https://www.youtube.com/@scetvnews. SCETV (South Carolina ETV, the state''s public-affairs TV network linked from scstatehouse.gov) streams and archives select Senate committee meetings per chamber row 72, but its listing page is JS-rendered and no dated archive URL was text-extractable. The Senate committee page on scstatehouse.gov has an empty ''Video Archives'' section and ''Scheduled Meetings'' shows none; its committee archives page is also empty (only a 2014 listening-sessions link). SC Policy Council (2025) confirms this committee maintained a perfect streaming record in 2025, so SCETV archives exist. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page lists its recordings under Video Archives (39 listed; newest Tuesday, April 28, 2026 10:00am, https://www.scstatehouse.gov/video/archives.php?key=16451&part=1). The Legislature''s own transcript of each recording is open at https://rest.scstatehouse.gov/api/v1/transcripts/<key>-<part>.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senateagri.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatebanking.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16138&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry on the committee''s Video Archives listing: 2026-03-11 ''Banking and Insurance Committee on 342, 830, 851''; download .mp4 names the committee. Senate committee pages DO list dated regular hearings in Video Archives (contrary to wave-1 chamber note, which predates this check). Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatebanking.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Penology
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatecorrections.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16495&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry: 2026-05-07 ''Senate Corrections Committee''; download .mp4 names the committee. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatecorrections.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senateeducation.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16447&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest Senate Education Committee meeting: 2026-04-29 ''Senate Education Committee on Doc. No. 5403 and Appointments''; download .mp4 names the committee. Note: the page''s newest dated entry (2026-08-05, ''ESTF Advisory Panel'') is not the Education Committee itself and was excluded per the impostor/own-meeting rule. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senateeducation.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senateethics.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=3164&part=1
+      captions: could not tell
+      access: open
+    note: 'Stopped posting video after 2014-05-14. The committee''s Video Archives listing holds only 3 entries: 2014-05-14 ''Senate Ethics Committee Public Hearing on Robert Ford'' (newest), 2013-05-31 and 2013-05-30 ''Senate Ethics Committee Hearing''; download .mp4 names the committee. Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senateethics.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Family and Veterans' Services
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatefvs.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16419&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry: 2026-05-06 ''Family & Veterans Services Committee - Appointments and on 1043, 3510''; download .mp4 names the committee. Listing includes subcommittee meetings (Veterans Affairs, Child Welfare, Human Services). Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatefvs.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatefinance.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16497&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest Senate Finance Committee meeting: 2026-05-05 ''Senate Finance Committee'' (12:15pm); download .mp4 names the committee. Note: the committee page''s Video Archives aggregates other bodies'' videos with newer dates (e.g., 2026-10-08 Special Committee on Growth, 2026-10-06 Joint Bond Review Committee) - these are not Senate Finance Committee meetings and were excluded. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatefinance.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fish, Game and Forestry
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatefish.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16294&part=1
+      captions: could not tell
+      access: open
+    note: 'Archive hosted by South Carolina ETV (SCETV) in partnership with the Legislative Services Agency. Newest entry: 2026-04-01 ''Fish, Game and Forestry Committee''; download .mp4 names the committee. Room not shown in archive listing.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatefish.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php — extract the most recent archived SC Senate Interstate Cooperation committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair Thomas C. Alexander). Committee page''s Video Archives section is empty (no posted videos); current committee-meeting archive is SCETV (state public-affairs TV channel, linked from legislature site), whose archive page is JS-rendered and not text-extractable. Checked 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on scstatehouse.gov lists no recordings under Video Archives.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      url: https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php — extract the most recent archived SC Senate Judiciary committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair Luke A. Rankin). Committee page''s Video Archives section is empty; current committee-meeting archive is SCETV (state public-affairs TV channel), whose archive page is JS-rendered and not text-extractable. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page lists its recordings under Video Archives (452 listed; newest Thursday, October 15, 2026 12:30pm, https://www.scstatehouse.gov/video/archives.php?key=16666&part=1). The Legislature''s own transcript of each recording is open at https://rest.scstatehouse.gov/api/v1/transcripts/<key>-<part>.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Commerce and Industry
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatelci.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      url: https://www.scstatehouse.gov/CommitteeInfo/senatelci.php
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/senatelci.php — extract the most recent archived SC Senate Labor, Commerce and Industry committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair Tom Davis). Committee page posts only legacy 2012 YouTube videos (newest: subcommittee meeting 2012-01-25) — not recorded as L since they are not recent and SCETV (state public-affairs TV channel) archives current Senate committee meetings but its archive page is JS-rendered and not text-extractable. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page lists its recordings under Video Archives (144 listed; newest Thursday, May 7, 2026 10:00am, https://www.scstatehouse.gov/video/archives.php?key=16510&part=1). The Legislature''s own transcript of each recording is open at https://rest.scstatehouse.gov/api/v1/transcripts/<key>-<part>.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatelci.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senateloc.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      url: https://www.scstatehouse.gov/CommitteeInfo/senateloc.php
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/senateloc.php — extract the most recent archived SC Senate Legislative Oversight committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair Thomas C. Alexander). Committee page''s Video Archives section lists reports only, no videos; current committee-meeting archive is SCETV (state public-affairs TV channel), whose archive page is JS-rendered and not text-extractable. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page lists its recordings under Video Archives (42 listed; newest Wednesday, May 6, 2026 09:00am, https://www.scstatehouse.gov/video/archives.php?key=16352&part=1). The Legislature''s own transcript of each recording is open at https://rest.scstatehouse.gov/api/v1/transcripts/<key>-<part>.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senateloc.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medical Affairs
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatemedical.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      example: https://www.scstatehouse.gov/video/archives.php?key=16020
+      captions: could not tell
+      access: open
+    note: Name verified on official scstatehouse.gov Senate committee list (chair Daniel B. Verdin III). L is the legislature's own single-meeting video archive page, titled 'Senate Medical Affairs Subcommittee — Wednesday, March 4, 2026 - 9:30 am, Gressette Room 209' (linked from the committee page as 'Medical Affairs Subcommittee Meeting Video — March 4, 2026'); the player itself is JS-loaded (media served from video.scstatehouse.gov, download link on the page). Chamber's archive is SCETV, the state public-affairs TV channel linked from the legislature site, which also archives Senate committee meetings at scetv.org/news/live-streams (JS-rendered).
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatemedical.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senaterules.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/senaterules.php — extract the most recent archived SC Senate Rules committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair A. Shane Massey). Committee page''s Video Archives section is empty; current committee-meeting archive is SCETV (state public-affairs TV channel), whose archive page is JS-rendered and not text-extractable. Checked 2026-11-12 by Tocqueville Project hearing tools: the committee''s page on scstatehouse.gov lists no recordings under Video Archives.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senaterules.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.scstatehouse.gov/CommitteeInfo/senatetransportation.php
+    schedule: https://www.scstatehouse.gov/meetings.php?chamber=S
+    video:
+      platform: same as the chamber's archive
+      url: https://www.scstatehouse.gov/CommitteeInfo/senatetransportation.php
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://www.scetv.org/news/live-streams and https://www.scstatehouse.gov/CommitteeInfo/senatetransportation.php — extract the most recent archived SC Senate Transportation committee meeting: single-meeting playable URL, date, room. Name verified on official scstatehouse.gov Senate committee list (chair Lawrence K. Grooms). Committee page lists only presentations (''State of the DOT 2026'' is a PDF, not video); current committee-meeting archive is SCETV (state public-affairs TV channel), whose archive page is JS-rendered and not text-extractable. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s page lists its recordings under Video Archives (38 listed; newest Wednesday, April 15, 2026 11:00am, https://www.scstatehouse.gov/video/archives.php?key=16349&part=1). The Legislature''s own transcript of each recording is open at https://rest.scstatehouse.gov/api/v1/transcripts/<key>-<part>.'
+    source: https://www.scstatehouse.gov/CommitteeInfo/senatetransportation.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.scetv.org/scstatehouse
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Service Commission of South Carolina (PSC)
+  kind: utility commission
+  url: https://psc.sc.gov/
+  holds_meetings: 'yes'
+  calendar: https://dms.psc.sc.gov/Web/Calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: state public affairs TV channel
+    url: https://www.scetv.org/live/public-service-commission
+    example: https://www.youtube.com/watch?v=-hB7sT1Tox4
+    status: found
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.scetv.org/live/public-service-commission
+    example: https://www.youtube.com/watch?v=ZqnD0xwQ_0g
+    status: found
+  organized: other (say how in Notes)
+  youtube: https://www.youtube.com/@pscofsc
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2018'
+  live: https://www.scetv.org/live/public-service-commission
+  access: open
+  note: Business meetings and hearings livestream on SCETV, the state public-affairs TV network (archive back to 2018 per the PSC). The PSC's YouTube channel holds older business meetings and hearing recordings but stopped posting after the 2026-04-16 business meeting. Business meetings are single recordings; multi-day hearings are split into numbered parts. Court-reporter transcripts of business meetings are filed in DMS dockets.
+  source: https://psc.sc.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: South Carolina Legislature RSS feeds page (scstatehouse.gov/pagefeeds.php)
+  kind: official feed
+  carries: A page titled 'SCStatehouse.gov RSS Feeds' exists; its feed list loads through JavaScript, so individual feed URLs were not captured. Meeting schedules and bill tracking are by email subscription. No API or download found.
+  url: https://www.scstatehouse.gov/pagefeeds.php
+  kept_up: Site slow; some requests timed out.
+  note: 2026-10-14 pagefeeds.php returned 200 on one of three tries (the others timed out at 30 to 90 seconds); feed URLs not extracted.
+  source: https://www.scstatehouse.gov/pagefeeds.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: South Carolina Code of Regulations, one Word file per chapter (108 chapters)
+  kind: official bulk download
+  carries: Chapter links CHAPTER=N on the regulations index return .docx files (Chapter 61 is split in about 18 segment files).
+  url: https://www.scstatehouse.gov/coderegs/statmast.php
+  example: https://www.scstatehouse.gov/getfile.php?TYPE=CODEOFREGS&CHAPTER=103
+  kept_up: Chapter 103 (Public Service Commission) returned 200 as a Word document.
+  note: 2026-10-14 GET example_call returned 200 (application/vnd.openxmlformats-officedocument.wordprocessingml.document)
+  source: https://www.scstatehouse.gov/coderegs/statmast.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: South Carolina State Register (Legislative Council monthly PDF)
+  kind: official bulk download
+  carries: Comes out monthly on the fourth Friday as one PDF; each page is headed with its section.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.scstatehouse.gov: robots.txt allows this path.'
+  url: https://www.scstatehouse.gov/state_register.php
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.scstatehouse.gov/state_register.php returned 200 (73121 bytes).
+  source: https://www.scstatehouse.gov/state_register.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: South Carolina Code of Laws, one Word file per chapter (scstatehouse.gov getfile.php)
+  kind: official bulk download
+  carries: Title pages link a Word download for each chapter (TYPE=CODEOFLAWS&TITLE=&CHAPTER=); HTML chapter pages also exist (t58c027.php).
+  terms: robots.txt blocks only /images/, /jpeg/, /gif/, /dashboard/ and /sys/ for general crawlers.
+  url: https://www.scstatehouse.gov/code/title58.php
+  example: https://www.scstatehouse.gov/getfile.php?TYPE=CODEOFLAWS&TITLE=58&CHAPTER=27
+  kept_up: Chapter file returned 200 as a Word document on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/vnd.openxmlformats-officedocument.wordprocessingml.document)
+  source: https://www.scstatehouse.gov/code/title58.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: South Carolina PSC Docket Management System (DMS)
+  carries: Answers a docket search by date (every docket opened) and a notice search by date, each in one plain request. A MyDMS account is needed to create email subscriptions. The site's robots file asks programs to stay out.
+  terms: 'Public record; no license found. The site''s robots.txt asks programs to stay out; government affairs decided on 6 Oct 2026 that the team may read it politely (per the reader notes). Robots check 14 Oct 2026: dms.psc.sc.gov: robots.txt disallows this path for all agents.'
+  url: https://dms.psc.sc.gov/Web/Dockets
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://dms.psc.sc.gov/Web/Dockets returned 200 (20123 bytes).
+  source: https://dms.psc.sc.gov/Web/Dockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

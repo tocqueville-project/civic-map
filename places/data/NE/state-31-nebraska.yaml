@@ -1,0 +1,469 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ne
+name: Nebraska
+kind: state
+state: NE
+census:
+  geoid: '31'
+law:
+- what: statutes
+  name: Nebraska Revised Statutes
+  publisher: Nebraska Legislature
+  url: https://nebraskalegislature.gov/laws/browse-statutes.php
+  contents: https://nebraskalegislature.gov/laws/browse-statutes.php
+  unit: chapter (full chapter text on one page)
+  link_pattern: https://nebraskalegislature.gov/laws/display-chapters.php?chapter={CHAPTER} — CHAPTER = 1 to 90
+  example: https://nebraskalegislature.gov/laws/display-chapters.php?chapter=70
+  pages: ~90 chapters
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML, one section per page (site navigation is 'Browse Statutes by Chapter'), each section page offering a 'Print Friendly' option. No bulk file offered. No YYYY-MM-DD vintage date shown.
+  terms:
+    text: none found — no dedicated terms-of-use/copyright page located on nebraskalegislature.gov or for the rules portal; no scraping/redistribution restriction text found. Legislature site pages carry the footer notice 'Copyright © Nebraska Legislature, all rights reserved.'
+  crawl_delay: 'Crawl-delay: 3 (Disallow: /trans/search.php, /bills/search_by_date.php, /bills/search_by_introducer.php)'
+  note: Chapter pages also offer a 'View Print Friendly' full-chapter view.
+  source: https://nebraskalegislature.gov/laws/browse-statutes.php
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ne/rs
+    sections: 36104
+    current_to: Legislature's chapter pages as saved 14 to 19 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Nebraska Administrative Code
+  publisher: Nebraska Secretary of State
+  url: https://rules.nebraska.gov/
+  contents: https://rules.nebraska.gov/
+  unit: could not open
+  link_pattern: could not open
+  example: https://rules.nebraska.gov/
+  bulk:
+    status: none found
+    format: Searchable web portal at rules.nebraska.gov (a JavaScript app; page text not extractable) organized by agency/title with per-title/chapter PDFs. The governing statute (Neb. Rev. Stat. 84-906.03) requires the Secretary of State only to 'post a current copy' on the SOS website and to distribute copies on request 'at a price fixed to cover costs of printing, handling, and mailing.' No whole-code bulk file offered. No YYYY-MM-DD vintage date shown.
+  terms:
+    text: none found — no dedicated terms-of-use/copyright page located on nebraskalegislature.gov or for the rules portal; no scraping/redistribution restriction text found. Legislature site pages carry the footer notice 'Copyright © Nebraska Legislature, all rights reserved.'
+  crawl_delay: could not fetch robots.txt (fetch barred after failed page load)
+  blocks: page had no extractable content via text fetch (likely a JavaScript app)
+  note: 'GAP: Nebraska''s rules site could not be read at all in this session (local fetch failure, not proven to be a site block). Recommend a live-browser check to fill all fields.'
+  source: https://rules.nebraska.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ne/nac
+    sections: 11653
+    current_to: Nebraska Administrative Code as the rules service served it on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Nebraska
+  url: https://nebraskalegislature.gov/FloorDocs/Current/PDF/Constitution/constitution.pdf
+  source: https://nebraskalegislature.gov/FloorDocs/Current/PDF/Constitution/constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ne/const
+    sections: 236
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Nebraska Secretary of State rules docket (rules.nebraska.gov)
+  url: https://rules.nebraska.gov/
+  source: https://rules.nebraska.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: Legislature (one house)
+  website: https://nebraskalegislature.gov/
+  schedule: https://nebraskalegislature.gov/session/
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://video.legislature.ne.gov/
+    example: https://video.legislature.ne.gov/Wll0V2hiUl4=
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://video.legislature.ne.gov/
+    example: https://video.legislature.ne.gov/Wll0VmFnV1k=
+    status: found
+  organized: one recording per hearing
+  find_one: 'On any bill page (nebraskalegislature.gov/bills/view_bill.php?DocumentID=...), the Related Videos section lists that bill''s committee-hearing and floor-debate videos; or search the Legislature Video Library (video.legislature.ne.gov) by bill number, committee name, or date — the archive is indexed by bill number or date per 50-117. Examples from LB835: Banking, Commerce and Insurance Committee hearing 2026-02-02 -> https://video.legislature.ne.gov/Wll0V2hiUl4= ; Legislative Afternoon Session (floor debate) 2026-04-09 -> https://video.legislature.ne.gov/Wll0VmFnV1k='
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2025-01-01'
+  live: https://nebraskapublicmedia.org/en/watch/live/
+  access: open
+  note: 'Unicameral — floor video is the Legislature''s own floor debate (normal chamber row, not ''not applicable''). Video Library (video.legislature.ne.gov) is the legislature''s own archive, linked from nebraskalegislature.gov as ''Legislature Video Library''; video pages name the committee/room and date (verified: ''Banking, Commerce and Insurance - Room 1507, 2/2/2026'' and ''Legislative Afternoon Session, 4/9/2026''). Closed captioning in English and Spanish required by 50-117. Y=yes: the library offers ''Download Video'' (links generated on request, expire after 24h per the app). Z=2025-01-01: archive begins with the Jan 2025 session per 50-117 (earliest video I opened was 2025-03-13). No official legislature YouTube channel found (V=none found — genuine; the Platte Institute noted NE posts no recordings to YouTube, and the library is the official archive). No RSS/podcast feed found for the library (W=none found — genuine). Live stream via Nebraska Public Media (linked from the legislature site as ''View video stream'' / ''Streaming video provided by Nebraska Public Media'').'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=1
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: legislature website video player
+      example: https://video.legislature.ne.gov/50030444
+      captions: could not tell
+      access: open
+    note: 'Video Library (video.legislature.ne.gov, the legislature''s own video system) record: ''Agriculture Committee - Room 1525'', series ''Legislative Hearing'', shortDesc ''Nebraska Agriculture Committee'', 2026-03-19. Video Library has no per-committee page (its /hearings route links back to archive/live only), so K is none found.'
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government, Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=7
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: legislature website video player
+      example: https://video.legislature.ne.gov/50030122
+      captions: could not tell
+      access: open
+    note: 'Video Library record: ''Government, Military and Veterans Affairs - Room 1507'', series ''Legislative Hearing'', 2026-02-27.'
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=7
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=10
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: legislature website video player
+      example: https://video.legislature.ne.gov/50030119
+      captions: could not tell
+      access: open
+    note: 'Video Library record: ''Natural Resources Committee - Room 1023'', shortDesc ''Nebraska Natural Resources'', 2026-02-25.'
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=10
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Affairs
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=14
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: legislature website video player
+      example: https://video.legislature.ne.gov/50031614
+      captions: could not tell
+      access: open
+    note: 'Newest Urban Affairs recording is a joint hearing: ''Health and Human Services/Urban Affairs Committees - Room 1023'', 2026-09-18 (shortDesc ''Health and Human Services & Urban Affairs Committees Hearing''). Newest Urban-Affairs-only recording is 2026-02-24 (video 50030072, Room 1200).'
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=14
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=2
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=2
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmBgVFc=
+      captions: captions on the video
+      access: open
+    note: Newest is an interim hearing 2026-10-09 (Room 1524) — it is the library's own latest-video entry. English+Spanish subtitle tracks confirmed in the stream manifest (50-117).
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=2
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking, Commerce and Insurance
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=3
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=3
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmFlUl4=
+      captions: captions on the video
+      access: open
+    note: Newest 2026-02-24 (Room 1507). Official landing page titles it 'Banking, Commerce and Insurance Committee'.
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=3
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Building Maintenance Special
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Site lists it as 'Building Maintenance' (special committee, Sen. Jana Hughes chair) — still active. No videos in the Video Library under any variant searched ('Building Maintenance', 'Maintenance', 'Building Maintenance Committee' — all 0 results); special committee holds no bill hearings, and none are webcast elsewhere per web search. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Labor
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=4
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=4
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmBtUFY=
+      captions: captions on the video
+      access: open
+    note: Newest is an interim hearing 2026-09-11 (Room 1507).
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=4
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=5
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=5
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmFgXVk=
+      captions: captions on the video
+      access: open
+    note: Newest 2026-04-01 (Room 1525).
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=5
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrollment and Review Select
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Site lists it as 'Enrollment and Review' (select committee; 1 member, Sen. Dunixi Guereca chair) — still active. It is a procedural bill-processing body (E & R) that holds no public testimony hearings; no videos in the Video Library under any variant searched ('Enrollment and Review', 'Enrollment', 'Review Committee' — all 0 results). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Board Special
+    still_meets: 'yes'
+    url: http://news.legislature.ne.gov/exe/
+    schedule: https://nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmFlUFs=
+      captions: captions on the video
+      access: open
+    note: Site lists it as 'Executive Board of the Legislative Council' (special committee); its own site news.legislature.ne.gov/exe/ used for H. Newest video 2026-02-19 (Room 1023).
+    source: http://news.legislature.ne.gov/exe/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Affairs
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=6
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=6
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmFjVlY=
+      captions: captions on the video
+      access: open
+    note: Newest 2026-04-07 (Room 1023).
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=6
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=8
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=8
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmBtUl0=
+      captions: captions on the video
+      access: open
+    note: Newest 2026-09-18 (Room 1023); passed over a joint HHS/Urban Affairs hearing the same day in favor of the HHS-only recording.
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=8
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=9
+    schedule: https://nebraskalegislature.gov/calendar/hearings.php?CommitteeID=9
+    video:
+      platform: same as the chamber's archive
+      example: https://video.legislature.ne.gov/Wll0VmBsVls=
+      captions: captions on the video
+      access: open
+    note: Newest is an interim hearing 2026-09-21 (Room 1525).
+    source: https://nebraskalegislature.gov/committees/landing_pages/index.php?cid=9
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Performance Audit Special
+    still_meets: renamed (new name in Notes)
+    url: https://www.nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the legislature''s committees page and the committee''s own site (http://news.legislature.ne.gov/lpa/) now list it as ''Legislative Oversight Committee'' (lpa = Legislative Performance Audit office). No committee videos in the Legislature Video Library (video.legislature.ne.gov API search for ''Legislative Oversight'', ''Legislative Performance Audit'', ''Audit'', ''Oversight'' returned 0 results). Special committee; hearings rarely video-recorded.'
+    source: https://www.nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislature's Planning Special
+    still_meets: renamed (new name in Notes)
+    url: https://www.nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the legislature''s committees page and the committee''s own site (http://news.legislature.ne.gov/lpc/) now list it as "Legislature''s Planning Committee". No videos in the Legislature Video Library (API search for ''Planning'', ''Legislature''s'' returned 0 results). Special committee; hearings rarely video-recorded.'
+    source: https://www.nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Nebraska Retirement Systems
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=11
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      example: https://d2cfw4tvo3repj.cloudfront.net/watermarked_video/50030543/master.m3u8
+      captions: captions on the video
+      access: open
+    note: Standing committee verified on the legislature's standing-committees page (cid=11). Video is the official Video Library's direct HLS stream for the single hearing titled 'Nebraska Retirement Systems Committee - Room 1525' (search API returned it as newest of 25+ matches; m3u8 HEAD-checked HTTP 200, manifest carries English + Spanish caption tracks).
+    source: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=12
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      example: https://d2cfw4tvo3repj.cloudfront.net/watermarked_video/50030074/master.m3u8
+      captions: captions on the video
+      access: open
+    note: Standing committee verified on the legislature's standing-committees page (cid=12). Video is the official Video Library's direct HLS stream for the single hearing titled 'Revenue Committee - Room 1524' (newest of 71 search results; m3u8 HEAD-checked HTTP 200, English + Spanish caption tracks).
+    source: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules Select
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      example: https://d2cfw4tvo3repj.cloudfront.net/watermarked_video/50030143/master.m3u8
+      captions: captions on the video
+      access: open
+    note: The legislature's site lists the select committee as 'Rules'. Video is the official Video Library's direct HLS stream for the single hearing titled 'Rules Committee - Room 1200' (newest of 3 matches; m3u8 HEAD-checked HTTP 200, English + Spanish caption tracks).
+    source: https://www.nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Committees
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Active: the legislature''s committees page lists it as ''Committee on Committees'' (the ''Select'' prefix appears only in the Open States source list). No videos in the Legislature Video Library (API search for ''Committee on Committees'' returned 0 results). Select committee; organizational meetings rarely video-recorded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Tribal Relations Special
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/select-committees.php
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Active: the legislature''s committees page lists it as ''State-Tribal Relations'' (''Special'' dropped in the official listing; chair Sen. Jane Raybould). No videos in the Legislature Video Library (API search for ''Tribal'' and ''State-Tribal'' returned 0 results). Special committee; hearings rarely video-recorded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.nebraskalegislature.gov/committees/select-committees.php
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Telecommunications
+    still_meets: 'yes'
+    url: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=13
+    schedule: https://www.nebraskalegislature.gov/calendar/hearings_range.php
+    video:
+      platform: same as the chamber's archive
+      example: https://d2cfw4tvo3repj.cloudfront.net/watermarked_video/50030046/master.m3u8
+      captions: captions on the video
+      access: open
+    note: Standing committee verified on the legislature's standing-committees page (cid=13). Video is the official Video Library's direct HLS stream for the single hearing titled 'Transportation & Telecommunications - Room 1510' (newest of 25+ matches; m3u8 HEAD-checked HTTP 200, English + Spanish caption tracks).
+    source: https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63036
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Nebraska Power Review Board (all electric utilities are public power; the Public Service Commission does not regulate electric rates)
+  kind: utility commission
+  url: https://powerreview.nebraska.gov
+  holds_meetings: 'yes'
+  calendar: https://powerreview.nebraska.gov/agenda
+  dockets_listed: 'no'
+  organized: live only, no recordings kept
+  captions: neither
+  download: 'no'
+  live: https://powerreview.nebraska.gov/agenda
+  access: open
+  note: 'Most recent meeting: 877th meeting Sep 18, 2026. The Oct 16, 2026 meeting was cancelled and rescheduled to Oct 21, 2026 at 10:00 a.m. (in-person, First Floor Hearing Room, Nebraska State Office Building, Lincoln, plus Teams). No YouTube channel or recordings page found for the Board; minutes confirm meetings have been publicly streamed via Webex/Teams since at least 2021. No transcripts of meetings posted; complaints (e.g. C-57) are handled in meeting agenda items rather than separately docketed hearings.'
+  source: https://powerreview.nebraska.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Nebraska Legislature search results as CSV (print=csv)
+  kind: official feed
+  carries: 'Bill search pages offer a CSV download (add &print=csv): document, legislature, introducer, status, description, document id. The daily agenda also has a CSV download. No API.'
+  url: https://nebraskalegislature.gov/bills/
+  example: https://nebraskalegislature.gov/bills/search_by_introducer.php?Introducer=23&print=csv
+  kept_up: Site current.
+  note: 2026-10-14 GET search_by_introducer.php?Introducer=23&print=csv 200 text/csv.
+  source: https://nebraskalegislature.gov/bills/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Nebraska Administrative Code (Secretary of State) portal
+  kind: none found (official web pages only)
+  carries: React application with per-title and chapter PDFs behind it; its bundle names a development search host only.
+  url: https://rules.nebraska.gov/
+  example: https://rules.nebraska.gov/
+  kept_up: Shell 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://rules.nebraska.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Nebraska Secretary of State rules docket (rules.nebraska.gov)
+  carries: A single-page app. Python gets an HTML shell and WebFetch reported only the title 'Nebraska Rules and Regulations'; the reader notes say the docket refuses scripts. Nebraska has no register, so DWEE's draft rules page, the PSC's proposed rules page and the state calendar RSS stand in.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.nebraska.gov: robots.txt allows this path.'
+  url: https://rules.nebraska.gov/
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://rules.nebraska.gov/api/policy-library-public/collections returned 404; the home page loads a shell.
+  source: https://rules.nebraska.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Nebraska Revised Statutes (Legislature), HTML per section and per chapter
+  kind: none found (official web pages only)
+  carries: Chapter pages list sections; section pages carry text.
+  terms: 'robots.txt: Crawl-delay 3; search pages disallowed.'
+  url: https://nebraskalegislature.gov/laws/browse-statutes.php
+  example: https://nebraskalegislature.gov/laws/statutes.php?statute=70-1001
+  kept_up: Section page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 6340 bytes)
+  source: https://nebraskalegislature.gov/laws/browse-statutes.php
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Nebraska Power Review Board (agendas and minutes)
+  kind: official feed
+  carries: 'Nebraska''s public power utilities are regulated by the Power Review Board, which posts no docket: its agenda names each application and the minutes record decisions. The state calendar RSS (18 items) lists meetings that agencies post, including hearings on proposed rules. The Public Service Commission has a proposed rules page.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: powerreview.nebraska.gov: robots.txt allows this path; www.nebraska.gov: robots.txt allows this path.'
+  url: https://powerreview.nebraska.gov/agenda
+  example: https://www.nebraska.gov/calendar/rss.xml
+  kept_up: Calendar feed returned 18 items
+  note: 2026-10-14 plain Python GET https://powerreview.nebraska.gov/agenda returned 200 (33574 bytes). GET of the calendar RSS returned 200 application/xml.
+  source: https://powerreview.nebraska.gov/agenda
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

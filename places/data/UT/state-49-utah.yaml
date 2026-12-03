@@ -1,0 +1,1175 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ut
+name: Utah
+kind: state
+state: UT
+census:
+  geoid: '49'
+law:
+- what: statutes
+  name: Utah Code
+  publisher: Utah State Legislature
+  url: https://le.utah.gov/xcode/code.html
+  contents: https://le.utah.gov/xcode/code.html
+  unit: section (one official PDF per section)
+  link_pattern: 'Official PDF: https://le.utah.gov/xcode/Title{T}/Chapter{C}/C{T}-{C}-S{sec}_{effstart}{effend}.pdf — T = title number, C = chapter number, sec = section number, effstart/effend = effective-date stamps. (HTML also exists at https://le.utah.gov/xcode/Title{T}/Chapter{C}/{T}-{C}-S{sec}.html but is JavaScript-rendered.)'
+  example: https://le.utah.gov/xcode/Title19/Chapter1/C19-1-S307_2017050920170509.pdf
+  pages: thousands of sections (not enumerated)
+  format: PDF (HTML exists but is JS-rendered)
+  current_through: 2026 General Session (per section amendment histories)
+  bulk:
+    status: none found
+    format: none found — no whole-code bulk download offered; the Utah Code is published as HTML, one page per section, each page carrying 'Download Options PDF | RTF | XML' (per-section only)
+  terms:
+    text: https://le.utah.gov/documents/disclaimer.htm — 'anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source.' No rules-site terms page found.
+    url: https://le.utah.gov/documents/disclaimer.htm
+  crawl_delay: 'Crawl-delay: 10 (User-agent: * on le.utah.gov)'
+  blocks: section/chapter HTML pages require JavaScript (text fetch returns only site chrome); official per-section PDFs fetch fine
+  source: https://le.utah.gov/xcode/code.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ut/code
+    sections: 27752
+    current_to: Legislature's title files as saved 14 Oct 2026 (amendments through the 2026 General Session)
+    built: '2026-10-22'
+- what: agency rules
+  name: Utah Administrative Code
+  publisher: Utah Office of Administrative Rules
+  url: https://adminrules.utah.gov/
+  contents: https://adminrules.utah.gov/
+  unit: rule (R{agency}-{number}; one HTML/PDF per rule)
+  link_pattern: https://adminrules.utah.gov/api/public/getHTML/uac-html/{UUID}.html — {UUID} comes from the public search API https://adminrules.utah.gov/api/public/searchRuleDataTotal/{TERM}/Current%20Rules (TERM = rule number such as R307-101). PDF downloads exist as uac-pdf/{UUID}.pdf in the same API records.
+  example: https://adminrules.utah.gov/api/public/getHTML/uac-html/a5cbd410-d876-4ca2-8d0f-fefbe7725a33.html
+  pages: hundreds of rules across ~50 agencies (exact count not published)
+  format: HTML, PDF
+  current_through: not stated as a single date (per-rule effective dates in the API; e.g., R307-101 effective 2026-02-04, R156-26a effective 2026-07-08)
+  bulk:
+    status: none found
+    format: 'none found — no whole-code bulk download offered; the Utah Administrative Code is published electronically via the eRules Public Portal (search/browse/view/download per rule); the only official ZIPs are monthly archives of changed rules only (''A .ZIP archive consisting of only the changed rules from the month in .docx format''), latest listed: May 2026'
+  terms:
+    text: https://le.utah.gov/documents/disclaimer.htm — 'anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source.' No rules-site terms page found.
+    url: https://le.utah.gov/documents/disclaimer.htm
+  crawl_delay: none (adminrules.utah.gov/robots.txt 404s — no file)
+  blocks: portal is a JavaScript React app; human-readable /public/ rule paths returned 404 during the October 2026 eRules migration; full rule text is accessible via the public JSON API (the search API intermittently times out through text fetch but succeeds on retry with different terms)
+  note: The Office of Administrative Rules is migrating to a new eRules system (launch announced for 2026-10-16 per rules.utah.gov news); legacy rules.utah.gov code pages redirect to adminrules.utah.gov. rules.utah.gov states the Utah Administrative Code is the official repository. The JSON API used here is on the official domain (verified via https://adminrules.utah.gov/api/public/agencies).
+  source: https://adminrules.utah.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ut/uac
+    sections: 22157
+    current_to: Office of Administrative Rules' current rules as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Utah
+  url: https://le.utah.gov/xcode/UC_1800010118000101.pdf
+  source: https://le.utah.gov/xcode/UC_1800010118000101.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ut/const
+    sections: 187
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Utah State Bulletin (Office of Administrative Rules) and the new eRules system
+  url: https://rules.utah.gov/publications/utah-state-bulletin/
+  example: https://rules.utah.gov/wp-content/uploads/b20261001.pdf
+  source: https://rules.utah.gov/publications/utah-state-bulletin/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://le.utah.gov/
+  schedule: https://le.utah.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTBUS
+    example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20500
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://le.utah.gov/asp/audio/index.asp?House=H&Sess=2026GS
+    example: https://le.utah.gov/av/floorArchive.jsp?day=34&chamber=H&sessionID=2026GS
+    status: found
+  organized: one recording per hearing
+  find_one: Committee recordings live at le.utah.gov/av/committeeArchive.jsp?mtgID=<id>; find the mtgID on the committee's page or in the utah.gov/pmn meeting notice's 'Audio File Location' field — e.g. https://le.utah.gov/av/committeeArchive.jsp?mtgID=20500 and https://le.utah.gov/av/committeeArchive.jsp?mtgID=20473. Floor video archives are at le.utah.gov/asp/audio/index.asp?House=H (or S)&Sess=2026GS, organized by legislative day.
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2005-07-01'
+  live: https://le.utah.gov/av/nowPlaying.html
+  access: open
+  note: 'Floor video (col R) uses the official floor-archive URL pattern (verified from senate.utah.gov: le.utah.gov/av/floorArchive.jsp?day=N&chamber=H&sessionID=2026GS); day 34 is calculated as Mar 6, 2026 (34th weekday from the Jan 20 opening day; 2026 session ran Jan 20–Mar 6, 2026) — verify the day-number mapping in a browser. Committees now offer ''Video and audio for all meetings'' (not audio-only). YouTube: the legislature reportedly runs three channels (House/Senate/Legislative, per utahpolicy.com) but channel URLs could not be verified via text — ''none found''. A podcast is mentioned in the legislature''s FAQ but no feed URL was found.'
+  committees:
+  - name: Natural Resources, Agriculture, and Environment
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20434
+      captions: could not tell
+      access: open
+    note: Archive page title 'E120 - House Natural Resources, Agriculture, and Environment Committee' confirms the committee; agenda file HNAE0302 (Mar 2, 2026) with HB0562, HB0563, HCR005, SB0251, SB0254S01, SCR009S01. Committee archived 13 meetings Jan 23-Mar 3, 2026; the newest entry (mtgID 20435, Mar 3) has no agenda markers, so the Mar 2 meeting is the newest with recorded content. Committee page verified live under this name (com=HSTNAE).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTNAE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Political Subdivisions
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20454
+      captions: could not tell
+      access: open
+    note: Archive page title 'E220 - House Political Subdivisions Committee' confirms the committee; agenda HPOL0302 (Mar 2, 2026) with HB0592, SB0163, SB0196, SB0201, SB0284. Newest of six archived 2026 meetings (Feb 18, 19, 24, 25, 27 and Mar 2); the Feb 18 meeting is corroborated by PMN draft minutes (utah.gov/pmn/files/1393517.pdf). Committee page verified live under this name (com=HSTPOL).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPOL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Utilities and Energy
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPUT
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPUT
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20530
+      captions: could not tell
+      access: open
+    note: Archive page title 'E110 - House Public Utilities and Energy Committee' confirms the committee; agenda HPUT0302 with SB0067 (Law Enforcement Quota Amendments) and SCR001 (Concurrent Resolution Regarding Nuclear Energy). Official revised agenda PDF (le.utah.gov/~2026/agenda/hput0302.ag.pdf) confirms Monday, March 2, 2026, 4:00 PM, 110 Senate Building. Correct 2026 committee code is HSTPUT (HSTPUE and HSTPU do not resolve). Six archived meetings Feb 18-Mar 2, 2026; this is the newest.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTPUT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business, Labor and Commerce
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTBUS
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTBUS
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20500
+      captions: could not tell
+      access: open
+    note: Archive page title 'C445 - House Business, Labor, and Commerce Committee' confirms the committee; agenda HB0597, SB0230, SB0227S02, SB0218S02, SB0175S02. PMN notice 1056335 gives Event Start Date 2026-02-27 04:00 PM, Meeting Location 445 State Capitol, and Audio File Location mtgid=20500. Committee also archived Mar 3 meetings (mtgID 20575, 20577); the Feb 27 meeting is the one with a fully verified PMN notice. Committee page verified live under this name (com=HSTBUS).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTBUS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Services
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20310
+      captions: could not tell
+      access: open
+    note: Archive page title 'E110 - House Economic Development and Workforce Services Committee' confirms the committee; agenda HB0537, HB0373S01, HB0438, HB0276, HB0475S01, HB0466. PMN notice 1048791 gives Event Start Date 2026-02-12 02:00 PM, Meeting Location 110 Senate Building, and Audio File Location mtgid=20310. Correct 2026 committee code is HSTEDW (HSTECD does not resolve). Committee page verified live under this name.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20573
+      captions: could not tell
+      access: open
+    note: Archive page title 'E120 - House Education Committee' confirms the committee; agenda HEDU0304 with SB0267S02, SB0296S01, SB0312, SB0312S01, SB0322S01. Official agenda PDF (le.utah.gov/Session/2026/agenda/hedu0304.ag.pdf) confirms Wednesday, March 4, 2026, 1:30 PM. Ten archived meetings Jan 22-Mar 4, 2026; this is the newest. Committee page verified live under this name (com=HSTEDU).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTEDU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists under this name: JR6-2-101 establishes a House Ethics Committee, and the committee page (com=HSTETH) renders. Per JR6-2-102 the ethics committees ''shall meet as necessary''. No 2026 meeting notices for it on the PMN site and no archive entries in mtgID 20300-20610 (checked against all 2026 archive pages) -- no recordings found. Nothing to verify playback against. Checked 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTETH/2026/1234) shows no meetings held in 2026.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTETH
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20553
+      captions: could not tell
+      access: open
+    note: Archive page title 'W030 - House Government Operations Committee' confirms the committee; agenda SB0100S03, SB0139S02, SB0220, SB0235, HB0558, HB0361. PMN notice 1056719 gives Event Start Date 2026-02-25 04:10 PM, Meeting Location 30 House Building, and Audio File Location mtgid=20553. Correct 2026 committee code is HSTGOC (HSTGOV does not resolve). Committee page verified live under this name.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTGOC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS
+    schedule: https://le.utah.gov/~2026/agenda/hhhs0227.ag.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20571
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: House Health and Human Services 2026-03-04 archive page (mtgID 20571) verified on le.utah.gov, 30 House Building. open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Health and Human Services Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (chair Katy Hall per 2026 House journal H0001; listed on le.utah.gov committee RSS page). Most recent 2026 meeting known: Fri 2026-02-27 4:00 PM, 30 House Building (agenda hhhs0227.ag.pdf; minutes at le.utah.gov/interim/2026/pdf/00001978.pdf confirm it met). Committee page states ''Video and audio for all meetings''. No committee-specific playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTHHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTJUD
+    schedule: https://le.utah.gov/~2026/agenda/hjud0303.ag.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTJUD
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20549
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-17: newest meeting found was 2026-08-19 (mtgID 20712, 20 House Building) but it is marked CANCELLED — no valid recording; kept as none found. Browser session ended before other meetings could be checked. open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTJUD and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Judiciary Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (chair Karianne Lisonbee per 2026 House journal H0001; listed on le.utah.gov committee RSS page). Most recent 2026 meeting known: Tue 2026-03-03 4:00 PM, 110 Senate Building (agenda hjud0303.ag.pdf; also met 2026-02-02 per HJUD0202.ag.pdf). Committee page states ''Video and audio for all meetings''. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTJUD/2026/1234) shows 13 meetings held in 2026, the newest Tue. Mar 3, 4:00 PM (meeting 20549), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTJUD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Enforcement and Criminal Justice
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20525
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Law Enforcement and Criminal Justice Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (PMN public body 1196 ''House Law Enforcement and Criminal Justice Committee''; chair Ryan Wilcox per 2026 House journal H0001). Most recent 2026 meeting known: Tue 2026-03-03 4:00 PM (newest in PMN latest-meetings list; prior: 3/2, 2/26, 2/25, 2/23, 2/19, 2/17, 2/13, 2/11, 2/5). Committee page states ''Video and audio for all meetings''. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTLAW/2026/1234) shows 13 meetings held in 2026, the newest Tue. Mar 3, 4:00 PM (meeting 20525), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTLAW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Expense Oversight
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHEO
+    schedule: https://le.utah.gov/Interim/2026/pdf/00001716.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHEO
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20560
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHEO and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Legislative Expense Oversight Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (committee page title; listed on le.utah.gov committee RSS page). Known 2026 meeting: Thu 2026-02-19 5:00 PM, Room 20 House Building (notice le.utah.gov/Interim/2026/pdf/00001716.pdf). Per JR5-1-102 (2026 HJR001) the committee comprises the presiding officer plus majority and minority leaders and meets at least annually as needed. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPEHEO/2026/1234) shows 1 meetings held in 2026, the newest Thu. Feb 19, 5:00 PM (meeting 20560), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHEO
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV
+    schedule: https://le.utah.gov/~2026/agenda/hrev0302.ag.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20481
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Revenue and Taxation Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (chair Steve Eliason per 2026 House journal H0001; listed on le.utah.gov committee RSS page). Most recent 2026 meeting known: Mon 2026-03-02 4:00 PM, 445 State Capitol (agenda hrev0302.ag.pdf; also met 2026-02-24 per HREV0224.ag.pdf). Committee page states ''Video and audio for all meetings''. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTREV/2026/1234) shows 13 meetings held in 2026, the newest Mon. Mar 2, 4:00 PM (meeting 20481), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTREV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20567
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL and check whether the JavaScript-rendered Meetings list shows ANY 2026 meeting with an mtgID (Rules committees rarely meet/record — verify before assuming none); if one exists, open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm it names ''House Rules Committee'' — use that URL for L and its date for M. Committee verified active under this name in 2026 (chair Jordan Teuscher per 2026 House journal H0001; listed on le.utah.gov committee RSS page). A Rules Committee report recommending bill assignments appears in the 2026-02-27 House journal (H0038), indicating it met on/around 2026-02-27. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTRUL/2026/1234) shows 6 meetings held in 2026, the newest Mon. Mar 2, 12:00 PM (meeting 20567), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTRUL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTTRA
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTTRA
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTTRA
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20468
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTTRA and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''House Transportation Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 (chair Kay Christofferson per 2026 House journal H0001; listed on le.utah.gov committee RSS page). Note: the committee code is HSTTRA — HSTTPT returns an empty committee name. Committee page states ''Video and audio for all meetings''. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/HSTTRA/2026/1234) shows 13 meetings held in 2026, the newest Tue. Mar 3, 4:00 PM (meeting 20468), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTTRA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Development Commission 2026
+    still_meets: renamed (new name in Notes)
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD
+    schedule: https://le.utah.gov/Interim/2026/pdf/00002265.pdf
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD and read the JavaScript-rendered Meetings list to get the newest past meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''Legislative Water Development Commission'' — use that archive URL for L and its meeting date for M. RENAMED: official name is ''Legislative Water Development Commission'' (Utah Code 73-27-102; committee page title; listed on le.utah.gov committee RSS page). It is a statutory commission, not a one-time body. 2026 meetings: May 21, Aug 20, Sep 17, Oct 22 (8:00 AM, Room 110 Senate Building); Jun 18 cancelled; Nov 19 upcoming (PMN public body 1239; notices le.utah.gov/Interim/2026/pdf/00002265.pdf and 00002275.pdf). Target the 2026-09-17 meeting (newest past). No committee-specific playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://le.utah.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://le.utah.gov/
+  schedule: https://le.utah.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS
+    example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20637
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Interim committee recordings live at le.utah.gov/av/committeeArchive.jsp?mtgID=<id>; find the mtgID on the committee's page or in the utah.gov/pmn meeting notice's 'Audio File Location' field — e.g. https://le.utah.gov/av/committeeArchive.jsp?mtgID=20637 (Business and Labor Interim Committee, 2026-09-16).
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2005-07-01'
+  live: https://le.utah.gov/av/nowPlaying.html
+  access: open
+  note: 'Joint/interim row: floor columns P/Q/R/S are not applicable. Interim hearing used: Business and Labor Interim Committee, 2026-09-16 (mtgID=20637).'
+  committees:
+  - name: Business and Labor Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1175.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20637
+      captions: could not tell
+      access: open
+    note: Interim committee; meets monthly during interim. Sept 16, 2026 meeting verified in chamber AV archive (archive page names 'E120 - Business and Labor Interim Committee'; agenda matches PMN notice 1076561). Next meetings Oct 21 and Nov 18, 2026. Committee page states video and audio for all meetings, no sign-in required to watch.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTBUS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare Legislative Oversight Panel
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20775
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL and get the mtgID for the June 17, 2026 meeting (5:00 p.m., Room 445 State Capitol; agenda at le.utah.gov/Interim/2026/pdf/00002609.pdf approved the Oct 17, 2025 minutes), then verify le.utah.gov/av/committeeArchive.jsp?mtgID=<id> names ''Child Welfare Legislative Oversight Panel''. Panel meets rarely (Oct 17, 2025 and June 17, 2026 are the last two meetings); it has no PMN public body page — notices/agendas are posted as PDFs on le.utah.gov. Part of the June 17, 2026 meeting was closed (individual child-welfare cases, 52-4-205(2)(b)); the meeting notice states public portions were broadcast and a recording posted on the Legislature''s website, so J is presumed the chamber archive pending mtgID verification. I duplicates H because the committee page is also the agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPECWL/2026/1234) shows 2 meetings held in 2026, the newest Thu. Oct 22, 9:30 AM (meeting 20775), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPECWL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Services Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDW
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/3645.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20649
+      captions: could not tell
+      access: open
+    note: Interim committee; meets monthly during interim. Sept 16, 2026 meeting verified in chamber AV archive (archive page names 'E120 - Economic Development and Workforce Services Interim Committee'; agenda matches PMN notice 1076599). Next meetings Oct 21 and Nov 18, 2026.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1180.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20685
+      captions: could not tell
+      access: open
+    note: Interim committee; meets monthly during interim. Sept 16, 2026 meeting verified in chamber AV archive (archive page names 'E110 - Education Interim Committee'; agenda matches PMN notice 1076753). Next meetings Oct 21 and Nov 18, 2026.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTEDU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Appropriations
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1181.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20608
+      captions: could not tell
+      access: open
+    note: Joint budget committee of 18 members (JR3-2-302/HJR001). Sept 15, 2026 meeting verified in chamber AV archive (archive page names 'C445 - Executive Appropriations Committee'; agenda matches PMN notice 1074449, minutes posted Sept 28, 2026). Next meetings Nov 17 and Dec 8, 2026.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=APPEXE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1184.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20697
+      captions: could not tell
+      access: open
+    note: Interim committee; meets monthly during interim. Sept 16, 2026 meeting verified in chamber AV archive (archive page names 'E210 - Government Operations Interim Committee'; agenda matches PMN notice 1076911, minutes posted Sept 29, 2026). Next meetings Oct 21 and Nov 18, 2026.
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTGOC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=11&comit=INTHHS
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20661
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code INTHHS. Interim committee meeting monthly (May, Jun, Aug, Sep 2026; next Oct 21 and Nov 18, 2026) per legislature''s glen.le.utah.gov meetings API. Newest past meeting 2026-09-16 verified in chamber AV archive (archive page names ''W030 - Health and Human Services Interim Committee''). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTHHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTJUD
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=11&comit=INTJUD
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20714
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code INTJUD. Interim committee meeting monthly (May, Jun, Aug, Sep 2026; next Oct 21 and Nov 18, 2026) per legislature''s glen.le.utah.gov meetings API. Newest past meeting 2026-09-16 verified in chamber AV archive (archive page names ''W020 - Judiciary Interim Committee''). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTJUD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Enforcement and Criminal Justice Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=11&comit=INTLAW
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20677
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code INTLAW. Interim committee meeting monthly (May, Jun, Aug, Sep 2026; next Oct 21 and Nov 18, 2026) per legislature''s glen.le.utah.gov meetings API. Newest past meeting 2026-09-16 verified in chamber AV archive (archive page names ''W030 - Law Enforcement and Criminal Justice Interim Committee''; agenda includes Salt Lake City PD, Salt Lake County Jail/DA audits and ALPR discussion, matching official agenda). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTLAW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Management
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMAN
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=12&comit=SPEMAN
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20753
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEMAN (confirmed in official 2026 meeting notices on le.utah.gov). Permanent joint committee per Utah Code 36-12-6. 2026 meetings: Feb 11, Apr 16, Aug 19; next Dec 8, 2026 (per glen.le.utah.gov meetings API). Newest past meeting 2026-08-19 verified in chamber AV archive (archive page names ''C445 - Legislative Management Committee''; agenda: armory property, Federalism/LWDC non-voting members, authorized meetings, statute-suspension review). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMAN
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Process
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=10&comit=SPELPC
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20764
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPELPC. Created by Utah Code Title 36, Chapter 17 (repeal extended to Jan 1, 2028); listed in legislature''s 2026 committee RSS roster. 2026 meetings: Jun 18, Aug 27; next Oct 30, 2026 (per glen.le.utah.gov meetings API). Newest past meeting 2026-08-27 verified in chamber AV archive (archive page names ''C445 - Legislative Process Committee''; agenda: quorum exceptions, rules-resolution conversions, voting after midnight, prohibited items). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELPC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Redistricting
+    still_meets: merged or gone
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELRD
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2025&month=10&comit=SPELRD
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20174
+      captions: could not tell
+      access: open
+    note: 'Ad hoc 2025 body formed after the 3rd District Court ruling (Prop 4) to redraw congressional maps; official code SPELRD (confirmed in 2025 meeting notices on le.utah.gov). The legislature''s meetings API returns ZERO meetings for 2026 and the committee is absent from the legislature''s 2026 committee roster — its work ended with the Oct 6, 2025 special-session vote. Its three 2025 meetings (Sep 22, Sep 24, Oct 6) are in the chamber AV archive; newest 2025-10-06 archive page names ''Legislative Redistricting Committee - October 06, 2025'', Room 120 Senate Building, and lists Recording 1 (Low/High Quality) links. G = merged or gone (no 2026 activity). SITE CAVEAT: le.utah.gov banner says playback unavailable until 12:00pm Oct 20, 2026 — archive page verified via text; playback untested.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELRD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Water Development Commission
+    still_meets: renamed (new name in Notes)
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1239.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20732
+      captions: could not tell
+      access: open
+    note: 'RENAMED: listed name ''Water Development Commission 2026'' is not the official name — all 2026 official notices, agendas, and minutes on le.utah.gov name it the ''Legislative Water Development Commission'' (Utah Code 73-27-102). Official 2026 code SPESWD. Very active 2026: Jan 9, Feb 5 (cancelled), Feb 12, May 21, Jun 18 (cancelled), Aug 20, Sep 17; next Oct 22 and Nov 19, 2026 (per glen.le.utah.gov meetings API). Newest past meeting 2026-09-17 verified in chamber AV archive (archive page names ''E110 - Legislative Water Development Commission''; agenda: Willard Peak Pond, phragmites/Great Salt Lake, public-systems water loss). PMN public-body page (1239) lists its notices. Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESWD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medical Cannabis Governance Structure Working Group
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMCG
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=10&comit=SPEMCG
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20632
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEMCG. Created by Utah Code 36-12-8.2; 2026 SB 121 extended its repeal, so it remains active in 2026; listed in legislature''s 2026 committee RSS roster. 2026 meetings: May 19; next Oct 19, 2026 (per glen.le.utah.gov meetings API). Newest past meeting 2026-05-19 verified in chamber AV archive (archive page names ''E120 - Medical Cannabis Governance Structure Working Group''; agenda: 2026 session cannabis legislation, policy advisory board, agency update, federal scheduling). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEMCG
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Native American Legislative Liaison
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAL
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=11&comit=SPENAL
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20633
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPENAL (confirmed in official 2026 agenda on le.utah.gov). Statutory committee (Utah Code 36-22-1; 53F-5-604). 2026 meetings: May 15 (held in Fort Duchesne, UT — Ute Lanes, 7491 U.S. Hwy 40); next Nov 17, 2026, 445 State Capitol (per glen.le.utah.gov meetings API). Newest past meeting 2026-05-15 verified in chamber AV archive (archive page names ''Native American Legislative Liaison Committee''; agenda: Ute Indian Tribe issues, legislature-tribal government communication). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources, Agriculture and Environment Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTNAE
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=11&comit=INTNAE
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20643
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code INTNAE (confirmed in official 2026 agenda on le.utah.gov). Interim committee meeting monthly (May, Jun, Aug, Sep 2026; next Oct 21 and Nov 18, 2026) per legislature''s glen.le.utah.gov meetings API. Newest past meeting 2026-09-16 verified in chamber AV archive (archive page names ''E110 - Natural Resources, Agriculture, and Environment Interim Committee''; agenda: Axtell facility, food systems, aquaculture, Beef Council audit). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room/agenda verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTNAE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Olympic and Paralympic Winter Games Coordination
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEOLY
+    schedule: https://le.utah.gov/asp/interim/Cal.asp?year=2026&month=4&comit=SPEOLY
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20143
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEOLY. Created by Utah Code 63G-28-201 (2034 games oversight); listed in legislature''s 2026 committee RSS roster, so it still exists. Only one 2026 meeting was scheduled (Apr 16, 2026, mtgID 20591) and it was CANCELLED — its archive page shows only a NOTICE, no agenda or recordings. Newest actual meeting with a recording: 2025-08-14 (mtgID 20143), verified in chamber AV archive (archive page names ''E110 - Olympic and Paralympic Winter Games Coordination Committee'', Room 110 Senate Building, with Recording 1 Low/High Quality links; agenda: 2034 OCOG update). Not stale-flagged (2025-08-14 is after 2025-01-01). Committee page states video and audio for all meetings, no sign-in required to watch. SITE CAVEAT (as of 2026-10-17): le.utah.gov banner says ''Playback of past Legislative meetings will be unavailable until 12:00pm October 20th'' — archive URL/title/date/room verified via text; actual video playback untested. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEOLY
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Political Subdivisions Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPOL
+    schedule: https://www.utah.gov/pmn/sitemap/publicbody/1218.html
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20719
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''E220 - Political Subdivisions Interim Committee'' confirms the committee; Sep 16, 2026 meeting (1:15 PM) agenda: Municipal Services District, draft Open and Public Meetings Act legislation, Annexations, County Recorder Standards Board. Newest past meeting of six in 2026 (May 20, Jun 17, Aug 19, Sep 16; Oct 21 and Nov 18 upcoming per glen API). Code INTPOL confirmed in official meeting notices and PMN public body 1218. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text (title + agenda items).'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPOL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Utilities, Energy and Technology Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20676
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''C445 - Public Utilities, Energy, and Technology Interim Committee'' confirms the committee; Sep 16, 2026 meeting (1:15 PM) agenda: Wastewater Treatment Security Amendments draft, State Energy Plan Review, Rate Recovery, Universal Service Fund Review. Newest past meeting of six in 2026 (May 20, Jun 17, Aug 19, Sep 16; Oct 21 and Nov 18 upcoming per glen API). Code INTPUT confirmed in official meeting notice. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTPUT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement and Independent Entities Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTRIE
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTRIE
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20728
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''C445 - Retirement and Independent Entities Interim Committee'' confirms the committee; Sep 17, 2026 meeting (2:30 PM) agenda: Military Installation Development Authority review, URS preliminary contribution rates, Independent Entities Amendments draft, Utah Beef Council audit. Four 2026 meetings (May 18, Jun 29, Sep 17; Nov 17 upcoming per glen API). Code INTRIE confirmed via official PMN notice and 2026 committee page title. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTRIE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20667
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''C445 - Revenue and Taxation Interim Committee'' confirms the committee; Sep 16, 2026 meeting (8:30 AM) agenda: General Fund Earmarks, 2026 Tax Credit Review, oil/gas/energy tax incentives audit, Taxpayer Receipt. Newest past meeting of six in 2026 (May 20, Jun 17, Aug 19, Sep 16; Oct 21 and Nov 18 upcoming per glen API). Code INTREV confirmed in official meeting notices. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTREV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revitalization Zone
+    still_meets: renamed (new name in Notes)
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERZC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-PARTIAL 2026-10-17: committee code SPERZC confirmed on the le.utah.gov 2026 interim committees listing; the glen.le.utah.gov meetings API (/committees/meetings/SPERZC/2026/1234) returned a malformed XML error page — no 2026 meetings identified yet; meeting-ID lookup + archive verification still pending. open the interim committees listing at https://le.utah.gov/asp/interim/main.asp (JS-rendered) to find the Revitalization Zone Committee''s le.utah.gov committee code; then check https://glen.le.utah.gov/committees/meetings/<CODE>/2026/1234 for 2026 meetings and verify https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> names the committee. Official name per Utah Code 63N-23-807 (eff. 2026-05-06, renumbered from 63N-3-1407 by 2026 SB 39): ''Revitalization Zone Committee'' (task list says ''Revitalization Zone''). Committee meets only to review an endorsed project application (63N-23-807(5)); no 2026 meeting notices found via text — may not have met in 2026. Listed in the legislature''s committee RSS feed (le.utah.gov/asp/billtrack/ComRSS.asp).'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERZC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules Review and General Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEADM
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED — new name: General Oversight Committee (code SPEADM, confirmed on the le.utah.gov 2026 interim committees listing; formerly Rules Review and General Oversight; 1st Sub. SB 148 (2026) amended Utah Code 36-35-102 eff. 2026-05-06). BROWSER-PARTIAL: glen.le.utah.gov meetings API returned a malformed XML error page — no 2026 meetings identified yet; meeting-ID lookup + archive verification still pending. find the committee''s le.utah.gov committee code (check the JS-rendered listing at https://le.utah.gov/asp/interim/main.asp); then check https://glen.le.utah.gov/committees/meetings/<CODE>/2026/1234 for 2026 meetings and verify the archive URL names the committee. RENAMED: 1st Sub. SB 148 (2026) amended Utah Code 36-35-102 eff. 2026-05-06 — the ''Rules Review and General Oversight Committee'' is now the ''General Oversight Committee'' (13 permanent members: 6 senators, 7 representatives, serving at appointing officer''s pleasure). Committee voted for the rename Jan 15, 2026. Listed in the legislature''s RSS feed as ''General Oversight Committee'' (le.utah.gov/asp/billtrack/ComRSS.asp).'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEADM
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Interim
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTTRA
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTTRA
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20655
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''E210 - Transportation Interim Committee'' confirms the committee; Sep 16, 2026 meeting (8:30 AM) agenda: Traffic Safety, Non-Domiciled CDL, Electric Mobility, Off-Highway Vehicle draft legislation, Trailer Registration. Newest past meeting of six in 2026 (May 20, Jun 17, Aug 19, Sep 16; Oct 21 and Nov 18 upcoming per glen API). Code INTTRA confirmed in official meeting notice. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=INTTRA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Uniform State Laws Commission
+    still_meets: renamed (new name in Notes)
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEUSL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEUSL
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20760
+      captions: could not tell
+      access: open
+    note: 'Official name per le.utah.gov (archive title ''C450 - Utah Commission on Uniform State Laws'' and official meeting notice): ''Utah Commission on Uniform State Laws'' (task list says ''Uniform State Laws Commission''). Only one 2026 meeting: Aug 27, 2026, 12:30 PM — agenda covers Uniform Law Commission acts approved at the 2026 annual meeting and 2027 annual-meeting planning. Code SPEUSL confirmed in official meeting notice. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEUSL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs Commission
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEVMA
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEVMA
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20773
+      captions: could not tell
+      access: open
+    note: 'Archive page title ''C445 - Veterans and Military Affairs Commission'' confirms the committee; Sep 18, 2026 meeting (2:30 PM, REVISED) agenda: Military Support Teams, Installation Resilience Program (Great Salt Lake Sentinel Landscape), Veteran Suicide Prevention. Three 2026 meetings in glen API (Jun 16; Aug 18 status C/likely cancelled; Sep 18). Code SPEVMA confirmed in official meeting notice and interim Commit.asp page (chairs Sen. Todd Weiler / Rep. Val Peterson). Note: 2026 HB 132 reduced commission membership by one. Playback caveat: legislature banner says past-meeting playback unavailable until 12:00pm Oct 20; archive page verified via text.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEVMA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Behavioral Health Legislative Policy
+    url: https://le.utah.gov/committee/committee.jsp?year=2025&com=TSKBHL
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ut/committees/legislature-Behavioral-Health-Legislative-Policy-a880d697-de26-46c4-b985-465ce0924e6b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Ethnic Studies Commission
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEESC
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ut/committees/legislature-Ethnic-Studies-Commission-9f766f26-f81d-4a2d-82dd-6c58f56f0544.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Federal Funds Legislative Oversight Committee-Rural Health Transformation Grant
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEFFO
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ut/committees/legislature-Federal-Funds-Legislative-Oversight-Committee-Rural-Health-Transformation-Grant-7a5f46de-c302-4cdc-a780-540d7e80ea0e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Federalism Commission
+    url: https://le.utah.gov/committee/committee.jsp?year=2023&com=SPEFED
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ut/committees/legislature-Federalism-Commission-923eaec8-04c4-40e5-8a07-d492082cba95.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: School Security Task Force
+    url: https://le.utah.gov/committee/committee.jsp?year=2024&com=TSKSCS
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ut/committees/legislature-School-Security-Task-Force-315bc8b9-f1f7-4b9a-9965-a4ca1fa376a6.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://le.utah.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://le.utah.gov/
+  schedule: https://le.utah.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTREV
+    example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20473
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://le.utah.gov/asp/audio/index.asp?House=S&Sess=2026GS
+    example: https://le.utah.gov/av/floorArchive.jsp?day=34&chamber=S&sessionID=2026GS
+    status: found
+  organized: one recording per hearing
+  find_one: Committee recordings live at le.utah.gov/av/committeeArchive.jsp?mtgID=<id>; find the mtgID on the committee's page or in the utah.gov/pmn meeting notice's 'Audio File Location' field — e.g. https://le.utah.gov/av/committeeArchive.jsp?mtgID=20473 and https://le.utah.gov/av/committeeArchive.jsp?mtgID=20500. Floor video archives are at le.utah.gov/asp/audio/index.asp?House=S (or H)&Sess=2026GS, organized by legislative day.
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2005-07-01'
+  live: https://le.utah.gov/av/nowPlaying.html
+  access: open
+  note: Floor video (col R) uses the official floor-archive URL pattern (verified from senate.utah.gov); day 34 is calculated as Mar 6, 2026 (34th weekday from Jan 20; session Jan 20–Mar 6, 2026) — verify the day-number mapping in a browser. Committees now offer 'Video and audio for all meetings'. YouTube channels (House/Senate/Legislative) reported but URLs not verified — 'none found'.
+  committees:
+  - name: Natural Resources, Agriculture and Environment
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTNAE
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTNAE
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20329
+      captions: could not tell
+      access: open
+    note: Archive page title 'E215 - Senate Natural Resources, Agriculture, and Environment Committee' confirms the committee; agenda SB0209S01, SB0250, HB0049, SB0254, SCR009. PMN notice 1049021 gives Event Start Date 2026-02-09 03:40 PM, Meeting Location 215 Senate Building, and Audio File Location mtgid=20329. Committee page verified live under this name (com=SSTNAE).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTNAE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Public Utilities, Energy and Technology
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTTPT
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTTPT
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20461
+      captions: could not tell
+      access: open
+    note: Archive page title 'E220 - Senate Transportation, Public Utilities, Energy, and Technology Committee' confirms the committee; agenda STPT0303 (Mar 3, 2026) with HB0411, HB0464, HB0491, HB0549, HB0566. Newest of seven archived 2026 meetings (Feb 17-Mar 3). An earlier meeting (mtgID 20460, Feb 27) is also PMN-verified (notice 1056203, 04:00 PM, 220 Senate Building). Committee page verified live under this name (com=SSTTPT).
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTTPT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Labor
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20507
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''Senate Business and Labor Committee'' — use that archive URL for L and its meeting date for M. Committee verified active under this name in 2026 — the committee page title confirms it is still ''Senate Business and Labor Committee'' (NOT renamed to ''Business, Labor, and Commerce'' like its House counterpart). Feb 2026 Senate committee reports style it ''The Business and Labor Committee'' (chair Evan Vickers). No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SSTBUS/2026/1234) shows 12 meetings held in 2026, the newest Mon. Mar 2, 4:00 PM (meeting 20507), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTBUS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Labor Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEBUS
+    schedule: https://le.utah.gov/Interim/2026/pdf/00002918.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEBUS
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20759
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEBUS and read the JavaScript-rendered Meetings list to get the newest meeting''s mtgID (or find the meeting''s utah.gov/pmn notice page and copy its ''Audio File Location'' mtgID); then open https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> and confirm the page names ''Senate Business and Labor Confirmation Committee'' — use that archive URL for L and its meeting date for M. Verified the committee exists and meets under this name: met Apr 14, Jun 15, Aug 7 2026 (agenda le.utah.gov/Interim/2026/pdf/00002918.pdf for the Aug 7 meeting, Room 120 Senate Building; Apr 14 draft minutes note ''audio recording of the meeting can be found at www.le.utah.gov''). Confirmation committees consider gubernatorial appointees. Target the 2026-08-07 meeting. No committee-specific playlist found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPEBUS/2026/1234) shows 3 meetings held in 2026, the newest Fri. Aug 7, 1:00 PM (meeting 20759), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEBUS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Services
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDW
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDW
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20447
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SSTEDW; page names ''Senate Economic Development and Workforce Services Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing (loads from legislature''s glen.le.utah.gov meetings API). Newest meeting per that API is 2026-03-03 4:00 PM (mtgID 20447); archive page title ''E215 - Senate Economic Development and Workforce Services Committee'' and heading ''Senate Economic Development and Workforce Services Committee - March 03, 2026''. SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says ''The Playback of past Legislative meetings will be unavailable until 12:00pm today October 20th'' — the archive page loads with title/date/room/agenda/minutes, but the stream backend (CurrentEvents API) returns errors and markers carry empty vodurls; recheck actual playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Services Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDW
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDW
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20774
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEEDW; page names ''Senate Economic Development and Workforce Services Confirmation Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-09-15 3:30 PM (mtgID 20774); archive page title ''E220 - Senate Economic Development and Workforce Services Confirmation Committee'' and heading ''Senate Economic Development and Workforce Services Confirmation Committee - September 15, 2026'' — meets under this name (confirms gubernatorial appointees). SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20487
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SSTEDU; page names ''Senate Education Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-03-02 4:00 PM (mtgID 20487); archive page title ''E210 - Senate Education Committee'' and heading ''Senate Education Committee - March 02, 2026''. Site note: ''Audio only for meetings in House 30, Senate 210, and State Capitol 445; video for all other meetings'' — 210 Senate Building is audio-only. SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTEDU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDU
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDU
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20778
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEEDU; page names ''Senate Education Confirmation Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-10-08 10:00 AM (mtgID 20778); archive page title ''C450 - Senate Education Confirmation Committee'' and heading ''Senate Education Confirmation Committee - October 08, 2026'' — meets under this name (confirms gubernatorial appointees). SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEDU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTETH
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTETH
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate Ethics Committee exists in the official 2026 committee roster (code SSTETH; page loads, names ''Senate Ethics Committee''), but the legislature''s official meetings API (glen.le.utah.gov/committees/meetings/SSTETH/<year>/1234) returns ZERO meetings for 2023, 2024, 2025, and 2026 — it does not meet and has no recordings. J is its would-be archive location. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SSTETH/2026/1234) shows no meetings held in 2026.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTETH
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations and Political Subdivisions
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20568
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SSTGOP; page names ''Senate Government Operations and Political Subdivisions Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-03-04 1:30 PM (mtgID 20568); archive page title ''E220 - Senate Government Operations and Political Subdivisions Committee'' and heading ''Senate Government Operations and Political Subdivisions Committee - March 04, 2026''. SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTGOP
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20130
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEGOV; page names ''Senate Government Operations Confirmation Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Zero meetings in 2026; newest meeting per legislature meetings API is 2025-06-09 1:00 PM (mtgID 20130); archive page title ''E120 - Senate Government Operations Confirmation Committee'' and heading ''Senate Government Operations Confirmation Committee - June 09, 2025'' — meets under this name (confirms gubernatorial appointees). SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTHHS
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTHHS
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20541
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SSTHHS; page names ''Senate Health and Human Services Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-03-02 4:00 PM (mtgID 20541); archive page title ''E215 - Senate Health and Human Services Committee'' and heading ''Senate Health and Human Services Committee - March 02, 2026''. SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTHHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20761
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPEHHS; page names ''Senate Health and Human Services Confirmation Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-08-17 11:00 AM (mtgID 20761); archive page title ''E210 - Senate Health and Human Services Confirmation Committee'' and heading ''Senate Health and Human Services Confirmation Committee - August 17, 2026'' — meets under this name (confirms gubernatorial appointees). Site note: ''Audio only for meetings in House 30, Senate 210, and State Capitol 445; video for all other meetings'' — 210 Senate Building is audio-only. SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEHHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judicial Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESJC
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESJC
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20767
+      captions: could not tell
+      access: open
+    note: 'Official 2026 code SPESJC; official name ''Senate Judicial Confirmation Committee'' (row 633''s ''Judicial Confirmation'' matches SPESJC; there is a separate ''Senate Judiciary Confirmation Committee'' = SPEJUD). Page names ''Senate Judicial Confirmation Committee 2026''. Meetings tab on the committee page is the official schedule/agendas listing. Newest meeting per legislature meetings API is 2026-09-14 11:00 AM (mtgID 20767); archive page title ''E120 - Senate Judicial Confirmation Committee'' and heading ''Senate Judicial Confirmation Committee - September 14, 2026'' — meets under this name (confirms gubernatorial appointees). SITE MAINTENANCE (as of 2026-10-17): le.utah.gov banner says playback of past meetings unavailable until 12:00pm October 20th; archive page loads with metadata but streams currently return errors — recheck playback after 2026-10-20. No committee-specific video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESJC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEJUD
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEJUD
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEJUD and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that the page names the Senate Judiciary Confirmation Committee. Committee exists under this name (official le.utah.gov committee RSS list; distinct from the Senate Judicial Confirmation Committee SPESJC). Last found meeting 2024-11-06, Room 210 Senate Building (le.utah.gov notice); also met 2023-06-09 (Room 215). No 2026 meeting found via text search. Schedule/agendas live on the committee page (H). Checked 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPEJUD/2026/1234) shows no meetings held in 2026.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEJUD
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary, Law Enforcement and Criminal Justice
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTJLC
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTJLC
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTJLC
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20570
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTJLC and read the JS-loaded Meetings list; extract the newest 2026 meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Judiciary, Law Enforcement, and Criminal Justice Committee. Standing committee active in 2026 (met 2026-02-26 per Senate journal comreports and citizenportal; committee page states ''Video and audio for all meetings''). Room 210 Senate Building per PMN notices (e.g. 2025-01-23, mtgid=19611). Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SSTJLC/2026/1234) shows 14 meetings held in 2026, the newest Wed. Mar 4, 1:30 PM (meeting 20570), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTJLC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Enforcement and Criminal Justice Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELEC
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELEC
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELEC
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20780
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELEC and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Law Enforcement and Criminal Justice Confirmation Committee. Committee exists under this name (official le.utah.gov committee RSS list). Last found meetings 2025-07-30 and 2025-02-25 (le.utah.gov agendas, Room 110 Senate Building). No 2026 meeting found via text search. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPELEC/2026/1234) shows 1 meetings held in 2026, the newest Mon. Oct 19, 2:00 PM (meeting 20780), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPELEC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Expense Oversight
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESEO
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESEO
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESEO and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Legislative Expense Oversight Committee. New committee (created under JR5-2-101ff; on official le.utah.gov committee RSS list). Only found meeting: 2025-12-18, Room 450 State Capitol (le.utah.gov notice). No 2026 meeting found via text search. Schedule/agendas on the committee page (H). Checked 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPESEO/2026/1234) shows no meetings held in 2026.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPESEO
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources, Agriculture and Environment Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAT
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAT
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAT
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20776
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAT and read the JS-loaded Meetings list; extract the mtgID for the 2026-09-15 meeting (newest confirmed) and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Natural Resources, Agriculture, and Environment Confirmation Committee. Committee verified active (2026 committee page rendered the name; met 2026-09-15 12:00 p.m. Room 110 Senate Building per le.utah.gov agenda; also 2026-08-07 and 2026-05-18; 13th extraordinary session journal confirms the 9/15 meeting and favorable recommendation of Jamie Barnes). Recording exists in the chamber archive; mtgID not exposed to text fetch. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPENAT/2026/1234) shows 6 meetings held in 2026, the newest Tue. Oct 20, 12:00 PM (meeting 20776), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPENAT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Political Subdivisions Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEPOL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEPOL
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEPOL
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20590
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEPOL and read the JS-loaded Meetings list; extract the mtgID for the 2026-04-01 meeting (newest confirmed) and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Political Subdivisions Confirmation Committee. Committee exists under this name (official le.utah.gov committee RSS list; met 2026-04-01 11:00 a.m., Room 120 Senate Building per le.utah.gov notice). Recording exists in the chamber archive; mtgID not exposed to text fetch. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPEPOL/2026/1234) shows 2 meetings held in 2026, the newest Wed. Apr 1, 11:00 AM (meeting 20590), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEPOL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement and Independent Entities Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20779
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Retirement and Independent Entities Confirmation Committee. Committee exists under this name (official le.utah.gov committee RSS list). Last found meeting 2024-09-16, Room 210 Senate Building (le.utah.gov notice); also met 2023-08-07 and 2021-06-03. No 2026 meeting found via text search. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPERET/2026/1234) shows 2 meetings held in 2026, the newest Fri. Oct 16, 9:00 AM (meeting 20779), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPERET
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTREV
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTREV
+    video:
+      platform: same as the chamber's archive
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20474
+      captions: captions on the video
+      access: open
+    note: 'Archive page verified via text fetch: title ''E210 - Senate Revenue and Taxation Committee''; bill list (SB0231, SB0316, SJR018, HB0431S01, HB0537S01, HB0447S01, HB0565S01, HB0514S01, HB0489, HB0567, HB0575S01, HB0249S01, HB0362S01, HB0546, HJR018) matches the PMN notice for the 2026-03-02 meeting exactly (utah.gov/pmn/sitemap/notice/1056233.html, Audio File Location mtgid=20474). Later than the example mtgID=20473 used in chambers work. Room E210 = 210 Senate Building. No own video page/playlist found.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTREV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEREV
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEREV
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEREV
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20755
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEREV and read the JS-loaded Meetings list; extract the mtgID for the 2026-08-17 meeting (newest confirmed) and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Revenue and Taxation Confirmation Committee. Committee verified active (met 2026-08-17 9:00 a.m., Room 445 State Capitol per le.utah.gov notice; 12th extraordinary session journal confirms the meeting and favorable recommendation of John Valentine; also met 2025-08-18). Recording exists in the chamber archive; mtgID not exposed to text fetch. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPEREV/2026/1234) shows 1 meetings held in 2026, the newest Mon. Aug 17, 9:00 AM (meeting 20755), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEREV
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20562
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Rules Committee. Committee exists (2026 committee page rendered ''Senate Rules Committee''; on official le.utah.gov committee RSS list; duties in SR3-1-101). Note: PMN''s public-body definition excludes legislature rules/sifting committees, so no PMN notices expected. No 2026 meeting recording verified via text. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SSTRUL/2026/1234) shows 2 meetings held in 2026, the newest Mon. Feb 23, 12:00 PM (meeting 20562), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SSTRUL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Public Utilities, Energy, and Technology Confirmation
+    still_meets: 'yes'
+    url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA
+    schedule: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA
+    video:
+      platform: same as the chamber's archive
+      url: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA
+      example: https://le.utah.gov/av/committeeArchive.jsp?mtgID=20789
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA and read the JS-loaded Meetings list; extract the newest meeting''s mtgID and verify at https://le.utah.gov/av/committeeArchive.jsp?mtgID=<id> that it names the Senate Transportation, Public Utilities, Energy, and Technology Confirmation Committee. Committee exists under this name (official le.utah.gov committee RSS list). Last found meeting 2024-04-15, Room 450 State Capitol (le.utah.gov agenda). No 2026 meeting found via text search. Schedule/agendas on the committee page (H). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Legislature''s meeting list (https://glen.le.utah.gov/committees/meetings/SPETRA/2026/1234) shows 3 meetings held in 2026, the newest Thu. Nov 5, 2:00 PM (meeting 20789), but none carries a recording link, matching the archive''s answer of ''Inactive or invalid mtgid'' for 2026 meetings.'
+    source: https://le.utah.gov/committee/committee.jsp?year=2026&com=SPETRA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://le.utah.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Service Commission of Utah
+  kind: utility commission
+  url: https://psc.utah.gov/
+  holds_meetings: 'yes'
+  calendar: https://psc.utah.gov/
+  dockets_listed: 'yes'
+  hearings_video:
+    platform: YouTube
+    url: https://psc.utah.gov/
+    example: https://www.youtube.com/live/tEtydslzGtM
+    status: found
+  organized: other (say how in Notes)
+  youtube: https://www.youtube.com/@publicservicecommissionofu8944
+  captions: captions and a written transcript
+  download: 'no'
+  archive_from: '2021-12-16'
+  access: open
+  note: 'The Utah PSC is adjudicative: no open voting/business meetings were found — decisions are issued as written orders (e.g. ''Order Approving Settlement Stipulation''). The video record is hearing recordings: YouTube links embedded in each docket''s document table, one entry per hearing (public-witness hearings get separate streams, e.g. two July 17, 2026 entries in Docket 23-035-44, Rocky Mountain Power). YouTube carries captions; court-reporter transcripts are also filed in the docket (e.g. ''Reporter''s Transcript, Re: July 17, 2026 Hearing''). Virtual conferences also announced on utah.gov/pmn (e.g. Docket 26-2666-01). Oldest recording found: December 16, 2021 (Docket 21-057-12).'
+  source: https://psc.utah.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Utah Legislature developer JSON (glen.le.utah.gov) and open bill files (le.utah.gov/data)
+  kind: official API
+  carries: Legislators, committees with schedules, the meeting calendar and agenda items, reading calendars, bills back to the 2016 General Session (bill list with update timestamps, each bill JSON, passed list) and the Utah Code as XML (by title, chapter or section).
+  terms: 'Developer Tools page: ''Legislator information updates once a day, all other information updates as changes occur. We do ask that you cache your own version.'' The glen.le.utah.gov calls take ''<Your Developer Token>''; the page does not say how a token is issued. The le.utah.gov/data bill and committee JSON files answered without a token.'
+  url: https://le.utah.gov/data/developer.htm
+  example: https://le.utah.gov/data/2026GS/HB0001.json
+  kept_up: Developer page live; committees.json dated 2026-10-14; bill JSON dated 2026-05-04. Open States UT scraper (pushed 2026-10-14) uses le.utah.gov/data.
+  note: 2026-10-14 GET le.utah.gov/data/2026GS/HB0001.json 200 JSON; GET le.utah.gov/data/committees.json 200 JSON (70 KB, includes meetings); glen.le.utah.gov calls not made (token). Some le.utah.gov requests timed out, others succeeded.
+  source: https://le.utah.gov/data/developer.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Utah committee list with meetings (le.utah.gov/data/committees.json) and glen meeting calendar
+  kind: official API
+  carries: 'Open file: every active committee with membership and its upcoming meetings (70 KB). Token API adds legcal (meeting calendar), agencal (agenda items for each meeting) and reading calendars.'
+  url: https://le.utah.gov/data/developer.htm
+  example: https://le.utah.gov/data/committees.json
+  kept_up: committees.json modified 2026-10-14.
+  note: 2026-10-14 GET le.utah.gov/data/committees.json 200 JSON; glen calls need a token and were not made.
+  source: https://le.utah.gov/data/developer.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Utah eRules public API (Division of Administrative Rules)
+  kind: undocumented JSON on an official site
+  carries: 'The portal''s own calls: /api/public/agencies (49 agencies), /api/public/programs/{agencyId} (rule sets, e.g. agency 36 returns 746 and 747), plus ruleversioninfo, getHTML and getfile for rule text; monthly ZIPs hold changed rules only.'
+  url: https://adminrules.utah.gov/
+  example: https://adminrules.utah.gov/api/public/agencies
+  kept_up: Agencies and programs endpoints answered 200 JSON on 2026-10-14; the guessed rule/R746-405 path returned 404.
+  note: 2026-10-14 GET example_call returned 200 (application/json); programs/36 also 200
+  source: https://adminrules.utah.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Utah State Bulletin (Office of Administrative Rules) and the new eRules system
+  kind: official bulk download
+  carries: Each issue is one PDF at a predictable address (b20261001.pdf for the 1 Oct 2026 issue, 4.4 MB); the site's WordPress feed and REST API announce each issue. The Office announced on 2 Oct 2026 that a rebuilt eRules system launches on 16 Oct 2026 with email subscriptions to individual rules, titles or agencies through a UtahID account; the old Bulletin and Digest subscriptions stay. This may change the pages the reader uses.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.utah.gov: robots.txt allows this path; asks for a 10 second pause between requests.'
+  url: https://rules.utah.gov/publications/utah-state-bulletin/
+  example: https://rules.utah.gov/wp-content/uploads/b20261001.pdf
+  kept_up: Feed shows the 1 Oct 2026 issue
+  note: 2026-10-14 plain Python GET https://rules.utah.gov/publications/utah-state-bulletin/ returned 200 (496537 bytes). HEAD of b20261001.pdf returned 200 application/pdf, 4,413,274 bytes.
+  source: https://rules.utah.gov/publications/utah-state-bulletin/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Utah Code, one XML file per title (le.utah.gov/xcode)
+  kind: official bulk download
+  carries: Title files /xcode/Title{N}/C{N}_{version}.xml with chapters, sections, histories and subsections (Title 54 Public Utilities shown); the version token must be read from the JavaScript table of contents.
+  terms: 'robots.txt: Crawl-delay 10.'
+  url: https://le.utah.gov/xcode/code.html
+  example: https://le.utah.gov/xcode/Title54/C54_1800010118000101.xml
+  kept_up: Title 54 Last-Modified 2026-09-18.
+  note: 2026-10-14 GET example_call returned 200 (text/xml, Last-Modified Fri, 18 Sep 2026 07:47:20 GMT)
+  source: https://le.utah.gov/xcode/code.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Utah PSC WordPress REST API and feed
+  kind: undocumented JSON on an official site
+  carries: Each docket is a WordPress post filed under an industry and, for rulemakings, under Rule; the post's table lists every filing. The REST API answers a query for Electric and Rule dockets changed since a date. The site feed is huge (10.7 MB, 81 items). The robots file asks for ten seconds between requests.
+  terms: 'Public record; no license found. The site''s robots.txt asks for ten seconds between requests, and the reader waits that long. Robots check 14 Oct 2026: psc.utah.gov: robots.txt allows this path; asks for a 10 second pause between requests.'
+  url: https://psc.utah.gov/
+  example: https://psc.utah.gov/wp-json/wp/v2/categories?per_page=5&_fields=id
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://psc.utah.gov/ returned 200 (101506 bytes). GET of the categories endpoint returned 200 JSON; GET of /feed/ returned 200 (10,674,249 bytes).
+  source: https://psc.utah.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

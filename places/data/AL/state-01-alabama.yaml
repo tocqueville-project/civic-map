@@ -1,0 +1,1295 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-al
+name: Alabama
+kind: state
+state: AL
+census:
+  geoid: '01'
+law:
+- what: statutes
+  name: Code of Alabama 1975
+  publisher: Alabama Legislature
+  url: https://alison.legislature.state.al.us/code-of-alabama
+  contents: https://alison.legislature.state.al.us/code-of-alabama
+  unit: section (HTML page per section)
+  link_pattern: https://alison.legislature.state.al.us/code-of-alabama?section={SECTION} — SECTION = title-chapter-section as written (e.g., 41-22-3, 37-6-2)
+  example: https://alison.legislature.state.al.us/code-of-alabama?section=41-22-3
+  pages: ~45 titles
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML, one section at a time; no date shown
+  crawl_delay: could not fetch robots.txt
+  blocks: none found (section pages fetched fine; the TOC tree itself is JS-driven)
+  note: When ?section= names a nonexistent/repealed section, the site returns the chapter's section listing instead of an error. Outlink indices on ALISON pages map unreliably in text-fetch (one click landed on an unrelated page); both example URLs were verified by direct open.
+  source: https://alison.legislature.state.al.us/code-of-alabama
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-al/code
+    sections: 48504
+    current_to: Legislature's code data service as read 16 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Alabama Administrative Code
+  publisher: Alabama Legislative Services Agency
+  url: https://www.alabamaadministrativecode.state.al.us/
+  contents: https://admincode.legislature.state.al.us/administrative-code
+  unit: individual rule (each rule has its own page; agency chapter listings also exist)
+  link_pattern: https://admincode.legislature.state.al.us/administrative-code/{RULE} — RULE = rule number like 335-1-1-.01 or 255-X-10-.03; JSON text also at /api/rule/{RULE}; agency chapter listings at /administrative-code/{AGENCY} (e.g. /830)
+  example: https://admincode.legislature.state.al.us/api/rule/335-1-1-.01
+  pages: not stated on site (agencies numbered ~30 to 870+)
+  format: HTML and JSON
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse, per-rule PDF; no date shown
+  crawl_delay: none (no robots.txt — returned a 404 page)
+  blocks: none found; HTML pages are JS-rendered but the official JSON API (/api/rule/) exposes full rule text
+  note: 'CORRECTION: the given address https://www.alabamaadministrativecode.state.al.us/ is DEAD. The official site has moved to https://admincode.legislature.state.al.us/ (Legislative Services Agency Administrative Code website). The new HTML pages render content via JavaScript, but the same official site serves full rule text through /api/rule/.'
+  source: https://www.alabamaadministrativecode.state.al.us/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-al/aac
+    sections: 18618
+    current_to: Alabama Administrative Code, every chapter as it stood on 24 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Alabama
+  url: https://alison.legislature.state.al.us/graphql#ConstitutionPrintContent
+  source: https://alison.legislature.state.al.us/graphql#ConstitutionPrintContent
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-al/const
+    sections: 1124
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Alabama Administrative Monthly (Legislative Services Agency), monthly PDF
+  url: https://admincode.legislature.state.al.us/administrative-monthly
+  example: https://admincode.legislature.state.al.us/api/aam/2026-09
+  source: https://admincode.legislature.state.al.us/administrative-monthly
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://beta.alaleg.gov/
+  schedule: https://beta.alaleg.gov/schedule/meetings
+  bills_listed: 'no'
+  next_session: '2027-02-02'
+  hearings_video:
+    platform: legislature website video player
+    status: none found
+  floor_video:
+    platform: legislature website video player
+    url: https://beta.alaleg.gov/livestreams
+    status: found
+  organized: live only, no recordings kept
+  find_one: When the House or a committee is meeting, open its meeting notice on beta.alaleg.gov/schedule/meetings and follow the room's Livestream link (e.g. beta.alaleg.gov/livestreams?location=Room%20200); chamber proceedings stream from beta.alaleg.gov/livestreams. The legislature keeps no archive — streams are live-only. Past meetings are independently recorded by the League of Women Voters' Alabama Channel (thealabamachannel.org), which is not an official source.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://beta.alaleg.gov/livestreams
+  access: no video found
+  note: The legislature's own site (alison.legislature.state.al.us/legislative-process) states the House and Senate offer live streaming video and audio of chamber proceedings; the League of Women Voters (thealabamachannel.org/about) states the legislature live-streams meetings but does not record them for later viewing. Committee meetings are also live-streamed (many rooms) with per-meeting livestream links on beta.alaleg.gov, e.g. the 2026-10-28 Legislative Joint Transportation Committee notice ('This livestream will start in 12 days'). No official archive, official YouTube channel, or official recordings found. Civic Stream and FastDemocracy mirror the official feed (unofficial) — excluded.
+  committees:
+  - name: Agriculture and Forestry
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=fuMxIVcsjMA
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees) and in 2026 House First Reading referral records. Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Agriculture and Forestry Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Small Business
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=ChCNgIvt-jg
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees). Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Commerce and Small Business Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County and Municipal Government
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=AGY5USLlhG0
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees) and in 2026 House First Reading referral records. Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House County and Municipal Government Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Baldwin County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=17AYlvAA1sc
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees) and in 2026 House First Reading referral records (e.g., HB575 referred to Committee on Baldwin County Legislation). Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Baldwin County Legislation Committee" (2026-03-12).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Boards, Agencies and Commissions
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=m8mQibX-xxo
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees). Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Boards, Agencies and Commissions Committee" (2026-03-17).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Senior Advocacy
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=ymNBVPmvSCE
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees). Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Children and Senior Advocacy Committee" (2026-02-05).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Constitution, Campaigns and Elections
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=caxRlQLsKMg
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: listed on the legislature''s official House committee index (beta.alaleg.gov/committees) and in 2026 House First Reading referral records. Live-only video: Alabama''s official legislative-process page says the House offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Constitution, Campaigns and Elections Committee" (2026-03-04).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Tourism
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/economic-development-and-tourism
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=8WvA2X1v_vU
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18; no mp4/m3u8/archive/recording links on livestreams or schedule pages, no video channel linked on site). alison.legislature.state.al.us/legislative-process states the House and Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature live-streams but does not record meetings for later viewing. Committee''s own page ("House Economic Development and Tourism," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Economic Development and Tourism Committee" (2026-04-01).'
+    source: https://beta.alaleg.gov/committees/house/economic-development-and-tourism
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/education-policy
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=C5YvSlQzXf4
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Education Policy," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Education Policy Committee" (2026-03-19).'
+    source: https://beta.alaleg.gov/committees/house/education-policy
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and Campaign Finance
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/ethics-and-campaign-finance
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=_BnrDZ9OjSg
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Ethics and Campaign Finance," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Ethics and Campaign Finance Committee" (2026-03-17).'
+    source: https://beta.alaleg.gov/committees/house/ethics-and-campaign-finance
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Services
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/financial-services
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=oCQ_w8RISqs
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Financial Services," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Financial Services Committee" (2026-03-19).'
+    source: https://beta.alaleg.gov/committees/house/financial-services
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Responsibility
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/fiscal-responsibility
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=qAY3jzGD3V8
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Fiscal Responsibility," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Fiscal Responsibility Committee" (2026-03-10).'
+    source: https://beta.alaleg.gov/committees/house/fiscal-responsibility
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/health
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=Pmo6z3TY1Ko
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Health," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Health Committee" (2026-03-11).'
+    source: https://beta.alaleg.gov/committees/house/health
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/insurance
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=rVscJT46INg
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Insurance," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Insurance Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees/house/insurance
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Jefferson County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/jefferson-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=LiKqGkHPpxs
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Jefferson County Legislation," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Jefferson County Legislation Committee" (2026-03-12).'
+    source: https://beta.alaleg.gov/committees/house/jefferson-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/judiciary
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=T18VGsUyhbI
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Judiciary," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Judiciary Committee" (2026-04-08).'
+    source: https://beta.alaleg.gov/committees/house/judiciary
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Lee County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/lee-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=r-mnz3uE3l4
+      captions: could not tell
+      access: open
+    note: 'AL Legislature streams live only: beta.alaleg.gov/livestreams has no archive/VOD (fetched 2026-10-18); legislature''s own site says House/Senate live-stream proceedings; LWV thealabamachannel.org/about confirms the legislature does not record meetings for later viewing. Committee''s own page ("House Lee County Legislation," standing committee) shows no upcoming meetings and links only the live stream. No official recording of this committee found; Alabama Channel (LWV, nonprofit) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Lee County Legislation Committee" (2025-04-24).'
+    source: https://beta.alaleg.gov/committees/house/lee-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Limestone County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/limestone-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=g_lbjBiK184
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/limestone-county-legislation titles it ''House Limestone County Legislation'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Limestone County Legislation" (2026-02-10).'
+    source: https://beta.alaleg.gov/committees/house/limestone-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/local-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=i-KJi5QaKJU
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/local-legislation titles it ''House Local Legislation'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Local Legislation Committee" (2026-02-03).'
+    source: https://beta.alaleg.gov/committees/house/local-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Madison County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/madison-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=ZmW-QCZYQS0
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/madison-county-legislation titles it ''House Madison County Legislation'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Madison County Legislation Committee" (2026-02-12).'
+    source: https://beta.alaleg.gov/committees/house/madison-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/military-and-veterans-affairs
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=xPmsqCEDb8c
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/military-and-veterans-affairs titles it ''House Military and Veterans'' Affairs'' (official styling uses an apostrophe), a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Military and Veterans Affairs Committee" (2026-03-10).'
+    source: https://beta.alaleg.gov/committees/house/military-and-veterans-affairs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mobile County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/mobile-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=Z39gdnf2-68
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/mobile-county-legislation titles it ''House Mobile County Legislation'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Mobile County Legislation Committee" (2026-01-28).'
+    source: https://beta.alaleg.gov/committees/house/mobile-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Montgomery County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/montgomery-county-legislation
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=lF-SogaqqwQ
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/montgomery-county-legislation titles it ''House Montgomery County Legislation'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Montgomery County Legislation Committee" (2025-04-15).'
+    source: https://beta.alaleg.gov/committees/house/montgomery-county-legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ports, Waterways and Intermodal Transit Members
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/ports-waterways-intermodal-transit
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/ports-waterways-intermodal-transit titles it ''House Ports, Waterways and Intermodal Transit'', a Standing Committee. The blue-column ''Members'' suffix is an Open States naming artifact; the legislature''s official name is ''Ports, Waterways and Intermodal Transit''. Page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/house/ports-waterways-intermodal-transit
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Homeland Security
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/public-safety-and-homeland-security
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=kU8INf5E-Fo
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/public-safety-and-homeland-security titles it ''House Public Safety and Homeland Security'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Public Safety and Homeland Security Committee" (2026-04-02).'
+    source: https://beta.alaleg.gov/committees/house/public-safety-and-homeland-security
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/house/rules
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=xUyFy9QtvAg
+      captions: could not tell
+      access: open
+    note: 'Verified on the legislature''s own site: beta.alaleg.gov/committees/house/rules titles it ''House Rules'', a Standing Committee; page states ''There are no upcoming meetings scheduled for this committee.'' Legislature streams live only and keeps no recordings: alison.legislature.state.al.us/legislative-process says the House and Senate offer live streaming video and audio of proceedings; the League of Women Voters (thealabamachannel.org/about) confirms the legislature live-streams but does not record meetings for later viewing. Committee-page HTML has no recording/archive/video links. Live hearings stream via beta.alaleg.gov/schedule/meetings and beta.alaleg.gov/livestreams. thealabamachannel.org (League of Women Voters, independent nonprofit, not affiliated with state government) excluded as unofficial. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Rules Committee" (2026-03-19).'
+    source: https://beta.alaleg.gov/committees/house/rules
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Shelby County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=8CypKpBBgYw
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Shelby County Legislation Committee appears on the AL House standing-committee roster (Vote Smart list, consistent with legislature''s own committee structure); no rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Shelby County Legislation Committee" (2026-03-03).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=ejBBblC1vdY
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: State Government Committee appears on the AL House standing-committee roster; no rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House State Government Committee" (2026-04-02).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Utilities and Infrastructure
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=30fSZ9mq-Tg
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Transportation, Utilities and Infrastructure Committee appears on the AL House standing-committee roster; no rename or merge evidence. Note: a similarly named ''Legislative Joint Transportation Committee'' (joint body) has a 2026-10-28 meeting posted, but that is a separate joint committee, not this House standing committee. No upcoming meeting for this House committee posted as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Transportation, Utilities and Infrastructure Committee" (2026-04-01).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tuscaloosa County
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=Qm4B8S7u8d0
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Tuscaloosa County Legislation Committee appears on the AL House standing-committee roster (row label ''Tuscaloosa County'' shortens the official name); no rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Tuscaloosa County Legislation Committee" (2026-03-03).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban and Rural Development
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=NKtplg8PG1w
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Urban and Rural Development Committee appears on the AL House standing-committee roster; no rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Urban and Rural Development Committee" (2026-03-12).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means Education
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=KcKD3xoMlr4
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Ways and Means Education Committee confirmed current on the legislature''s own site — alison.legislature.state.al.us ''Legislative Process'' page (crawled 2026-10-17) names ''the House Ways and Means ... Education committee'' as a standing body on the Legislative Council; Open States shows 2026 bills ''Referred To The House Committee On Ways And Means Education'' (e.g. HB 334, HB 336, Jan 2026). No rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Ways and Means Education Committee" (2026-04-02).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means General Fund
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=O1SFmQ07698
+      captions: could not tell
+      access: open
+    note: 'Live-only evidence: beta.alaleg.gov homepage (checked 2026-10-18) shows legislature ''Not in Session'' (2027 Regular Session convenes 2027-02-02) and its livestream/meeting-schedule system carries only upcoming meetings with no archive; no per-committee video archive or per-committee video page found on the legislature''s site. Name current: Ways and Means General Fund Committee confirmed current on the legislature''s own site — alison.legislature.state.al.us ''Legislative Process'' page (crawled 2026-10-17) names ''the House Ways and Means General Fund ... committee'' as a standing body on the Legislative Council; alison bill search shows HB7 assigned ''Ways and Means General Fund (House)'' in the 2026 Regular Session. No rename or merge evidence. No upcoming meeting for this committee posted on the schedule index as of 2026-10-18. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama House Ways and Means General Fund Committee" (2026-05-08).'
+    source: https://beta.alaleg.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://beta.alaleg.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://beta.alaleg.gov/
+  schedule: https://beta.alaleg.gov/schedule/meetings
+  bills_listed: 'no'
+  next_session: '2027-02-02'
+  hearings_video:
+    platform: legislature website video player
+    status: none found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: live only, no recordings kept
+  find_one: Interim/joint meetings are listed on beta.alaleg.gov/schedule/meetings (e.g. 2026-10-26 Joint Study Commission on AL Forest Products, 2026-10-28 Joint Prison Oversight Committee and Legislative Joint Transportation Committee, 2026-10-29 Sunset Hearings); each notice links its room's Livestream, which is live-only. No official archive exists — past meetings are independently recorded by the League of Women Voters' Alabama Channel (thealabamachannel.org), not an official source.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://beta.alaleg.gov/livestreams
+  access: no video found
+  note: Interim meeting notices seen (Oct 2026) list topics/agendas but no bill numbers, hence J=no. The legislature live-streams but does not record meetings (per thealabamachannel.org/about); no official interim/joint hearing archive found.
+  committees:
+  - name: Children First Trust Fund Legislative Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, listed as ''Children First Trust Fund Board, Joint Legislative Oversight Committee'' (Sept list name ''Children First Trust Fund Legislative Oversight'' is the same body; created as the Permanent Joint Interim Legislative Oversight Committee of the Children First Trust Fund by AL Code 41-15B-4). Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule; meets as deemed necessary per statute. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Service Grants Legislative Advisory
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, listed as ''Community Services Grants, Joint Legislative Advisory Committee On'' (Sept list used singular ''Service''; same body). Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Contract Review Permanent Legislative Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, exact name match ''Contract Review Permanent Legislative Oversight Committee'' (clerk Sunny Daugherty, Room 735). Active: meetings scheduled 2026-10-01, 2026-11-05, and 2026-12-03, 1:30 PM, Room 200 per the legislature schedule (alison.legislature.state.al.us/todays-schedule); 2026 meetings every month. Alabama is live-only by design: no archive/VOD on beta.alaleg.gov/livestreams or /schedule/meetings, no official channel, no per-committee video archive. Notices link the room''s Livestream; no recorded video exists. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County Government Interim
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, listed as ''County Government, Joint Interim Committee'' (same body as Sept list ''County Government Interim''). Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Incentives Permanent Legislative Advisory
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, listed as ''Economic Incentives, Joint Legislative Advisory Committee On'' (same body; a permanent committee created by AL Code 40-18-379). Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy Policy Permanent Legislative
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee current on beta.alaleg.gov/committees/joint, listed as ''Energy Policy, Permanent Joint Legislative Committee'' (same body as Sept list ''Energy Policy Permanent Legislative''; created as the Permanent Joint Legislative Committee on Energy Policy). Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finances and Budget Permanent Legislative
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the current official listing on beta.alaleg.gov/committees/joint is ''Interim Finances and Budgets'' (new name), not ''Finances and Budget Permanent Legislative'' from the Sept list. AL Code 29-2-81 styles the same body the ''Permanent Joint Legislative Committee on Finances and Budgets''. Alabama is live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD, the legislature has no official channel, and no per-committee video archive exists. No meeting notices found for this committee in Oct 2026 schedule.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Historical Records Advisory Board Legislative Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Still meets under this name: current legislator listings (FastDemocracy Rep. Matt Simpson / Sen. Jim Mcclendon pages, Oct 2026) name it ''Historical Records Advisory Board Legislative Oversight Committee''; ADAH Board of Trustees minutes (FY2023) confirm the lt. governor appointed Senators Andrew Jones, Kirk Hatcher and April Weaver to the legislative oversight committee for the State Historical Records Advisory Board (Sept name is the Open States truncation of the same name). No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links and the site lists no official channel; LWV Alabama Channel (thealabamachannel.org) is excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland Security Oversight Legislative
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the committee''s official name is the Joint Legislative Committee on Homeland Security Oversight (created by AL Code § 31-9A-15; three Senate members and three House members; reviews Department of Homeland Security operations and reports annually). The Sept name ''Homeland Security Oversight Legislative'' is an Open States word-order scramble of the same committee. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing Finance Authority Legislative Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Still meets under this name: the Housing Finance Authority Legislative Oversight Committee is created by AL Code § 24-1A-4 (seven House members, seven Senate members, plus ex officio Governor/Lt. Governor/Speaker designees; recommends on efficient operation of the authority). Sept name is the same minus the Open States-truncated ''Committee''. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Permanent Legislative Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Still meets under this name: current legislator listings (FastDemocracy Sen. Greg Albritton page, Oct 2026) name it ''Information Technology Permanent Legislative Oversight Committee''; created by AL Code § 41-28-6 to review operations and performance of the Secretary of Information Technology. Sept name is the same minus the Open States-truncated ''Committee''. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Committee to Award the Legislative Medal of Honor for Law Enforcement Officers
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the award committee is now the Permanent Joint Legislative Committee on the Law Enforcement Medal of Honor and Meritorious Service Award, created by HJR287 (adopted 2025) ''for the purpose of awarding the Law Enforcement Medal of Honor and the Meritorious Service Award'' (5 House + 5 Senate members). The Sept name ''Legislative Committee to Award the Legislative Medal of Honor for Law Enforcement Officers'' is the pre-2025 name; the 2025 act made it permanent and added the Meritorious Service Award. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Committee to Investigate Confidentiality Issues Involving Complaints Filed with the State Ethics Commission
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the committee''s current name is the Joint Legislative Committee to Investigate Confidentiality Issues Involving Complaints Filed with the State Ethics Commission (listed under that full name on current legislator pages, e.g. Rep. Steve Hurst and Sen. Greg Albritton, Oct 2026). The Sept name drops ''Joint''. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Prison
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the official name is the Joint Legislative Prison Oversight Committee (created by AL Code § 29-2-20, amended by SB322/2024 Act; examines all aspects of Department of Corrections operations and inmate-reentry mental health). The legislature''s own schedule lists it as ''Joint Prison Oversight Committee'' with a meeting notice: Wed 2026-10-28 10:30 AM, Room 200 (CANCELLED), livestream listed, joint body. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial; the meeting notice links only the room''s livestream and the legislature keeps no archive. No official recording exists.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: License Plates Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      captions: could not tell
+      access: no video found
+    note: 'Renamed: the statutory committee created by AL Code § 32-6-67 is the legislative oversight committee on distinctive license plates (3 House + 3 Senate members plus probate/license-plate officials; approves new license-plate categories; must meet at least once every six months), listed by legislator rosters as the Joint Legislative Oversight Committee on License Plates. The Sept name ''License Plates Legislative Oversight'' is an Open States scramble of the same committee. No per-committee page on beta.alaleg.gov (joint-committees index lists only Contract Review and Reapportionment). Live-only: beta.alaleg.gov/livestreams fetched 2026-10-18 has no mp4/m3u8/archive/recording links; no official channel; LWV Alabama Channel excluded as unofficial. No meeting notices for this committee on the legislature''s schedule; no official recording exists.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Nuclear Energy Activities and Hazardous Chemical Toxic Waste Oversight
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: Code of Alabama Sec. 22-30-5.1 names the continuing ''Select Joint Nuclear Energy Activities and Hazardous Chemical Toxic Waste Oversight Committee'' (created by Act 81-307, as amended by Act 84-329); Sen. Bobby Singleton''s current committee roster includes the Joint Oversight Committee on Nuclear Energy Activities and Hazardous Chemical Toxic Waste. No per-committee page on beta.alaleg.gov (absent from /committees/joint index). Live-only by design: any meeting streams via its room''s Livestream on beta.alaleg.gov/livestreams; legislature keeps no archive. No recent meeting notice found in text sources. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oil and Gas Study
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: ''Permanent Oil and Gas Study Committee'' is named in the current Code of Alabama (2025), Sec. 29-2-272, and appears on current legislators'' committee assignments (Reps. Chip Brown, Barbara Drummond, Bill Lamb list ''Alabama Oil and Gas Study Committee''). No per-committee page on beta.alaleg.gov (absent from /committees/joint index). Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. No recent meeting notice found in text sources. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Accounts Legislative
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: ''Legislative Committee on Public Accounts'' established by Code of Alabama Sec. 41-5A-16 (Act 2018-129) - 12-member body supervising the Chief Examiner and Dept. of Examiners of Public Accounts; the department''s official page on alison.legislature.state.al.us describes reporting to this committee. No per-committee page on beta.alaleg.gov (absent from /committees/joint index). Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. No recent meeting notice found in text sources. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Reapportionment Permanent Legislative
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint/reapportionment
+    schedule: https://beta.alaleg.gov/joint/reapportionment/meetings-and-notices
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: ''Committee on Reapportionment'' (Permanent Legislative Committee on Reapportionment) has its own page at /committees/joint/reapportionment with a meetings-and-notices section. Next active redistricting cycle post-2030; no recent meeting notices found. Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint/reapportionment
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Parks Legislative
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: ''Joint Legislative Committee on State Parks'' created by Code of Alabama Sec. 9-14A-21; 2021 Act (SB135, signed) added two members; Rep. Danny Crawford currently serves as chairman. No per-committee page on beta.alaleg.gov (absent from /committees/joint index). Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. No recent meeting notice found in text sources. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sunset
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/epa/sunset
+    schedule: https://beta.alaleg.gov/epa/sunset/schedule
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=WWitBSaY_L0
+      captions: could not tell
+      access: open
+    note: 'Committee verified current and ACTIVE: the Sunset Committee (under Examiners of Public Accounts) posts its 2026 schedule at /epa/sunset/schedule - work sessions 8/12, 9/16, 10/28/2026 (Statehouse Rooms 617/206) and sunset hearings 8/13, 9/17, 10/29/2026 (Statehouse Room 200). Live-only by design: hearings stream live via the meeting room''s Livestream on beta.alaleg.gov/livestreams; legislature keeps no archive. No recorded video exists. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Joint Sunset Committee Hearings" (2026-10-30).'
+    source: https://beta.alaleg.gov/epa/sunset
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=hzH9EIeeBl4
+      captions: could not tell
+      access: open
+    note: 'Committee verified current: ''Joint Transportation Committee'' is listed on the official beta.alaleg.gov/committees/joint index (clerk Evonne Jackson, Room 429) and appears on current legislators'' committee assignments (Rep. Bill Lamb; Sen. Bobby Singleton). Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. No recent meeting notice found in text sources. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Joint Transportation Oversight Committee" (2026-10-29).'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Policy and Management Legislative
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/joint
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current: ''Permanent Joint Legislative Committee on Water Policy and Management'' created 2008 by Act 2008-164 (SJR28) as a permanent joint committee; still listed as an active committee with 2020 member roster (Sens. Orr, Livingston, Jones, Beasley; Reps. Allen, Estes, Howard, Hurst, Sullivan, Crawford, Carns). No per-committee page on beta.alaleg.gov (absent from /committees/joint index); no recent meeting notice found. Live-only by design: any meeting streams via its room''s Livestream; legislature keeps no archive. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/joint
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://beta.alaleg.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://beta.alaleg.gov/
+  schedule: https://beta.alaleg.gov/schedule/meetings
+  bills_listed: 'no'
+  next_session: '2027-02-02'
+  hearings_video:
+    platform: legislature website video player
+    status: none found
+  floor_video:
+    platform: legislature website video player
+    url: https://beta.alaleg.gov/livestreams
+    status: found
+  organized: live only, no recordings kept
+  find_one: When the Senate or a committee is meeting, open its meeting notice on beta.alaleg.gov/schedule/meetings and follow the room's Livestream link (e.g. beta.alaleg.gov/livestreams?location=Room%20200); chamber proceedings stream from beta.alaleg.gov/livestreams. The legislature keeps no archive — streams are live-only. Past meetings are independently recorded by the League of Women Voters' Alabama Channel (thealabamachannel.org), which is not an official source.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://beta.alaleg.gov/livestreams
+  access: no video found
+  note: The legislature's own site (alison.legislature.state.al.us/legislative-process) states the House and Senate offer live streaming video and audio of chamber proceedings; the League of Women Voters (thealabamachannel.org/about) states the legislature live-streams meetings but does not record them for later viewing. No official archive, official YouTube channel, or official recordings found for the Senate either. Next regular session convenes 2027-02-02.
+  committees:
+  - name: Agriculture Conservation and Forestry
+    still_meets: 'yes'
+    url: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=yHFYVkzTak0
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: Senate Rule 48(a)(9) lists ''The Committee on Agriculture, Conservation, and Forestry'' (dev.alison.legislature.state.al.us/senate-rules-relating-to-committees); also referred to in 2026 Senate First Reading records (SB288 fiscal note dated 2026-02-11). Live-only video: Alabama''s official legislative-process page says the Senate offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Agriculture, Conservation, and Forestry Committee" (2026-04-01).'
+    source: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County and Municipal Government
+    still_meets: 'yes'
+    url: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=l7q4ITVfj9E
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: Senate Rule 48(a)(7) lists ''The Committee on County and Municipal Government'' (dev.alison.legislature.state.al.us/senate-rules-relating-to-committees); also referred to in 2024 Senate First Reading records (SB220). Live-only video: Alabama''s official legislative-process page says the Senate offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate County and Municipal Government Committee" (2026-05-08).'
+    source: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Energy
+    still_meets: 'yes'
+    url: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=9H4vXjV86JM
+      captions: could not tell
+      access: open
+    note: 'Committee still meets under this name: Senate Rule 48(a)(12) lists ''The Committee on Transportation and Energy'' (dev.alison.legislature.state.al.us/senate-rules-relating-to-committees); also listed on member committee assignments as of 2025. Live-only video: Alabama''s official legislative-process page says the Senate offers live streaming video of proceedings ''in real time'' (alison.legislature.state.al.us/legislative-process), and the League of Women Voters confirms the legislature live-streams meetings but ''does not record them for later viewing'' (thealabamachannel.org/about). The Alabama Channel is an independent LWV nonprofit, not legislature-hosted, so it is not an official source. No official legislature-hosted recording of this committee found; per-meeting livestream links post only when meeting (beta.alaleg.gov/schedule/meetings). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Transportation and Energy Committee" (2026-04-03).'
+    source: https://dev.alison.legislature.state.al.us/senate-rules-relating-to-committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=XHiOj5cp3DA
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(10): ''The Committee on Banking and Insurance''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Banking and Insurance Committee" (2026-04-01).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Youth Health
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=1R3YL_TJYLQ
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(14): ''The Committee on Children and Youth Health''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Children and Youth Health" (2026-01-29).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Confirmations
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=jt-M7wpigDo
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(4): ''The Committee on Confirmations''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Confirmations Committee" (2026-04-07).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=EZYsKJKsWcM
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(8): ''The Committee on Education Policy''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Education Policy Committee" (2026-04-01).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Taxation Education
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=LfRtmt9FCYk
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(2): ''The Committee on Finance and Taxation Education''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Finance and Taxation Education" (2026-04-07).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Taxation General Fund
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=0ZJHGAbw700
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(3): ''The Committee on Finance and Taxation General Fund''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Finance and Taxation General Fund Committee" (2026-04-07).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Responsibility and Economic Development
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=u6vVNxcQWx4
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(11): ''The Committee on Fiscal Responsibility and Economic Development''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Fiscal Responsibility and Economic Development Committee" (2026-05-06).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Healthcare
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=XxN7GX439LE
+      captions: could not tell
+      access: open
+    note: 'Senate Rule 48(a)(13): ''The Committee on Healthcare''. Live-only by design: beta.alaleg.gov/livestreams shows no archive/VOD for the legislature; no committee video archive found and the legislature has no official channel. Senate committee hearings stream live only when the legislature is in session; legislature out of session (next regular 2027-02-02). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Healthcare Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Jefferson County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name current per Senate Rule 48(a)(18).2 (Jefferson County Legislation). Listed on the Senate committees index beta.alaleg.gov/committees/senate (clerk Dianne Gray, Room 825); no per-committee page exists. Legislature is out of session (next regular session 2027-02-02 per beta.alaleg.gov); committee meets only during session on local bills. Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (League of Women Voters, independent nonprofit) is excluded as a source. Senate meetings stream live when in session via the legislature website video player. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=jX_2poOJ69g
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(5) (Committee on the Judiciary). Listed on the Senate committees index beta.alaleg.gov/committees/senate (clerk Holly Ogden, Room 304); no per-committee page exists. Legislature is out of session (next regular session 2027-02-02). Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (independent nonprofit) is excluded. Hearings stream live when meeting via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Judiciary Committee" (2026-03-20).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name current per Senate Rule 48(a)(18).1 (Local Legislation, for counties other than Jefferson, Mobile, Madison, and Shelby). Listed on the Senate committees index beta.alaleg.gov/committees/senate (clerk Sabrina Gaston, Room 825); no per-committee page exists. Legislature is out of session (next regular session 2027-02-02); committee meets only during session on local bills. Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (League of Women Voters, independent nonprofit) is excluded. Meetings stream live when in session via the legislature website video player. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Madison County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=12VMPUlUT20
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(18).4 (Madison County Legislation). Listed on the Senate committees index beta.alaleg.gov/committees/senate (clerk Rachael Donde, Room 825); no per-committee page exists. Legislature is out of session (next regular session 2027-02-02 per beta.alaleg.gov); committee meets only during session on local bills. Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (League of Women Voters, independent nonprofit) is excluded. Meetings stream live when in session via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Madison County Legislation Committee" (2026-03-18).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mobile County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name current per Senate Rule 48(a)(18).3 (Mobile County Legislation). Listed on the Senate committees index beta.alaleg.gov/committees/senate (clerk Paula Irvine, Room 825); no per-committee page exists. Legislature is out of session (next regular session 2027-02-02 per beta.alaleg.gov); committee meets only during session on local bills. Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (League of Women Voters, independent nonprofit) is excluded. Meetings stream live when in session via the legislature website video player. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name current per Senate Rule 48(a)(1) (Committee on Rules). Senate committees index beta.alaleg.gov/committees/senate lists the standing committees with clerks/rooms; no per-committee page exists for Rules. Legislature is out of session (next regular session 2027-02-02). Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (independent nonprofit) is excluded. Hearings stream live when meeting via the legislature website video player. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 1200 recordings posted since 2025-01-01 on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is titled with this committee.'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Shelby County Legislation
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=wl0-udL0yZs
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(18).5 (Shelby County Legislation). Senate committees index beta.alaleg.gov/committees/senate lists standing committees with clerks/rooms; no per-committee page exists for Shelby County Legislation. Legislature is out of session (next regular session 2027-02-02); committee meets only during session on local bills. Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (League of Women Voters, independent nonprofit) is excluded. Meetings stream live when in session via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Shelby County Legislation Committee" (2026-03-10).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Governmental Affairs
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=Db_I51McmWk
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(6) (Committee on State Governmental Affairs); also shown as active in 2025-26 bill histories (e.g., SB48 Engrossed referred to ''the Senate committee on State Governmental Affairs''). Senate committees index beta.alaleg.gov/committees/senate lists standing committees with clerks/rooms; no per-committee page exists. Legislature is out of session (next regular session 2027-02-02). Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (independent nonprofit) is excluded. Hearings stream live when meeting via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate State Governmental Affairs Committee" (2026-04-08).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=GM-6bRLxIXs
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(15) (Committee on Tourism). Ballotpedia''s ''Tourism and Marketing'' is not the official name; the current rule says ''Tourism''. Senate committees index beta.alaleg.gov/committees/senate lists standing committees with clerks/rooms; no per-committee page exists. Legislature is out of session (next regular session 2027-02-02). Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (independent nonprofit) is excluded. Hearings stream live when meeting via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Tourism Committee" (2026-04-01).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Military Affairs, and Public Safety
+    still_meets: 'yes'
+    url: https://beta.alaleg.gov/committees/senate
+    schedule: https://beta.alaleg.gov/schedule/meetings
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC0VOE-rCgecWQbbn8xsMwQQ/videos
+      example: https://www.youtube.com/watch?v=6YugknH3dDE
+      captions: could not tell
+      access: open
+    note: 'Name current per Senate Rule 48(a)(16) (Committee on Veterans, Military Affairs, and Public Safety); active under this name in the 2026 session (e.g., HB13 reported out of the Veterans, Military Affairs, and Public Safety Committee, April 2026). Ballotpedia''s ''Veterans and Military Affairs'' is stale. Senate committees index beta.alaleg.gov/committees/senate lists standing committees with clerks/rooms; no per-committee page exists. Legislature is out of session (next regular session 2027-02-02). Live-only by design: beta.alaleg.gov/livestreams and /schedule/meetings carry no archive/VOD and the legislature has no official channel; the Alabama Channel (independent nonprofit) is excluded. Hearings stream live when meeting via the legislature website video player. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Alabama Channel, run by the League of Women Voters of Alabama, not by the Legislature is "Alabama Senate Veterans, Military Affairs and Public Safety Committee" (2026-04-02).'
+    source: https://beta.alaleg.gov/committees/senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://beta.alaleg.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Alabama Public Service Commission (APSC)
+  kind: utility commission
+  url: https://psc.alabama.gov/
+  holds_meetings: 'yes'
+  calendar: https://psc.alabama.gov/
+  meetings_video:
+    platform: YouTube
+    url: https://psc.alabama.gov/
+    example: https://www.youtube.com/watch?v=sWqLTLePlfo
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/user/alapsconline
+  feed: https://www.youtube.com/feeds/videos.xml?user=alapsconline
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-02'
+  live: https://www.youtube.com/user/alapsconline/live
+  access: open
+  note: 'The APSC 2025 annual report states its IT section ''captures the video footage of each monthly APSC public meeting and makes it available for viewing on the agency''s website.'' Formal hearings are NOT posted: the 2020 Media Coverage Plan restricts recording of formal hearings (any party can veto), and the AL Supreme Court (2020) held PSC hearings are not ''meetings'' under the open-meetings law. Channel uploads run roughly monthly (2026-02-02, 2026-09-02, 2026-10-07 in the RSS window); channel created 2013-06-07 so the full archive likely runs much further back than the 15-video RSS window shows. The most recent video''s date (2026-10-07) is its YouTube publish date; the site pairs it with the current meeting-notice cycle (November 2026 notice posted).'
+  source: https://psc.alabama.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Alabama ALISON GraphQL endpoint (alison.legislature.state.al.us/graphql)
+  kind: undocumented JSON on an official site
+  carries: The GraphQL service behind ALISON. The open-source scraper calls queries named bills, billModal, rollCallVotesByRollNbr and meetings (with agenda items). Schema introspection is switched off, so field names must be copied from working queries.
+  url: https://alison.legislature.state.al.us/
+  example: https://alison.legislature.state.al.us/graphql
+  kept_up: Open States AL scraper pushed 2026-10-14 notes an Authorization header started failing on 2025-12-04, so the service changes without notice.
+  note: 2026-10-14 POST meetings count query returned 200 JSON {"data":{"meetings":{"count":584}}}; introspection query returned the 'introspection has been disabled' error.
+  source: https://alison.legislature.state.al.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Alabama ALISON meetings query
+  kind: undocumented JSON on an official site
+  carries: Meetings with start date and time, location, committee, public hearing flag, live stream flag, agenda URL and agenda items (instrument number, sponsor, recommendation).
+  url: https://alison.legislature.state.al.us/todays-schedule
+  example: https://alison.legislature.state.al.us/graphql
+  kept_up: Same service as the AL bill row; Open States AL events scraper uses it.
+  note: 2026-10-14 POST meetings count query returned 200 JSON with count 584.
+  source: https://alison.legislature.state.al.us/todays-schedule
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Alabama Administrative Code (new site run by the Legislative Services Agency)
+  kind: none found (official web pages only)
+  carries: Rules of Alabama state agencies in an Angular application; the old host alabamaadministrativecode.state.al.us now fails certificate verification from Python.
+  url: https://admincode.legislature.state.al.us/
+  example: https://admincode.legislature.state.al.us/
+  kept_up: Last-Modified header 2026-10-09 on the new site.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Fri, 09 Oct 2026 00:57:20 GMT); old host www.alabamaadministrativecode.state.al.us returned an SSL error
+  source: https://admincode.legislature.state.al.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Alabama Administrative Monthly (Legislative Services Agency), monthly PDF
+  kind: official bulk download
+  carries: One PDF per month at a predictable address (api/aam/YYYY-MM), posted on the last business day of the month; notices of intended action and emergency rules from every agency, including ADEM.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: admincode.legislature.state.al.us: no robots.txt (HTTP 200).'
+  url: https://admincode.legislature.state.al.us/administrative-monthly
+  example: https://admincode.legislature.state.al.us/api/aam/2026-09
+  kept_up: 2026-09 issue present, 2.8 MB
+  note: 2026-10-14 plain Python GET https://admincode.legislature.state.al.us/administrative-monthly returned 200 (1855 bytes). HEAD of the 2026-09 address returned 200 application/pdf, 2,812,335 bytes.
+  source: https://admincode.legislature.state.al.us/administrative-monthly
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Code of Alabama on ALISON (Legislative Services Agency)
+  kind: none found (official web pages only)
+  carries: Code of Alabama 1975 in a browser application; no download link, API or data feed found on the page or in its scripts.
+  url: https://alison.legislature.state.al.us/code-of-alabama
+  example: https://alison.legislature.state.al.us/code-of-alabama
+  kept_up: Page served 200 on 2026-10-14; no dated file found.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://alison.legislature.state.al.us/code-of-alabama
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Alabama PSC Public Access document search (RSS)
+  kind: official feed
+  carries: 'RSS of every filing and order the PSC''s document search finds in a date window: tracking number, title and time. The feed names no docket or filer, so a second lookup is needed. The PSC''s WordPress feed (psc.alabama.gov/feed/) has no items. The Alabama Reporter reported on 9 Oct 2026 that the PSC plans to switch e-filing systems ''in the coming months''.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.pscpublicaccess.alabama.gov: no robots.txt (HTTP 404).'
+  url: https://www.pscpublicaccess.alabama.gov/pscpublicaccess/page/psc-searches/portal.aspx
+  example: https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/DocumentSearchRssfeed.aspx?arg0=22c2e074-0b54-494e-8630-6a1f595d6fd6%7CGuid&arg1=%7CDBNull&arg2=%7CDBNull&arg3=%7CDBNull&arg4=%7CDBNull&arg5=%7CDBNull&arg6=10/12/2026%2012:00:00%20AM%7CDateTime&arg7=10/14/2026%2012:00:00%20AM%7CDateTime&arg8=1%7CInt32&arg9=0%7CInt32
+  kept_up: Feed returned 8 documents dated 13 to 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.pscpublicaccess.alabama.gov/pscpublicaccess/page/psc-searches/portal.aspx returned 200 (52648 bytes). GET of the feed above returned 200 with 8 items.
+  source: https://www.pscpublicaccess.alabama.gov/pscpublicaccess/page/psc-searches/portal.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

@@ -1,0 +1,63 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-sd/county-46102
+name: Oglala Lakota County
+kind: county
+state: SD
+county_id:
+census:
+  geoid: '46102'
+  cog_id: '175004'
+  gnis: 01266992
+  census_name: Oglala Lakota County
+  cog_name: COUNTY OF OGLALA LAKOTA
+  population: 13338
+  population_year: 2025
+  lat: 43.336984
+  lon: -102.561098
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://oglalalakota.sdcounties.org/
+  source: https://oglalalakota.sdcounties.org/
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'yes'
+  how_sure: confirmed
+  quote: The purpose of the variance is to modify the strict application of the specific requirements of Oglala Lakota County Zoning Ordinances (Ordinance 2021-01A)
+  source: https://oglalalakotacountysd.gov/files/2022/01/OL-VARIANCE-final-for-website.pdf
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+codes:
+- what: other
+  url: https://oglalalakotacountysd.gov/
+  host: own site
+  source: https://oglalalakotacountysd.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning research (14 Oct 2026)'
+boards:
+- name: Oglala Lakota Board of County Commissioners
+  kind: governing
+  url: https://oglalalakotacountysd.gov/commission-2/county-commissioners/
+  source: https://oglalalakotacountysd.gov/commission-2/county-commissioners/
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+agendas:
+  url: https://oglalalakotacountysd.gov/commission-2/county-commissioners/
+  platform: own site
+  source: https://oglalalakotacountysd.gov/commission-2/county-commissioners/
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  status: none found
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: Earlier research found no meeting video for this county.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

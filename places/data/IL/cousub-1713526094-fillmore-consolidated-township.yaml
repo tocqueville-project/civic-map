@@ -1,0 +1,33 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-il/cousub-1713526094
+name: Fillmore Consolidated Township
+kind: township
+state: IL
+county_id: us-il/county-17135
+census:
+  geoid: '1713526094'
+  cog_id: '103055'
+  gnis: 02787904
+  census_name: Fillmore Consolidated township
+  cog_name: TOWNSHIP OF FILLMORE CONSOLIDATED
+  funcstat: A
+  population: 805
+  population_year: 2025
+  lat: 39.100962
+  lon: -89.306643
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

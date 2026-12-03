@@ -1,0 +1,1012 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-oh
+name: Ohio
+kind: state
+state: OH
+census:
+  geoid: '39'
+law:
+- what: statutes
+  name: Ohio Revised Code
+  publisher: Ohio Legislative Service Commission
+  url: https://codes.ohio.gov/ohio-revised-code
+  contents: https://codes.ohio.gov/ohio-revised-code
+  unit: section (one HTML page per section); PDF per section via the page's PDF link
+  link_pattern: https://codes.ohio.gov/ohio-revised-code/section-{SECTION} — SECTION = section number as cited (e.g. 4906.20, 4928.01).
+  example: https://codes.ohio.gov/ohio-revised-code/section-4906.20
+  pages: 34 titles (section count not stated on site)
+  format: HTML
+  current_through: not stated on site (section pages show effective dates and 'Latest Legislation'; e.g. 4928.01 effective 2026-09-23)
+  bulk:
+    status: none found
+    format: No bulk download offered; published as HTML pages (one per title/chapter/section) plus per-section authenticated PDFs; no date shown
+  terms:
+    text: none found (no dedicated terms/copyright page located on codes.ohio.gov; the site's official About page describes publication authority only)
+  crawl_delay: 'disallows (robots.txt: ''User-agent: *'' / ''Disallow: /''; no Crawl-delay)'
+  blocks: none found on page fetch (robots.txt disallows all crawling for generic user-agents)
+  note: Official 'Ohio Laws' site of the Ohio Legislative Service Commission. codes.ohio.gov also hosts the Ohio Administrative Code.
+  source: https://codes.ohio.gov/ohio-revised-code
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-oh/orc
+    sections: 33301
+    current_to: Legislative Service Commission's chapter pages as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Ohio Administrative Code
+  publisher: Ohio Legislative Service Commission
+  url: https://codes.ohio.gov/ohio-administrative-code
+  contents: https://codes.ohio.gov/ohio-administrative-code
+  unit: chapter as one HTML page
+  link_pattern: https://codes.ohio.gov/ohio-administrative-code/chapter-{CHAPTER} — CHAPTER is the chapter number as listed on the TOC, e.g. 4901:1-21, 3745-1
+  example: https://codes.ohio.gov/ohio-administrative-code/chapter-4901:1-21
+  pages: ~325 chapters
+  format: HTML
+  current_through: not stated on site (rules published on individual effective dates)
+  bulk:
+    status: none found
+    format: No bulk download offered; published as HTML pages (one per agency/chapter/rule) plus per-rule authenticated PDFs; no date shown
+  terms:
+    text: none found (no dedicated terms/copyright page located on codes.ohio.gov; the site's official About page describes publication authority only)
+  crawl_delay: 'DISALLOWS — robots.txt is User-agent: * Disallow: /'
+  note: First example chapter 4901:1-21 = PUCO competitive retail electric service rules; second 3745-1 = Ohio EPA water quality rules. No bulk download offered.
+  source: https://codes.ohio.gov/ohio-administrative-code
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-oh/oac
+    sections: 11901
+    current_to: Legislative Service Commission's Administrative Code chapter pages as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Ohio
+  url: https://codes.ohio.gov/ohio-constitution
+  source: https://codes.ohio.gov/ohio-constitution
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-oh/const
+    sections: 226
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Register of Ohio JSON services (rule search and hearings)
+  url: https://www.registerofohio.state.oh.us/
+  source: https://www.registerofohio.state.oh.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://ohiohouse.gov/
+  schedule: https://ohiohouse.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.ohiochannel.org/
+    example: https://www.ohiochannel.org/programs/ohio-house-finance-committee-6-2-2026
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.ohiochannel.org/
+    example: https://ohiochannel.org/video/ohio-house-of-representatives-9-30-2026
+    status: found
+  organized: one recording per hearing
+  find_one: 'On ohiochannel.org, open Video Archives, then House Committees (136th General Assembly). Program URLs follow /programs/ohio-house-<committee>-<M-D-YYYY> and session URLs follow /video/ohio-house-of-representatives-<M-D-YYYY>. Real examples: https://www.ohiochannel.org/programs/ohio-house-arts-athletics-and-tourism-committee-3-24-2026 and https://ohiochannel.org/video/ohio-house-of-representatives-10-11-2023.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '1996-01-01'
+  live: https://www.ohiochannel.org/
+  access: open
+  note: 'NEEDS_BROWSER: The Ohio Channel site is a JavaScript app — text fetch renders only the shell and cannot confirm video pages or playback. Browser must: (1) confirm M plays (Finance 6/2/2026; URL follows the verified 3-24-2026 program pattern); (2) find the most recent Ohio House session video and put its real URL in R (9/30/2026 was a planned floor-vote date per 9/25/2026 reporting, unconfirmed — replace if wrong); (3) get the exact House committee schedule page URL for I. K/P = state public affairs TV channel: The Ohio Channel (a service of Ohio''s public broadcasting stations), which ohiohouse.gov explicitly links as the place for committee livestreams and archived videos. Z=1996-01-01: the Ohio Channel carries House sessions from 1996 to present (exact oldest day unverified). No official Ohio House YouTube channel found.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/agriculture
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-agriculture-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-agriculture-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Agriculture Committee - 6-8-2026'' (id 208588) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 664 (registered veterinary technician authority). Room from the official LIS meeting notice for 2026-06-08. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/agriculture
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/energy
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-energy-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-energy-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Energy Committee - 6-3-2026'' (id 208190) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.C.R. No. 35 (federal energy permitting). Room from the official LIS meeting notice for 2026-06-03. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/energy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/local-government
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-local-government-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-local-government-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Local Government Committee - 6-8-2026'' (id 208537) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 361 (building inspections, local regulations). Room from the official LIS meeting notice for 2026-06-08. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/local-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/natural-resources
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-natural-resources-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-natural-resources-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Natural Resources Committee - 6-8-2026'' (id 208533) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 603 (conservancy district contracts). Room from the official LIS meeting notice for 2026-06-08. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/natural-resources
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Arts, Athletics and Tourism
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/arts-athletics-and-tourism
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-arts-athletics-and-tourism-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-arts-athletics-and-tourism-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Arts, Athletics and Tourism Committee - 6-8-2026'' (id 208538) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 255 (Ohio Sports Commission). Room from the official LIS meeting notice for 2026-06-08. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/arts-athletics-and-tourism
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Human Services
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/children-and-human-services
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-children-and-human-services-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-children-and-human-services-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Children and Human Services Committee - 6-8-2026'' (id 208536) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 7 (caregiver funding). Room from the official LIS meeting notice for 2026-06-08. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/children-and-human-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Labor
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/commerce-and-labor
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-commerce-and-labor-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-commerce-and-labor-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Commerce and Labor Committee - 6-3-2026'' (id 208189) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 921 (E-Verify employers). Room from the official LIS meeting notice for 2026-06-03. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/commerce-and-labor
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Revitalization
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/community-revitalization
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-community-revitalization-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-community-revitalization-committee-6-2-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Community Revitalization Committee - 6-2-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-02. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/community-revitalization
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Development
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/development
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-development-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-development-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K), verified rendering with 28 programs. Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Development Committee - 6-9-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-09. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/education
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-education-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-education-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K), verified rendering with 38 programs. Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Education Committee - 6-8-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-08. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/finance
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-finance-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-finance-committee-9-30-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Finance Committee - 9-30-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-09-30. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/financial-institutions
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-financial-institutions-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-financial-institutions-committee-5-20-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Financial Institutions Committee - 5-20-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-05-20. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/financial-institutions
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/general-government
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-general-government-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-general-government-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House General Government Committee - 6-10-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-10. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/general-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/government-oversight
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-government-oversight-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-government-oversight-committee-5-19-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Government Oversight Committee - 5-19-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-05-19. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/government-oversight
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/health
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-health-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-health-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Health Committee - 6-10-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-10. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/insurance
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-insurance-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-insurance-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Insurance Committee - 6-8-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-08. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/insurance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/judiciary
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-judiciary-committee/programs
+      example: https://www.ohiochannel.org/programs/ohio-house-judiciary-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'Video: The Ohio Channel (a service of Ohio''s public broadcasting stations; ohiohouse.gov links it as the place for committee livestreams and archived videos). Committee has its own Ohio Channel series page (K; series handle confirmed via the Ohio Channel''s public series API). Newest program verified via the Ohio Channel''s own public API (isPublished=true, video asset present, fullName ''Ohio House Judiciary Committee - 6-10-2026''); date cross-checked against the legislature''s LIS meeting notice for 2026-06-10. API shows no written transcript published; caption track not verifiable by text. I is the weekly Committee Schedule PDF linked from ohiohouse.gov/committees (updated weekly).'
+    source: https://ohiohouse.gov/committees/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/medicaid
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-medicaid-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-medicaid-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; ohiohouse.gov news posts state committee hearings stream at www.ohiochannel.org. Video verified via the Ohio Channel''s public program API: ''Ohio House Medicaid Committee - 6-9-2026'' (id 208648) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 795 (SHIELD Act), 6th Hearing, Poss. Vote. Room from the official LIS meeting notice for 2026-06-09 (search-prod.lis.state.oh.us, cmte_h_medicaid_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (content = Week of September 28, 2026 as of 2026-10-17; the file may roll over weekly).'
+    source: https://ohiohouse.gov/committees/medicaid
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Insurance and Pensions
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/public-insurance-and-pensions
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-public-insurance-and-pensions-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-public-insurance-and-pensions-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Public Insurance and Pensions Committee - 6-3-2026'' (id 208241) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: S.B. No. 343 (workers'' comp coverage, urban search and rescue), 1st Hearing; H.B. No. 833 (state retirement defined contribution investment options), 1st Hearing. Room from the official LIS meeting notice for 2026-06-03 (search-prod.lis.state.oh.us, cmte_h_pub_ins_pensions_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/public-insurance-and-pensions
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/public-safety
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-public-safety-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-public-safety-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Public Safety Committee - 6-9-2026'' (id 208540) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 82 (traffic offenses in construction zones), 4th Hearing, Poss. Vote; H.B. No. 346 (V.J.''s Law), 4th Hearing, Poss. Vote. Room from the official LIS meeting notice for 2026-06-09 (search-prod.lis.state.oh.us, cmte_h_pub_safety_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/public-safety
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Redistricting
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/redistricting
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: The House Redistricting Committee exists and meets under this name (standing committee with 12 listed members at ohiohouse.gov/committees/redistricting, verified 2026-10-17), but there is no Ohio Channel series for the HOUSE Redistricting Committee — the Ohio Channel series search (api/public/programming/series) surfaces only the Ohio Redistricting Commission (series ohio-redistricting-commission, newest program 2025-10-31) and the Ohio Joint Committee on Congressional Redistricting (series ohio-joint-committee-on-congressional-redistricting, newest 2025-09-30). Those are different bodies; per the own-recording rule their videos do not count for this House committee. No House Redistricting Committee hearing video found on ohiochannel.org via the API. The weekly House Committee Schedule PDF (I) as of 2026-10-17 shows no Redistricting meeting scheduled for the current week. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://ohiohouse.gov/committees/redistricting
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Reference
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/rules-and-reference
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-rules-and-reference-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-rules-and-reference-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Rules And Reference Committee - 6-10-2026'' (id 208560) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. No agenda description in the program record (typical for a brief Rules meeting; duration ~4 min). Room from the official LIS meeting notice for 2026-06-10 (search-prod.lis.state.oh.us, cmte_h_rules_ref_1): the meeting was held in the House Chamber. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/rules-and-reference
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/small-business
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-small-business-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-small-business-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Small Business Committee - 6-8-2026'' (id 208539) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 873 (health and safety requirements for stuffed toys), 1st Hearing; H.B. No. 615 (Retail Theft Prevention Act), 2nd Hearing. Room from the official LIS meeting notice for 2026-06-08 (search-prod.lis.state.oh.us, cmte_h_small_business_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/small-business
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology and Innovation
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/technology-and-innovation
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-technology-and-innovation-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-technology-and-innovation-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Technology and Innovation Committee - 6-9-2026'' (id 208544) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 392 (Ohio Right to Compute Act), 5th Hearing, Poss. Vote; H.B. No. 505 (restrict use of crowdfunding money), 5th Hearing. Room from the official LIS meeting notice for 2026-06-09 (search-prod.lis.state.oh.us, cmte_h_tech_innovation_1). Series-ID correction: the current committee''s Ohio Channel series is id 1001318 (handle ohio-house-technology-and-innovation-committee, GAs 134-136); the similarly-named 134th-GA-only legacy series (id 1002359) is stale and was not used. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/technology-and-innovation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/transportation
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-transportation-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-transportation-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Transportation Committee - 6-9-2026'' (id 208649) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: S.B. No. 52 (Congressman David Hobson Memorial Highway), 2nd Hearing, Poss. Vote; H.B. No. 333 (Airspace Protection Act), 4th Hearing, Poss. Vote. Room from the official LIS meeting notice for 2026-06-09 (search-prod.lis.state.oh.us, cmte_h_trans_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Development
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/veterans-and-military-development
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-veterans-and-military-development-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-veterans-and-military-development-committee-6-2-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Veterans and Military Development Committee - 6-2-2026'' (id 208148) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 452 (761st Tank Battalion Day), 3rd Hearing, Poss. Vote; S.B. No. 253 (Black Ohioan Civil War Medal of Honor Recipient Day), 1st Hearing. Room from the official LIS meeting notice for 2026-06-02 (search-prod.lis.state.oh.us, cmte_h_vets_military_dev_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/veterans-and-military-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/ways-and-means
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-ways-and-means-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-ways-and-means-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Ways And Means Committee - 6-9-2026'' (id 208541) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 737 (cash payments rounded to a nickel), 5th Hearing, Poss. Vote; H.B. No. 762 (exempt certain vendors). Room from the official LIS meeting notice for 2026-06-09 (search-prod.lis.state.oh.us, cmte_h_wm_1). Series-ID correction: the current committee''s Ohio Channel series is id 1000750 (handle ohio-house-ways-and-means-committee, GAs 133-136); the similarly-named 134th-GA-only legacy series (id 1002323, newest program 2022-12-14, not in video library) is stale and was not used. I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/ways-and-means
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce and Higher Education
+    still_meets: 'yes'
+    url: https://ohiohouse.gov/committees/workforce-and-higher-education
+    schedule: https://ohiohouse.gov/assets/files/281.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-house-workforce-and-higher-education-committee
+      example: https://www.ohiochannel.org/programs/ohio-house-workforce-and-higher-education-committee-6-8-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio House Workforce and Higher Education Committee - 6-8-2026'' (id 208534) is published and in the video library; the 1080p .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: H.B. No. 530 (Long-term Care Workforce Study Commission), 6th Hearing, Poss. Vote; H.B. No. 848 (Celebrate HBCU Month), 2nd Hearing. Room from the official LIS meeting notice for 2026-06-08 (search-prod.lis.state.oh.us, cmte_h_workforce_higher_ed_1). I is the current weekly Committee Schedule PDF linked from ohiohouse.gov/committees (Week of September 28, 2026 as of 2026-10-17; rolls weekly).'
+    source: https://ohiohouse.gov/committees/workforce-and-higher-education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: http://www.ohiochannel.org/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legislature.ohio.gov/
+  schedule: https://legislature.ohio.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.ohiochannel.org/
+    example: https://ohiochannel.org/programs/ohiojoint-committee-on-agency-rule-review-3-23-2026
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'JCARR''s official meeting minutes (on the LIS document system) print the exact Ohio Channel URL for each meeting: ''You may watch the [date] JCARR meeting at ...''. Pattern: /programs/ohiojoint-committee-on-agency-rule-review-<M-D-YYYY>. Examples: 3-23-2026: https://ohiochannel.org/programs/ohiojoint-committee-on-agency-rule-review-3-23-2026; 3-2-2026: https://ohiochannel.org/programs/ohiojoint-committee-on-agency-rule-review-3-2-2026.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '1996-01-01'
+  live: https://www.ohiochannel.org/
+  access: open
+  note: 'M URL is verbatim from official JCARR minutes (Ohio General Assembly document). NEEDS_BROWSER: confirm the video plays (Ohio Channel is JavaScript-only in text). The Ohio Channel also maintains a Joint Committees video archive. I is the General Assembly homepage as entry point — browser should capture the exact JCARR schedule page URL if readily found.'
+  committees:
+  - name: Agency Rule Review
+    still_meets: 'yes'
+    url: https://jcarr.state.oh.us/
+    schedule: http://www.jcarr.state.oh.us/assets/files/2026-jcarr-tentative-meeting-schedule-1366.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-joint-committee-on-agency-rule-review
+      example: https://www.ohiochannel.org/programs/ohio-joint-committee-on-agency-rule-review-10-5-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Joint Committee on Agency Rule Review - 10-5-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). JCARR''s official site (jcarr.state.oh.us) posts the tentative meeting schedule; agendas and minutes for the 10-5-2026 meeting are posted on the LIS document system (search-prod.lis.state.oh.us), which lists Senate Finance Hearing Room, 1:30 PM. Next meeting 2026-10-26.'
+    source: https://jcarr.state.oh.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Congressional Redistricting
+    still_meets: 'yes'
+    url: https://OHIOHOUSE.GOV/members/matt-huffman/news/ohio-legislative-leaders-announce-appointments-to-joint-committee-on-congressional-redistricting-137525
+    schedule: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_j_jcor_1/meetings/cmte_j_jcor_1_2025-09-30-0900_687/pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-joint-committee-on-congressional-redistricting
+      example: https://www.ohiochannel.org/programs/ohio-joint-committee-on-congressional-redistricting-9-30-2025
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Joint Committee on Congressional Redistricting - 9-30-2025'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). This is an ad-hoc constitutional (Art. XIX) committee; per the LIS meetings API it met only twice (2025-09-22 and 2025-09-30, both in the House Finance Hearing Room) to take testimony on SB 259/HB 442, took no action, and did not meet again after the Sept 30 deadline. Membership announced on ohiohouse.gov (H); meeting notice on the LIS document system (I).'
+    source: https://OHIOHOUSE.GOV/members/matt-huffman/news/ohio-legislative-leaders-announce-appointments-to-joint-committee-on-congressional-redistricting-137525
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Service Commission
+    still_meets: 'yes'
+    url: https://www.lsc.ohio.gov/about
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: No meeting video found. The Legislative Service Commission is Ohio's nonpartisan drafting, research, budget and fiscal analysis agency (lsc.ohio.gov/about); its 14-member legislative governing authority posts no meeting schedule and no webcast of commission meetings. The Ohio Channel's only LSC series ('LSC General') contains a single 2026-01-22 fellowship promotional video, not a commission meeting. Commission meetings are not recorded or streamed. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.lsc.ohio.gov/about
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sunset Review
+    still_meets: 'yes'
+    schedule: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_j_sunset_1/meetings/cmte_j_sunset_1_2026-06-03-0330_1351/submissions/6.3.26_notice-sunset_review_committee.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-sunset-review-committee
+      example: https://www.ohiochannel.org/programs/ohio-sunset-review-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Sunset Review Committee - 6-3-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). Created by R.C. 101.84 (nine members: three House, three Senate, three gubernatorial appointees; chaired by Sen. Kyle Koehler in 2026). No standalone official committee page found; most recent meeting notice/agenda is on the LIS document system (I), listing Senate Finance Hearing Room, 3:30 PM, invited testimony.'
+    source: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_j_sunset_1/meetings/cmte_j_sunset_1_2026-06-03-0330_1351/submissions/6.3.26_notice-sunset_review_committee.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Data Center
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/oh/committees/legislature-Data-Center-2282e2f3-c450-4e61-bc9c-73d052f746d0.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Ethics
+    url: https://www.jlec-olig.state.oh.us
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/oh/committees/legislature-Legislative-Ethics-76ad9be4-bae2-4140-a94e-4b643c470081.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Select Committee on Data Centers
+    url: https://ohiohouse.gov/committees/select-committee-on-data-centers
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/oh/committees/legislature-Select-Committee-on-Data-Centers-58babf30-d46c-465f-8104-727a36060647.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://ohiochannel.org/programs/ohiojoint-committee-on-agency-rule-review-3-23-2026
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.ohiosenate.gov/
+  schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.ohiochannel.org/
+    example: https://ohiochannel.org/video/ohio-senate-general-government-committee-5-12-2026
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.ohiochannel.org/
+    example: https://ohiochannel.org/video/ohio-senate-5-13-2026
+    status: found
+  organized: one recording per hearing
+  find_one: 'On ohiochannel.org, open Video Archives, then Senate Committees (136th General Assembly). URLs follow /video/ohio-senate-<committee>-<M-D-YYYY>. Real examples: https://ohiochannel.org/video/ohio-senate-general-government-committee-2-26-2025 and https://ohiochannel.org/video/ohio-senate-general-government-committee-3-11-2025.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '1996-01-01'
+  live: https://www.ohiochannel.org/
+  access: open
+  note: 'NEEDS_BROWSER: The Ohio Channel is JavaScript-only in text. Browser must: (1) confirm M plays (General Government 5/12/2026; URL follows the verified 2025 program pattern); (2) find the most recent Ohio Senate session video and put its real URL in R (current R is pattern-based and unverified — replace it); (3) check whether ohiosenate.gov''s own video archive should be the primary host instead. K/P = state public affairs TV channel: The Ohio Channel. Z=1996-01-01: Ohio Channel carries Senate sessions from 1996 to present (exact oldest day unverified). No official Ohio Senate YouTube channel found.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/agriculture-and-natural-resources
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-agriculture-and-natural-resources-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-agriculture-and-natural-resources-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Agriculture and Natural Resources Committee - 6-10-2026'' (id 208555) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. NOTE: the newest program in this series is ''Ohio Joint Agriculture Committee - 8-5-2026'' (a joint House+Senate agriculture meeting) — not used as L per the own-recording rule; L is the newest Senate-committee-only hearing. Agenda of L: S.B. No. 369 (force-feeding of birds). Room from the official LIS meeting notice for 2026-06-10.'
+    source: https://www.ohiosenate.gov/committees/agriculture-and-natural-resources
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/energy
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-energy-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-energy-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Energy Committee - 6-10-2026'' (id 208556) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Room from the official LIS meeting notice for 2026-06-10.'
+    source: https://www.ohiosenate.gov/committees/energy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/local-government
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-local-government-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-local-government-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Local Government Committee - 6-3-2026'' (id 208248) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: Am. H.B. No. 397 (jail profits uses). Room from the official LIS meeting notice for 2026-06-03.'
+    source: https://www.ohiosenate.gov/committees/local-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Utilities
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/public-utilities
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-public-utilities-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-public-utilities-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Public Utilities Committee - 6-10-2026'' (id 208828) is published and in the video library; the .mp4 stream returned HTTP 206 (playable). L is a single-hearing program page (not a channel/playlist); the page itself is JS-rendered so visual page playback was not text-checked. Agenda: Sub. H.B. No. 173 (behind-the-meter utilities). Room from the official LIS meeting notice for 2026-06-10.'
+    source: https://www.ohiosenate.gov/committees/public-utilities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Addiction and Community Revitalization
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/addiction-and-community-revitalization
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/addiction-and-community-revitalization/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-addiction-and-community-revitalization-committee-4-15-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Addiction and Community Revitalization Committee - 4-15-2026'' (id 206612) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page (not a channel/playlist). Room from the official LIS meeting-notice PDF for the matching 2026-04-15 meeting (cmte_s_addiction_revitalization_1). I is the Senate''s weekly committee-schedule PDF (verified live 2026-10-17).'
+    source: https://ohiosenate.gov/committees/addiction-and-community-revitalization
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Armed Services, Veterans Affairs and Public Safety
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/armed-services-veterans-affairs-and-public-safety
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/armed-services-veterans-affairs-and-public-safety/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-armed-services-veterans-affairs-and-public-safety-committee-6-9-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Armed Services, Veterans Affairs and Public Safety Committee - 6-9-2026'' (id 208549) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-06-09 meeting (cmte_s_armed_services_1).'
+    source: https://ohiosenate.gov/committees/armed-services-veterans-affairs-and-public-safety
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/education
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/education/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-education-committee-6-10-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Education Committee - 6-10-2026'' (id 208848) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-06-10 meeting (cmte_s_education_1).'
+    source: https://ohiosenate.gov/committees/education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/finance
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/finance/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-finance-committee-6-9-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Finance Committee - 6-9-2026'' (id 208651) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-06-09 meeting (cmte_s_finance_1).'
+    source: https://ohiosenate.gov/committees/finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions, Insurance and Technology
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/financial-institutions-insurance-and-technology
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/financial-institutions-insurance-and-technology/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-financial-institutions-insurance-and-technology-committee-6-9-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Financial Institutions, Insurance and Technology Committee - 6-9-2026'' (id 208652) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-06-09 meeting (cmte_s_financial_institutions_1).'
+    source: https://ohiosenate.gov/committees/financial-institutions-insurance-and-technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming Select
+    still_meets: renamed (new name in Notes)
+    url: https://ohiosenate.gov/committees/select-committee-on-gaming
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/select-committee-on-gaming/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-select-committee-on-gaming-4-14-2026
+      captions: captions on the video
+      access: open
+    note: 'RENAMED: sheet says ''Gaming Select''; the official current name on ohiosenate.gov/committees is ''Select Committee on Gaming'' (a Senate select committee). State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Select Committee on Gaming - 4-14-2026'' (id 206616) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-04-14 meeting (cmte_s_gaming_1).'
+    source: https://ohiosenate.gov/committees/select-committee-on-gaming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/general-government
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/general-government/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-general-government-committee-9-30-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate General Government Committee - 9-30-2026'' (id 211495) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-09-30 meeting (cmte_s_gen_govt_1).'
+    source: https://ohiosenate.gov/committees/general-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight and Reform
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/government-oversight-and-reform
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/government-oversight-and-reform/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-government-oversight-and-reform-committee-5-13-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Government Oversight and Reform Committee - 5-13-2026'' (id 207508) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-05-13 meeting (cmte_s_govt_reform_1).'
+    source: https://ohiosenate.gov/committees/government-oversight-and-reform
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/health
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/health/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-health-committee-6-10-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player (cross-check: that page''s newest entry is exactly program id 208656, the 6-10-2026 hearing). L verified via the Ohio Channel''s public program API: ''Ohio Senate Health Committee - 6-10-2026'' (id 208656) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-06-10 meeting (cmte_s_health_1).'
+    source: https://ohiosenate.gov/committees/health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://ohiosenate.gov/committees/higher-education
+    schedule: https://www.ohiosenate.gov/assets/organizations/senate/files/committee-schedule.pdf
+    video:
+      platform: state public affairs TV channel
+      url: https://ohiosenate.gov/committees/higher-education/video
+      example: https://www.ohiochannel.org/programs/ohio-senate-higher-education-committee-3-25-2026
+      captions: captions on the video
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations; the committee''s own video page on ohiosenate.gov embeds the Ohio Channel player. L verified via the Ohio Channel''s public program API: ''Ohio Senate Higher Education Committee - 3-25-2026'' (id 205921) is published and in the video library; the 720p .mp4 stream returned HTTP 206 (playable). Timed caption segments are available through the Ohio Channel''s captions API for this program; no written transcript is published. L is a single-hearing program page. Room from the official LIS meeting-notice PDF for the matching 2026-03-25 meeting (cmte_s_higher_ed_1).'
+    source: https://ohiosenate.gov/committees/higher-education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/housing
+    schedule: https://www.ohiosenate.gov/committees/housing/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-housing-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-housing-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Housing Committee - 6-9-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists Grant Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/housing
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/judiciary
+    schedule: https://www.ohiosenate.gov/committees/judiciary/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-judiciary-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-judiciary-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Judiciary Committee - 6-10-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists North Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/medicaid
+    schedule: https://www.ohiosenate.gov/committees/medicaid/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-medicaid-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-medicaid-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Medicaid Committee - 6-9-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists Grant Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/medicaid
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Reference
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/rules-and-reference
+    schedule: https://www.ohiosenate.gov/committees/rules-and-reference/meetings
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ohiosenate.gov (committee page + meetings listing with agendas/minutes, e.g. 2026-06-10 meeting on the LIS document system). No meeting video found: the Ohio Channel''s series for this committee (series id 1000979) has zero published programs per its public API, and web search finds no ohiochannel.org video for a Senate Rules and Reference meeting. This is the procedural calendaring committee; its meetings are not recorded or streamed. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.ohiosenate.gov/committees/rules-and-reference
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business and Economic Opportunity
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/small-business-and-economic-opportunity
+    schedule: https://www.ohiosenate.gov/committees/small-business-and-economic-opportunity/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-small-business-and-economic-opportunity-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-small-business-and-economic-opportunity-committee-6-3-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Small Business and Economic Opportunity Committee - 6-3-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists Grant Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/small-business-and-economic-opportunity
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/transportation
+    schedule: https://www.ohiosenate.gov/committees/transportation/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-transportation-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-transportation-committee-6-10-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Transportation Committee - 6-10-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists Grant Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/ways-and-means
+    schedule: https://www.ohiosenate.gov/committees/ways-and-means/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-ways-and-means-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-ways-and-means-committee-5-12-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Ways and Means Committee - 5-12-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists South Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/ways-and-means
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce Development
+    still_meets: 'yes'
+    url: https://www.ohiosenate.gov/committees/workforce-development
+    schedule: https://www.ohiosenate.gov/committees/workforce-development/meetings
+    video:
+      platform: state public affairs TV channel
+      url: https://www.ohiochannel.org/series/ohio-senate-workforce-development-committee
+      example: https://www.ohiochannel.org/programs/ohio-senate-workforce-development-committee-6-9-2026
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: The Ohio Channel (www.ohiochannel.org), a service of Ohio''s public broadcasting stations. Video verified via the Ohio Channel''s public program API: ''Ohio Senate Workforce Development Committee - 6-9-2026'' is published and the 720p .mp4 asset returns HTTP 206 with a video/mp4 content range (playable). Committee has its own Ohio Channel series page (K). LIS meeting notice lists North Hearing Room.'
+    source: https://www.ohiosenate.gov/committees/workforce-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.ohiosenate.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Utilities Commission of Ohio (PUCO)
+  kind: utility commission
+  url: https://puco.ohio.gov/
+  holds_meetings: 'yes'
+  calendar: https://puco.ohio.gov/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@PUCOhio
+    example: https://www.youtube.com/watch?v=qkA0DyatS7g
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@PUCOhio
+  captions: captions on the video
+  download: 'no'
+  live: https://www.youtube.com/@PUCOhio
+  access: open
+  note: 'The Commission meets every week; per an Ohio House newsletter, ''PUCO Commission meetings are open to the public and livestreamed on the PUCO YouTube channel.'' CORRECTION verified 2026-10-17 in a live browser: the 2026-02-18 commission meeting video is on PUCO''s OWN YouTube channel (@PUCOhio, 24m10s, titled ''PUCO Commission Meeting - Feb. 18''; cases 24468, 13453ELCRS, 25549ELUNC, 25389ELCSS, 25566/25708, 25843ELACP, 251164ELRDR) -- the FastDemocracy page only embeds that YouTube video, so the host pick is YouTube, not the Ohio Channel. The channel''s newest video is ~4 months old (informational). Captions are YouTube auto-generated (not individually verified). Hearing transcripts (court reporter) are filed in the DIS case docket -- but dis.puc.state.oh.us returned ''Request Rejected'' (bot block) when opened, so no transcript example could be captured. Virtual public hearings are livestreamed on YouTube per the Office of the Ohio Consumers'' Counsel, but no archived hearing recordings were found.'
+  source: https://puco.ohio.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Ohio Legislative Information System API (search-prod.lis.state.oh.us/api/v2)
+  kind: undocumented JSON on an official site
+  carries: 'The site''s own JSON: the full bill list for a General Assembly (6 MB for the 136th) with number, short title, sponsors, subjects, and links to each version''s PDF and HTML; also committees (/committees) and notices.'
+  url: https://www.legislature.ohio.gov/legislation/search
+  example: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/
+  kept_up: Open States OH scraper (pushed 2026-10-14) uses it; the scraper notes the bills call can take minutes.
+  note: 2026-10-14 GET /api/v2/general_assembly_136/legislation/ 200 application/json 6,033,003 bytes; /committees 200 JSON.
+  source: https://www.legislature.ohio.gov/legislation/search
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Ohio Administrative Code on codes.ohio.gov and Register of Ohio (JCARR)
+  kind: none found (official web pages only)
+  carries: OAC rules on codes.ohio.gov; JCARR's Register of Ohio lists rule filings, not examined beyond its home page.
+  terms: codes.ohio.gov robots.txt disallows everything; registerofohio.state.oh.us has no robots.txt (404).
+  url: https://www.registerofohio.state.oh.us/
+  example: https://www.registerofohio.state.oh.us/
+  kept_up: Home page answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.registerofohio.state.oh.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Register of Ohio JSON services (rule search and hearings)
+  kind: undocumented JSON on an official site
+  carries: The search page fills itself from two JSON services (rule search by file date, upcoming public hearings) that answer only when asked for JSON; notices are PDFs. The server sends an incomplete TLS chain, so Python needs a stored intermediate certificate (the reader keeps one). JCARR's weekly PDF of rules filed is the backup.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.registerofohio.state.oh.us: robots.txt not readable.'
+  url: https://www.registerofohio.state.oh.us/
+  kept_up: Site answered 14 Oct 2026; no dated signal of updates
+  note: '2026-10-14 plain Python GET https://www.registerofohio.state.oh.us/ failed (SSLError: HTTPSConnectionPool(host=''www.registerofohio.state.oh.us'', port=443): Max retrie). WebFetch loaded the home page but five hearing entries showed ''An internal error occurred''.'
+  source: https://www.registerofohio.state.oh.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Ohio Revised Code (Legislative Service Commission, codes.ohio.gov)
+  kind: none found (official web pages only)
+  carries: One page per chapter with all sections inline and an authenticated PDF per section; no bulk file found.
+  terms: 'robots.txt: "User-agent: * Disallow: /" (the whole site is closed to crawlers).'
+  url: https://codes.ohio.gov/ohio-revised-code
+  example: https://codes.ohio.gov/ohio-revised-code
+  kept_up: Home page answered 200 on 2026-10-14; robots.txt unchanged since 2021-04-01.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://codes.ohio.gov/ohio-revised-code
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: PUCO Docketing Information System (DIS)
+  carries: The project marks this source blocked (refuses scripts, checked 6 Oct), but on 14 Oct 2026 plain Python read the DIS home page, a full case record page (title, status, dates, document list, parties, related cases, printable docket card, service list), the By Year index and the Advanced Search form (ASP.NET with view state). The home page lists the last five Daily Report pages; those returned an empty body to a plain request. DIS also has Full Text Search and account-based case email notifications. The site's robots.txt disallows a long list of AI crawlers by name (including ClaudeBot, anthropic-ai, GPTBot and Scrapy); this survey's user agent is not on the list, but the intent is plain. puco.ohio.gov returns 404 to scripts.
+  terms: 'Public record; no license found. robots.txt disallows named AI crawler user agents (ClaudeBot, anthropic-ai, GPTBot, CCBot, Scrapy and about 35 others); other agents are not named. Robots check 14 Oct 2026: dis.puc.state.oh.us: robots.txt allows this path but disallows named AI crawlers (ClaudeBot, GPTBot).'
+  url: https://dis.puc.state.oh.us/
+  example: https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=24-0001-EL-ATA
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://dis.puc.state.oh.us/ returned 200 (21364 bytes). GET of CaseRecord.aspx?CaseNo=24-0001-EL-ATA returned 200, 135,631 bytes with the case record; CasesByYearIndustry.aspx and AdvS.aspx returned 200; robots.txt returned 200.
+  source: https://dis.puc.state.oh.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

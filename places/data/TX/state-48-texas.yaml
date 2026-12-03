@@ -1,0 +1,1109 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-tx
+name: Texas
+kind: state
+state: TX
+census:
+  geoid: '48'
+law:
+- what: statutes
+  name: 30 codes
+  publisher: Texas Legislative Council (statutes.capitol.texas.gov)
+  url: https://statutes.capitol.texas.gov/
+  bulk:
+    url: https://statutes.capitol.texas.gov/Download.aspx
+    status: found
+    format: 'Per-code downloads: Full Code PDF (single file, all chapters) or Zipped chapter files (also HTML/Word); no date shown'
+  terms:
+    text: none found (no copyright/terms-of-use page found on the statutes.capitol.texas.gov download tool or the SOS TAC pages reviewed)
+  source: https://statutes.capitol.texas.gov/
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-tx/ag
+    - us-tx/al
+    - us-tx/bc
+    - us-tx/bo
+    - us-tx/cp
+    - us-tx/cr
+    - us-tx/cv
+    - us-tx/ed
+    - us-tx/el
+    - us-tx/es
+    - us-tx/fa
+    - us-tx/fi
+    - us-tx/gv
+    - us-tx/hr
+    - us-tx/hs
+    - us-tx/i1
+    - us-tx/in
+    - us-tx/la
+    - us-tx/lg
+    - us-tx/nr
+    - us-tx/oc
+    - us-tx/pe
+    - us-tx/pr
+    - us-tx/pw
+    - us-tx/sd
+    - us-tx/tn
+    - us-tx/tx
+    - us-tx/ut
+    - us-tx/wa
+    - us-tx/wl
+    sections: 122957
+    current_to:
+    - Texas Legislative Council statute files dated through 2026-04-09
+    - Texas Legislative Council statute files dated through 2026-05-14
+    - Texas Legislative Council statute files dated through 2026-05-25
+    - Texas Legislative Council statute files dated through 2026-06-01
+    - Texas Legislative Council statute files dated through 2026-06-13
+    - Texas Legislative Council statute files dated through 2026-06-24
+    - Texas Legislative Council statute files dated through 2026-07-25
+    - Texas Legislative Council statute files dated through 2026-07-28
+    - Texas Legislative Council statute files dated through 2026-08-08
+    - Texas Legislative Council statute files dated through 2026-08-12
+    - Texas Legislative Council statute files dated through 2026-09-01
+    - Texas Legislative Council statute files dated through 2026-10-01
+    - Texas Legislative Council statute files dated through 2026-10-03
+    - Texas Legislative Council statute files dated through 2026-10-08
+    built: '2026-10-22'
+- what: agency rules
+  name: Texas Administrative Code
+  publisher: Texas Secretary of State
+  url: https://www.sos.state.tx.us/tac/
+  contents: https://texas-sos.appianportalsgov.com/rules-and-meetings
+  unit: could not verify (JS-built pages, no extractable text)
+  link_pattern: could not establish (JS-driven Appian portal)
+  example: https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC&part=1&title=16
+  pages: ~17 titles (secondary source; not verified on official site)
+  format: HTML (JavaScript app)
+  current_through: not stated on accessible pages
+  bulk:
+    status: none found
+  terms:
+    text: none found (no copyright/terms-of-use page found on the statutes.capitol.texas.gov download tool or the SOS TAC pages reviewed)
+  crawl_delay: could not fetch robots.txt (404 on texas-sos.appianportalsgov.com/robots.txt)
+  blocks: pages built by JavaScript (Appian portal); old sos.state.tx.us/tac/ address dead
+  note: Given address https://www.sos.state.tx.us/tac/ is dead ('URL was not found'). Texas moved the official TAC viewer to an Appian portal, per the Railroad Commission of Texas' official page. Texas Government Code §2002.057 requires the SOS to make the TAC available free online. Recommend live-browser verification of deep links.
+  source: https://www.sos.state.tx.us/tac/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-tx/tac
+    sections: 43480
+    current_to: Texas Administrative Code as in effect on 23 Oct 2026 (Secretary of State's rules portal)
+    built: '2026-10-26'
+- what: constitution
+  name: Texas Constitution
+  publisher: Texas Legislative Council (statutes.capitol.texas.gov)
+  url: https://statutes.capitol.texas.gov/
+  source: https://statutes.capitol.texas.gov/
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-tx/const
+    sections: 447
+    current_to: Texas Legislative Council statute files dated through 2026-07-31
+    built: '2026-10-22'
+- what: rules register
+  name: Texas Register current issue RSS (Secretary of State)
+  url: https://www.sos.texas.gov/rss/index.shtml
+  example: https://www.sos.texas.gov/texreg/texreg.xml
+  source: https://www.sos.texas.gov/rss/index.shtml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://house.texas.gov/
+  schedule: https://lrl.texas.gov/whatsNew/client/index.cfm/89th-Session
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://house.texas.gov/video-audio/
+    example: https://house.texas.gov/videos/22757
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://house.texas.gov/video-audio/
+    example: https://house.texas.gov/videos/22574
+    status: found
+  organized: one recording per hearing
+  find_one: 'From house.texas.gov/video-audio open Archived Broadcasts, then Committees (or Chamber), then the 89th Session, and pick the date/committee; single videos live at house.texas.gov/videos/<id>. Examples: https://house.texas.gov/videos/22719 (Land & Resource Management, 2026-07-21); https://house.texas.gov/videos/22491 (House floor debate, 2025-08-20).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '1999-01-01'
+  live: https://house.texas.gov/videoaudio/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: newest committee hearing is Insurance 2026-10-05 (replaces 2026-07-21 text candidate); newest chamber video is 89th 2nd Called Session 2025-09-04 (replaces 2025-08-20). Both video pages loaded and confirmed on house.texas.gov. confirm newest committee/chamber videos in the JS-driven archives at https://house.texas.gov/videos/committees/89/R and https://house.texas.gov/videos/chamber/89/R (listings do not render in text view); newest verified via text are committee 2026-07-21 and floor 2025-08-20. M committee/date confirmed via the official hearing notice (capitol.texas.gov) naming Land & Resource Management, 2026-07-21, plus a third-party article linking the archived video. R is the House floor debate on congressional redistricting (HB 4), identified in a court filing. Z: House AV Services says chamber video from the 76th Leg. (1999) and committee video from the 77th (2001); 1999-01-01 is approximate. Y: no download button shown; .mp4 available on request by email per the House AV Services FAQ.'
+  committees:
+  - name: Energy Resources
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/250
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=H&CmteCode=C250
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22739
+      captions: could not tell
+      access: open
+    note: 'Video 22739 = House Energy Resources interim hearing, Mon 2026-09-14, 8:30 AM CT, E2.026, Chair Drew Darby (run time 8:22:59; carbon capture, produced water/HB 49, seismicity), per Texas Dispatch recap ''Texas Is Running Out of Room for Oilfield Wastewater'' fact box (''Archived video: house.texas.gov video 22739''). Committee met Sept 14-15 (two-day interim hearing; LRL interim calendar lists Sept 14; official TLO notice covers Sept 15 agency-oversight/severed-wells/P-13 charges). House archive is per-hearing; no committee-owned playlist. House committee roster (house.texas.gov/committees/) lists Energy Resources under this name.'
+    source: https://house.texas.gov/committees/committee/250
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Regulation
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/260
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=H&CmteCode=C260
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22804
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/videos/committees/89/R (House Archived Broadcasts > Committees > 89th Session; JS-driven listing that does not render in text view), find the newest House Committee on Environmental Regulation hearing and record its single playable video URL (house.texas.gov/videos/<id>) + date. Expected newest: 2026-09-15 (official TLO hearing notice https://capitol.texas.gov/tlodocs/89R/schedules/pdf/C2602026091510001.PDF: 10:00 AM, E2.016, Chair Brooks Landgraf; invited+public testimony on TCEQ oversight/permitting, HB 3866, HB 4413, SB 763, SB 2037; notice states ''A live video broadcast of this hearing will be available here: https://house.texas.gov/video-audio/''). Committee name confirmed on house.texas.gov/committees/ roster. No committee-owned playlist; videos live in the chamber archive. Resolved via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published; spot-verified via GetVideoEvent.'
+    source: https://house.texas.gov/committees/committee/260
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Land and Resource Management
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/360
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=H&CmteCode=C360
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22719
+      captions: could not tell
+      access: open
+    note: 'Video 22719 = House Land & Resource Management interim hearing, Tue 2026-07-21, 9:00 AM CT, E2.026, Chair Gary Gates (3:46 run time; municipal utility districts/housing affordability + General Land Office/School Land Board oversight), per Texas Dispatch recap ''Texas House weighs MUDs as homeowners seek city veto'' fact box (''Archived video: house.texas.gov/videos/22719''); official TLO hearing notice C3602026072109001.PDF. Committee also met Mon 2026-07-20 on 2025 housing-law implementation. House archive is per-hearing; no committee-owned playlist. Committee listed under this name on house.texas.gov/committees/.'
+    source: https://house.texas.gov/committees/committee/360
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/450
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=H&CmteCode=C450
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22865
+      captions: neither
+      access: open
+    note: 'open https://house.texas.gov/videos/committees/89/R (House Archived Broadcasts > Committees > 89th Session; JS-driven listing that does not render in text view), find the newest House Committee on State Affairs hearing and record its single playable video URL (house.texas.gov/videos/<id>) + date. Candidates: 2026-09-15 and 2026-09-14 (LRL interim calendar https://lrl.texas.gov/whatsNew/client/index.cfm/89th-Session lists House State Affairs both days) and 2026-08-19 (official TLO hearing notice https://capitol.texas.gov/tlodocs/89R/schedules/html/C4502026081908001.htm: 8:00 AM, JHR 140, Chair Ken King). Committee name confirmed on house.texas.gov/committees/ roster. No committee-owned playlist; videos live in the chamber archive. Resolved via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published; spot-verified via GetVideoEvent.'
+    source: https://house.texas.gov/committees/committee/450
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration
+    still_meets: renamed (new name in Notes)
+    url: https://house.texas.gov/committees/committee/300
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22652
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick this committee, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Listed as ''Administration'' in the September 2026 name list; official House name is ''House Administration'' (procedural committee, still meeting). Committee has no own video page/playlist; archive is per-hearing so no fixed room/channel. Archive pages are JS-rendered, so no video ID could be attributed by text methods. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/300
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture and Livestock
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/020
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22880
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Agriculture & Livestock, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Committee still meets (e.g., interim hearing 2026-06-18 on New World Screwworm, notice at capitol.texas.gov/tlodocs/89R/schedules/pdf/C0202026061811001.PDF). Archive is per-hearing so no fixed room/channel; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/020
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/030
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22055
+      captions: neither
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Appropriations, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Standing committee, still meeting (met 2025-04-29 and 2025-05-08 per official minutes/notices). No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/030
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Calendars
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/050
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Calendars, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Standing procedural committee, still meeting in the 89th Legislature. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Archive API (official, 539 published 89th-session events) has zero events under this committee''s name — genuinely not recorded there. Checked 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the House''s committee broadcasts for the 89th regular session and both called sessions list no meeting of this committee.'
+    source: https://house.texas.gov/committees/committee/050
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Discourse and Freedom of Speech in Higher Education Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/052
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick the select committee on Civil Discourse & Freedom of Speech in Higher Education, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Select committee appointed by the Speaker (see house.texas.gov homepage appointments list); official name uses ''&'' and ''Higher Ed''. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Archive API (official, 539 published 89th-session events) has zero events under this committee''s name — genuinely not recorded there. Checked 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the House''s committee broadcasts for the 89th regular session and both called sessions list no meeting of this committee.'
+    source: https://house.texas.gov/committees/committee/052
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Congressional Redistricting Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/055
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      url: https://house.texas.gov/videos/committees/89/2
+      example: https://house.texas.gov/videos/22492
+      captions: could not tell
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick the Select Committee on Congressional Redistricting, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Select committee created by proclamation for the 89th 2nd Called Session (2025); newest hearing expected 2025-08/09. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Archive API (official, 539 published 89th-session events) has zero events under this committee''s name — genuinely not recorded there. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the House''s committee broadcasts for the 89th Legislature''s second called session list this committee''s meeting of 8/18/25 (second called session).'
+    source: https://house.texas.gov/committees/committee/055
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/200
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22033
+      captions: neither
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Corrections, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Standing committee, still meeting in the 89th Legislature. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/200
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Jurisprudence
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/220
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22699
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Criminal Jurisprudence, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Standing committee, still meeting in the 89th Legislature. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/220
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Culture, Recreation and Tourism
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/430
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22870
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Culture, Recreation & Tourism, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Standing committee, still meeting in the 89th Legislature. No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/430
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Delivery of Government Efficiency
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/233
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22736
+      captions: captions on the video
+      access: open
+    note: 'open https://house.texas.gov/video-audio/ > Archived Broadcasts > Committees > 89th Session, pick Delivery of Government Efficiency, and capture the most recent hearing''s https://house.texas.gov/videos/<id> URL and its date. Now listed as a standing committee in the 89th Legislature (13 members). No own video page/playlist; archive is per-hearing; JS-rendered so no video ID attributable by text. Video verified via official House archive API (house.texas.gov/api/GetVideoEvents/89/R/published/committee): event name matches committee verbatim, status=published.'
+    source: https://house.texas.gov/committees/committee/233
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Disaster Preparedness and Flooding Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/236
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      url: https://house.texas.gov/videos/committees/89/2
+      example: https://house.texas.gov/videos/22506
+      captions: could not tell
+      access: open
+    note: 'Committee page confirms name: ''Committee on Disaster Preparedness & Flooding, Select'' (Speaker proclamation PDF posted; members appointed 2026). The chamber''s official 89th-session committee archive (house.texas.gov/video-audio > Committees > 89th Session) lists zero recordings under this name (checked all 539 published events in the archive''s own data feed) — no hearings archived yet. J kept as ''same as the chamber''s archive'' since that is where its recordings will post when hearings occur. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the House''s committee broadcasts for the 89th Legislature''s second called session list this committee''s meeting of 8/22/25 (second called session).'
+    source: https://house.texas.gov/committees/committee/236
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/240
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22742
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 15 archived 89th-session hearings: Elections, 2026-08-04 10:00AM. Archive''s own data: event id 22742, status published, captions=true, room E2.012, channel CH 283, duration 02:56:12. Archive org is per-hearing (89th Session > Committees, pick date/committee).'
+    source: https://house.texas.gov/committees/committee/240
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Aviation Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/023
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22744
+      captions: captions on the video
+      access: open
+    note: 'Most recent (and only) archived 89th-session hearing: ''General Aviation, Select'', 2026-08-18 10:00AM. Archive''s own data: event id 22744, status published, captions=true, room E2.026, channel CH 286, duration 07:30:08.'
+    source: https://house.texas.gov/committees/committee/023
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Investigating
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/280
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: Standing committee confirmed on house.texas.gov ('Committee on General Investigating'). The 89th-session committee archive lists zero recordings under this name (checked all 539 published events); the only 'Investigating' recordings are the 3 hearings of the July 2025 Flooding Events committee, a separate body covered in row 23. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://house.texas.gov/committees/committee/280
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Investigating Committee on the July 2025 Flooding Events
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/355
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22724
+      captions: captions on the video
+      access: open
+    note: 'Site name: ''Committee on The July 2025 Flooding Events, General Investigating'' (created by HR 177) — matches row 23. Most recent of 3 archived hearings: 2026-06-18 10:00AM. Archive''s own data: event id 22724, status published, captions=true, room E2.016, channel CH 285.'
+    source: https://house.texas.gov/committees/committee/355
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Oversight Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/075
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22860
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 3 archived hearings: ''Governmental Oversight, Select'', 2026-09-30 9:00AM. Archive''s own data: event id 22860, status published, captions=true, room E2.026, channel CH 286.'
+    source: https://house.texas.gov/committees/committee/075
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care Affordability Select
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/059
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22805
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 3 archived hearings: ''Health Care Affordability, Select'', 2026-09-01 9:00AM. Archive''s own data: event id 22805, status published, captions=true, room E2.016, channel CH 285.'
+    source: https://house.texas.gov/committees/committee/059
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/290
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22750
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 17 archived 89th-session hearings: Higher Education, 2026-08-18 9:00AM. Archive''s own data: event id 22750, status published, captions=true, room E2.036, channel CH 289.'
+    source: https://house.texas.gov/committees/committee/290
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland Security, Public Safety and Veterans' Affairs
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/308
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22732
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 15 archived 89th-session hearings: ''Homeland Security, Public Safety & Veterans'' Affairs'', 2026-07-30 10:00AM. Archive''s own data: event id 22732, status published, captions=true, room E2.016, channel CH 285.'
+    source: https://house.texas.gov/committees/committee/308
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/310
+    schedule: https://house.texas.gov/schedules/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22835
+      captions: captions on the video
+      access: open
+    note: 'Most recent of 21 archived 89th-session hearings: Human Services, 2026-09-09 10:00AM. Archive''s own data: event id 22835, status published, captions=true, room E2.012, channel CH 283.'
+    source: https://house.texas.gov/committees/committee/310
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/320
+    schedule: https://house.texas.gov/committees/committee/320#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22757
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22757 (''Insurance'', 2026/10/05) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/320
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intergovernmental Affairs
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/324
+    schedule: https://house.texas.gov/committees/committee/324#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22726
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22726 (''Intergovernmental Affairs'', 2026/06/24) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/324
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Civil Jurisprudence
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/330
+    schedule: https://house.texas.gov/committees/committee/330#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22193
+      captions: could not tell
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22193 (''Judiciary & Civil Jurisprudence'', 2025/05/21) verified via the official House video API: status ''published'', captions=false, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/330
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensing and Administrative Procedures
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/350
+    schedule: https://house.texas.gov/committees/committee/350#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22096
+      captions: could not tell
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22096 (''Licensing & Administrative Procedures'', 2025/05/13) verified via the official House video API: status ''published'', captions=false, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/350
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local and Consent Calendars
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/380
+    schedule: https://house.texas.gov/committees/committee/380#meetings
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official House archive checked: zero broadcasts under ''Local & Consent Calendars'' in the 89th-session committee feeds (89/R, 89/1, 89/2) pulled from the official House video API. Committee still listed under this name on house.texas.gov/committees/. The House meetings API lists 17 posted 89th-regular-session meetings for this committee (latest 5/30/2025), so it meets — but none are broadcast. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.texas.gov/committees/committee/380
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/390
+    schedule: https://house.texas.gov/committees/committee/390#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22709
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22709 (''Natural Resources'', 2026/06/23) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/390
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions, Investments and Financial Services
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/395
+    schedule: https://house.texas.gov/committees/committee/395#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22752
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22752 (''Pensions, Investments & Financial Services'', 2026/08/18) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/395
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Education
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/400
+    schedule: https://house.texas.gov/committees/committee/400#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22708
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22708 (''Public Education'', 2026/06/01) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/400
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/410
+    schedule: https://house.texas.gov/committees/committee/410#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22753
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22753 (''Public Health'', 2026/08/20) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/410
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Redistricting
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/080
+    schedule: https://house.texas.gov/committees/committee/080#meetings
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official House archive checked: zero broadcasts under ''Redistricting'' in the 89th-session committee feeds (89/R, 89/1, 89/2) pulled from the official House video API. Committee still listed under this name on house.texas.gov/committees/. The standing Redistricting committee has zero posted meetings and zero broadcasts in the 89th. 2025 redistricting hearings were held by the Select Committee on Congressional Redistricting instead (5 broadcasts in 89/1, 1 in 89/2 of the official House committee feed: https://house.texas.gov/videos/committees/89/1). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.texas.gov/committees/committee/080
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sunset Advisory Commission
+    still_meets: 'yes'
+    url: https://www.sunset.texas.gov/
+    schedule: https://www.sunset.texas.gov/sunset-commission-meetings
+    video:
+      platform: legislature website video player
+      url: https://www.sunset.texas.gov/archives-past-sunset-meetings
+      example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22747&lang=en
+      captions: could not tell
+      access: open
+    note: JOINT commission (5 senators, 5 reps, 2 public members) — not a House committee; no Sunset entries in the 89th House committee broadcast feed. Per its own site, public hearings are webcast and archives are available; webcast links go to the Texas Senate video player. The Senate AV archive lists 'Sunset Advisory Commission' on 08/12/2026 (05:00:52) with Play link vid=22747, and the commission's own meetings page lists 'August 12, 2026 — Agenda — Webcast' linking the same Senate videoplayer URL.
+    source: https://www.sunset.texas.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Trade, Workforce and Economic Development
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/473
+    schedule: https://house.texas.gov/committees/committee/473#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22754
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22754 (''Trade, Workforce & Economic Development'', 2026/08/26) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/473
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/470
+    schedule: https://house.texas.gov/committees/committee/470#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22755
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22755 (''Transportation'', 2026/08/17) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/470
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://house.texas.gov/committees/committee/490
+    schedule: https://house.texas.gov/committees/committee/490#meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22814
+      captions: captions on the video
+      access: open
+    note: 'Official House archive: house.texas.gov/video-audio/ (Archived Broadcasts > Committees > 89th Session). Committee name confirmed on the official House committees list (house.texas.gov/committees/). Event id 22814 (''Ways & Means'', 2026/09/15) verified via the official House video API: status ''published'', captions=true, HLS stream (m3u8) resolves. Schedule/agendas: the committee''s own page, Upcoming Committee Schedule section.'
+    source: https://house.texas.gov/committees/committee/490
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://thetexasdispatch.com/texas-house-municipal-utility-districts-hearing-july-21/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://house.texas.gov/
+  schedule: https://lrl.texas.gov/whatsNew/client/index.cfm/89th-Session
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.senate.texas.gov/av-archive.php
+    example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22590&lang=en
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim, select and joint committee hearings are posted in each chamber''s own archive - House: house.texas.gov/video-audio > Archived Broadcasts > Committees; Senate: senate.texas.gov/av-archive.php. Joint hearings appear in both archives (e.g., the Senate archive lists 2025-07-23 and 2025-07-31 joint Senate/House Select Committee on Disaster Preparedness and Flooding hearings). Senate direct links: videoplayer.php?vid=<id>&lang=en, e.g., vid=22590.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2003-01-01'
+  live: https://house.texas.gov/videoaudio/
+  access: open
+  note: 'M is an interim select-committee hearing; its vid mapping was verified by clicking the Play button on the official 2025-11 archive page. Z: 2003-01-01 approximate (archive back to the 78th Session); see row 3 notes for Y/X caveats.'
+  committees:
+  - name: Legislative Budget Board
+    still_meets: 'yes'
+    url: https://www.lbb.texas.gov/
+    schedule: https://www.lbb.texas.gov/Meeting.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.texas.gov/videos/22798
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: the LBB board itself has no recent video — lbb.texas.gov Meeting page lists no current meetings/webcasts and its Meeting Archives end at November 30, 2022; the Senate AV archive has zero LBB entries and the House Committee Broadcasts archives have zero LBB/joint-budget entries. The closest current record is the Joint Budget Hearings series in the House Capitol Events Broadcasts archive (89th Session); most recent is 2026-09-29 (2h02m), used here. (1) House archive https://house.texas.gov/video-audio > Archived Broadcasts > Committees > 89th Session — JS-driven via text; find Legislative Budget Board / joint committee hearings (e.g. joint budget hearings with the Governor''s budget office, like the Sept 2026 agency hearings), and pull ONE recent playable hearing URL + date + whether title names Texas and LBB. (2) LBB''s own Meetings page https://www.lbb.texas.gov/Meeting.aspx — JS-driven meeting list; pull ONE recent playable meeting webcast URL + date. (3) Senate av-archive https://www.senate.texas.gov/av-archive.php — text search found zero ''Legislative Budget Board'' entries in the 89th session; check whether recent LBB meetings appear there. Best-effort provisional: G=yes (LBB is a permanent joint committee of the Texas Legislature per house.texas.gov; lbb.texas.gov live, meetings page states ''This audio programming is produced by the Texas Legislature''); J=same as the chamber''s archive (a 2018 Senate-archive entry for ''Legislative Budget Board'' points to full video in the House archives). No committee-owned playlist verified.'
+    source: https://www.lbb.texas.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.senate.texas.gov/av-archive.php
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.senate.texas.gov/
+  schedule: https://senate.texas.gov/events.php
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.senate.texas.gov/av-archive.php
+    example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22859&lang=en
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.senate.texas.gov/av-archive.php
+    example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22572&lang=en
+    status: found
+  organized: one recording per hearing
+  find_one: From senate.texas.gov open Audio/Video Archives, pick the 89th Session then a month; each row shows date and program title with a Play button. Direct links follow https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=<id>&lang=en - e.g., vid=22859 (Education, 2026-10-07); vid=22572 (Senate Session Part II, 2025-09-04, 2nd Called Session sine die).
+  captions: could not tell
+  download: 'no'
+  archive_from: '2003-01-01'
+  live: https://senate.texas.gov/av-live.php
+  access: open
+  note: 'Z: the archive offers sessions back to the 78th (2003); 2003-01-01 is approximate - exact oldest recording date not shown in text view. Y: no download button; official audio available from Senate Staff Services on request. X: the live page points users to device-level live captions; no posted captions/transcripts seen. J: Senate hearing notices list bills (e.g., ''To consider the following: SB 296 ...'' with ''Bills added after last posting''). No official TX Senate YouTube channel found (searched).'
+  committees:
+  - name: Business and Commerce
+    still_meets: 'yes'
+    url: https://www.senate.texas.gov/cmte.php?c=510
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C510
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22668&lang=en
+      captions: could not tell
+      access: open
+    note: 'vid=22668 taken from the Play button on the official Senate AV archive 2026-09 listing row ''09/30/2026 | Senate Committee on Business and Commerce'' (https://www.senate.texas.gov/av-archive.php/sos.php?sess=89&yr=2026&mo=09&lang=en). Official TLO hearing notice C5102026093009001.PDF: 9:00 AM, E1.012, Chair Charles Schwertner; interim charges incl. electric grid/SB 6 monitoring and 765-kV transmission/landowner rights. Committee is an 89th Legislature standing committee (SR 2/SR 5). Senate archive is per-hearing; no committee-owned playlist.'
+    source: https://www.senate.texas.gov/cmte.php?c=510
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.senate.texas.gov/cmte.php?c=556
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C556
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22803&lang=en
+      captions: could not tell
+      access: open
+    note: 'vid=22803 taken from the Play button on the official Senate AV archive 2026-09 listing row ''09/02/2026 | Senate Committee on Local Government'' (newest of two; other is 09/01/2026). Official TLO hearing notice C5562026090113001.HTM for the 9/1 hearing: 1:00 PM, E1.016, Chair Paul Bettencourt; homestead exemption effects, appraisal district funding transparency. Committee is an 89th Legislature standing committee (SR 2/SR 5); LRL notes 3/23/2026 membership changes (Hughes vice chair, King member). Senate archive is per-hearing; no committee-owned playlist.'
+    source: https://www.senate.texas.gov/cmte.php?c=556
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://www.senate.texas.gov/cmte.php?c=580
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C580
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/av-archive.php/videoplayer.php?vid=22731&lang=en
+      captions: could not tell
+      access: open
+    note: 'vid=22731 taken from the Play button on the official Senate AV archive 2026-09 listing row ''09/21/2026 | Senate Committee on Natural Resources'' (also met 2026-08-11). Official LRL interim calendar confirms the 9/21 hearing (monitoring charge: SB 494, SB 1806, SB 1145, HB 48, HB 49). Committee renamed from ''Natural Resources and Economic Development'' to ''Natural Resources'' for the 89th (SR 2); chair changed 3/23/2026 from Brian Birdwell to Kevin Sparks per LRL. Senate archive is per-hearing; no committee-owned playlist.'
+    source: https://www.senate.texas.gov/cmte.php?c=580
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=500
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22306&lang=en
+      captions: could not tell
+      access: open
+    note: Senate's own committee page. Newest playable video 2025-05-27 (Part I; Part II was audio only); 2025 newest expected for TX odd-year session cycle. Committee meets as 'Senate Committee on Administration' per archive.
+    source: https://senate.texas.gov/cmte.php?c=500
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Discourse and Freedom of Speech in Higher Education Select
+    still_meets: 'yes'
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22590&lang=en
+      captions: could not tell
+      access: open
+    note: Interim select committee; newest hearing 2025-11-13 per Senate AV archive ('Senate Select Committee on Civil Discourse and Freedom of Speech in Higher Education'). No dedicated senate.texas.gov committee page located via text search - 'none found' per never-guess rule. Existence confirmed by Senate AV archive entry and ltgov.texas.gov 3/23/2026 interim select committee announcement.
+    source: https://senate.texas.gov/events.php?link_id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice
+    still_meets: 'yes'
+    url: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12228
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22677&lang=en
+      captions: could not tell
+      access: open
+    note: Newest interim hearing 2026-05-05 per Senate AV archive. LRL page is the official 89th R.S. committee overview (members, charges, meetings & minutes).
+    source: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12228
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Disaster Preparedness and Flooding Select
+    still_meets: 'yes'
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22558&lang=en
+      captions: could not tell
+      access: open
+    note: Select committee created for the July 2025 flooding response; newest hearing 2025-09-02 per Senate AV archive ('Senate Select Committee on Disaster Preparedness and Flooding'). No dedicated senate.texas.gov committee page located - 'none found'. Confirmed via Senate press release 18-20250715a and the AV archive.
+    source: https://senate.texas.gov/events.php?link_id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development
+    still_meets: 'yes'
+    url: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12241
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22834&lang=en
+      captions: could not tell
+      access: open
+    note: 'Newest interim hearing 2026-09-22 per Senate AV archive. Matching TLO meeting notice for that exact hearing: https://capitol.texas.gov/tlodocs/89R/schedules/html/C5252026092209001.HTM.'
+    source: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12241
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12229
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22859&lang=en
+      captions: could not tell
+      access: open
+    note: 'Name note: SR 2 named it ''Education K-16''; SR 5 (89th 2nd C.S., adopted 2025-09-04) struck ''K-16''; 2026 interim archive titles use ''Senate Committee on Education'', matching this row''s name. TLO notice for the 10/06/2026 hearing: https://capitol.texas.gov/tlodocs/89R/schedules/html/C5302026100609301.HTM.'
+    source: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12229
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12231
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22656&lang=en
+      captions: could not tell
+      access: open
+    note: 'Newest interim hearing 2026-07-28 per Senate AV archive. TLO notice for the 07/27/2026 Finance hearing: https://capitol.texas.gov/tlodocs/89R/schedules/html/C5402026072710301.HTM.'
+    source: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12231
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Investigating Committee on the July 2025 Flooding Events
+    still_meets: 'yes'
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22723&lang=en
+      captions: could not tell
+      access: open
+    note: Temporary General Investigating committee; newest hearing 2026-06-18 was a joint hearing with the House GI committee on the same topic (archive/videoplayer title names the Senate committee, so it qualifies as this committee's own recording). No dedicated senate.texas.gov committee page located - 'none found'. Senate homepage features its 06/26/2026 flood report.
+    source: https://senate.texas.gov/events.php?link_id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12232
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22730&lang=en
+      captions: could not tell
+      access: open
+    note: Newest interim hearing 2026-07-08 per Senate AV archive. LRL page is the official 89th R.S. committee overview.
+    source: https://lrl.texas.gov/committees/cmtesDisplay.cfm?cmteID=12232
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22696&lang=en
+      captions: could not tell
+      access: open
+    note: Interim select committee elevated toward standing status; per ltgov.texas.gov 3/23/2026 announcement Paul Bettencourt serves as chair. Newest hearing 2026-07-29 per Senate AV archive ('Senate Committee on Higher Education'). No dedicated senate.texas.gov committee page located - 'none found'.
+    source: https://senate.texas.gov/events.php?link_id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland and Border Security Select
+    still_meets: 'yes'
+    schedule: https://senate.texas.gov/events.php?link_id=5
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22734&lang=en
+      captions: could not tell
+      access: open
+    note: Select committee; newest hearing 2026-08-13 per Senate AV archive ('Senate Select Committee on Homeland and Border Security'). No dedicated senate.texas.gov committee page located - 'none found'. Listed in the ltgov.texas.gov 2026 Texas Senate Committees roster.
+    source: https://senate.texas.gov/events.php?link_id=5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Nominations
+    still_meets: 'yes'
+    url: https://senate.texas.gov/committees.php
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C572
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22181&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Senate Committee on Nominations is a standing committee under its name in the 89th Legislature (SR 2, standing committee #12; 2026-03-23 press release names chair for the 90th). Direct senate.texas.gov cmte.php URL for this committee is not indexed, so H uses the Senate''s official 89th committee listing page; I uses the TLO meetings page (CmteCode C572, confirmed via Nominations minutes PDFs C5722025031008001 etc.). Senate av-archive (89th, text search) newest Nominations video: 2025-05-19 (vid=22181, ''Senate Committee on Nominations, May 19, 2025''). TLO minutes confirm 2025 hearings 03-10, 03-31, 04-14, 05-05, 05-19 (Betty King Cmte Room); no 2026 hearings posted. Senate archive is not room-organized. Archive offers captions for archived video per senate.texas.gov.'
+    source: https://senate.texas.gov/committees.php
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Religious Liberty Select
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=678
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C678
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate Select Committee on Religious Liberty exists under this name (senate.texas.gov/cmte.php?c=678) with 89th interim charges (study religious liberty laws, educate Texans, monitor implementation of SB 10, SB 11, SB 1049). Its Archives tab states ''No media to display at this time''; text search of the Senate av-archive 89th finds zero ''Religious Liberty'' entries. No video of this committee''s hearings is posted anywhere official that text methods can reach. No NEEDS_BROWSER: committee''s own page and chamber archive both checked, both say/show nothing. Checked 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page says ''No media to display at this time'' under Archives, and the Senate''s Audio/Video Archive lists no Religious Liberty recording.'
+    source: https://senate.texas.gov/cmte.php?c=678
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Committee on Congressional Redistricting
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=660
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C660
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22499&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Senate Special Committee on Congressional Redistricting exists under this name (created 2025-07-21 by Lt. Gov. Dan Patrick, 9 members chaired by Sen. Phil King; cmte.php?c=660, cited in official 89(1) SR 5 materials). Committee page also links hearing videos of the July 25/26/28/29, Aug 6/7, Aug 17, 2025 hearings (no separate committee playlist; K=none found). Newest Senate-archive video: 2025-08-21 (vid=22499, ''Senate Special Committee on Congressional Redistricting, August 21, 2025''). Session-specific special committee for the 2025 called sessions; expected newest recording is 2025.'
+    source: https://senate.texas.gov/cmte.php?c=660
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=570
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C570
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22784&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Senate Committee on State Affairs is a standing committee (89th; c=570 on senate.texas.gov = C570 on TLO, verified: TLO page renders ''Senate Committee on State Affairs (C570)''). Newest Senate-archive video: 2026-09-15 (vid=22784, ''Senate Committee on State Affairs, September 15, 2026''); 2026-09-14 also posted. No committee-owned playlist.'
+    source: https://senate.texas.gov/cmte.php?c=570
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=640
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C640
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22725&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Senate Committee on Transportation is a standing committee (89th; c=640 on senate.texas.gov = C640 on TLO). Newest Senate-archive video: 2026-08-25 (vid=22725, ''Senate Committee on Transportation, August 25, 2026''). Committee membership changed 2026-03-23 (Nichols removed, Parker named chair per LRL) but the standing committee name is unchanged.'
+    source: https://senate.texas.gov/cmte.php?c=640
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veteran Affairs Select
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=658
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C658
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22701&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Official name is ''Senate Select Committee on Veteran Affairs'' (established 9/4/2025 per senate.texas.gov/cmte.php?c=658; 5 members). Newest Senate-archive video: 2026-08-26 (vid=22701, ''Senate Select Committee on Veteran Affairs, August 26, 2026''). Earlier 2026 hearing 08-13 was the Select Committee on Homeland and Border Security, excluded as a different committee.'
+    source: https://senate.texas.gov/cmte.php?c=658
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water, Agriculture and Rural Affairs
+    still_meets: 'yes'
+    url: https://senate.texas.gov/cmte.php?c=700
+    schedule: https://capitol.texas.gov/Committees/MeetingsByCmte.aspx?Leg=89&Chamber=S&CmteCode=C700
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.texas.gov/videoplayer.php?vid=22749&lang=en
+      captions: captions on the video
+      access: open
+    note: 'Senate Committee on Water, Agriculture, and Rural Affairs is a standing committee (89th; c=700 on senate.texas.gov = C700 on TLO). Newest Senate-archive video: 2026-09-02 (vid=22749, ''Senate Committee on Water, Agriculture, and Rural Affairs, September 2, 2026''); 2026-09-01 also posted. Open States Sept 2026 name matches official exactly.'
+    source: https://senate.texas.gov/cmte.php?c=700
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.senate.texas.gov/av-archive.php
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Utility Commission of Texas (PUCT)
+  kind: utility commission
+  url: https://www.puc.texas.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.puc.texas.gov/agency/calendar/calendar.aspx
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    url: http://puc.texas.gov/agency/calendar/openmeetings/
+    example: https://www.adminmonitor.com/tx/puct/open_meeting/20220616/
+    status: found
+  hearings_video:
+    platform: other
+    url: http://puc.texas.gov/agency/calendar/openmeetings/
+    status: found
+  organized: one recording per meeting or hearing
+  captions: could not tell
+  archive_from: '2025-01-16'
+  access: open
+  note: 'Video host is AdminMonitor (name per ''other'' pick). PUCT says each meeting is livestreamed and keeps an archive; the open-meetings page table lists meetings back to Jan 16, 2025, with the newest listed meeting Oct 15, 2026 (agendas, broadcasts, minutes columns). Hearings on the merits appear in the same table (e.g., ''August 20, 2026 Hearing on the Merits/Open Meeting'') using the same broadcast column, but no separate hearings-archive page was found and the docket number was not shown on the table, so hearings_recent_case is blank. A text fetch of one AdminMonitor archive page returned HTTP 403 to the scraper, so playback could not be tested without a live browser; the 2022-06-16 URL was verified in the PUC Sunset Advisory Commission staff report (Final Results, June 2023), which cites the 2022-06-16 and 2022-09-15 recordings at that URL pattern. The PUCT''s 2025 biennial report also links ''live internet broadcasts, agendas, and calendar for open meetings''. No official PUCT YouTube channel carrying meeting recordings was found; no recordings-only RSS feed was found. VERIFIED 2026-10-17: the PUCT Open Meetings table (http://puc.texas.gov/agency/calendar/openmeetings/) opened fine and is current through the October 15, 2026 open meeting (not cancelled); the table lists "Hearing on the Merits/Open Meeting" rows (e.g. August 20, 2026) in the same table - hearings on the merits share the open-meeting broadcast column, there is no separate hearings archive. The AdminMonitor URL pattern www.adminmonitor.com/tx/puct/open_meeting/<YYYYMMDD>/ was verified only on the 2022-06-16 example; the per-meeting AdminMonitor URLs for 2026 meetings did not render in text fetches, so playback of a recent meeting still needs a live-browser check. No case number was captured for the Aug 20, 2026 hearing. Live-browser check 2026-10-17: the 2022-06-16 AdminMonitor recording plays (player titled ''Texas - Public Utility Commission of Texas - Open Meeting''); AdminMonitor lists newer PUCT meetings (e.g., Oct 15, 2026). Note: puc.texas.gov does NOT link to AdminMonitor -- its BROADCAST links go to PUCT''s own broadcast page puc.texas.gov/agency/calendar/broadcasts/.'
+  source: https://www.puc.texas.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: grid operators
+  name: ERCOT public API (api.ercot.com)
+  kind: official API
+  carries: ERCOT market and operations reports as JSON.
+  key: account required
+  terms: Registration with ERCOT; subscription key plus token. Terms on the API Explorer.
+  url: https://apiexplorer.ercot.com/
+  example: https://api.ercot.com/api/public-reports
+  kept_up: API Explorer served 2026-10-14.
+  note: 2026-10-14 GET without a key returned 401 'missing subscription key'; apiexplorer.ercot.com 200.
+  source: https://apiexplorer.ercot.com/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: grid operators
+  name: ERCOT stakeholder meeting calendar as iCal (ercot.com/ical/meetings)
+  kind: undocumented JSON on an official site
+  carries: The calendar page links one iCal file per meeting group (by id) and a combined calendar link; an iCal file returned a valid calendar feed with a 60 minute refresh hint.
+  terms: Public.
+  url: https://www.ercot.com/calendar
+  example: https://www.ercot.com/ical/meetings?id=001235c0-0b33-4f3f-94aa-bb803824f811
+  kept_up: Served 2026-10-14.
+  note: 2026-10-14 GET /ical/meetings returned 400; GET /ical/meetings?id=... returned 200 text/calendar.
+  source: https://www.ercot.com/calendar
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Texas Administrative Code (Secretary of State), now on an Appian portal
+  kind: none found (official web pages only)
+  carries: TAC titles in a JavaScript portal; no ZIP, XML or API offered (the Secretary of State's own wording is a web viewer plus search covering rules in effect since 1999).
+  terms: texreg.sos.state.tx.us robots.txt names AI and search bots but the old TAC pages now show 'Site Has Moved' and redirect here.
+  url: https://www.sos.texas.gov/tac/index.shtml
+  example: https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=LANDING_PAGE
+  kept_up: Old View TAC URL returned a 'Site Has Moved' page (Last-Modified 2025-03-28); new portal returned 200 script shell.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 1064 bytes)
+  source: https://www.sos.texas.gov/tac/index.shtml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Texas Register current issue RSS (Secretary of State)
+  kind: official feed
+  carries: 'RSS of the current issue of the Texas Register: proposed, adopted and withdrawn agency rules.'
+  url: https://www.sos.texas.gov/rss/index.shtml
+  example: https://www.sos.texas.gov/texreg/texreg.xml
+  kept_up: Feed Last-Modified 2026-10-09.
+  note: 2026-10-14 GET example_call returned 200 (text/xml, Last-Modified Fri, 09 Oct 2026 02:18:42 GMT)
+  source: https://www.sos.texas.gov/rss/index.shtml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Texas Register feed (texreg.xml) and issue archive
+  kind: official feed
+  carries: A small feed naming the current issue with HTML and PDF links (3 items). Past issues are at predictable archive pages such as texreg/archive/October92026/index.html. The Secretary of State also has GovDelivery email (TXSOS) and an RSS page listing only the Register and press release feeds.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.sos.state.tx.us: robots.txt allows this path.'
+  url: https://www.sos.state.tx.us/texreg/index.shtml
+  example: https://www.sos.state.tx.us/texreg/texreg.xml
+  kept_up: Current issue is 9 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.sos.state.tx.us/texreg/index.shtml returned 200 (21085 bytes). GET of texreg.xml returned 200 text/xml; HEAD of archive/October92026/index.html and archive/October22026/index.html returned 200.
+  source: https://www.sos.state.tx.us/texreg/index.shtml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Texas Statutes zips and full-code PDFs (Texas Legislative Council file server tcss.legis.texas.gov/resources)
+  kind: official bulk download
+  carries: 'Per code: Zips/<CODE>.htm.zip, .pdf.zip, .doc.zip (chapter files) and SDocs/<NAME>.pdf (whole code, example UTILITIESCODE.pdf, 2.3 MB); the code list with file names is /assets/StatuteCodeDownloads.json (31 codes incl. the Constitution).'
+  url: https://statutes.capitol.texas.gov/Download.aspx
+  example: https://tcss.legis.texas.gov/resources/Zips/UT.htm.zip
+  kept_up: Utilities Code zip Last-Modified 2026-09-01 (673,968 bytes); full-code PDF the same day.
+  note: 2026-10-14 GET example_call returned 200 (application/x-zip-compressed, 673968 bytes, Last-Modified Tue, 01 Sep 2026 05:20:43 GMT); UTILITIESCODE.pdf also 200; manifest JSON 200
+  source: https://statutes.capitol.texas.gov/Download.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Texas statutes site API (tcss.legis.texas.gov/api/QuickSearch) and code manifest
+  kind: undocumented JSON on an official site
+  carries: The Angular site calls QuickSearch/PopulateChapterList/{code}/{x}, PopulateArtSecList and GetDocLink; my guessed parameters returned 400 or an empty list, so the parameters were not worked out.
+  url: https://statutes.capitol.texas.gov/
+  example: https://statutes.capitol.texas.gov/assets/StatuteCodeDownloads.json
+  kept_up: Manifest JSON Last-Modified 2026-01-13; API root answered 400 and 200 [] to my two guesses.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 9457 bytes, Last-Modified Tue, 13 Jan 2026 20:27:41 GMT)
+  source: https://statutes.capitol.texas.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: 'Texas Open Data: Public Utility Commission datasets (data.texas.gov)'
+  kind: open dataset
+  carries: 'Socrata datasets from the PUC: informal complaints (updated 7 Oct 2026), water and sewer investor-owned utilities and submetering. No docket or filing dataset was found.'
+  terms: 'Texas Open Data Portal terms; no key needed. Robots check 14 Oct 2026: data.texas.gov: robots.txt allows this path; asks for a 1 second pause between requests.'
+  url: https://data.texas.gov/resource/cxnx-7tf4.json?$limit=1
+  example: https://data.texas.gov/resource/cxnx-7tf4.json?$limit=1
+  kept_up: Updated 2026-10-07
+  note: 2026-10-14 GET returned 200 application/json.
+  source: https://data.texas.gov/resource/cxnx-7tf4.json?$limit=1
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Texas PUC Interchange, Filing Notification System and calendar RSS
+  kind: official feed
+  carries: 'Interchange has plain search pages (daily filings by date range with control number, item, filer and description; dockets by date). The PUC''s Filing Notification System (portal.puc.texas.gov) emails a registered user about filings in watched dockets and has a ''PUC Daily Filings'' tab. A calendar RSS (23 items: open meetings, comment deadlines) works. No Interchange API or RSS was found. The PUC home page links a List-Serve at puclistserv.puc.texas.gov, which did not resolve (DNS failure) on 14 Oct 2026. The PUC''s own data portal datasets cover complaints and water utilities only.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: interchange.puc.texas.gov: no robots.txt (HTTP 404); www.puc.texas.gov: robots.txt allows this path.'
+  url: https://interchange.puc.texas.gov/
+  example: http://www.puc.texas.gov/agency/calendar/GetCalendarRss.aspx
+  kept_up: Calendar feed lists meetings on 15 Oct and 5 Nov 2026
+  note: 2026-10-14 plain Python GET https://interchange.puc.texas.gov/ returned 200 (24805 bytes). GET of the calendar RSS returned 200 text/xml, 23 items.
+  source: https://interchange.puc.texas.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

@@ -1,0 +1,80 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-dc
+name: District of Columbia
+kind: state
+state: DC
+census:
+  geoid: '11'
+law:
+- what: statutes
+  name: Code of the District of Columbia
+  publisher: Council of the District of Columbia
+  url: https://code.dccouncil.gov/us/dc/council/code
+  source: https://code.dccouncil.gov/us/dc/council/code
+  checked: '2026-10-27'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-dc/code
+    sections: 24712
+    current_to: D.C. Code as the Council published it on 25 Oct 2026, current through D.C. Law 26-190 (2026-10-22)
+    built: '2026-10-27'
+- what: agency rules
+  name: District of Columbia Municipal Regulations
+  publisher: District of Columbia Office of Documents and Administrative Issuances
+  url: https://www.dcregs.dc.gov/
+  source: https://www.dcregs.dc.gov/
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-dc/dcmr
+    sections: 27216
+    current_to: Latest version of each section as DCRegs listed it on 24 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  held:
+    status: none exists
+    note: The District has no constitution; its charter is a federal law, the District of Columbia Home Rule Act.
+legislature: []
+agencies: []
+feeds:
+- for: bills
+  name: District of Columbia Council LIMS API (lims.dccouncil.gov/api/v2)
+  kind: official API
+  carries: Legislation, councilmembers, council periods and hearings (Hearings/API/Public/...). Calls return 'Valid Access Token required' without a key.
+  key: free key, self sign-up
+  terms: Key request form at lims.dccouncil.us/developerRegistration per Open States docs. Terms not read.
+  url: https://lims.dccouncil.us/api/help/index.html
+  example: https://lims.dccouncil.gov/api/v2/PublicData/CouncilPeriods
+  kept_up: Open States DC scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET /api/v2/PublicData/CouncilPeriods returned 401 'Valid Access Token required' (service is up). Not called with a key.
+  source: https://lims.dccouncil.us/api/help/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: District of Columbia Council hearings API
+  kind: official API
+  carries: Upcoming hearings and a hearings calendar with attachment downloads.
+  key: free key, self sign-up
+  url: https://lims.dccouncil.us/api/help/index.html
+  example: https://lims.dccouncil.gov/Hearings/API/Public/GetUpcomingHearings
+  kept_up: Open States DC events scraper uses it.
+  note: 2026-10-14 GET GetUpcomingHearings returned 405 (the call expects a different method or a token).
+  source: https://lims.dccouncil.us/api/help/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: District of Columbia Municipal Regulations (DCMR) and DC Register, Office of Documents
+  kind: none found (official web pages only)
+  carries: DCMR browse by title and chapter on dcregs.dc.gov; the page asks search engines not to index it; no bulk file or feed found.
+  url: https://www.dcregs.dc.gov/
+  example: https://www.dcregs.dc.gov/
+  kept_up: Page answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.dcregs.dc.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

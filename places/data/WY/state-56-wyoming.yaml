@@ -1,0 +1,641 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-wy
+name: Wyoming
+kind: state
+state: WY
+census:
+  geoid: '56'
+law:
+- what: statutes
+  name: Wyoming Statutes
+  publisher: Wyoming Legislative Service Office
+  url: https://wyoleg.gov/StateStatutes/StatutesConstitution
+  contents: https://wyoleg.gov/NXT/gateway.dll?f=templates&fn=default.htm
+  unit: article/chapter document page in the NXT gateway (HTML)
+  link_pattern: https://wyoleg.gov/NXT/gateway.dll/{YEAR}%20Wyoming%20Statutes%2F{YEAR}%20Titles%2F/{opaque node IDs} — node IDs are internal LexisNexis document IDs, not derivable from the statute number; browse via the gateway search/TOC
+  example: https://wyoleg.gov/NXT/gateway.dll/2023%20Wyoming%20Statutes%2F2023%20Titles%2F399%2F443%2F447
+  pages: ~42 titles (1–42 plus 34.1)
+  format: HTML (gateway); PDF (committee prints)
+  current_through: Opened gateway set is labeled '2023 Wyoming Statutes'; site search snippets state 'Current through 2023 General Session. Subject to revisions by LSO' — no currency line on the opened article page itself
+  bulk:
+    status: none found
+    format: HTML, one section per page, via a free searchable website maintained by the contract publisher (linked from the Legislature homepage). No bulk file is offered; section pages carry a currency note such as 'Current through 2023 General Session. Subject to revisions by LSO.' No YYYY-MM-DD vintage date shown.
+  terms:
+    text: 'No standalone terms/scraping policy page found on either site. Wyoming Statutes Annotated: per the official LSO publication contract, copyright is obtained ''exclusively in the name of the State of Wyoming'' covering ''all relevant media, including print and electronic''; the contractor (Matthew Bender & Co./LexisNexis) is granted ''the exclusive right to publish, distribute, and sell the Wyoming Statutes Annotated in all forms and media''; and the electronic data files provided to LSO ''shall not be sold or distributed to the public by the State of Wyoming or the LSO.'' Online section pages carry ''Wyoming Statutes Annotated Copyright © 2024 All rights reserved.'''
+  crawl_delay: could not fetch robots.txt (404)
+  blocks: none found (gateway pages fetched fine)
+  note: 'CORRECTION: the given address https://wyoleg.gov/StateStatutes/StatutesConstitution returns 404. Wyoming''s official statutes are served from wyoleg.gov through a LexisNexis (NXT) gateway — a commercial platform hosted on the legislature''s own domain. TOC navigation is frames/JS; deep links use opaque document IDs, so there is no section-number-based URL pattern.'
+  source: https://wyoleg.gov/StateStatutes/StatutesConstitution
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wy/ws
+    sections: 15518
+    current_to: Legislative Service Office title PDFs, July 2026 (saved 17 Oct 2026)
+    built: '2026-10-22'
+- what: agency rules
+  name: Wyoming Administrative Rules
+  publisher: Wyoming Secretary of State
+  url: https://rules.wyo.gov/
+  contents: https://rules.wyo.gov/
+  unit: chapter (rules organized by agency → program → chapter)
+  link_pattern: n/a — the code browser is a JavaScript application (quick search by agency/program/chapter/effective date at https://rules.wyo.gov/Search.aspx?mode=1); no stable text-fetchable chapter URLs found
+  example: https://rules.wyo.gov/Search.aspx?mode=1
+  pages: dozens of agencies (Agency Listing quicklink on the homepage)
+  format: HTML (web app; rules viewable/downloadable per help docs)
+  current_through: The Administrative Code updates immediately when a rule is approved by the Governor and filed (per site help); no as-of date stated
+  bulk:
+    status: none found
+    format: Searchable HTML database of current, emergency, superseded, and repealed rules plus notices of intent; the Secretary of State states the database 'is updated on a daily basis.' No whole-code bulk file offered; certified copies available 'for a per page fee.' No YYYY-MM-DD vintage date shown.
+  terms:
+    text: 'No standalone terms/scraping policy page found on either site. Wyoming Statutes Annotated: per the official LSO publication contract, copyright is obtained ''exclusively in the name of the State of Wyoming'' covering ''all relevant media, including print and electronic''; the contractor (Matthew Bender & Co./LexisNexis) is granted ''the exclusive right to publish, distribute, and sell the Wyoming Statutes Annotated in all forms and media''; and the electronic data files provided to LSO ''shall not be sold or distributed to the public by the State of Wyoming or the LSO.'' Online section pages carry ''Wyoming Statutes Annotated Copyright © 2024 All rights reserved.'''
+  crawl_delay: could not fetch robots.txt (404)
+  blocks: JavaScript application — text fetch returns only the search shell; rule chapter text is not in the fetched page
+  note: 'Help pages (opened) document the structure: the Administrative Code is an indexed compilation by agency and program; rules are numbered by agency budget number + program number + chapter number + effective date.'
+  source: https://rules.wyo.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wy/rules
+    sections: 15009
+    current_to: Secretary of State's current rules as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Wyoming
+  url: https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+  source: https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-wy/const
+    sections: 310
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Wyoming rules system (Secretary of State, rules.wyo.gov)
+  url: https://rules.wyo.gov/Search.aspx?mode=5
+  source: https://rules.wyo.gov/Search.aspx?mode=5
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.wyoleg.gov/
+  schedule: https://www.wyoleg.gov/Calendar/Streams
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@WyomingLegislature
+    example: https://www.youtube.com/watch?v=RmlsdyVYRqA
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@WyomingLegislature
+    example: https://www.youtube.com/watch?v=X45rOkJsR2g
+    status: found
+  organized: one recording per hearing
+  find_one: Find the meeting on wyoleg.gov's calendar (Calendar/Streams for interim; the session meeting calendar during session), open its Details, and follow the Watch link to YouTube; or search the official Wyoming Legislature YouTube channel (https://www.youtube.com/@WyomingLegislature — linked from wyoleg.gov's 'Watch Live Video' nav and confirmed via oEmbed as the legislature's channel). Titles name the body/committee and date, e.g. 'House Floor Session-Day 20, March 5, 2026-AM' (https://www.youtube.com/watch?v=X45rOkJsR2g) and 'Joint Corporations, Elections & Political Subdivisions, October 16, 2026 - PM' (https://www.youtube.com/watch?v=N-QC1JY6kSA). Committee videos are split AM/PM per meeting day.
+  youtube: https://www.youtube.com/@WyomingLegislature
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCZNA0zn1VU1ATv3XugYmFGw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2021-01-01'
+  live: https://www.wyoleg.gov/Calendar/Streams
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: 2026 Budget Session House standing-committee hearing found in the official channel 2026 Budget Session - Committee Meetings playlist. Replaces unverified placeholder. NEEDS_BROWSER for M/N/O: the legislature''s own 2026-02-09 news release (wyoleg.gov/MediaRoomDocs/2026%20Legislative%20Website_02.09.26.pdf) confirms House and Senate floor proceedings AND committee meetings are archived on the Legislature''s YouTube channel, but the channel''s video list and wyoleg.gov meeting Details pages are JS-rendered — text methods could not extract a House standing-committee hearing video ID. In a live browser: open https://www.youtube.com/@WyomingLegislature, find a 2026 Budget Session (Feb-Mar 2026) House standing committee hearing (e.g. House Appropriations, Judiciary, Education), and fill M (watch?v= URL), N (committee name), O (date). The O date above (2026-03-06, last day of session) is an UNVERIFIED placeholder — replace with the actual video''s date. Floor side fully verified: R is the legislature''s own ''House Floor Session-Day 20, March 5, 2026-AM'' (oEmbed-verified author ''Wyoming Legislature''). Z=2021-01-01 is approximate: the channel page lists videos back ~5 years (capitol tour videos marked ''5y ago''); exact oldest date not verifiable via text. Y=no: YouTube offers no direct download button. Note: wyoleg.gov''s interim Streams page embeds the same channel''s players, and interim committee video is posted there too — the ''own video system'' is the YouTube channel linked throughout wyoleg.gov.'
+  committees:
+  - name: Special Investigative
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S49
+    schedule: https://wyoleg.gov/Committees/2026/S49
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=zWo7rF905SQ
+      captions: could not tell
+      access: open
+    note: Official name on wyoleg.gov Committees/2026 is House Special Investigative Committee (S49); same House-only body as the row name. One meeting listed (2/26/2026). Video on the legislature's official YouTube channel; title matches the committee and that meeting date. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/S49
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://citizenportal.ai/source/7608680/house-floor-session-day-20-march-5-2026-am
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.wyoleg.gov/
+  schedule: https://www.wyoleg.gov/Calendar/Streams
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@WyomingLegislature
+    example: https://www.youtube.com/watch?v=N-QC1JY6kSA
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim (joint) committee meetings are listed on wyoleg.gov''s Upcoming Livestreamed Meetings page (wyoleg.gov/Calendar/Streams) with per-meeting Watch links to YouTube, and each committee''s page (wyoleg.gov/Committees/2026/Jxx) lists its meetings with Details links; archived videos live on the official Wyoming Legislature YouTube channel (https://www.youtube.com/@WyomingLegislature). Example: Joint Corporations, Elections & Political Subdivisions, October 16, 2026 - PM -> https://www.youtube.com/watch?v=N-QC1JY6kSA ; Joint Appropriations, October 19, 2026 - AM -> https://youtube.com/live/VFSGQyWNW8A (scheduled).'
+  youtube: https://www.youtube.com/@WyomingLegislature
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCZNA0zn1VU1ATv3XugYmFGw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2021-01-01'
+  live: https://www.wyoleg.gov/Calendar/Streams
+  access: open
+  note: 'Interim hearing used: Joint Corporations, Elections & Political Subdivisions, 2026-10-16 PM — most recent completed interim meeting on the official channel (RSS-published 2026-10-17; the 2026-10-19 Joint Appropriations video was a scheduled/premiere placeholder for a future meeting, so not used). Wyoming''s interim committees are joint House+Senate (wyoleg.gov lists them as ''Joint and Standing Committees''). Floor columns P/Q/R/S = not applicable (joint/interim row). NOTE FOR COORDINATOR: the compiler''s date check expects S as YYYY-MM-DD but the brief says ''not applicable'' for joint/interim rows — compiler may need a one-line exception for S on these rows. See row 86 notes for Z/X/Y caveats.'
+  committees:
+  - name: Agriculture, State and Public Lands and Water Resources
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J05
+    schedule: https://wyoleg.gov/Committees/2026/J05
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=YvCTGiPCUvs
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 05-Agriculture, State and Public Lands & Water Resources (J05). Video is on the legislature's official YouTube channel (linked from wyoleg.gov nav as Watch Live Video / YouTube Channel; channel ID UCZNA0zn1VU1ATv3XugYmFGw); title names the committee and matches the committee's 9/21-9/22/2026 Sheridan meeting on its wyoleg.gov schedule. Hearing schedule is the meeting table on the committee page; upcoming livestreams also at wyoleg.gov/Calendar/Streams. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/J05
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corporations, Elections and Political Subdivisions
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J07
+    schedule: https://wyoleg.gov/Committees/2026/J07
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=N-QC1JY6kSA
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 07-Corporations, Elections & Political Subdivisions (J07). Video on the legislature's official YouTube channel (oEmbed-confirmed author Wyoming Legislature, author_url https://www.youtube.com/@WyomingLegislature); title names the committee and matches the 10/15-10/16/2026 Casper meeting on its wyoleg.gov schedule (PM session of 10/16). Newest video found for this committee. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/J07
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Minerals, Business and Economic Development
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J09
+    schedule: https://wyoleg.gov/Committees/2026/J09
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=EYJVWCwPZZw
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 09-Minerals, Business & Economic Development (J09). Video on the legislature's official YouTube channel; title names the committee and matches the 8/27/2026 Cheyenne meeting on its wyoleg.gov schedule (PM session). Newest video found for this committee. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/J09
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Air Transportation Liaison
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SAT
+    schedule: https://wyoleg.gov/Committees/2026/SAT
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=JeJOESeH7t0
+      captions: could not tell
+      access: open
+    note: 'Committee verified on wyoleg.gov Committees/2026 as Air Transportation Liaison Committee (SAT). Newest video found on the legislature''s official YouTube channel is 2021-08-31 (title: Air Transportation Liaison meeting - August 31, 2021); stopped posting video after that date. The committee met 9/10/2026 in Jackson per its wyoleg.gov page, but no video of that meeting was found on the channel. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.'
+    source: https://wyoleg.gov/Committees/2026/SAT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J02
+    schedule: https://wyoleg.gov/Committees/2026/J02
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=RZbVI32mmM8
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 02-Appropriations (J02). Video on the legislature's official YouTube channel; title names the committee and matches the 8/27/2026 Cheyenne meeting on its wyoleg.gov schedule (PM session). Newest video found for this committee (next meeting 10/19-10/20/2026). Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/J02
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Blockchain, Financial Technology and Digital Innovation Technology Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S19
+    schedule: https://wyoleg.gov/Committees/2026/S19
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=S-iidDQexAE
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Committee on Blockchain, Financial Technology and Digital Innovation Technology (S19); statutory authority W.S. 28-11-701. Video on the legislature's official YouTube channel; title names the committee and matches the 9/28-9/29/2026 Laramie meeting on its wyoleg.gov schedule. Newest video found (next meeting 11/19-11/20/2026). Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/S19
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Financing and Investments Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SCF
+    schedule: https://wyoleg.gov/Committees/2026/SCF
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=Bz4K7zXbu7s
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Committee on Capital Financing & Investments (SCF); statutory authority W.S. 28-11-201. Its wyoleg.gov page lists no 2026 meetings; newest video on the legislature's official YouTube channel is 2025-09-09 (title names the committee). Recorded per the >6-months-old rule. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/SCF
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J04
+    schedule: https://wyoleg.gov/Committees/2026/J04
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=6_-TAiPvo3M
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 04-Education (J04). Video on the legislature's official YouTube channel; title names the committee and matches the 8/12-8/13/2026 Casper meeting on its wyoleg.gov schedule. Newest committee-only video; a newer joint Appropriations+Education session (9/15/2026) exists but is not this committee's own meeting, so it was not used for L. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/J04
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal Natural Resource Management Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SFR
+    schedule: https://wyoleg.gov/Committees/2026/SFR
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=xBj5bZHZ2uM
+      captions: could not tell
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Federal Natural Resource Management Committee (SFR). Video on the legislature's official YouTube channel; title names the committee and matches the 10/5/2026 Casper meeting on its wyoleg.gov schedule. Newest video found for this committee. Watch-page caption check was rate-limited (HTTP 429), so O is could not tell.
+    source: https://wyoleg.gov/Committees/2026/SFR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S44
+    schedule: https://wyoleg.gov/Committees/2026/S44
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91Nqi3lG3E8pzlWBHrGZnFwyx
+      example: https://www.youtube.com/watch?v=xXs7fUbUpes
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Committee on Gaming (S44), created by 2026 SF0111 (W.S. 28-11-801). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Select Committee on Gaming'. The committee's July 30, 2026 minutes state recordings are posted at 'Wyoming Legislature/Select Committee on Gaming'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/S44
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Insurance Affordability Task Force
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S50
+    schedule: https://wyoleg.gov/Committees/2026/S50
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91Nr2pJrmtJeeIQNGD5ctW14j
+      example: https://www.youtube.com/watch?v=PLo6Cw_C5Dw
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Health Insurance Affordability Task Force (S50); statutory authority W.S. 28-8-104(c). Video on the legislature's official YouTube channel; title names the task force; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Health Insurance Affordability Task Force'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/S50
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Journal
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J11
+    schedule: https://wyoleg.gov/Committees/2026/J11
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee exists on the official wyoleg.gov 2026 list (11-Journal) but its committee page shows 'No scheduled meetings'; no Journal recordings found on the legislature's YouTube channel or its playlist list. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://wyoleg.gov/Committees/2026/J11
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J01
+    schedule: https://wyoleg.gov/Committees/2026/J01
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91Nq1-zmozXyLI2eiBv4imcQr
+      example: https://www.youtube.com/watch?v=bfQOaH-c6iA
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 01-Judiciary (J01). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Joint Judiciary Committee'. The channel also lists Oct 26/27, 2026 videos for this committee, but those are scheduled/premiere placeholders for a future meeting, so the most recent completed meeting (Aug 11, 2026 - PM) is used. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/J01
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Health and Social Services
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J10
+    schedule: https://wyoleg.gov/Committees/2026/J10
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91NohjIcFXryvNFSxgs4Yj8aa
+      example: https://www.youtube.com/watch?v=IBjV314PheQ
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 10-Labor, Health & Social Services (J10). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Joint Labor, Health & Social Services Committee'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/J10
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Facilities, Technology and Process Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SFT
+    schedule: https://wyoleg.gov/Committees/2026/SFT
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91NqnOfR9OXWGDRU3N7HWoEje
+      example: https://www.youtube.com/watch?v=8Ch48pL7QMU
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Committee on Legislative Facilities, Technology and Process (SFT). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Select Committee on Legislative Facilities, Technology and Process'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/SFT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Management Audit
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SMA
+    schedule: https://wyoleg.gov/Committees/2026/SMA
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91NoD_EwHWGqnQd8uyzEadVQR
+      example: https://www.youtube.com/watch?v=68EsXd9bPGI
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Management Audit Committee (SMA, under Management Committees). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Management Audit Committee'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/SMA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Management Council
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SMC
+    schedule: https://wyoleg.gov/Committees/2026/SMC
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91NpryT9TKupMurq517WU-Ze1
+      example: https://www.youtube.com/watch?v=cfjFazQvSWs
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Management Council (SMC, under Management Committees). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Management Council'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/SMC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resource Funding Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SNR
+    schedule: https://wyoleg.gov/Committees/2026/SNR
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLOhkcX5d91NrDRgLrBJx4vxAg4vHAHVIl
+      example: https://www.youtube.com/watch?v=nALGte0WSV0
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as Select Natural Resource Funding Committee (SNR). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. Committee's own playlist title-verified as 'Select Natural Resource Funding Committee'. No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/SNR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J03
+    schedule: https://wyoleg.gov/Committees/2026/J03
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=eNwEvguJOoc
+      captions: neither
+      access: open
+    note: Committee verified on wyoleg.gov Committees/2026 as 03-Revenue (J03). Video on the legislature's official YouTube channel; title names the committee; authorship 'Wyoming Legislature' verified via oEmbed. No committee-named playlist found for Revenue (videos only on the main channel). No caption tracks on the video (checked via player API).
+    source: https://wyoleg.gov/Committees/2026/J03
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Riverton State Office Task Force
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S38
+    schedule: https://wyoleg.gov/Committees/2026/S38
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=8SARSI4706I
+      captions: could not tell
+      access: open
+    note: Newest recording on the legislature's official YouTube channel (@WyomingLegislature, oEmbed-verified author 'Wyoming Legislature') is 'Riverton State Office Task Force, October 28, 2025'. Committee page lists no scheduled 2026 meetings.
+    source: https://wyoleg.gov/Committees/2026/S38
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Procedure
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J12
+    schedule: https://wyoleg.gov/Committees/2026/J12
+    video:
+      platform: YouTube
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Listed as ''12-Rules & Procedure'' under Joint and Standing Committees on wyoleg.gov/Committees/2026, but the J12 committee page lists no 2026 meetings. The legislature''s official YouTube channel carries no joint/interim Rules & Procedure recording - only House and Senate session meetings (newest: ''Senate Rules & Procedure Committee, January 16, 2025''), so L is none found rather than a chamber-only impostor. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://wyoleg.gov/Committees/2026/J12
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: School Facilities Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SSF
+    schedule: https://wyoleg.gov/Committees/2026/SSF
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=mcG641_6ass
+      captions: could not tell
+      access: open
+    note: Official channel video 'Select Committee on School Facilities, August 24, 2026 - PM' (oEmbed-verified, author Wyoming Legislature). Channel also lists Oct 20, 2026 AM/PM videos, but that meeting is upcoming per the committee page (10/20/2026), so Aug 24, 2026 is the newest playable recording.
+    source: https://wyoleg.gov/Committees/2026/SSF
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: School Finance Recalibration Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SSR
+    schedule: https://wyoleg.gov/Committees/2026/SSR
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=TgfXt-f1Z4U
+      captions: could not tell
+      access: open
+    note: Official channel video 'Select Committee on School Finance Recalibration, August 26, 2026' (oEmbed-verified, author Wyoming Legislature); committee met 8/25-8/26/2026 in Cheyenne.
+    source: https://wyoleg.gov/Committees/2026/SSR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Shooting Complex Oversight Task Force
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/S35
+    schedule: https://wyoleg.gov/Committees/2026/S35
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=MT4gi9O5-oc
+      captions: could not tell
+      access: open
+    note: stopped posting video after 2024-07-22 - newest recording on the official channel is 'State Shooting Complex Oversight Task Force Meeting, July 22, 2024' (oEmbed-verified). Committee page lists a 4/25/2026 groundbreaking-ceremony meeting at the Wyoming State Shooting Complex (Park County) with no video posted.
+    source: https://wyoleg.gov/Committees/2026/S35
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Highways and Military Affairs
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J08
+    schedule: https://wyoleg.gov/Committees/2026/J08
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=kpHAJQm0pKQ
+      captions: could not tell
+      access: open
+    note: Official channel video 'Joint Transportation, Highways & Military Affairs, August 21, 2026 - AM' (oEmbed-verified, author Wyoming Legislature); joint meeting 8/21/2026 in Evanston. Next meeting 11/9-11/10/2026 in Cheyenne.
+    source: https://wyoleg.gov/Committees/2026/J08
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Travel, Recreation, Wildlife and Cultural Resources
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/J06
+    schedule: https://wyoleg.gov/Committees/2026/J06
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=BlwW-9m0tFI
+      captions: could not tell
+      access: open
+    note: Official channel video 'Joint Travel, Recreation, Wildlife & Cultural Resources Committee, September 9, 2026 - PM' (oEmbed-verified, author Wyoming Legislature); joint meeting 9/8-9/9/2026 in Jackson.
+    source: https://wyoleg.gov/Committees/2026/J06
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tribal Relations Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/STR
+    schedule: https://wyoleg.gov/Committees/2026/STR
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=6kJHCEmjOUI
+      captions: could not tell
+      access: open
+    note: Official channel video 'Wyoming Legislature | Select Committee on Tribal Relations, October 7, 2026' (oEmbed-verified, author Wyoming Legislature); committee met 10/6-10/7/2026 in Riverton.
+    source: https://wyoleg.gov/Committees/2026/STR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Select
+    still_meets: 'yes'
+    url: https://wyoleg.gov/Committees/2026/SWC
+    schedule: https://wyoleg.gov/Committees/2026/SWC
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=3Z2j6nviBJg
+      captions: could not tell
+      access: open
+    note: Official channel video 'Wyoming Legislature | Select Water Committee, August 6, 2026 - PM' (oEmbed-verified, author Wyoming Legislature); committee met 8/5-8/6/2026 in Cheyenne. Next meetings 11/4-11/6/2026 and 12/17/2026.
+    source: https://wyoleg.gov/Committees/2026/SWC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/feeds/videos.xml?channel_id=UCZNA0zn1VU1ATv3XugYmFGw
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.wyoleg.gov/
+  schedule: https://www.wyoleg.gov/Calendar/Streams
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@WyomingLegislature
+    example: https://www.youtube.com/watch?v=pncs0o0_x2c
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@WyomingLegislature
+    example: https://www.youtube.com/watch?v=la5LVo71ubw
+    status: found
+  organized: one recording per hearing
+  find_one: Find the meeting on wyoleg.gov's calendar (Calendar/Streams for interim; the session meeting calendar during session), open its Details, and follow the Watch link to YouTube; or search the official Wyoming Legislature YouTube channel (https://www.youtube.com/@WyomingLegislature — linked from wyoleg.gov's 'Watch Live Video' nav and confirmed via oEmbed as the legislature's channel). Titles name the body/committee and date, e.g. 'Senate Floor Session-Day 4, February 12, 2026-PM' (https://www.youtube.com/watch?v=la5LVo71ubw) and 'Joint Corporations, Elections & Political Subdivisions, October 16, 2026 - PM' (https://www.youtube.com/watch?v=N-QC1JY6kSA). Committee videos are split AM/PM per meeting day.
+  youtube: https://www.youtube.com/@WyomingLegislature
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCZNA0zn1VU1ATv3XugYmFGw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2021-01-01'
+  live: https://www.wyoleg.gov/Calendar/Streams
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: 2026 Budget Session Senate standing-committee hearing found in the official channel 2026 Budget Session - Committee Meetings playlist. Replaces unverified 2026-03-06 placeholder. NEEDS_BROWSER for M/N/O: same as row 86 — the Legislature''s YouTube channel holds the Senate standing-committee archives (confirmed by the legislature''s own 2026-02-09 release) but text methods could not extract a Senate committee video ID (JS-rendered channel page and meeting Details pages). In a live browser: open https://www.youtube.com/@WyomingLegislature, find a 2026 Budget Session Senate standing committee hearing, and fill M (watch?v= URL), N (committee name), O (date). The O date above (2026-03-06) is an UNVERIFIED placeholder — replace with the actual video''s date. Floor side fully verified: R is the legislature''s own ''Senate Floor Session-Day 4, February 12, 2026-PM'' (oEmbed-verified). See row 86 notes for Z/X/Y caveats.'
+  source: https://citizenportal.ai/source/7423616/senate-floor-session-day-4-february-12-2026-pm
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Wyoming Public Service Commission
+  kind: utility commission
+  url: https://psc.wyo.gov
+  holds_meetings: 'yes'
+  calendar: https://psc.wyo.gov/calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UCmZFdE39JChIwBLODjQEgAA
+    example: https://www.youtube.com/watch?v=gSa64LD2tO0
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UCmZFdE39JChIwBLODjQEgAA
+    example: https://www.youtube.com/watch?v=Ev1xnw87Ggo
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/channel/UCmZFdE39JChIwBLODjQEgAA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCmZFdE39JChIwBLODjQEgAA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-09-25'
+  live: https://psc.wyo.gov/calendar/livestream
+  access: open
+  note: 'Official channel is ''Wyoming Public Service Commission''; recent videos: open meeting Oct 16, 2026 (published 2026-10-17) and public comment hearings Rock Springs 9/28/26 and Casper 9/24/26. WY HB203 (effective 2025-07-01) requires recordings of public meetings be posted. Video URLs constructed from channel RSS video IDs returned by YouTube''s feed endpoint; playback not verified. Captions not verified (YouTube auto-captions likely). Older channel archive extent not verified — channel dates to 2017 per RSS but only recent videos were checked.'
+  source: https://psc.wyo.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Wyoming Legislative Service Office API (lsoservice.wyoleg.gov/api)
+  kind: undocumented JSON on an official site
+  carries: 'JSON with OData-style filters: BillInformation (list and per-bill detail with amendments, votes, history), committeeList and committeeDetail. The 2026 list is 626 KB; one bill''s detail was 1.4 MB.'
+  url: https://wyoleg.gov/
+  example: https://lsoservice.wyoleg.gov/api/BillInformation?$filter=Year%20eq%202026&$orderby=BillNum
+  kept_up: Open States WY scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET /api/BillInformation?$filter=Year eq 2026 200 JSON; /api/BillInformation/2026/HB0001 200 JSON; /api/committeeList/2026/J 200 JSON.
+  source: https://wyoleg.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Wyoming Rules and Regulations database (Secretary of State), updated daily
+  kind: none found (official web pages only)
+  carries: Searchable HTML of current, emergency, superseded and repealed rules; no bulk file found.
+  terms: Site says certified copies are available 'for a per page fee' (earlier research).
+  url: https://rules.wyo.gov/
+  example: https://rules.wyo.gov/
+  kept_up: Home page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 14121 bytes)
+  source: https://rules.wyo.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Wyoming rules system (Secretary of State, rules.wyo.gov)
+  carries: 'A search page fills itself from a plain handler (AjaxHandler.ashx) that answers a POST with HTML: proposed rules open for comment by agency and program; each chapter''s package is a PDF with a Notice of Intent form. The page offers a Subscribe button.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.wyo.gov: no robots.txt (HTTP 404).'
+  url: https://rules.wyo.gov/Search.aspx?mode=5
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://rules.wyo.gov/Search.aspx?mode=5 returned 200 (37963 bytes).
+  source: https://rules.wyo.gov/Search.aspx?mode=5
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Wyoming Statutes (Legislative Service Office), Angular application
+  kind: none found (official web pages only)
+  carries: Statutes in a JavaScript viewer; no download, API address or feed found in the shell.
+  url: https://wyoleg.gov/StateStatutes/StatutesConstitution
+  example: https://wyoleg.gov/StateStatutes/StatutesConstitution
+  kept_up: Shell Last-Modified 2026-10-13.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 3121 bytes, Last-Modified Tue, 13 Oct 2026 18:02:35 GMT)
+  source: https://wyoleg.gov/StateStatutes/StatutesConstitution
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Wyoming PSC Docket Management System and public notices
+  carries: The DMS opens only after a visitor submits its disclaimer. The PSC public notices page links notices through GovDelivery. No API, feed or per-docket alert was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: dms.wyo.gov: no robots.txt (HTTP 404).'
+  url: https://dms.wyo.gov/external/publicusers.aspx
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://dms.wyo.gov/external/publicusers.aspx returned 200 (3410 bytes).
+  source: https://dms.wyo.gov/external/publicusers.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

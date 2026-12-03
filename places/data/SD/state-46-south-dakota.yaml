@@ -1,0 +1,777 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-sd
+name: South Dakota
+kind: state
+state: SD
+census:
+  geoid: '46'
+law:
+- what: statutes
+  name: South Dakota Codified Laws
+  publisher: South Dakota Legislative Research Council
+  url: https://sdlegislature.gov/Statutes
+  contents: https://sdlegislature.gov/Statutes
+  unit: section (own page); chapter pages also exist as one page per chapter
+  link_pattern: https://sdlegislature.gov/Statutes/{SECTION} — e.g. 34A-2-11, 1-41-22; chapter pages at https://sdlegislature.gov/Statutes/{CHAPTER} (e.g. 34A-3A, 49-1)
+  example: https://sdlegislature.gov/Statutes/34A-2-11
+  pages: not stated on site (titles numbered 1–62+ with lettered variants)
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse by title/section; no date shown
+  terms:
+    text: http://sdlegislature.gov/Disclaimer - online version a public service; printed Code prevails on inconsistency. No restriction on copying/scraping found.
+    url: http://sdlegislature.gov/Disclaimer
+  crawl_delay: none (no Crawl-delay; robots.txt lists sitemaps https://sdlegislature.gov/Statutes.xml and /Rules.xml)
+  note: 'Both example section pages opened with full text and source citations. Useful bonus: the official statutes sitemap at /Statutes.xml enumerates every section URL.'
+  source: https://sdlegislature.gov/Statutes
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-sd/sdcl
+    sections: 37897
+    current_to: Legislative Research Council title pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Administrative Rules of South Dakota
+  publisher: South Dakota Legislative Research Council
+  url: https://sdlegislature.gov/Rules/Administrative
+  contents: https://sdlegislature.gov/Rules/Administrative
+  unit: article (article page holds the full text of all its chapters); chapter pages also served via DisplayRule.aspx
+  link_pattern: 'https://sdlegislature.gov/Rules/Administrative/{ARTICLE}:{CHAPTER} — e.g. 61:13, 20:82; chapter page: https://sdlegislature.gov/Rules/Administrative/DisplayRule.aspx?Rule={ARTICLE}:{CHAPTER}:{SECTION}'
+  example: https://sdlegislature.gov/Rules/Administrative/61:13
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse by rule; no date shown
+  terms:
+    text: http://sdlegislature.gov/Disclaimer - online version a public service; printed Code prevails on inconsistency. No restriction on copying/scraping found.
+    url: http://sdlegislature.gov/Disclaimer
+  crawl_delay: none (no Crawl-delay; robots.txt lists sitemap https://sdlegislature.gov/Rules.xml)
+  note: Both example article pages opened with full rule text. Prefer the article page (largest unit). The official rules sitemap at /Rules.xml enumerates every article URL.
+  source: https://sdlegislature.gov/Rules/Administrative
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-sd/arsd
+    sections: 28739
+    current_to: Legislative Research Council rule chapter pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of South Dakota
+  url: https://www.sdsos.gov/general-information/about-state-south-dakota/docs/2024%20South%20Dakota%20Constitution.pdf
+  source: https://www.sdsos.gov/general-information/about-state-south-dakota/docs/2024%20South%20Dakota%20Constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-sd/const
+    sections: 266
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: South Dakota proposed rules (rules.sd.gov)
+  url: https://rules.sd.gov/
+  source: https://rules.sd.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://sdlegislature.gov/
+  schedule: https://sdlegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: audio only
+    url: https://sdlegislature.gov/
+    example: https://sdpb.sd.gov/sdpbpodcast/2026/hag35.mp3
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.sdpb.org/open-gov/house
+    example: https://www.youtube.com/watch?v=yDsGWWN5B4Q
+    status: found
+  organized: one recording per hearing
+  find_one: 'Committees: on sdlegislature.gov go to Session -> Chambers/Committees, open a committee''s page -> Minutes & Audio, and click the audio icon for the meeting date. Floor: SDPB''s Open Government YouTube playlist (https://www.youtube.com/playlist?list=PLCvVBOK6lIHtcmMfkkpgsZGTIinRKex-J) or sdpb.org/open-gov/house; SDPB titles follow ''SD House of Representatives | YYYY-MM-DD'' (AM/PM split on two-a-day session days, e.g. ''SD House of Representatives PM | 2026-03-10'').'
+  youtube: https://www.youtube.com/@sdpbdotorg
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-01-15'
+  live: https://www.sdpb.org/sdnetwork
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee audio is House Agriculture and Natural Resources 2026-03-10 (direct .mp3 from the legislature Minutes & Audio page); floor video is SD House of Representatives PM 2026-03-10 on SDPB YouTube, date confirmed by video title. (1) open the SDPB YouTube channel (https://www.youtube.com/@sdpbdotorg), find ''SD House of Representatives PM | 2026-03-10'' and extract its watch URL + confirm date for R/S; (2) for M: open sdlegislature.gov -> Session -> Chambers/Committees -> a House committee -> Minutes & Audio, click the audio icon on a 2026 meeting and extract the direct audio URL + date (or find the newest committee video on SDPB''s channel). Text-only fetch cannot expose these links.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1260/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1260/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hag35.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1260; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1260/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Energy
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1261/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1261/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hco32.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1261; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1261/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1269/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1269/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hlo29.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1269; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1269/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1262/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1262/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hap33.mp3
+      captions: neither
+      access: open
+    note: 'SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1262; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee''s own page (Session > Chambers/Committees). Official full name: House Committee on Appropriations (SessionCommitteeId 1262, 2026 session).'
+    source: https://www.sdlegislature.gov/Session/Committee/1262/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1263/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1263/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hed30.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1263; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1263/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations and Audit
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1264/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1264/Detail
+    video:
+      platform: audio only
+      status: none found
+      captions: neither
+      access: no video found
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1264; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees). No audio posted to the House GO&A 2026 podcast feed (checked 2026 SessionCommitteeId 1264 and 2025 SessionCommitteeId 1229; both empty); committee otherwise confirmed in both session committee lists. Senate GO&A has one 2026 audio item (2026-02-05, https://sdpb.sd.gov/sdpbpodcast/2026/sgo16.mp3) but that is not this committee's own recording. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.sdlegislature.gov/Session/Committee/1264/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1265/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1265/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hhe29.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1265; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1265/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1267/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1267/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hju32.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1267; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1267/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Procedure
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1268/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1268/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hle02.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1268; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1268/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1270/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1270/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hmv28.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1270; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1270/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement Laws
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1271/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1271/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hre16.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1271; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1271/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1272
+    schedule: https://sdlegislature.gov/Session/Committee/1272/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hst32.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-04 7:45 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MWF 7:45 AM, Room 414, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1272
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1273
+    schedule: https://sdlegislature.gov/Session/Committee/1273/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/hta31.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-03 7:45 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets TTh 7:45 AM, Room 464, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1273
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1274
+    schedule: https://sdlegislature.gov/Session/Committee/1274/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/htr33.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-05 10:00 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets TTh 10:00 AM, Room 413, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1274
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.sdpb.org/open-gov/house
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://sdlegislature.gov/
+  schedule: https://sdlegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: audio only
+    url: https://sdlegislature.gov/
+    example: https://sdpb.sd.gov/sdpbpodcast/2026/interim/ret10152026.mp3
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: On sdlegislature.gov go to Session -> Chambers/Committees (interim committees listed in the interim), open a committee's page -> Minutes & Audio, and click the audio icon for the meeting date. SDPB's Open Government YouTube playlist (https://www.youtube.com/playlist?list=PLCvVBOK6lIHtcmMfkkpgsZGTIinRKex-J) also archives interim committee video streams from 2026 onward.
+  youtube: https://www.youtube.com/@sdpbdotorg
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-06-16'
+  live: https://www.sdpb.org/sdnetwork
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: newest interim-committee item is the Retirement Laws Committee 2026-10-15 (audio .mp3 from the legislature Interim Minutes page). Same meeting also on SDPB YouTube as video: https://www.youtube.com/watch?v=JmG2_qz0wSA (streamed 2 days ago; newer than Interim Rules Review 2026-10-14 and GOAC 2026-10-13). (1) for M: sdlegislature.gov -> Session -> Committees -> an interim committee -> Minutes & Audio, click a recent meeting''s audio icon and extract the direct audio URL + date (or find the newest interim-committee video on SDPB''s YouTube channel, e.g. https://www.youtube.com/@sdpbdotorg, and extract its watch URL + date).'
+  committees:
+  - name: Appropriations
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/496
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/496?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=fpvUWRgC418
+      captions: could not tell
+      access: open
+    note: 'Official 2026 name: Interim Committee on Appropriations. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Interim Committee on Appropriations | 2026-07-20''. Audio-only mp3s of the same meetings also posted (e.g., https://sdpb.sd.gov/sdpbpodcast/2026/interim/app07202026.mp3). The legislature''s own HasVideos endpoint reports false; SDPB YouTube is the video source.'
+    source: https://sdlegislature.gov/Interim/Committee/496
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Bonding
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/497
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/497?Type=3&Type=5
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2025/interim/bnd11192025.mp3
+      captions: could not tell
+      access: open
+    note: 'Official name: Bonding Committee. The 2026 interim committee has no posted meetings, agendas, or audio (podcast feed empty as of 2026-10-18). Newest verified Bonding recording is the 2025-11-19 audio. SDPB''s official channel also carries a joint ''Executive Board & Bonding Committee interim meeting'' YouTube video (https://www.youtube.com/watch?v=77AlgeBGjYY, streamed ~Dec 2025; exact meeting date unconfirmed, and it is a joint meeting, so the standalone audio is recorded here).'
+    source: https://sdlegislature.gov/Interim/Committee/497
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Code Commission
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Interim/Committee/498
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/498?Type=3&Type=5
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Code Commission. 2026-06-24 minutes/agenda documents posted with no audio link; no SDPB YouTube video found; 2025 cycle (interim id 488) also has no audio. Podcast feed empty as of 2026-10-18. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://sdlegislature.gov/Interim/Committee/498
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Developmental Disability Service Delivery
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/522
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/522?Type=3&Type=5
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official 2026 name: Developmental Disability Service Delivery Committee. New 2026 interim committee (no 2025 predecessor of this name); no meetings, agendas, audio, or video posted as of 2026-10-18. Podcast feed empty.'
+    source: https://sdlegislature.gov/Interim/Committee/522
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Medical Services Funding Task Force
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Interim/Committee/523
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/523?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=qzFK4OhWSlY
+      captions: could not tell
+      access: open
+    note: 'Emergency Medical Services Funding Task Force. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Emergency Medical Services Funding Task Force | 2026-09-21''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/ems09212026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/523
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Board
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Interim/Committee/499
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/499?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=AmZkC1aNQdM
+      captions: could not tell
+      access: open
+    note: 'Executive Board. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Executive Board | 2026-09-23''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/exe09232026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/499
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations and Audit
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/500
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/500?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=UwdkDUJRSls
+      captions: could not tell
+      access: open
+    note: 'Official name: Government Operations and Audit Committee. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Government Operations and Audit Committee | 2026-10-13''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/goa10132026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/500
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Procedure
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Session/Committee/1276
+    schedule: https://sdlegislature.gov/api/SessionCommittees/Documents/1276?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=hLfdOYICAIo
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Legislative Procedure (2026 session joint committee, id 1276; not an interim committee, so it is absent from the 2026 interim committees list). SDPB (South Dakota Public Broadcasting), official @sdpbdotorg channel, video titled ''Senate, House, and Joint Legislative Procedure meetings | 2026-01-14'' — bundled recording including this committee''s meeting. Newer audio-only 2026-03-10 meeting: https://sdpb.sd.gov/sdpbpodcast/2026/jle35.mp3.'
+    source: https://sdlegislature.gov/Session/Committee/1276
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medical Marijuana Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/501
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/501?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=KxM8IMWsWk0
+      captions: could not tell
+      access: open
+    note: 'Official name: Medical Marijuana Oversight Committee. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Medical Marijuana Oversight Committee | 2026-10-13''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/mmo10132026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/501
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement Laws
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/502
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/502?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=JmG2_qz0wSA
+      captions: could not tell
+      access: open
+    note: 'Official name: Retirement Laws Committee. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Retirement Laws Committee | 2026-10-15''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/ret10152026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/502
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules Review
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/503
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/503?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=V0pE2GreFCk
+      captions: could not tell
+      access: open
+    note: 'Official 2026 name: Interim Rules Review Committee (listed as ''Rules Review'' in 2025 interim, id 493). SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''Interim Rules Review Committee | 2026-10-14''. Matching audio-only mp3: https://sdpb.sd.gov/sdpbpodcast/2026/interim/rul10142026.mp3.'
+    source: https://sdlegislature.gov/Interim/Committee/503
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: South Dakota-Ireland Trade Commission
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Interim/Committee/521
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/521?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=WJrh6VdDupY
+      captions: could not tell
+      access: open
+    note: 'South Dakota-Ireland Trade Commission. The 2026 interim committee has no posted meetings, agendas, audio, or podcast items (podcast feed empty as of 2026-10-18). Newest verified recording is the 2025-12-30 meeting: SDPB (South Dakota Public Broadcasting) official @sdpbdotorg video titled ''South Dakota-Ireland Trade Commission meeting | 2025-12-30''; matching audio-only mp3 https://sdpb.sd.gov/sdpbpodcast/2025/interim/sdi12302025.mp3. Not stale (post 2025-01-01).'
+    source: https://sdlegislature.gov/Interim/Committee/521
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Tribal Relations
+    still_meets: renamed (new name in Notes)
+    url: https://sdlegislature.gov/Interim/Committee/504
+    schedule: https://sdlegislature.gov/api/InterimCommittees/Documents/504?Type=3&Type=5
+    video:
+      platform: state public affairs TV channel
+      example: https://www.youtube.com/watch?v=n2RNYlIJBXs
+      captions: could not tell
+      access: open
+    note: 'Official name: State-Tribal Relations Committee. SDPB (South Dakota Public Broadcasting) hosts the committee''s meeting recordings on its official ''SDPB Open Government'' YouTube playlist (@sdpbdotorg). Video titled ''State-Tribal Relations Committee | 2026-08-26''. No audio link posted for 2026; only a 2026-08-26 document is posted (no audio attached).'
+    source: https://sdlegislature.gov/Interim/Committee/504
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://sdlegislature.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://sdlegislature.gov/
+  schedule: https://sdlegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: audio only
+    url: https://sdlegislature.gov/
+    example: https://sdpb.sd.gov/sdpbpodcast/2026/sag35.mp3
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.sdpb.org/open-gov/senate
+    example: https://www.youtube.com/watch?v=ea8fA1EzRxY
+    status: found
+  organized: one recording per hearing
+  find_one: 'Committees: on sdlegislature.gov go to Session -> Chambers/Committees, open a committee''s page -> Minutes & Audio, and click the audio icon for the meeting date. Floor: SDPB''s Open Government YouTube playlist (https://www.youtube.com/playlist?list=PLCvVBOK6lIHtcmMfkkpgsZGTIinRKex-J) or sdpb.org/open-gov/senate; SDPB titles follow ''SD Senate | YYYY-MM-DD''.'
+  youtube: https://www.youtube.com/@sdpbdotorg
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-17'
+  live: https://www.sdpb.org/sdnetwork
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee audio is Senate Agriculture and Natural Resources 2026-03-10 (direct .mp3 from the legislature Minutes & Audio page); floor video is SD Senate 2026-02-17 on SDPB YouTube with Senate Coverage/STATEHOUSE branding, date confirmed by title. (1) open the SDPB YouTube channel (https://www.youtube.com/@sdpbdotorg), find ''SD Senate | 2026-02-17'' and extract its watch URL + confirm date for R/S; (2) for M: sdlegislature.gov -> Session -> Chambers/Committees -> a Senate committee -> Minutes & Audio, click a 2026 meeting''s audio icon and extract the direct audio URL + date.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1277/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1277/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sag35.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1277; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1277/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Energy
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1278/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1278/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sco33.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1278; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1278/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.sdlegislature.gov/Session/Committee/1285/Detail
+    schedule: https://www.sdlegislature.gov/Session/Committee/1285/Detail
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/slo32.mp3
+      captions: neither
+      access: open
+    note: SD committee meetings are audio-only by design (chamber-verified). Audio via official legislature podcast feed https://www.sdlegislature.gov/api/SessionCommittees/Podcast/1285; direct .mp3 HEAD-checked 200 on 2026-10-18. Agendas/minutes/audio are tabs on the committee's own page (Session > Chambers/Committees).
+    source: https://www.sdlegislature.gov/Session/Committee/1285/Detail
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1279
+    schedule: https://sdlegislature.gov/Session/Committee/1279/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sap33.mp3
+      captions: neither
+      access: open
+    note: Official 2026 name 'Senate Committee on Appropriations' (standard chamber prefix; same committee as Sept 2026 'Appropriations'). Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-05 9:45 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MTWThF, Room 362, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1279
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1280
+    schedule: https://sdlegislature.gov/Session/Committee/1280/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sed33.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-05 8:15 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets TTh 8:15 AM, Room 423, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1280
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations and Audit
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1281
+    schedule: https://sdlegislature.gov/Session/Committee/1281/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sgo16.mp3
+      captions: neither
+      access: open
+    note: 'Audio-only by design (official legislature Minutes & Audio). Only 2026 meeting: 2026-02-05 2:00 PM (direct .mp3 from the committee''s own Documents listing, HEAD-verified 200). Room listed as TBA in the official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).'
+    source: https://sdlegislature.gov/Session/Committee/1281
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1282
+    schedule: https://sdlegislature.gov/Session/Committee/1282/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/she36.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-11 9:15 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MWF, Room 412, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1282
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1283
+    schedule: https://sdlegislature.gov/Session/Committee/1283/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sju33.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-05 7:45 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets TTh, Room 413, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1283
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Procedure
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1284
+    schedule: https://sdlegislature.gov/Session/Committee/1284/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sle02.mp3
+      captions: neither
+      access: open
+    note: 'Audio-only by design (official legislature Minutes & Audio). Only 2026 meeting: 2026-01-14 7:30 AM (direct .mp3 from the committee''s own Documents listing, HEAD-verified 200). Room listed as TBA in the official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).'
+    source: https://sdlegislature.gov/Session/Committee/1284
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1286
+    schedule: https://sdlegislature.gov/Session/Committee/1286/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/smv15.mp3
+      captions: neither
+      access: open
+    note: 'Audio-only by design (official legislature Minutes & Audio). Only 2026 meeting: 2026-02-04 3:00 PM (direct .mp3 from the committee''s own Documents listing, HEAD-verified 200). Room listed as TBA in the official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).'
+    source: https://sdlegislature.gov/Session/Committee/1286
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement Laws
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1287
+    schedule: https://sdlegislature.gov/Session/Committee/1287/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sre05.mp3
+      captions: neither
+      access: open
+    note: 'Audio-only by design (official legislature Minutes & Audio). Only 2026 meeting: 2026-01-20 3:00 PM (direct .mp3 from the committee''s own Documents listing, HEAD-verified 200). Room listed as TBA in the official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).'
+    source: https://sdlegislature.gov/Session/Committee/1287
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1289
+    schedule: https://sdlegislature.gov/Session/Committee/1289/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sst32.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-04 10:00 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MWF, Room 414, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1289
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1290
+    schedule: https://sdlegislature.gov/Session/Committee/1290/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/sta34.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-03-09 10:00 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MWF, Room 423, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1290
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://sdlegislature.gov/Session/Committee/1291
+    schedule: https://sdlegislature.gov/Session/Committee/1291/Agendas
+    video:
+      platform: audio only
+      example: https://sdpb.sd.gov/sdpbpodcast/2026/str25.mp3
+      captions: neither
+      access: open
+    note: Audio-only by design (official legislature Minutes & Audio). Newest 2026 meeting 2026-02-20 8:00 AM (direct .mp3 from the committee's own Documents listing, HEAD-verified 200). Committee meets MWF, Room 423, per official committee record. No captions on audio; no transcript of the recording (written minutes posted separately).
+    source: https://sdlegislature.gov/Session/Committee/1291
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.sdpb.org/open-gov/senate
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: South Dakota Public Utilities Commission
+  kind: utility commission
+  url: https://puc.sd.gov
+  holds_meetings: 'yes'
+  calendar: https://puc.sd.gov/pucevents/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: state public affairs TV channel
+    url: https://www.youtube.com/embed/videoseries?si=JXF1hMhZuJ44-SR6&list=PLCvVBOK6lIHtcmMfkkpgsZGTIinRKex-J
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/embed/videoseries?si=JXF1hMhZuJ44-SR6&list=PLCvVBOK6lIHtcmMfkkpgsZGTIinRKex-J
+  captions: written transcript filed in the case docket
+  archive_from: '2026-01-01'
+  live: https://www.sdpb.org/open-gov/8
+  access: open
+  note: 'The PUC''s own site archives commission meeting recordings under the Commission Actions tab (''Commission Meeting Archives''); every agenda notes ''click on the LIVE link on the home page'' to ''listen'' live and says recordings are archived there -- historical references (2006, 2015 news releases on puc.sd.gov) describe these as AUDIO webcast archives, and the direct archive page URL was not captured in text fetches, so the PUC''s own archive appears audio-only. VIDEO of commission meetings is provided by SDPB (South Dakota Public Broadcasting, the state public broadcaster) via SDPB Open Government: live streams of PUC meetings (e.g. ''South Dakota Public Utilities Commission Meeting | 2026-10-20'' on https://www.sdpb.org/open-gov/8) and 2026-onward archives on the SDPB YouTube ''Open Government'' playlist. EL26-026 Brookings/Milbank/Clear Lake, Oct 20-22, 2026) with no posted recording. Written transcripts ARE filed in case dockets for evidentiary hearings (example: Docket HP14-001 evidentiary hearing transcript, cited as ''TR''; also EL14-026 hearing transcript cited in post-hearing briefs). Minutes of commission meetings are posted in case dockets too (e.g. ''Minutes of the September 22, 2026, Commission Meeting'' in Docket EL26-026). Meetings run roughly monthly (Nov 19 and Dec 4, 2026 scheduled per Oct 20 agenda). Download availability of recordings not verified.'
+  source: https://puc.sd.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: South Dakota Legislature LRC API (sdlegislature.gov/api)
+  kind: undocumented JSON on an official site
+  carries: 'The site''s JSON: Sessions, Bills by session, Bills/{id} detail, ActionLog, Votes, Versions and Documents/Schedule (meetings); mylrc.sdlegislature.gov/api/Documents/{docId}.pdf serves bill text.'
+  url: https://sdlegislature.gov/
+  example: https://sdlegislature.gov/api/Bills/Session/Light/71
+  kept_up: Open States SD scraper (pushed 2026-10-14) uses it; session 71 is the 2026 session.
+  note: 2026-10-14 GET /api/Sessions 200 JSON; /api/Bills/Session/Light/71 200 JSON (112 KB); /api/Documents/Schedule 200 JSON.
+  source: https://sdlegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: South Dakota LRC schedule call
+  kind: undocumented JSON on an official site
+  carries: Session and interim meetings by committee with date, time, location and agenda links, as JSON.
+  url: https://sdlegislature.gov/
+  example: https://sdlegislature.gov/api/Documents/Schedule
+  kept_up: Open States SD events scraper uses it.
+  note: 2026-10-14 GET /api/Documents/Schedule 200 JSON (3.8 KB).
+  source: https://sdlegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Administrative Rules of South Dakota API (same Legislative Research Council service)
+  kind: undocumented JSON on an official site
+  carries: api/Rules/{article:chapter}.html?all=true returns UTF-16 HTML for the rule article; the pattern mirrors the statutes API.
+  url: https://sdlegislature.gov/Rules/Administrative
+  example: https://sdlegislature.gov/api/Rules/20:10:01.html?all=true
+  kept_up: Example 20:10:01 answered 200 on 2026-10-14; the Rules pages' Last-Modified is 2026-10-12.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://sdlegislature.gov/Rules/Administrative
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: South Dakota proposed rules (rules.sd.gov)
+  carries: The executive branch's site lists every proposed rule while it is open, with hearing and comment dates; notices (Form 6) are PDFs at Uploads/{id}_PublicNotice.pdf. The site has an email notification form. The Legislature's State Register PDFs are served from mylrc.sdlegislature.gov/api/Documents/{id}.pdf.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.sd.gov: no robots.txt (HTTP 404).'
+  url: https://rules.sd.gov/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://rules.sd.gov/ returned 200 (34541 bytes).
+  source: https://rules.sd.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: South Dakota Codified Laws API (Legislative Research Council), whole title per request
+  kind: undocumented JSON on an official site
+  carries: api/Statutes/{title}.html?all=true returns an entire title in one UTF-16 HTML document (chapter table of contents plus every section); about 65 title labels including 23A, 57A, 29A. robots.txt also lists sitemaps https://sdlegislature.gov/Statutes.xml and https://sdlegislature.gov/Rules.xml for enumeration.
+  url: https://sdlegislature.gov/Statutes
+  example: https://sdlegislature.gov/api/Statutes/49.html?all=true
+  kept_up: Title 49 (Public Utilities) answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://sdlegislature.gov/Statutes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

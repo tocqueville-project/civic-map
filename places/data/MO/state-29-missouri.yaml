@@ -1,0 +1,1213 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-mo
+name: Missouri
+kind: state
+state: MO
+census:
+  geoid: '29'
+law:
+- what: statutes
+  name: Revised Statutes of Missouri
+  publisher: Missouri Revisor of Statutes
+  url: https://revisor.mo.gov/main/Home.aspx
+  contents: https://revisor.mo.gov/main/Home.aspx
+  unit: chapter as one HTML page
+  link_pattern: https://revisor.mo.gov/main/PageSelect.aspx?chapter={CHAPTER} — CHAPTER = 1 to 700 (chapters listed on TOC)
+  example: https://revisor.mo.gov/main/PageSelect.aspx?chapter=393
+  pages: ~450 chapters
+  format: HTML
+  current_through: no single statement; site cites RSMo §3.090 (code updated on each act's effective date)
+  bulk:
+    status: none found
+    format: No bulk download. Published as HTML, one page per chapter/section, at revisor.mo.gov. No currency date shown.
+  terms:
+    text: 'https://revisor.mo.gov/main/About.aspx — the official site''s Terms of Use section reads "Terms of Use: TBD"; no substantive copying/scraping restriction stated.'
+    url: https://revisor.mo.gov/main/About.aspx
+  crawl_delay: could not fetch robots.txt (request returned the site homepage, not a robots file)
+  note: Example chapter 393 = utilities/telecommunications; chapter 640 = Department of Natural Resources statutes.
+  source: https://revisor.mo.gov/main/Home.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mo/rsmo
+    sections: 18648
+    current_to: Revisor of Statutes pages as saved 14 and 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Missouri Code of State Regulations
+  publisher: Missouri Secretary of State
+  url: https://www.sos.mo.gov/adrules/csr/csr
+  contents: https://www.sos.mo.gov/adrules/csr/csr
+  unit: chapter as one PDF (large chapters segmented into multiple PDFs)
+  link_pattern: https://www.sos.mo.gov/adrules/csr/current/{TITLE}csr/{TITLE}c{DIVISION}-{CHAPTER}.pdf — TITLE = 1 to 23 (CSR title number); DIVISION and CHAPTER as listed on each title page
+  example: https://www.sos.mo.gov/adrules/csr/current/10csr/10c22-4.pdf
+  pages: 23 titles, several thousand chapter PDFs
+  format: PDF
+  current_through: '2026-09-30 (site states ''Current CSR revision date: September 30, 2026'')'
+  bulk:
+    status: none found
+    format: 'No bulk download. Published as HTML (titles/divisions/chapters; larger chapters segmented into sections) plus per-chapter PDFs (e.g. 9csr/9c10-1.pdf) at sos.mo.gov/adrules/csr/csr. Current CSR revision date: 2026-09-30.'
+  terms:
+    text: 'https://revisor.mo.gov/main/About.aspx — the official site''s Terms of Use section reads "Terms of Use: TBD"; no substantive copying/scraping restriction stated.'
+    url: https://revisor.mo.gov/main/About.aspx
+  note: 'The example is Title 10 (DNR): 10 CSR 22-4. PDF filenames use CSR title, division, and chapter numbers.'
+  source: https://www.sos.mo.gov/adrules/csr/csr
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mo/csr
+    sections: 9645
+    current_to: Code of State Regulations chapter files as saved 14 and 17 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Missouri
+  publisher: Missouri Revisor of Statutes
+  url: https://revisor.mo.gov/main/Home.aspx?constit=y
+  source: https://revisor.mo.gov/main/Home.aspx?constit=y
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-mo/const
+    sections: 398
+    current_to: Revisor of Statutes' Constitution pages as saved 14 Oct 2026
+    built: '2026-10-26'
+- what: rules register
+  name: Missouri Register (Secretary of State, 1st and 15th)
+  url: https://www.sos.mo.gov/adrules/moreg/moreg
+  source: https://www.sos.mo.gov/adrules/moreg/moreg
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://house.mo.gov/
+  schedule: https://house.mo.gov/AllHearings.aspx
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://house.mo.gov/
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://house.mo.gov/
+    status: found
+  organized: other (say how in Notes)
+  find_one: Hearing notices on house.mo.gov/AllHearings.aspx state 'Committee hearings will be streamed. Links may be found in the House Media Center.' The House homepage Chamber Messageboard offers 'Closed Caption House Chamber Video'. The House broadcasts sessions and committee hearings live via house.mo.gov; whether past recordings are archived could not be confirmed via text.
+  captions: captions on the video
+  download: 'no'
+  archive_from: live only
+  live: https://house.mo.gov/
+  access: open
+  note: 'NEEDS_BROWSER: (1) Find the House Media Center / hearing-room feeds page URL on house.mo.gov and put it in L, Q, and AA; (2) determine whether the House archives past hearing/session recordings or is live-only, and if archived put a real recent hearing video URL in M and a real recent floor session video URL in R (current M/R are entry-point URLs only); (3) confirm T. N/O cite a real hearing (Budget, 2/11/2026, HB 2014/HB 2009) as the example to locate. T=other: the House streams live via its own site; archive status unconfirmed via text. No official MO House YouTube channel found.'
+  committees:
+  - name: Agriculture Policy
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4287
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14997
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Agriculture" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://www.house.mo.gov/MediaCenter.aspx, click ''Archive Video'' (official Harmony/Sliq archive: https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1), and extract one recent Agriculture committee hearing''s single playable video URL plus its date. RENAMED: the sheet''s ''Agriculture Policy'' is the pre-2025 name; the official current name is ''Agriculture'' - 103rd GA House Rules Rule 23(2) (documents.house.mo.gov/billtracking/bills251/rules/rules.pdf) lists ''(2) Agriculture'', the committee''s own 2026 page (H) shows ''Agriculture'', and 2025-2026 hearing notices use ''AGRICULTURE''. No committee named ''Agriculture Policy'' exists in the 2026 House committee structure (checked committee IDs 4285-4390). House committee hearings stream live via the House Media Center; hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' The Media Center notes ''video typically available 24 hours after scheduled time'', so an on-demand archive exists on Harmony/Sliq (tenant 00325), but its per-event listing is JS/AJAX-driven and could not be extracted via text - no per-committee hearing playable URL found. The House''s official YouTube channel (@MOHOUSECOMMS, linked from the Media Center''s Social Media page) carries only press conferences, no committee hearings. Hearing schedule: house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4287
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conservation and Natural Resources
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4297
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14962
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Conservation and Natural Resources" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Event description text read "House Hearing Room 6"; Location shown as HR1. open https://www.house.mo.gov/MediaCenter.aspx, click ''Archive Video'' (official Harmony/Sliq archive: https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1), and extract one recent Conservation and Natural Resources committee hearing''s single playable video URL plus its date. Name verified on the committee''s own 2026 page (H) and in 103rd GA House Rules Rule 23(7). House committee hearings stream live via the House Media Center; hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' The Media Center notes ''video typically available 24 hours after scheduled time'', so an on-demand archive exists on Harmony/Sliq (tenant 00325), but its per-event listing is JS/AJAX-driven and could not be extracted via text - no per-committee hearing playable URL found. The House''s official YouTube channel (@MOHOUSECOMMS, linked from the Media Center''s Social Media page) carries only press conferences, no committee hearings. Hearing schedule: house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4297
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4330
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14932
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Local Government" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://www.house.mo.gov/MediaCenter.aspx, click ''Archive Video'' (official Harmony/Sliq archive: https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1), and extract one recent Local Government committee hearing''s single playable video URL plus its date. Name verified on the committee''s own 2026 page (H) and in 103rd GA House Rules Rule 23(24). House committee hearings stream live via the House Media Center; hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' The Media Center notes ''video typically available 24 hours after scheduled time'', so an on-demand archive exists on Harmony/Sliq (tenant 00325), but its per-event listing is JS/AJAX-driven and could not be extracted via text - no per-committee hearing playable URL found. The House''s official YouTube channel (@MOHOUSECOMMS, linked from the Media Center''s Social Media page) carries only press conferences, no committee hearings. Hearing schedule: house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4330
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4345
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15012
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Utilities" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~1h25m. open https://www.house.mo.gov/MediaCenter.aspx, click ''Archive Video'' (official Harmony/Sliq archive: https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1), and extract one recent Utilities committee hearing''s single playable video URL plus its date. Name verified on the committee''s own 2026 page (H) and in 103rd GA House Rules Rule 23(30). House committee hearings stream live via the House Media Center; hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' The Media Center notes ''video typically available 24 hours after scheduled time'', so an on-demand archive exists on Harmony/Sliq (tenant 00325), but its per-event listing is JS/AJAX-driven and could not be extracted via text - no per-committee hearing playable URL found. The House''s official YouTube channel (@MOHOUSECOMMS, linked from the Media Center''s Social Media page) carries only press conferences, no committee hearings. Hearing schedule: house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?category=all&year=2026&code=R&cluster=true&committee=4345
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration and Accounts
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4286&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/44/9240
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Administration and Accounts" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~55 min; no 2026-2024 archive entry. open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Administration and Accounts committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Administration and Accounts hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4286&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4288&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.mo.gov/pr/Audio/2-14-25/Budget%20Cmte%2002-13-2025.mp4
+      captions: could not tell
+      access: open
+    note: Official House newsroom article newsroom.house.mo.gov/news/2178 (posted 2025-02-14) embeds the House Budget Committee's 2025-02-13 hearing recording (filename 'Budget Cmte 02-13-2025.mp4'; URL confirmed HTTP 200, video/mp4). No per-committee video page found. The chamber-wide archive is the Harmony 'Archive Video' link in the House Media Center (JS-driven; per-event URLs not extractable via text) - a 2026 Budget hearing video may exist there; see NEEDS_BROWSER note pattern on row 1095 for extraction instructions.
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4288&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4294&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15036
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Children and Families" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1. open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Children and Families committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Children and Families hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4294&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4295&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15015
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Commerce" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Commerce committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Commerce hearing video. Third-party lead only (not official, not used): citizenportal.ai indexes a 2025-04-01 Missouri House Commerce Committee meeting.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4295&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consent and Procedure
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4296&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14824
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Consent and Procedure" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Consent and Procedure committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Consent and Procedure hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4296&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Public Institutions
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4298&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15035
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Corrections and Public Institutions" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1. open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Corrections and Public Institutions committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Corrections and Public Institutions hearing video (its 2026 prison-nursery video post has no embedded committee video).'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4298&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Crime and Public Safety
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4299&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15002
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Crime and Public Safety" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Crime and Public Safety committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Crime and Public Safety hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4299&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4300&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14960
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Economic Development" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Economic Development committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Economic Development hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4300&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4301&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14715
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Elections" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~5 min. open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Elections committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Elections hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4301&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elementary and Secondary Education
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4302&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14858
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Elementary and Secondary Education" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Elementary and Secondary Education committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Elementary and Secondary Education hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4302&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emerging Issues
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4303&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15047
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Emerging Issues" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Emerging Issues committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Emerging Issues hearing video.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4303&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4304&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/44/7706
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Ethics" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Public hearing on H.R. 85; actual runtime ~11 min. Only a public hearing is reported per Ethics rules barring recording of closed hearings without chair permission. open https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (the House Media Center''s official ''Archive Video'' link at https://house.mo.gov/MediaCenter.aspx; the event list is JS-driven and renders no items via text fetch) and extract the newest archived video for the Missouri House Ethics committee - need its single playable video URL, hearing date, and room; verify the title/page names Missouri and the committee. Committee confirmed as a 2026 standing committee on house.mo.gov/Committees.aspx. Hearing notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' No per-committee video page found; the official House newsroom (newsroom.house.mo.gov, searched via its WP API for all 2026 posts) publishes no Ethics hearing video. Caveat: the House Ethics Committee''s rules of procedure (documents.house.mo.gov, 102nd General Assembly) state ''No audio or visual recording shall be made of any closed hearing of the Committee on Ethics without the prior, express permission of the Chair.'''
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4304&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4305&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14854
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Financial Institutions" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 1, exec session on SS SB 834.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4305&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Review
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4306&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/50/13448
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Fiscal Review" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1; actual runtime ~3 min. (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 4, exec session on HCS HB 2741, HCS HB 2474.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4306&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Laws
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4307&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14908
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - General Laws" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 7, public hearing SB 1119, exec session SS#3 SB 1062.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4307&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Efficiency
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4308&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14998
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Government Efficiency" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1. (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Thu 2026-04-16, House Hearing Room 7, public hearing HB 3108, HB 2589, SS SCS SBs 977 & 1011, exec session HB 2809.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4308&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Mental Health
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4309&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14969
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Health and Mental Health" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Thu 2026-04-16, House Hearing Room 6, public hearing HB 2903, HB 3379, SS SCS SB 1015, exec session HB 2370, HB 3278, HB 1638.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4309&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education and Workforce Development
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4310&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15003
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Higher Education and Workforce Development" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). No recent hearing notice for this committee surfaced in searched journal excerpts; committee is current (2026 standing committee, chair Chris Brown per Wikipedia 103rd GA list and house.mo.gov news page).'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4310&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4311&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14909
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Insurance" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). No recent hearing notice for this committee surfaced in searched journal excerpts; committee is current (2026 standing committee, chair Dane Diehl per Wikipedia 103rd GA list). Do not confuse with MO Senate ''Insurance and Banking''.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4311&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4328&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14961
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Judiciary" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Committee ID 4328 confirmed via search snippet (''## Committee Members / Judiciary''). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 5, public hearing HB 3054, exec session HB 2666.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4328&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Review
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4329&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15070
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Legislative Review" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead).  (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 7, exec session SB 1544.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4329&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4331&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14859
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Pensions" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1. (1) Get this committee''s own page URL (CommitteeDetail.aspx?category=all&year=2026&committee=<id>) from the house.mo.gov Committees list (JS-only page) for H; (2) in the House Media Center archive (https://house.mo.gov/MediaCenter.aspx) find one recent single-hearing playable video URL for this committee (verify title/page names Missouri + the committee), with date and hearing room, for L/M/N. Hearing notices on house.mo.gov/AllHearings.aspx state ''Committee hearings will be streamed. Links may be found in the House Media Center.'' MediaCenter.aspx is a JS SPA; no per-hearing archive URLs are indexed, so L/M/N could not be filled via text. Archived video typically available 24h after scheduled time (per Media Center page). Committee ID 4331 confirmed via search snippet (''## Committee Members / Pensions''). Recent hearing per House Journal (official): Wed 2026-04-15, House Hearing Room 6, exec session HB 3479.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4331&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Professional Registration and Licensing
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4332&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/01/09.40.22_Professional%20Registration%20and%20Licensing_14737_26.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'Committee name verified on official 2026 CommitteeList.aspx (house.mo.gov, Chair Knight). Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind the House Media Center at https://house.mo.gov/MediaCenter.aspx, which is Sliq Harmony-powered); filename names the committee and date, m3u8 playlist verified playable. Discovered via citizenportal.ai lead page (2026-04-01 hearing: committee voted 20-1 to advance HCS HB 2353, interior-designer licensure; matches official bill summary HB2353C.pdf on documents.house.mo.gov). Room per committee''s standing 2026 location: all documented 2026 hearings were in House Hearing Room 7 (jrn009 1/27, jrn014 2/4, jrn018 2/11, jrn022 2/18, jrn026 2/25, jrn039 3/25). Hearing notices: https://house.mo.gov/AllHearings.aspx (notices state ''Committee hearings will be streamed. Links may be found in the House Media Center.'').'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4332&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules Committee on Administrative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4333&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/23/09.02.02_Rules%20-%20Administrative_14919_22.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name per the 2026 CommitteeList.aspx (house.mo.gov, Chair Shields) and 103rd GA House Rules is ''Rules - Administrative'' (documents.house.mo.gov/BillTracking/bills251/jrnpdf/jrn003.pdf amends the rule to strike ''Oversight'': ''There shall be a Committee on Rules - Administrative [Oversight,]''); 2026 hearing headings read ''RULES - ADMINISTRATIVE''. Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-04-23 hearing: advanced SBs 973, 903, 834, 938 and HCS HB 3304). Room per committee''s standing 2026 location: all documented 2026 hearings in House Hearing Room 4 (jrn009 1/27, jrn016 2/10, jrn018 2/12, jrn045 4/2, jrn051 4/15; AllHearings 5/12-5/14). Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4333&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules Committee on Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4334&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/20/18.37.31_Rules%20-%20Legislative_14885_20.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name per the 2026 CommitteeList.aspx (house.mo.gov, Chair Cupps) and 103rd GA House Rules is ''Rules - Legislative'' (same rule amendment as 1118); 2026 hearing headings read ''RULES - LEGISLATIVE''. Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-04-20 hearing: advanced long slate of House measures plus one Senate substitute). Room per standing 2026 location House Hearing Room 4 (jrn014 2/4, jrn016 2/9, jrn052 4/16). Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4334&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tax Reform Special
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4339&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/01/15/08.06.06_Special%20Committee%20on%20Tax%20Reform_14023_18.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name per the 2026 CommitteeList.aspx (house.mo.gov, Chair Coleman) and 2026 House journals is ''Special Committee on Tax Reform''. Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-01-15 hearing: Rep. Matheson presented HB 1800, reassessment cap 5%-to-3%). Room confirmed by official journal jrn005 (documents.house.mo.gov/billtracking/bills261/jrnpdf/jrn005.pdf): ''Thursday, January 15, 2026, 8:00 AM, House Hearing Room 1. Public hearing will be held: HB 1800, HJR 132''. Note: later 2026 hearings per journals (2/19, 2/26, 3/26, 4/2, 4/16, all HR1) were not indexed by the lead source; 2026-01-15 is the newest verified playable video. Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4339&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism Special
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4340&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/01/12.11.44_Special%20Committee%20on%20Tourism_14739_24.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'RENAMED: official name per the 2026 CommitteeList.aspx (house.mo.gov, Chair Seitz) and 2026 House journals is ''Special Committee on Tourism''. Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-04-01: exec session gave ''due pass'' to three House bills, then public hearing). Room per standing 2026 location House Hearing Room 6 (jrn009 1/28, jrn014 2/4, jrn018 2/11, jrn022 2/18, jrn026 2/25, jrn039 3/25, jrn051 4/15). Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4340&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4344&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/15/17.12.40_Transportation_14861_18.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'Committee name verified on official 2026 CommitteeList.aspx (house.mo.gov, Chair Hurlbert). Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-04-15: committee advanced omnibus transportation substitute). Room per standing 2026 location House Hearing Room 7 (jrn009 1/27, jrn016 2/10, jrn025 2/24, jrn029 3/3, jrn043 3/31). Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4344&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Issues Special
+    still_meets: renamed (new name in Notes)
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4341&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/50/12414
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Special Committee on Urban Issues" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description read "House Hearing Room 6"; Location HR1; actual runtime ~6 min. open https://house.mo.gov/MediaCenter.aspx (the House Media Center; the archive is a JS-driven Sliq Harmony iframe at sg001-harmony.sliq.net/00325 whose event list cannot be enumerated via text fetch — sandbox egress to sliq.net is blocked, curl returns empty) and extract a single playable URL for the Special Committee on Urban Issues hearing of 2026-02-11 (House Hearing Room 1, 4:30 PM, HB 2292 — official journals jrn015/jrn018, documents.house.mo.gov) or the 2026-02-19 executive session (HR5). RENAMED: official name per the 2026 CommitteeList.aspx (house.mo.gov, Chair Sharp) and 2026 House journals is ''Special Committee on Urban Issues''. Committee verified active 2026: journals show ''SPECIAL COMMITTEE ON URBAN ISSUES, Wednesday, February 11, 2026, 4:30 PM..., House Hearing Room 1. Public hearing will be held: HB 2292''.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4341&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Armed Forces
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4346&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/03/24/17.28.58_Veterans%20and%20Armed%20Forces_14654_26.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'Committee name verified on official 2026 CommitteeList.aspx (house.mo.gov, Chair Griffith). Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-03-24: exec session approving substitutes + public hearings on HB 3029, HB 3280). Room confirmed by official journal jrn039 (documents.house.mo.gov/billtracking/bills261/jrnpdf/jrn039.pdf): ''Tuesday, March 24, 2026, 3:30 PM or upon adjournment (whichever is later), House Hearing Room 7. Public hearing will be held: HB 3029, HB 3280''. Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4346&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4347&year=2026&code=R
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg004-live.sliq.net/00325-vod/_definst_/2026/02/09/18.00.17_Ways%20and%20Means_14249_22.mp4/chunklist.m3u8
+      captions: could not tell
+      access: open
+    note: 'Committee name verified on official 2026 CommitteeList.aspx (house.mo.gov, Chair McGirl). Video is the House''s own Sliq VOD archive file (tenant 00325, same archive behind https://house.mo.gov/MediaCenter.aspx); filename names committee/date, m3u8 verified playable. Found via citizenportal.ai lead (2026-02-09: adopted HCS to HJR 169 6-4, spending-growth cap). Room confirmed by official journal jrn016 (documents.house.mo.gov/BillTracking/bills261/jrnpdf/jrn016.pdf): ''Monday, February 9, 2026, 4:30 PM or upon adjournment (whichever is later), House Hearing Room 5. Public hearing will be held: HB 2329, HB 2746, HB 3115. Executive session will be held: HB 2819, HJR 169''. Hearing notices: https://house.mo.gov/AllHearings.aspx.'
+    source: https://house.mo.gov/Committees.aspx?category=all&committee=4347&year=2026&code=R
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=2929&year=2024&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/lower-Agriculture-Policy-faf07d6a-bf31-4400-9e78-ce232d79381a.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Intergovernmental Affairs Special
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4335&year=2026&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/lower-Intergovernmental-Affairs-Special-41c965c7-b0eb-49aa-8546-d872aab88432.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Property Tax Reform Special
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=3017&year=2024&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/lower-Property-Tax-Reform-Special-39cc3aba-b79b-452f-9c4e-042b50549ba0.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Redistricting Special
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4337&year=2026&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/lower-Redistricting-Special-922ac3a8-0a03-48eb-a9f1-df4e129d8bfa.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rural Issues Special
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4338&year=2026&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/lower-Rural-Issues-Special-f54bf01b-e6ce-46db-acf1-491cc88583ed.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://house.mo.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://house.mo.gov/
+  schedule: https://house.mo.gov/AllHearings.aspx
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: legislature website video player
+    url: https://house.mo.gov/
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: other (say how in Notes)
+  find_one: 'Joint committee hearings are listed on house.mo.gov/AllHearings.aspx and meet in the Joint Hearing Room (117), whose video feed carries closed captions per the Capitol Access Guide; streams go through the House Media Center. Example: Joint Committee on Government Accountability, 8/26/2026, 10:30 AM, Joint Hearing Room (117): https://house.mo.gov/AllHearings.aspx?nid=9071. (A later interim hearing: Joint Committee on Transportation Oversight, 9/16/2026.)'
+  captions: captions on the video
+  download: 'no'
+  archive_from: live only
+  live: https://house.mo.gov/
+  access: open
+  note: 'NEEDS_BROWSER: M is currently the hearing notice, not the video. Find the actual stream/recording URL for the 8/26/2026 Joint Committee on Government Accountability hearing (via the House Media Center on house.mo.gov) and replace M; confirm whether joint hearings are archived. T=other: joint hearings stream via the House system; archive status unconfirmed via text.'
+  committees:
+  - name: Administrative Rules
+    still_meets: 'yes'
+    url: https://jcar.mo.gov/
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/15200
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Joint Committee on Administrative Rules" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). jcar.mo.gov posts minutes only, but the archive does hold this video. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Administrative Rules) for any archived hearing video; extract one single-hearing playable URL. Committee''s own site jcar.mo.gov posts minutes only (03/09/2026, 01/20/2026, 06/10/2025, 01/30/2025...), no video. JCAR met 2026-03-09 in JC-117 (Joint Committee Hearing Room) and 2026-06-12 interim (PDMP access-expansion rule disapproved 7-1); hearings stream via the House Media Center (Harmony JCR feed). No official YouTube channel; no playable video verifiable via text.'
+    source: https://jcar.mo.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Security
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4313&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/50/11868
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Joint Committee on Capitol Security" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Description "Joint Hearing Room (117)"; actual runtime ~1h11m. Despite §8.173 RSMo concerns, this public video IS archived — not none found. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Capitol Security) for any archived hearing video; extract one single-hearing playable URL. Statutory basis: 8.173 RSMo (est. 2016); meets at least annually. Note: ''The committee may close their meetings under chapter 610 due to security concerns. The reports of this committee shall not be considered a public record under chapter 610'' — meetings may be closed by design, so no public video is expected. None found via text.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4313&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4314&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/53/14690
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Joint Committee on Education" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~3.5h; this is the newest archived hearing, later than the 2026-02-26 date noted in the assignment. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Education) for any archived hearing video; extract one single-hearing playable URL. Statutory basis: 160.254 RSMo (meets at least twice a year). Met 2026-02-26, 12:00 p.m., Joint Committee Room 117 (higher-education funding-formula presentation, Sen. Jill Carter co-chair) per Senate hearing schedule. No playable video verifiable via text.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4314&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Accountability
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4315&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: no archived video under the exact name "Joint Committee on Government Accountability" in any session filter scanned (2018-2026); the 2026-08-26 hearing is not archived. Nearest archived related event: "Missouri - Special Committee on Government Accountability" (/46/10914, 2024-05-07, HR1, actual runtime ~2 min). The house.mo.gov CommitteeList confirms a "Joint Committee on Government Accountability" exists as a committee, but it has no archived video. Kept as none found. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Government Accountability) for any OTHER archived hearing video besides the 8/26/2026 one; extract one single-hearing playable URL. VERIFIED NEGATIVE honored: the 2026-08-26 hearing (10:00 AM, Joint Hearing Room 117; Children''s Division/foster-care oversight; chair Sen. Mary Elizabeth Coleman) is NOT archived and is not claimed. Statutory basis: 21.820 RSMo. No other Gov Accountability hearing video verifiable via text. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4315&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Justice System
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4324&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/50/12855
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Joint Committee on the Justice System" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~3 min. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on the Justice System) for any archived hearing video; extract one single-hearing playable URL. Statutory basis: 21.880 RSMo (permanent joint committee, est. 2014; meets at least twice a year). Advisory Committee on Expungement and Record Clearing report due 2026-09-01 per HCS#2 HB 953. No playable video verifiable via text.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4324&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Research
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4316&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/44/9767
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Missouri - Joint Committee on Legislative Research" — event page opened on the official MO House Media Center Harmony archive (sg001-harmony.sliq.net/00325) and confirmed to contain an actual playable video (1-minute 12:00 AM scheduling placeholders were skipped; the next-newest archived hearing was used instead). Actual runtime ~35 min. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Legislative Research) for any archived hearing video; extract one single-hearing playable URL. Constitutional/statutory basis: Mo. Const. Art III Sec 35 / ch. 23 RSMo; 20 members (HCS SB 1470, 2026, proposed reducing to 12); primarily a research/publishing body with quarterly business meetings. No playable video verifiable via text.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4316&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Assistance
+    still_meets: 'yes'
+    url: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4320&year=2026&code=R%20&viewCode=&cluster=true
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: "Joint Committee on Public Assistance" never appeared in any session filter scanned: 2026, 2025, 2024, 2023, 2022, 2021, 2020 Session filters (each fully paginated) and the 2019 and 2018 Session filters (fully paginated; both contain floor sessions only). The committee is listed on the 2026 CommitteeList (members include Black Rusty, Carter Jill, Coleman Mary Elizabeth, Fogle Betsy, Jones Holly, Laubinger Becky, May Karla, Mosley Angela, Proudie Raychel), but has no archived hearing video. Kept as none found. Check the House Harmony archive https://sg001-harmony.sliq.net/00325/Harmony/en/View/EventListView/20200831/-1 (JS-only; filter for Joint Committee on Public Assistance) for any archived hearing video; extract one single-hearing playable URL. Statutory basis: 208.952 RSMo (created 2016 from Joint Committee on MO HealthNet); meets at least twice a year; portion of meeting set aside for public testimony; annual rolling 5-year forecast of public-assistance programs. No playable video verifiable via text. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.mo.gov/CommitteeDetail.aspx?filter=compage&committee=4320&year=2026&code=R%20&viewCode=&cluster=true
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Employee Retirement
+    still_meets: 'yes'
+    url: https://www.jcper.org/
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: Sliq or Harmony
+      example: http://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20260428/53/14940
+      captions: captions on the video
+      access: open
+    note: 'JCPER quarterly meeting archived in the House Media Center Sliq/Harmony VOD archive (tenant 00325), event 14940; page title ''Missouri - Joint Committee on Public Employee Retirement''. Direct VOD stream verified HTTP 200: https://sg004-live.sliq.net/00325-vod/_definst_/2026/04/28/08.30.00_Joint%20Committee%20on%20Public%20Employee%20Retirement_14940_20.mp4/playlist.m3u8 - contradicts chamber ''live only'' verdict: joint hearings DO get playable VOD archives. Scanned Harmony committee-hearings categories 2022-2026; newest JCPER archive event is 2026-04-28. MOScout 2026-09-14 listed a JCPER meeting Wed 2026-09-16 1PM (veto session) but no archive event found for it - may not have been recorded/archived. JCPER''s own site jcper.org posts quarterly packets/minutes but no video of its own.'
+    source: https://www.jcper.org/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Economic Development
+    still_meets: 'yes'
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Joint Committee on Rural Economic Development (§21.915 RSMo, created 2022 by SB 705) is real and active - members appointed Feb 2025 (House Journal 2025-02-13; Senate Journal 2025-02-20) - but NO archived hearing video found. Scanned the House Media Center Sliq/Harmony VOD archive categories for 2022, 2023, 2024, 2025, 2026 (250 events): zero events for this committee. Its only known meeting (organizational, broadband deployment, ~Sept 2024) was streamed live on house.mo.gov per greenfieldvedette (''videos are available for any to watch in the House archives found at www.house.mo.gov'') but no archive entry exists - live-only, never archived. No dedicated committee page on house.mo.gov or senate.mo.gov found; no YouTube channel. No NEEDS_BROWSER flag: the archive was fully reachable via text (Harmony JSON API) and the committee simply has no archived recordings. Checked 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page on house.mo.gov (https://house.mo.gov/Committees.aspx?category=all&committee=4322&year=2026&code=R) lists its members and no hearings, and the House''s Harmony archive groups recordings by year with no category for this committee.'
+    source: https://house.mo.gov/AllHearings.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Substance Abuse Prevention and Treatment Task Force
+    still_meets: 'yes'
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: Sliq or Harmony
+      example: http://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20260915/53/15570
+      captions: captions on the video
+      access: open
+    note: 'Statutory Task Force on Substance Abuse Prevention and Treatment (§21.790) - very active in 2026: 9 archived hearings (2026-05-05 through 2026-09-15), all with VOD. Newest is the 2026-09-15 12:30 veto-session hearing, event 15570 (a duplicate listing 15569 exists same day/time); page title ''Missouri - Substance Abuse Prevention and Treatment Task Force''. Direct VOD stream verified HTTP 200: https://sg004-live.sliq.net/00325-vod/_definst_/2026/09/15/12.53.53_Substance%20Abuse%20Prevention%20and%20Treatment%20Task%20Force_15570_26.mp4/playlist.m3u8 - contradicts chamber ''live only'' verdict: playable VOD archive exists. No dedicated committee page or own playlist found; no YouTube channel.'
+    source: https://house.mo.gov/AllHearings.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tax Policy
+    still_meets: 'yes'
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: Sliq or Harmony
+      example: http://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20250723/50/13220
+      captions: captions on the video
+      access: open
+    note: 'Joint Committee on Tax Policy (§21.810): newest archived hearing is 2025-07-23, event 13220; no 2026 archive events in the 2026 committee-hearings category. Direct VOD stream verified HTTP 200: https://sg004-live.sliq.net/00325-vod/_definst_/2025/07/23/14.02.46_Joint%20Committee%20on%20Tax%20Policy_13220_12.mp4/playlist.m3u8. Newest recording is after 2025-01-01 so no stale-flag per rule, but committee has been quiet since July 2025. The old Joint Committee on Tax Policy website www.senate.mo.gov/taxpolicy returns 404 (dead). No dedicated current committee page or own playlist found.'
+    source: https://house.mo.gov/AllHearings.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Oversight
+    still_meets: 'yes'
+    schedule: https://house.mo.gov/AllHearings.aspx
+    video:
+      platform: Sliq or Harmony
+      example: http://sg001-harmony.sliq.net/00325/Harmony/en/PowerBrowser/PowerBrowserV3/20260916/53/15581
+      captions: captions on the video
+      access: open
+    note: 'Joint Committee on Transportation Oversight (§21.795): newest archived hearing is the 2026-09-16 10:00 veto-session meeting (MoDOT director presentation), event 15581; page title ''Missouri - Joint Committee on Transportation Oversight''. Direct VOD stream verified HTTP 200: https://sg004-live.sliq.net/00325-vod/_definst_/2026/09/16/10.02.54_Joint%20Committee%20on%20Transportation%20Oversight_15581_12.mp4/playlist.m3u8 - contradicts chamber ''live only'' verdict: playable VOD archive exists. Also archived 2026-09-15 (event 15579) and 2026-04-28. Note: the 2026-01-29 JCTO hearing (House Journal notice) does not appear in the archive - not all listed hearings get archived (same pattern as the verified-not-archived 2026-08-26 Government Accountability hearing). No dedicated committee page or own playlist found.'
+    source: https://house.mo.gov/AllHearings.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Conference
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4371&year=2026&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/legislature-Budget-Conference-e614fdf4-d29f-448d-971d-321234a00cdd.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Life Sciences
+    url: https://house.mo.gov/Committees.aspx?category=all&committee=4326&year=2026&code=R
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/legislature-Life-Sciences-6211290b-89b4-4fbb-a7b0-06c91033624f.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://house.mo.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.senate.mo.gov/
+  schedule: https://www.senate.mo.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: audio only
+    url: https://www.senate.mo.gov/
+    status: found
+  floor_video:
+    platform: audio only
+    url: https://www.senate.mo.gov/
+    status: found
+  organized: other (say how in Notes)
+  find_one: The Missouri Senate is audio-only for public proceedings (NCSL 50-state chart; January 2026 and August 2026 news). Live audio of floor debate and committee hearings streams on senate.mo.gov during session; the Senate Newsroom (senate.mo.gov/Media) posts 'This Week in the Missouri Senate' audio and select video clips. Full hearing video is recorded internally but not routinely published to the public.
+  captions: neither
+  download: 'no'
+  archive_from: live only
+  live: https://www.senate.mo.gov/
+  access: open
+  note: 'NEEDS_BROWSER: (1) Get the exact Senate audio feeds page and hearing schedule page URLs for L, I, Q, AA (senate.mo.gov homepage is JavaScript-heavy in text); (2) check whether any full-hearing audio archive exists to give M/R real clip URLs (public feeds are live audio; Daily Audio/Video Clips are highlights only); (3) find the Senate Communications YouTube channel URL for V (senate.mo.gov/Media links to it; URL not text-accessible). K/P = audio only is the confirmed public posture: video is recorded internally but not routinely published (2026 reporting). Note: a 2026 Senate Journal item would have required audio+video feeds by 4/1/2026, but August 2026 reporting shows the Senate still only weighing video. J=yes could not be text-verified on a Senate notice (site is JS) — browser should confirm hearing notices list bill numbers.'
+  committees:
+  - name: Agriculture, Food Production and Outdoor Resources
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1762&year=2026
+    schedule: https://www.senate.mo.gov/Committees/CommitteeMinutes?year=2026&ID=157
+    video:
+      platform: audio only
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Senate committee audio is live-only by design - no public video archive exists. The Senate is audio-only for public proceedings: NCSL''s 50-state chart lists the MO Senate floor feed as audio, and Jan 2026 reporting (KFVS/KCTV) notes ''the Missouri House of Representatives provides video streaming, but the Senate only offers audio.'' Live audio of floor debate and committee hearings streams on senate.mo.gov during session (per the Senate''s Live Debate Help page, debate links connect to a Windows Media audio feed). The Senate Newsroom (senate.mo.gov/Media) posts ''This Week in the Missouri Senate'' audio programs and select video clips only - no per-committee hearing recordings. Checked the committee''s own page (H) and its minutes/hearings page (I): members, assigned bills, and hearing cover pages with dates are posted, but no video or audio archive links. Full hearing video is recorded internally but not routinely published to the public. Per at.mo.gov Capitol Access Guide, Senate broadcasts are not captioned. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1762&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce, Consumer Protection, Energy and the Environment
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1765&year=2026
+    schedule: https://www.senate.mo.gov/Committees/CommitteeMinutes?year=2026&ID=159
+    video:
+      platform: audio only
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Senate committee audio is live-only by design - no public video archive exists. The Senate is audio-only for public proceedings: NCSL''s 50-state chart lists the MO Senate floor feed as audio, and Jan 2026 reporting (KFVS/KCTV) notes ''the Missouri House of Representatives provides video streaming, but the Senate only offers audio.'' Live audio of floor debate and committee hearings streams on senate.mo.gov during session (per the Senate''s Live Debate Help page, debate links connect to a Windows Media audio feed). The Senate Newsroom (senate.mo.gov/Media) posts ''This Week in the Missouri Senate'' audio programs and select video clips only - no per-committee hearing recordings. Checked the committee''s own page (H) and its minutes/hearings page (I): members, assigned bills, and hearing cover pages with dates are posted, but no video or audio archive links. Full hearing video is recorded internally but not routinely published to the public. Per at.mo.gov Capitol Access Guide, Senate broadcasts are not captioned. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1765&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government, Elections and Pensions
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1798&year=2026
+    schedule: https://www.senate.mo.gov/Committees/CommitteeMinutes?year=2026&ID=168
+    video:
+      platform: audio only
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Senate committee audio is live-only by design - no public video archive exists. The Senate is audio-only for public proceedings: NCSL''s 50-state chart lists the MO Senate floor feed as audio, and Jan 2026 reporting (KFVS/KCTV) notes ''the Missouri House of Representatives provides video streaming, but the Senate only offers audio.'' Live audio of floor debate and committee hearings streams on senate.mo.gov during session (per the Senate''s Live Debate Help page, debate links connect to a Windows Media audio feed). The Senate Newsroom (senate.mo.gov/Media) posts ''This Week in the Missouri Senate'' audio programs and select video clips only - no per-committee hearing recordings. Checked the committee''s own page (H) and its minutes/hearings page (I): members, assigned bills, and hearing cover pages with dates are posted, but no video or audio archive links. Full hearing video is recorded internally but not routinely published to the public. Per at.mo.gov Capitol Access Guide, Senate broadcasts are not captioned. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1798&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetails/1
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own detail page lists current 2026 membership (Chair O''Laughlin, Vice-Chair Luetkemeyer). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetails/1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetails/3
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own detail page lists current 2026 membership (Chair Black, Vice-Chair Hudson). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetails/3
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic and Workforce Development
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1720&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own 2026 detail page (CommitteeDetail?id=1720&year=2026); active in 2026 (heard SB 1451, Mar 2026; Daily Actions 1/8/2026 referrals). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1720&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and active in 2026 (Daily Actions 1/8/2026: bills referred S Education Committee; Journal 4/8/2026: reports of Committee on Education). H is the official standing-committees listing page — the committee''s individual detail-page URL is not exposed to text methods (page links are JS-driven). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emerging Issues and Professional Registration
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1721&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own 2026 detail page (CommitteeDetail?id=1721&year=2026); active in 2026 (hearing cover page 2/10/2026, chair Brown (16)). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1721&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Families, Seniors and Health
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1722&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own 2026 detail page (CommitteeDetail?id=1722&year=2026); active in 2026 (hearing cover pages 2/18/2026, chair Carter; Daily Actions 1/8/2026 referrals). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1722&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Oversight
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetails/77
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and its own detail page CommitteeDetails/77 (current 2026 content: Chair Bernskoetter; Journal 2/12/2026 reports of Committee on Fiscal Oversight). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetails/77
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming Select
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeGroup/5
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official full name: Select Committee on Gaming. Verified active on Senate Select Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/5 with Assigned Bills and Committee Minutes (hearing cover page 2/11/2026 on SB 1432). Senate committee audio is live-only; no hearing archive on senate.mo.gov. H is the official select-committees listing page — the committee''s individual detail-page URL is not exposed to text methods (page links are JS-driven). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeGroup/5
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Laws
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and active in 2026 (Daily Actions 1/8/2026: SB 866 second read and referred S General Laws Committee). H is the official standing-committees listing page — the committee''s individual detail-page URL is not exposed to text methods (page links are JS-driven). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Efficiency
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.pdf
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov (senate.mo.gov/Fitzwater: ''you can listen to committee hearings online as they occur at senate.mo.gov''). Committee verified on Standing Committees page https://www.senate.mo.gov/Committees/CommitteeGroup/1 and active in 2026 (Daily Actions 1/8/2026: SB 889, SB 890, SB 891 referred S Government Efficiency Committee; Coleman''s Jan 14 and Feb 12, 2026 newsroom releases). Has a Government Efficiency Portal (waste-report form). H is the official standing-committees listing page — the committee''s individual detail-page URL is not exposed to text methods (page links are JS-driven). Schedule: Senate Committee Hearing Schedule PDF https://www.senate.mo.gov/hearingsschedule/hrings.pdf (updated 2026-06-29). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeGroup/1
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gubernatorial Appointments
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1728&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official senate.mo.gov committees index (year 2026) — the linked CommitteeDetail page displays the matching official committee name. open https://www.senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026 in the live browser, click through to the Gubernatorial Appointments committee''s individual page (per-committee links are JS-rendered and invisible to text fetch), and record the resulting CommitteeDetail?id=X&year=2026 URL as this committee''s own page for col H. Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (above URL). Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom (senate.mo.gov/newsroom Capitol Briefing) describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs (''This Week in the Missouri Senate'', ''Senate Minute'') and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1728&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Banking
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?year=2026&id=1767
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026); committee''s own page (2026, shows current members e.g. Sen. Gregory Vice-Chair): above H URL. Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs (''This Week in the Missouri Senate'', ''Senate Minute'') and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?year=2026&id=1767
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Civil and Criminal Jurisprudence
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1768&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official senate.mo.gov committees index (year 2026) — the linked CommitteeDetail page displays the matching official committee name. open https://www.senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026 in the live browser, click through to the Judiciary and Civil and Criminal Jurisprudence committee''s individual page (per-committee links are JS-rendered and invisible to text fetch), and record the resulting CommitteeDetail?id=X&year=2026 URL as this committee''s own page for col H. Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (above URL). Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1768&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Progress and Development
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1770&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official senate.mo.gov committees index (year 2026) — the linked CommitteeDetail page displays the matching official committee name. open https://www.senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026 in the live browser, click through to the Progress and Development committee''s individual page (per-committee links are JS-rendered and invisible to text fetch), and record the resulting CommitteeDetail?id=X&year=2026 URL as this committee''s own page for col H. Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (above URL). Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1770&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules, Joint Rules, Resolutions and Ethics
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetails/46
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026); committee''s own page ''Rules, Joint Rules, Resolutions and Ethics - Missouri Senate'' with jurisdiction text and member list: above H URL. Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs (''This Week in the Missouri Senate'', ''Senate Minute'') and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetails/46
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Equal Protection and Diversity, Equity and Inclusion
+    still_meets: renamed (new name in Notes)
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1796&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED: current official name on senate.mo.gov (2026) is ''Select Committee on Equal Protection and DEI'' (committee page title and select-committee list at senate.mo.gov/Committees/CommitteeGroup?type=5&year=2026); the Sept 2026 list name ''Select Committee on Equal Protection and Diversity, Equity and Inclusion'' is the spelled-out form. Committee''s own page: above H URL (opened and title verified). Senate committee audio is live-only; no hearing archive on senate.mo.gov. Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session plus weekly .mp3 audio programs (''This Week in the Missouri Senate'', ''Senate Minute'') and short daily audio/video clips - no full committee-hearing archive.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1796&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Government Modernization and Transformation
+    still_meets: renamed (new name in Notes)
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1724&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED: current official name on senate.mo.gov (2026) is ''Select Committee on Government Modernization Transformation'' (no ''and'' - committee page title and select-committee list at senate.mo.gov/Committees/CommitteeGroup?type=5&year=2026); Sept 2026 list name was ''Select Committee on Government Modernization and Transformation''. Committee''s own page: above H URL (opened and title verified). Senate committee audio is live-only; no hearing archive on senate.mo.gov. Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session plus weekly .mp3 audio programs and short daily audio/video clips - no full committee-hearing archive.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1724&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Property Taxes and the State Tax Commission
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1725&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name ''Select Committee on Property Taxes and the State Tax Commission'' verified on the Senate''s 2026 select-committee list (senate.mo.gov/Committees/CommitteeGroup?type=5&year=2026); committee''s own page: above H URL (opened and title verified). Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session plus weekly .mp3 audio programs and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1725&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Infrastructure and Public Safety
+    still_meets: 'yes'
+    url: https://senate.mo.gov/Committees/CommitteeDetails/53
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate committee audio is live-only; no hearing archive on senate.mo.gov. Committee name verified on the Senate''s 2026 standing-committee list (senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026); committee''s own page ''Transportation, Infrastructure and Public Safety - Missouri Senate'' with jurisdiction text and current 2026 members (Fitzwater Chair, Schnelting Vice-Chair): above H URL (opened and verified). Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs (''This Week in the Missouri Senate'', ''Senate Minute'') and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://senate.mo.gov/Committees/CommitteeDetails/53
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1795&year=2026
+    schedule: https://www.senate.mo.gov/hearingsschedule/hrings.htm
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: committee page URL captured from the official senate.mo.gov committees index (year 2026) — the linked CommitteeDetail page displays the matching official committee name. open https://www.senate.mo.gov/Committees/CommitteeGroup?type=1&year=2026 in the live browser, click through to the Veterans and Military Affairs committee''s individual page (per-committee links are JS-rendered and invisible to text fetch), and record the resulting CommitteeDetail?id=X&year=2026 URL as this committee''s own page for col H. (The older senate.mo.gov/Committees/CommitteeDetails/80 page shows the stale 102nd-GA name ''Veterans, Military Affairs and Pensions''; the current 2026 name is ''Veterans and Military Affairs'' per the Senate''s 2026 standing-committee list and 2026 Rule 25.) Senate committee audio is live-only; no hearing archive on senate.mo.gov. Hearing schedule page: senate.mo.gov/hearingsschedule/hrings.htm (currently shows ''no hearings scheduled''). Senate Newsroom describes only live streaming audio of debate while in session (''listen to streaming audio of legislative debate as it happens''; debate-help.htm: ''Audio feeds of the floor debate will be available during regular session'') plus weekly .mp3 audio programs and short daily audio/video clips - no full committee-hearing archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research above: the Senate streams committee hearings as live audio only and posts no archive of them; the committee''s own page lists hearings but links no recording.'
+    source: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1795&year=2026
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Abandoned Landfill Remediation Select
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1822&year=2026
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/upper-Abandoned-Landfill-Remediation-Select-0629912e-243c-4df5-86b4-8cdfffdb90bf.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rural Healthcare Select
+    url: https://www.senate.mo.gov/Committees/CommitteeDetail?id=1821&year=2026
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mo/committees/upper-Rural-Healthcare-Select-8f89e8f5-335e-4581-a78f-05de8aa352ab.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.senate.mo.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Missouri Public Service Commission (PSC)
+  kind: utility commission
+  url: https://psc.mo.gov/
+  holds_meetings: 'yes'
+  calendar: https://psc.mo.gov/Calendars.aspx
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://psc.mo.gov/Archive.aspx?CaseNo=EW-2025-0220
+    example: https://psc.mo.gov/VideoDetail.aspx?Id=6963
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://psc.mo.gov/Archive.aspx?CaseNo=ER-2018-0366
+    example: https://psc.mo.gov/VideoDetail.aspx?Id=6825
+    status: found
+  organized: one recording per meeting or hearing
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2017-11-27'
+  live: https://psc.mo.gov/General/PSC_Webcasts
+  access: open
+  note: Weekly agenda meetings (Thursdays, 11am, Room 310, Jefferson City), livestreamed at psc.mo.gov; the PSC Webcasts page says agenda meetings, hearings, and workshops are all webcast, with past events in the Video Archive. Videos are YouTube embeds on psc.mo.gov VideoDetail pages (body's own recording). Archive goes back to at least Nov 2017 (evidentiary hearings). Captions are YouTube auto-generated (not individually verified). Recent evidentiary hearings (e.g., Evergy Metro rate case ER-2026-0143, Oct 2026) appear in the archive by case number. No YouTube channel page located -- videos are reached through the PSC's own archive pages.
+  source: https://www.youtube.com/watch?v=AyCiRcRH8kM
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Missouri House XML bill files (documents.house.mo.gov/xml)
+  kind: official feed
+  carries: XML bill list for each session (261 is the 2026 regular session; 253 a special session) with a link to one XML file per bill (status, sponsors, actions, hearings), plus UpcomingHearingList.XML. The House documents page has export instructions.
+  url: https://documents.house.mo.gov/XMLHearingExports.html
+  example: https://documents.house.mo.gov/xml/261-BillList.xml
+  kept_up: Bill list rebuilt 2026-10-14 20:30 GMT. Open States MO scraper uses it.
+  note: 2026-10-14 GET 261-BillList.xml 200 text/xml (538 KB); 261-HB2.xml 200 text/xml; 261-UpcomingHearingList.XML 200 (empty ROOT that day).
+  source: https://documents.house.mo.gov/XMLHearingExports.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Missouri House upcoming hearing XML
+  kind: official feed
+  carries: XML list of upcoming House hearings by session code, with committee, time, place and bills; the page documents the export format.
+  url: https://documents.house.mo.gov/XMLHearingExports.html
+  example: https://documents.house.mo.gov/xml/261-UpcomingHearingList.XML
+  kept_up: Feed rebuilt 2026-10-14.
+  note: 2026-10-14 GET 261-UpcomingHearingList.XML 200 text/xml (empty ROOT that day, no hearings scheduled).
+  source: https://documents.house.mo.gov/XMLHearingExports.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of State Regulations (Secretary of State), one PDF per chapter
+  kind: official bulk download
+  carries: Per-chapter PDFs under /cmsimages/adrules/csr/current/<title>csr/ (example 20 CSR 4240-2, Public Service Commission, 235 KB); earlier research reported revision date 2026-09-30.
+  url: https://www.sos.mo.gov/adrules/csr/csr
+  example: https://www.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c4240-2.pdf
+  kept_up: Example Last-Modified 2024-09-24 (that chapter is unchanged since).
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 235054 bytes, Last-Modified Tue, 24 Sep 2024 19:24:12 GMT)
+  source: https://www.sos.mo.gov/adrules/csr/csr
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Missouri Register (Secretary of State, 1st and 15th)
+  kind: official bulk download
+  carries: One PDF per issue at /CMSImages/AdRules/moreg/2026/v51n19Oct1/v51n19.pdf-style addresses, posted about two weeks ahead. Rule notification emails need a login (the notification form redirects to a sign-in page).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.sos.mo.gov: robots.txt allows this path.'
+  url: https://www.sos.mo.gov/adrules/moreg/moreg
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.sos.mo.gov/adrules/moreg/moreg returned 200 (27104 bytes).
+  source: https://www.sos.mo.gov/adrules/moreg/moreg
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Revised Statutes of Missouri (Revisor of Statutes), one HTML page per chapter
+  kind: none found (official web pages only)
+  carries: OneChapter.aspx lists every section of a chapter; section text is on OneSection.aspx pages; Vaquill found no bulk file.
+  url: https://revisor.mo.gov/main/Home.aspx
+  example: https://revisor.mo.gov/main/OneChapter.aspx?chapter=386
+  kept_up: Chapter page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 13462 bytes)
+  source: https://revisor.mo.gov/main/Home.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Missouri PSC EFIS case search and email lists
+  carries: 'A plain form: one GET sets the anti-forgery token, then a POST returns every electric filing in a date range (case number, item, type, title, date, filer). The PSC''s email lists (no account) cover the weekly hearing calendar, orders by delegation and agenda notices, not filings.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: efis.psc.mo.gov: no robots.txt (HTTP 200).'
+  url: https://efis.psc.mo.gov/Case
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://efis.psc.mo.gov/Case returned 200 (107717 bytes).
+  source: https://efis.psc.mo.gov/Case
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-mn/place-2767130
+name: Village of Minnetonka Beach
+kind: city
+state: MN
+county_id: us-mn/county-27053
+census:
+  geoid: '2767130'
+  cog_id: '167489'
+  gnis: 02395351
+  census_name: Village of Minnetonka Beach city
+  cog_name: CITY OF VILLAGE OF MINNETONKA BEACH
+  lsad: '25'
+  funcstat: A
+  population: 547
+  population_year: 2025
+  lat: 44.938105
+  lon: -93.582609
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://www.ci.minnetonka-beach.mn.us/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

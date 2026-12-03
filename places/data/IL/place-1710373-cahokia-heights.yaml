@@ -1,0 +1,46 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-il/place-1710373
+name: Cahokia Heights
+kind: city
+state: IL
+county_id: us-il/county-17163
+census:
+  geoid: '1710373'
+  cog_id: '250556'
+  gnis: 02830177
+  census_name: Cahokia Heights city
+  cog_name: CITY OF CAHOKIA HEIGHTS
+  lsad: '25'
+  funcstat: A
+  population: 16874
+  population_year: 2025
+  lat: 38.572498
+  lon: -90.155537
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://cahokiaheightsil.us/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video:
+  url: https://www.youtube.com/@CityofCahokiaHeightsIL
+  platform: YouTube
+  status: found
+  source: https://cahokiaheightsil.us/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

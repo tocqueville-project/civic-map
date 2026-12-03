@@ -1,0 +1,53 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-pa/place-4251794
+name: Mount Lebanon
+kind: municipality
+state: PA
+county_id: us-pa/county-42003
+census:
+  geoid: '4251794'
+  cog_id: '133655'
+  gnis: 02832406
+  census_name: Mount Lebanon municipality
+  cog_name: MUNICIPALITY OF MOUNT LEBANON
+  lsad: '37'
+  funcstat: A
+  population: 32552
+  population_year: 2025
+  lat: 40.376696
+  lon: -80.048942
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://mtlebanon.org/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://mtlebanon.org/about/agendas-minutes/
+  platform: own site
+  access: open
+  source: https://mtlebanon.org/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video:
+  url: https://www.youtube.com/@mtlmeetings
+  platform: YouTube
+  status: found
+  source: https://mtlebanon.org/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

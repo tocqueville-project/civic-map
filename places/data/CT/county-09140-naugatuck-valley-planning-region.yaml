@@ -1,0 +1,30 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/county-09140
+name: Naugatuck Valley Planning Region
+kind: county
+state: CT
+county_id:
+has_government: false
+census:
+  geoid: 09140
+  cog_id:
+  gnis: 02830249
+  census_name: Naugatuck Valley Planning Region
+  population: 463349
+  population_year: 2025
+  lat: 41.518931
+  lon: -73.087906
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+zoning:
+  answer: 'no'
+  how_sure: likely
+  source: 'earlier statewide research: towns, not counties, write the zoning'
+  checked: '2026-10-11'
+  by: 'earlier research: county zoning map (Oct 2026)'
+  note: In this state towns and cities, not counties, write the zoning rules.
+notes:
+- Connecticut has no county governments; its planning regions are councils of the towns, and the towns and cities govern themselves.
+updated: '2026-11-12'

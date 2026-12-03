@@ -1,0 +1,631 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ct
+name: Connecticut
+kind: state
+state: CT
+census:
+  geoid: 09
+law:
+- what: statutes
+  name: General Statutes of Connecticut
+  publisher: Connecticut General Assembly
+  url: https://www.cga.ct.gov/current/pub/titles.htm
+  contents: https://www.cga.ct.gov/current/pub/titles.htm
+  unit: whole chapter on one page
+  link_pattern: 'https://www.cga.ct.gov/current/pub/chap_{CHAPTER}.htm — CHAPTER is the chapter number with lowercase letter suffixes for inserted chapters (e.g. chap_420l). Supplements: https://cga.ct.gov/{YEAR}/sup/chap_{CHAPTER}.htm (e.g. /2026/sup/chap_439.htm)'
+  example: http://www.cga.ct.gov/current/pub/chap_420l.htm
+  pages: 55 titles (section count not stated on site)
+  format: HTML
+  current_through: Revised to January 1, 2025 (stated on TOC); the 2026 Supplement (rev. Jan 1, 2026) carries 2025-session changes
+  bulk:
+    status: none found
+  terms:
+    text: https://cga.ct.gov/asp/menu/disclaimer.asp — 'These documents are not official copies and should not be quoted or cited.' (CGA website disclaimer)
+    url: https://cga.ct.gov/asp/menu/disclaimer.asp
+  crawl_delay: could not fetch robots.txt (HTTP 500 from cga.ct.gov/robots.txt after 3 attempts)
+  note: Chapter pages hold ALL sections of the chapter on one page — the largest full-text unit (better than one page per section). The TOC page itself directs readers to the 2026 Supplement for 2025-session changes, so treat /current/pub/ as Jan 2025 currency and the /2026/sup/ set as the update path.
+  source: https://www.cga.ct.gov/current/pub/titles.htm
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ct/cgs
+    sections: 30318
+    current_to: General Statutes of Connecticut, revised to January 1, 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Regulations of Connecticut State Agencies
+  publisher: Connecticut Secretary of the State
+  url: https://eregulations.ct.gov/
+  contents: https://eregulations.ct.gov/
+  unit: one page per RCSA title/subtitle (in the JS app)
+  link_pattern: https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_{TITLE}Subtitle_{SUBTITLE}_HTML/ (e.g. Title_8Subtitle_8-381_HTML, Title_20Subtitle_20-417aa_HTML) — taken from search-engine-indexed URLs; not verifiable in text fetch because pages are JS shells
+  example: https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_8Subtitle_8-381_HTML/
+  pages: not stated on site
+  format: HTML (JS-rendered app)
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: https://cga.ct.gov/asp/menu/disclaimer.asp — 'These documents are not official copies and should not be quoted or cited.' (CGA website disclaimer)
+    url: https://cga.ct.gov/asp/menu/disclaimer.asp
+  crawl_delay: none (robots.txt returns 404)
+  blocks: homepage returned 403 to the text fetcher (3 attempts); deep RCSA pages open but are JavaScript-rendered shells — fetched HTML contains only navigation, no regulation text. A live browser or JS execution is required to read regulation text.
+  note: The given address is correct and is the official Connecticut eRegulations portal (Regulations of Connecticut State Agencies), but the text fetcher cannot establish that regulation text is reachable there. Treat row 94 as 'needs live browser' — do not attempt blind automated scraping of the given pattern without verification.
+  source: https://eregulations.ct.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ct/rcsa
+    sections: 19491
+    current_to: Regulations of Connecticut State Agencies as the eRegulations System served them on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Connecticut
+  url: https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+  source: https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ct/const
+    sections: 140
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: CT eRegulations System (Secretary of the State) JSON lists
+  url: https://eregulations.ct.gov/eRegsPortal/Browse/ProposedRegulations
+  example: https://eregulations.ct.gov/eRegsPortal/Browse/getProposedRegulations
+  source: https://eregulations.ct.gov/eRegsPortal/Browse/ProposedRegulations
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.cga.ct.gov/
+  schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@cga-appropriationscommitte4722
+    example: https://www.youtube.com/watch?v=Wq11unDVWbE
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://ct-n.com/daily_schedule.asp?date=5%2F6%2F2026
+    example: https://ct-n.com/ctnplayer.asp?odID=24923
+    status: found
+  organized: one recording per hearing
+  find_one: 'Each CT committee streams on its own YouTube channel (e.g. Appropriations: https://www.youtube.com/@cga-appropriationscommitte4722), listed newest-first with titles like ''3/20 Appropriations Committee Public Hearing''. Floor sessions air on CT-N, one player page per proceeding (pattern ct-n.com/ctnplayer.asp?odID=NNNNN). E.g. Senate May 6th Closing Day session: https://ct-n.com/ctnplayer.asp?odID=26462; Appropriations 2/10/2026 hearing on CT-N: https://ct-n.com/ctnplayer.asp?odID=25908.'
+  youtube: https://www.youtube.com/@cga-appropriationscommitte4722
+  captions: could not tell
+  download: 'no'
+  archive_from: '2025-05-28'
+  live: https://ct-n.com/
+  access: open
+  note: 'P is CT-N (the Connecticut Network), the state public-affairs TV channel the legislature''s own pages point to: housedems.ct.gov says ''all House and Senate sessions, as well as various meetings and press conferences and other events, are viewable both live and on demand via the Connecticut Network (CTN)''. Floor sessions are not posted on the committee YouTube channels. R is the newest House session player URL retrievable via text search (''Connecticut House of Representatives May 28th Session'', recorded 5/28/2025); CT-N''s own daily schedule for 5/6/2026 lists a ''Connecticut House of Representatives May 6th Closing Day Session'' at 10:00 AM, but its direct player odID was not retrievable via text search (extract via browser on ct-n.com if needed). CT-N on-demand video library: https://ct-n.com/ondemand.asp?ID=13862. [Y corrected 2026-10-17: YouTube watch pages show no Download button or .mp4/.m3u8 file, so "no" per the column rule.]'
+  source: https://ct-n.com/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.cga.ct.gov/
+  schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@cga-appropriationscommitte4722
+    example: https://www.youtube.com/watch?v=AEQDHZ7n-dE
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Each CT committee streams on its own YouTube channel (e.g. Appropriations: https://www.youtube.com/@cga-appropriationscommitte4722), listed newest-first with titles like ''3/20 Appropriations Committee Public Hearing''. Floor sessions air on CT-N, one player page per proceeding (pattern ct-n.com/ctnplayer.asp?odID=NNNNN). E.g. Senate May 6th Closing Day session: https://ct-n.com/ctnplayer.asp?odID=26462; Appropriations 2/10/2026 hearing on CT-N: https://ct-n.com/ctnplayer.asp?odID=25908.'
+  youtube: https://www.youtube.com/@cga-appropriationscommitte4722
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-10'
+  live: https://ct-n.com/
+  access: open
+  note: 'CT''s committees are joint standing committees (the Appropriations channel''s own description: ''one of the joint standing committees of the Connecticut General Assembly''), so this row holds the legislature''s main hearing-video source. Exact-dated copy of the same committee''s hearing on CT-N: https://ct-n.com/ctnplayer.asp?odID=25908 (''Appropriations Committee Public Hearing on the Governor''s Proposed FY 27 Budget Adjustments'', recorded 2/10/2026). CT-N on-demand video library: https://ct-n.com/ondemand.asp?ID=13862. [Y corrected 2026-10-17: YouTube watch pages show no Download button or .mp4/.m3u8 file, so "no" per the column rule.]'
+  committees:
+  - name: Energy and Technology
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=et&doc_type=ca
+    schedule: http://www.cga.ct.gov/2026/bul/pdf/2026BUL00311-R00-BUL.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-energyandtechnologycom7547
+      example: https://www.youtube.com/watch?v=x1EkWm5u4Eo
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Energy and Technology Public Hearing- 3.12'' (8:02:10) - the committee''s current YouTube channel was found via the official cga.ct.gov committee page (https://www.cga.ct.gov/et/ links ''Committee Youtube Channel'' to the redirect https://cga.ct.gov/ytet); the current handle is @cga-energyandtechnologycom7547 (377 subscribers, 84 videos; channel header links back to cga.ct.gov/et) - the old 2025 handle @cgaenergyandtechnologycom7547 (no hyphen) is dead. The channel''s /videos tab shows no content (all uploads are past livestreams), so the newest-first listing came from the channel''s Live tab; the absolute newest upload (''ET Informational Forum- 3.24'') is an informational forum, not a hearing - the 3.12 video is the newest single hearing. Video page loaded with a working player; title and channel name confirm it is the CT Energy and Technology Committee''s hearing. open the Energy and Technology Committee page on cga.ct.gov (comm_code=et), find the committee''s CURRENT YouTube channel link (the 2025 handle www.youtube.com/@cgaenergyandtechnologycom7547 printed on 2025 agendas now returns 404 — likely renamed; the new handle could not be located by text search), then open the channel''s Videos tab (newest first) and grab the single-hearing URL of the newest Energy and Technology Committee hearing (titles like ''3/12 Energy and Technology Committee Public Hearing''); record its date and captions/transcript status. Committee is active: Joint Favorable votes 2026-03-17 and 2026-03-19. 2026 public hearings: 2/24, 3/5, 3/12 (latest, 11:00 AM, Room 1D + Zoom per the official CGA schedule bulletin).'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=et&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=env&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-environmentcommittee3998
+      example: https://www.youtube.com/watch?v=DHtbcs--dng
+      captions: could not tell
+      access: open
+    note: 'Newest full-committee public hearing on the committee''s own channel (''Environment Committee-Public Hearing 03/13'', oEmbed-verified author ''CGA - Environment Committee''). Channel also posts Pesticide Modernization / Wildlife working-group meetings (newest 2026-10-14) — skipped as sub-body. Meeting date from title (published 2026-03-14). Room 2B per the committee''s official public-hearing agenda. Channel verified as the committee''s own: exact ''CGA - Environment Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. Captions ''could not tell'' — YouTube returned inconsistent caption-track data across text fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=env&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Planning and Development
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=pd&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-planninganddevelopment3771
+      example: https://www.youtube.com/watch?v=vHJQair-wsQ
+      captions: could not tell
+      access: open
+    note: 'Newest video on the committee''s own channel (''Planning and Development Committee Meeting 4/13'', oEmbed-verified author ''CGA - Planning and Development Committee''). Channel verified as the committee''s own: exact ''CGA - Planning and Development Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. H uses the sheet''s CT convention (CommDocList.asp?comm_code=<code>&doc_type=ca as on the Energy and Technology row); code ''pd'' appears on cga.ct.gov (cga.ct.gov/pd/taskforce.asp) and in the channel''s own video titles (''PD Committee Meeting''). No room evidence found for this committee. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=pd&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/age
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-agingcommittee519
+      example: https://www.youtube.com/watch?v=pQD6Kij6FxM
+      captions: could not tell
+      access: open
+    note: 'Newest full-committee video on the committee''s own channel (''Aging Committee JF Meeting'', oEmbed-verified author ''CGA - Aging Committee''); the newest upload overall (''Elizabeth Aheart''s Zoom Meeting'', 2026-03-07) is not titled as a committee hearing and was skipped. Channel verified as the committee''s own: exact ''CGA - Aging Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. Room 1E per the 2026-02-28 CGA bulletin. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/age
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=app&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-appropriationscommitte4722
+      example: https://www.youtube.com/watch?v=Tn1U3hgKzZA
+      captions: could not tell
+      access: open
+    note: Newest video on the committee's own channel ('APP and HS Committees Joint PH and CM re 1915(c) Waiver Renewals', oEmbed-verified author 'CGA - Appropriations Committee') — a joint Appropriations/Human Services public hearing, posted on the Appropriations channel. Channel is the parent-verified official handle @cga-appropriationscommitte4722. Room 2C per the committee's official 2026 schedule of budget presentations and public hearings. Captions 'could not tell' — inconsistent caption-track data across fetches.
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=app&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ba&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-bankingcommittee552
+      example: https://www.youtube.com/watch?v=BznA3owwrqI
+      captions: could not tell
+      access: open
+    note: 'Newest full-committee video on the committee''s own channel (''3/10 Banking Committee Meeting'', oEmbed-verified author ''CGA - Banking Committee''; a second upload of the same meeting exists on the channel). Meeting date from title (published 2026-03-11). Channel verified as the committee''s own: exact ''CGA - Banking Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. Room 1E per the 2026-03-03 CGA bulletin. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ba&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children
+    still_meets: 'yes'
+    url: http://www.cga.ct.gov/KID/
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-committeeonchildren3777
+      example: https://www.youtube.com/watch?v=a0cK-fmEoMQ
+      captions: could not tell
+      access: open
+    note: 'Newest full-committee public hearing on the committee''s own channel (''3.3.26 Committee on Children Public Hearing'', oEmbed-verified author ''CGA - Committee on Children''); newer uploads are DCF Dashboard working-group meetings (sub-body, skipped). Channel verified as the committee''s own: exact ''CGA - Committee on Children'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. H is the committee''s own page on cga.ct.gov (found verbatim in search results). Room 2E per the 2026-03-03 CGA bulletin. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: http://www.cga.ct.gov/KID/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ce&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-commercecommittee7427
+      example: https://www.youtube.com/watch?v=1n1QPZ8W178
+      captions: could not tell
+      access: open
+    note: 'Newest video on the committee''s own channel (''Commerce Committee''s Zoom Meeting'', oEmbed-verified author ''CGA - Commerce Committee''). IMPOSTOR EXCLUDED: a similarly returned channel ''Connecticut General Assembly - Hearing Room 1E'' is a room feed, not this committee''s channel — not used. Channel verified as the committee''s own: exact ''CGA - Commerce Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. H uses the sheet''s CT convention (CommDocList.asp?comm_code=ce&doc_type=ca); code ''ce'' appears verbatim in the Commerce committee''s own CommDocList URLs. Room 2C per the 2026-03-03 CGA bulletin. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ce&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ed&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-educationcommittee1048
+      example: https://www.youtube.com/watch?v=S1_U2TMr-qw
+      captions: could not tell
+      access: open
+    note: 'Newest full Education Committee meeting on the committee''s own channel (''Education Committee Meeting'', oEmbed-verified author ''CGA - Education Committee''); newer uploads are Oversight of Programs / Special Education working-group meetings (sub-bodies, skipped). Channel verified as the committee''s own: exact ''CGA - Education Committee'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. H uses the sheet''s CT convention (CommDocList.asp?comm_code=<code>&doc_type=ca as on the Energy and Technology row); code ''ed'' is the committee''s official abbreviation in CGA bill documents. No room evidence found for this committee. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ed&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive and Legislative Nominations
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=exn&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-executivelegislativeno4755
+      example: https://www.youtube.com/watch?v=ovHq0IE0gKw
+      captions: could not tell
+      access: open
+    note: 'Newest video on the committee''s own channel (''Executive and Legislative Nominations Public Hearing followed by a Committee Meeting'', oEmbed-verified author ''CGA - Executive & Legislative Nominations''). Channel verified as the committee''s own: exact ''CGA - Executive & Legislative Nominations'' name + official @cga- handle scheme matching the parent-verified Appropriations channel; cga.ct.gov was unreachable from this network so the committee-page link was not opened directly. H uses the sheet''s CT convention (CommDocList.asp?comm_code=<code>&doc_type=ca as on the Energy and Technology row); code ''exn'' appears in the committee''s official 2026 vote-tally filename (2026SJ-00035-R00EXN-CV13-TS.PDF). Room 1A per the 2026-03-03 CGA bulletin. Captions ''could not tell'' — inconsistent caption-track data across fetches.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=exn&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance, Revenue and Bonding
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/fin/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=fin
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC_YzYQ37ogO6vBD5izP6xmg
+      example: https://www.youtube.com/watch?v=SY9-uKY_H8I
+      captions: captions on the video
+      access: open
+    note: 'Official channel verified: cga.ct.gov/fin/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ytfin), which resolves to ''CGA - Finance, Revenue and Bonding Committee'' (UC_YzYQ37ogO6vBD5izP6xmg). Newest channel upload (2026-09-11) is a Payroll Tax Working Group meeting, not the committee itself; L is the newest video naming the committee. Room 2E per official CGA bulletin. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/fin/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Law
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/gl/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=gl
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCXxaol184RUhUij_8HnLPkg
+      example: https://www.youtube.com/watch?v=RAnxCENgHU4
+      captions: captions on the video
+      access: open
+    note: 'Official channel verified: cga.ct.gov/gl/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ytgl); channel is ''CGA - General Law Committee''. Newest uploads (Sept-Oct 2026) are AI Working Group meetings, not committee hearings; L is the newest video naming the committee itself. Room 1A per official GL public hearing agenda. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/gl/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Administration and Elections
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/gae/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=gae
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCzakPMlj0LigvokDrkgiDVw
+      example: https://www.youtube.com/watch?v=mlzigvjgTkc
+      captions: could not tell
+      access: open
+    note: 'Official channel verified: cga.ct.gov/gae/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ytgae); channel is ''CGA - Government & Administration and Elections''. Newest uploads (June-Oct 2026) are task force / advisory board meetings; L is the newest video naming the committee itself. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/gae/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/gos/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=gos
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCYcP99YVZFl6SRpj4CFnpEg
+      example: https://www.youtube.com/watch?v=G0rAok5hTjA
+      captions: captions on the video
+      access: open
+    note: 'Official channel verified: cga.ct.gov/gos/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ytgos); channel is ''CGA - Government Oversight Committee''. L is a Government Oversight forum with the Secretary of the State held 9/11 in Room 1D. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/gos/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education and Employment Advancement
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/hed/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=hed
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCjBk_HcyIQOXDF2DkMIwW8A
+      example: https://www.youtube.com/watch?v=NuZoDokvww0
+      captions: could not tell
+      access: open
+    note: 'Official channel verified: cga.ct.gov/hed/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ythed); channel is ''CGA - Higher Education & Employment Advancement''. Room 1E per official CGA bulletin. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/hed/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/hsg/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=hsg
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UC9zePm-4Bo2jiVbPK7dnR2Q
+      example: https://www.youtube.com/watch?v=PyhlcnxA30U
+      captions: captions on the video
+      access: open
+    note: 'Official channel verified: cga.ct.gov/hsg/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ythsg); channel is ''CGA - Housing Committee''. Room 2D per official CGA bulletin. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/hsg/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/hs/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=hs
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCQ9z8NNwMWD93A5mSPG3olQ
+      example: https://www.youtube.com/watch?v=-rAWwIPaxaM
+      captions: could not tell
+      access: open
+    note: 'Official channel verified: cga.ct.gov/hs/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/yths); channel is ''CGA - Human Services Committee''. Newer uploads are advisory-council/working-group meetings; L is the newest committee meeting naming the committee itself. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/hs/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Real Estate
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/ins/
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=ins
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCWGEqdQAy0I97ecZS9oHR6Q
+      example: https://www.youtube.com/watch?v=H1zXGFdSTxI
+      captions: could not tell
+      access: open
+    note: 'Official channel verified: cga.ct.gov/ins/ carries a ''Committee Youtube Channel'' icon link (https://cga.ct.gov/ytins); channel is ''CGA - Insurance and Real Estate Committee''. Newer uploads (Aug 2026) are working-group/informational sessions; L is the newest video naming the committee itself. No download button on YouTube watch pages.'
+    source: https://www.cga.ct.gov/ins/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Internship
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/isc/internship.asp
+    schedule: https://www.cga.ct.gov/asp/menu/CGACommCal.asp?comm_code=isc
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Internship Committee still exists: listed on the official CGA committees menu with its own page (https://www.cga.ct.gov/isc/internship.asp, LOB Room 5150). Unlike every other joint committee page, its page carries NO ''Committee Youtube Channel'' link — only Facebook/Instagram/LinkedIn icons — and no committee meeting videos were found anywhere; ''none found'' is honest. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.cga.ct.gov/isc/internship.asp
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=jud&doc_type=ca
+    schedule: https://cga.ct.gov/2026/JUDdata/pha/pdf/2026pha00402-R001000JUD-pha.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaZ1ujQWzOqbtQaQp7ZBxbA
+      example: https://www.youtube.com/watch?v=20Ie6XJBcQI
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Judiciary Committee Public Hearing Followed by a Committee Meeting - August 5, 2026 (4:19:58)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytjud redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=jud&doc_type=ca; find the Judiciary Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Judiciary Committee video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: Judiciary is active — 2026 public hearings 2/18, 2/20, 2/27, 3/2, 3/4, 3/9, 3/11, 4/2, 4/24 (latest: 4/24/2026 10:00 AM, Room 2E + Zoom, nominations/wrongful-incarceration award); committee meetings 4/17, 4/20 (Room 2E). CGA agendas state hearings are ''viewed via YouTube Live'' on the Judiciary Committee YouTube Channel. The channel handle is not locatable by text search (YouTube channel/video pages don''t expose URLs in text fetch; same situation as row 2453 E&T). ytjud; newest item overall was the Correction Advisory Committee (a separate body), so the newest Judiciary-committee video was used'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=jud&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Public Employees
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lab&doc_type=ca
+    schedule: https://www.cga.ct.gov/2026/bul/2026BUL00223-R00-BUL.HTM
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCUCXzOic28n4vbxY_a7iQMQ
+      example: https://www.youtube.com/watch?v=GOu6_uDBu5s
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Labor Committee Meeting 3/19 (6:55:48)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytlab redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lab&doc_type=ca; find the Labor and Public Employees Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Labor and Public Employees video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 public hearings 2/24 (2:00 PM, Room 2C + Zoom), 2/27, 3/3 (10:00 AM, Room 1D + Zoom); committee meeting 3/19 (9:00 AM, Room 1C, JF bills). CGA agendas state ''viewed via YouTube Live''. The channel handle is not locatable by text search (same situation as row 2453 E&T). ytlab; newest item overall was the Indoor Air Quality Working Group (a different body), so the newest Labor-committee video was used'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lab&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Management
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lm&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lm&doc_type=cm
+    video:
+      platform: YouTube
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-18: the Joint Committee on Legislative Management is not listed under ''CGA Live Streaming Feeds'' on cga.ct.gov, and its https://www.cga.ct.gov/ytlm redirect lands on ''CGA - Legislative Management Committee'' (youtube.com/channel/UC4IjfhI_K4eDbMpBAEIsxQA), which holds only 2 videos, both titled ''Elizabeth Conroy''s Zoom Meeting'' (streamed 7 months ago) - neither names the committee nor a hearing. No official channel or hearing video for this committee. Kept as none found. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lm&doc_type=ca; check whether the Joint Committee on Legislative Management has a YouTube channel / any posted video. Official name is ''Joint Committee on Legislative Management'' (CGS Sec. 2-71a; conducts the General Assembly''s business affairs — procedural). Its 2026 Meeting Minutes page states ''Documents are not available at this time'' (no 2026 meetings posted), so ''none found'' for L/M is the honest result if the browser likewise finds no channel/video. If a video is found, grab the single-hearing youtube.com/watch?v= URL, its date and captions/transcript status (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=lm&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Regulation Review
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=rr&doc_type=ca
+    schedule: https://cga.ct.gov/2026/bul/pdf/2026BUL00424-R00-BUL.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCMOWtnNOUDJ22IwrRkMc1tQ
+      example: https://www.youtube.com/watch?v=byfIYxcF2ts
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''September 22, 2026 LRRC Committee Meeting (29:32)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytrr redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=rr&doc_type=ca; find the Legislative Regulation Review Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Regulation Review video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 committee meetings 2/24 (11:00 AM), 3/24 (11:00 AM), 4/28 (latest, 10:00 AM), all in Room 1E + Zoom, all ''viewed via YouTube Live'' per CGA bulletins. The channel handle is not locatable by text search (same situation as row 2453 E&T). ytrr'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=rr&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ph&doc_type=ca
+    schedule: http://www.cga.ct.gov/2026/bul/pdf/2026BUL00320-R00-BUL.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCVar8mwBZBydf7-nD_beT3Q
+      example: https://www.youtube.com/watch?v=sZAA_4DVi9c
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Public Health Committee Meeting (1A) - Agenda Attached (1:41:09)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytph redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ph&doc_type=ca; find the Public Health Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Public Health video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 public hearing 2/18 (first of session, noon, Room 1D + Zoom); committee meetings 2/9 (noon, Room 1D), 3/23 (11:30 AM, Room 1D), 4/17 (latest, 3:00 PM, Room 1A, bills referred from floor). All ''viewed via YouTube Live'' per CGA agendas/bulletins. The channel handle is not locatable by text search (same situation as row 2453 E&T). ytph'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ph&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Security
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ps&doc_type=ca
+    schedule: https://www.cga.ct.gov/2026/bul/2026BUL00227-R00-BUL.HTM
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@cga-publicsafetyandsecurit2449
+      example: https://www.youtube.com/watch?v=LE40wF5geOM
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Public Safety Committee Meeting 3/17 (4:07:13)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytps redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ps&doc_type=ca; find the Public Safety and Security Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Public Safety and Security video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 public hearing 2/27 (subjects: firefighter/police recruitment and retention, DESPP recommendations, fire marshal qualifications, police patrol vehicle definition). CGA notices state ''viewed via YouTube Live''. The channel handle is not locatable by text search (same situation as row 2453 E&T). ytps; newest item overall was the Commission on Fire Prevention & Control (a different commission), so the newest committee video was used'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=ps&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=tra&doc_type=ca
+    schedule: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=tra&doc_type=cm
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCsDNKeCbBJrEq2kSCFEncoQ
+      example: https://www.youtube.com/watch?v=Esv_i0SXFb0
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Transportation JF Meeting 3/16 (5:33:56)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the yttra redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=tra&doc_type=ca; find the Transportation Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Transportation video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 public hearing 2/23 (10:00 AM, Room 2B + Zoom; SB 237 public transportation incl. rail/bus expansion); committee meeting 2/13 (10:00 AM). Hearings ''viewed via YouTube Live'' per CGA notices. The channel handle is not locatable by text search (same situation as row 2453 E&T). yttra'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=tra&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans' and Military Affairs
+    still_meets: 'yes'
+    url: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=va&doc_type=ca
+    schedule: https://www.cga.ct.gov/2026/VAdata/pha/pdf/2026pha00224-R001530VA-pha.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCirvHxKSiEy8yrE8CwtwoXQ
+      example: https://www.youtube.com/watch?v=H99RkhboVXY
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''VMA Committee Meeting (2:48:26)'' - found on the committee''s official ''CGA - <Committee>'' YouTube channel (linked under ''CGA Live Streaming Feeds'' on cga.ct.gov via the ytva redirect); opened on its watch page, player loaded with full duration, title names the CT committee. open https://www.cga.ct.gov/asp/menu/broadcastmedia.asp (under the ''CGA Live Streaming Feeds'' heading — lists every committee''s official YouTube channel) or the committee page https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=va&doc_type=ca; find the Veterans'' and Military Affairs Committee''s CURRENT YouTube channel link; open the channel''s Videos tab (newest first); grab the single-hearing youtube.com/watch?v= URL of the newest Veterans'' and Military Affairs video (titles look like ''3/12 Appropriations Committee Public Hearing'' on the working example https://www.youtube.com/@cga-appropriationscommitte4722); record its date and captions/transcript status. Context: active — 2026 informational forum 2/10 (11:00 AM, Room 1B, Troops to Trades); public hearings 2/24 (3:30 PM, Room 2B + Zoom) and 3/3 (latest, 1:00 PM, Room 1C + Zoom). All ''viewed via YouTube Live'' per CGA agendas. The channel handle is not locatable by text search (same situation as row 2453 E&T). ytva'
+    source: https://www.cga.ct.gov/asp/menu/CommDocList.asp?comm_code=va&doc_type=ca
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@cga-appropriationscommitte4722
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.cga.ct.gov/
+  schedule: https://www.cga.ct.gov/asp/CGABulletin/Bulletin.asp
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@cga-appropriationscommitte4722
+    example: https://www.youtube.com/watch?v=AEQDHZ7n-dE
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://ct-n.com/daily_schedule.asp?date=5%2F6%2F2026
+    example: https://ct-n.com/ctnplayer.asp?odID=26462
+    status: found
+  organized: one recording per hearing
+  find_one: 'Each CT committee streams on its own YouTube channel (e.g. Appropriations: https://www.youtube.com/@cga-appropriationscommitte4722), listed newest-first with titles like ''3/20 Appropriations Committee Public Hearing''. Floor sessions air on CT-N, one player page per proceeding (pattern ct-n.com/ctnplayer.asp?odID=NNNNN). E.g. Senate May 6th Closing Day session: https://ct-n.com/ctnplayer.asp?odID=26462; Appropriations 2/10/2026 hearing on CT-N: https://ct-n.com/ctnplayer.asp?odID=25908.'
+  youtube: https://www.youtube.com/@cga-appropriationscommitte4722
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2026-02-10'
+  live: https://ct-n.com/
+  access: open
+  note: 'Senate floor session verified by opening CT-N''s player page: ''Connecticut State Senate May 6th Closing Day Session'', Recorded On: 5/6/2026, 9h27m, caption toggle present, ''Download Request'' and ''Share Video'' offered, bill-by-bill log (incl. HB 5001 no-excuse absentee voting passed with amendments). P is CT-N (the Connecticut Network), the legislature-linked state public-affairs TV channel. CT committees are joint standing committees, so the same Appropriations YouTube channel serves both the House and Senate rows. CT-N on-demand video library: https://ct-n.com/ondemand.asp?ID=13862.'
+  source: https://ct-n.com/daily_schedule.asp?date=5%2F6%2F2026
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Utilities Regulatory Authority (PURA), within DEEP
+  kind: utility commission
+  url: https://portal.ct.gov/pura
+  holds_meetings: 'yes'
+  calendar: https://www.dpuc.state.ct.us/dockcurr.nsf/XP_PURA_CalendarEvents.xsp
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@ConnecticutPURA/videos
+    example: https://www.youtube.com/watch?v=QyXA8suIvNM
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@ConnecticutPURA/videos
+    example: https://www.youtube.com/watch?v=uW0zIiU1-ug
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@ConnecticutPURA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC4_wlU5SlVXw1Q9XlD4DSzQ
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2021'
+  live: https://www.youtube.com/@ConnecticutPURA
+  access: open
+  note: 'Channel is current: newest regular meeting 2026-10-14, newest hearing 2026-10-10 (Docket 26-06-07, NetSpeed change-of-control evidentiary hearing). ~160 videos total. Written transcripts are filed in each case docket (the docket info page lists Transcripts as a filed-document category). Meetings are live-streamed on the channel per the agendas. recordings_back_to is 2021: YouTube shows relative dates only for old uploads (oldest labeled ''5 years ago''); channel joined 2020-12-07.'
+  source: https://www.youtube.com/@ConnecticutPURA
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: lawmakers
+  name: Connecticut Legislator Database (data.ct.gov)
+  kind: official API
+  carries: Current legislators with district, party, office code and home address as JSON through Socrata, updated daily.
+  url: https://data.ct.gov/
+  example: https://data.ct.gov/resource/rgw6-bpst.json?$limit=5
+  kept_up: Updated 2026-10-14.
+  note: 2026-10-14 GET /resource/rgw6-bpst.json 200 JSON.
+  source: https://data.ct.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Connecticut eRegulations portal (Secretary of the State)
+  kind: none found (official web pages only)
+  carries: Regulations of Connecticut State Agencies in a JavaScript portal; no download, API or feed found.
+  url: https://eregulations.ct.gov/eRegsPortal/
+  example: https://eregulations.ct.gov/eRegsPortal/
+  kept_up: Answered 200 with a script page on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://eregulations.ct.gov/eRegsPortal/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: CT eRegulations System (Secretary of the State) JSON lists
+  kind: undocumented JSON on an official site
+  carries: JSON list of every proposed regulation not yet final (agency, tracking number, status, dates, comment period) and a second list for emergency regulations. Each record's history is JSON at Search/getRMRHistory?trackingNumber=. Notices are PDFs.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: eregulations.ct.gov: no robots.txt (HTTP 404).'
+  url: https://eregulations.ct.gov/eRegsPortal/Browse/ProposedRegulations
+  example: https://eregulations.ct.gov/eRegsPortal/Browse/getProposedRegulations
+  kept_up: List returned records with 2026 dates
+  note: 2026-10-14 plain Python GET https://eregulations.ct.gov/eRegsPortal/Browse/ProposedRegulations returned 200 (23967 bytes). GET of the list returned 200 application/json, 46 KB.
+  source: https://eregulations.ct.gov/eRegsPortal/Browse/ProposedRegulations
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Connecticut General Statutes (Office of Legislative Research / Legislative Commissioners), one HTML page per title and chapter
+  kind: none found (official web pages only)
+  carries: Statutes revised to January 1, 2026 with a 2026 Supplement; titles page lists about 55 titles with chapter pages beneath.
+  url: https://www.cga.ct.gov/current/pub/titles.htm
+  example: https://www.cga.ct.gov/current/pub/title_16.htm
+  kept_up: Title 16 page Last-Modified 2025-01-31; the 2026 supplement lives under /2026/sup/.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 10239 bytes, Last-Modified Fri, 31 Jan 2025 21:37:02 GMT); Python needed the Windows certificate store (default requests bundle fails TLS because the server omits its intermediate certificate)
+  source: https://www.cga.ct.gov/current/pub/titles.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: CT PURA docket databases (Lotus Domino views as XML)
+  kind: undocumented JSON on an official site
+  carries: 'Domino''s ReadViewEntries command returns the same rows as XML: filings added in the last 14 days (docket number, title, utility type), notices and decisions of the last 30 days, and active dockets by type and year.'
+  terms: 'Public record; no license found. The site''s robots.txt asks programs to stay out; government affairs decided on 6 Oct 2026 that the team may read it politely (per the reader notes). Robots check 14 Oct 2026: portal.ct.gov: robots.txt allows this path; www.dpuc.state.ct.us: robots.txt disallows this path for all agents.'
+  url: https://portal.ct.gov/pura/docket/docketed-and-undocket-databases
+  example: https://www.dpuc.state.ct.us/dockcurr.nsf/e59368b7c12f537e852573ee005bff7f?ReadViewEntries&Count=3
+  kept_up: Returned dockets numbered 26-10-05 (October 2026)
+  note: 2026-10-14 plain Python GET https://portal.ct.gov/pura/docket/docketed-and-undocket-databases returned 200 (38921 bytes). GET of the view above returned 200 text/xml with 3 entries.
+  source: https://portal.ct.gov/pura/docket/docketed-and-undocket-databases
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

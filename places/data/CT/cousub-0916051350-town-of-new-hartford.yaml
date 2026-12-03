@@ -1,0 +1,38 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0916051350
+name: Town of New Hartford
+kind: town
+state: CT
+county_id: us-ct/county-09160
+census:
+  geoid: 0916051350
+  cog_id: '161481'
+  gnis: '00213470'
+  census_name: New Hartford town
+  cog_name: TOWN OF NEW HARTFORD
+  funcstat: A
+  population: 6748
+  population_year: 2025
+  lat: 41.841053
+  lon: -72.998664
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.town.newhartford.ct.us
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

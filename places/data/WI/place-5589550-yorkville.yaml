@@ -1,0 +1,46 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-wi/place-5589550
+name: Yorkville
+kind: village
+state: WI
+county_id: us-wi/county-55101
+census:
+  geoid: '5589550'
+  cog_id: '248439'
+  gnis: 02791521
+  census_name: Yorkville village
+  cog_name: VILLAGE OF YORKVILLE
+  lsad: '47'
+  funcstat: A
+  population: 3253
+  population_year: 2025
+  lat: 42.720098
+  lon: -88.001389
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://villageofyorkville.com/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://villageofyorkville.com/government/meetings-agendas-and-minutes/
+  platform: own site
+  access: open
+  source: https://villageofyorkville.com/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

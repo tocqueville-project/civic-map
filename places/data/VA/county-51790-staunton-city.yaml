@@ -1,0 +1,24 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-va/county-51790
+name: Staunton city
+kind: county
+state: VA
+county_id:
+has_government: false
+governed_by: us-va/place-5175216
+census:
+  geoid: '51790'
+  cog_id:
+  gnis: 01789075
+  census_name: Staunton city
+  population: 26801
+  population_year: 2025
+  lat: 38.157978
+  lon: -79.061876
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+notes:
+- This county has no separate county government; the government recorded in us-va/place-5175216 governs it. Fill in that file instead.
+updated: '2026-11-12'

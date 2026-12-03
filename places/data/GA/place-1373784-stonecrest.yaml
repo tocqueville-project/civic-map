@@ -1,0 +1,53 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ga/place-1373784
+name: Stonecrest
+kind: city
+state: GA
+county_id: us-ga/county-13089
+census:
+  geoid: '1373784'
+  cog_id: '247151'
+  gnis: 02786721
+  census_name: Stonecrest city
+  cog_name: CITY OF STONECREST
+  lsad: '25'
+  funcstat: A
+  population: 61337
+  population_year: 2025
+  lat: 33.680667
+  lon: -84.14525
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.stonecrestga.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://www.stonecrestga.gov/240/City-Meetings
+  platform: own site
+  access: open
+  source: https://www.stonecrestga.gov/240/City-Meetings
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video:
+  url: https://www.youtube.com/channel/UCp3rYzHzhZvd9Y7Ruf1O6kg
+  platform: YouTube
+  status: found
+  source: https://www.stonecrestga.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

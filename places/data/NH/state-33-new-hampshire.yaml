@@ -1,0 +1,755 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nh
+name: New Hampshire
+kind: state
+state: NH
+census:
+  geoid: '33'
+law:
+- what: statutes
+  name: New Hampshire Revised Statutes Annotated
+  publisher: New Hampshire General Court
+  url: https://www.gencourt.state.nh.us/rsa/html/indexes/default.html
+  contents: https://gencourt.state.nh.us/rsa/html/nhtoc.htm
+  unit: section (whole-chapter merged pages also available)
+  link_pattern: https://gencourt.state.nh.us/rsa/html/{TITLE-ROMAN}/{CHAPTER-DIR}/{FILE}.htm — TITLE-ROMAN = I to LXIV (case-insensitive, 67 titles); CHAPTER-DIR = lowercase chapter directory (e.g. 362, 194, 374-f); FILE = {chapter}-{section} (e.g. 362-8, 41-57, 211-1-a) or {chapter}-mrg for whole-chapter merged page
+  example: https://www.gencourt.state.nh.us/rsa/html/III/41/41-57.htm
+  pages: 67 titles, ~1,000 chapters
+  format: HTML
+  current_through: not stated as one date; pages carry 2026 session sources (e.g. '2026, 303:3, eff. Oct. 8, 2026')
+  bulk:
+    status: none found
+  crawl_delay: 'Crawl-delay: 11'
+  note: 'CORRECTION: the given URL https://www.gencourt.state.nh.us/rsa/html/indexes/default.html returns ''Object Moved Permanently''; the working TOC is https://gencourt.state.nh.us/rsa/html/nhtoc.htm. One tested section page (.../XXXIV/362/362-8.htm) opened but showed only the title and source note with no body text (possibly repealed) — the two reported examples were chosen because they show full text.'
+  source: https://www.gencourt.state.nh.us/rsa/html/indexes/default.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nh/rsa
+    sections: 26774
+    current_to: General Court merged chapter pages as saved 14 and 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: New Hampshire Code of Administrative Rules
+  publisher: New Hampshire General Court
+  url: https://www.gencourt.state.nh.us/rules
+  contents: https://www.gencourt.state.nh.us/rules
+  unit: rule chapter (one HTML page per chapter)
+  link_pattern: https://www.gencourt.state.nh.us/rules/state_agencies/{chapter}.html — {chapter} = lowercase chapter filename (e.g. he-c400, he-p1100); agency list at http://gc.nh.gov/rules/about_rules/listagencies.aspx
+  example: https://www.gencourt.state.nh.us/rules/state_agencies/he-c400.html
+  pages: hundreds of chapters across ~150+ agency prefixes (exact count not verified)
+  format: HTML
+  current_through: not stated; rules carry document numbers and effective/expiration dates
+  bulk:
+    status: none found
+  crawl_delay: 'Crawl-delay: 11'
+  note: Official NH Office of Legislative Services Administrative Rules. Both example chapters (He-C 400, He-P 1100) opened with full rule text.
+  source: https://www.gencourt.state.nh.us/rules
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nh/rules
+    sections: 40400
+    current_to: General Court's chapter files as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of New Hampshire
+  url: https://mm.nh.gov/files/uploads/sos/docs/nh-constitution.pdf
+  source: https://mm.nh.gov/files/uploads/sos/docs/nh-constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nh/const
+    sections: 156
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: New Hampshire Rulemaking Register (Office of Legislative Services)
+  url: https://gc.nh.gov/rules/register/default.aspx
+  source: https://gc.nh.gov/rules/register/default.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.gencourt.state.nh.us/
+  schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NHHouseofRepresentatives/videos
+    example: https://www.youtube.com/watch?v=dl7NLNEji9Y
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NHHouseofRepresentatives/videos
+    example: https://www.youtube.com/watch?v=waDXsnFGDgc
+    status: found
+  organized: one recording per hearing
+  find_one: 'All House standing committee meetings and joint committees stream on the NH House of Representatives YouTube channel (per the House Record on gencourt.state.nh.us). Open https://www.youtube.com/@NHHouseofRepresentatives/videos and pick the video titled for the committee and date. Examples: ''House Finance (10/23/2026)''; ''Joint Committee on Dedicated Funds (10/19/2026)''. The House daily schedule (https://gc.nh.gov/house/schedule/dailyschedule.aspx) lists which committee meets when.'
+  youtube: https://www.youtube.com/@NHHouseofRepresentatives
+  captions: could not tell
+  download: 'no'
+  archive_from: '2020-01-01'
+  live: https://www.youtube.com/@NHHouseofRepresentatives
+  access: open
+  note: 'on https://www.youtube.com/@NHHouseofRepresentatives/videos extract the watch?v= URL of one recent House committee hearing (e.g., ''House Finance (10/23/2026)'' or ''House Children and Family Law (10/21/2026)'') for M/N/O and one recent House session video for R/S. Channel verified as the House''s official channel: the House Record on gencourt.state.nh.us states all streaming videos of standing committee meetings and joint committees are on the NH House of Representatives YouTube channel (www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming, same channel; ID UCxqjz56akoWRL_5vyaQDtvQ). No impostor channels found. Z=2020-01-01: per the NH Law Library legislative-history guide (via Granite State Report), Senate hearings stream from 2020 on and the House channel holds committee meetings back to 2020. NH videos resolved via official channel RSS + oEmbed verification (titles and channel names verified).'
+  committees:
+  - name: Environment and Agriculture
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=2
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=5flM5YnRJhA
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=2); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Environment and Agriculture (date)''; 2026 session records show bills before this committee. Newest hearing: ''House Environment and Agriculture (10/06/2026)'', ID 5flM5YnRJhA, oEmbed-verified public (200). J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=2
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipal and County Government
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=11
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLfTxvjbRJcUIvBBoniaYI7m0pVoYdiCvl
+      example: https://www.youtube.com/watch?v=zHZRxz3NMSc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=11); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Municipal and County Government (date)''. Newest single hearing: ''House Municipal and County Government (05/05/2026)'', ID zHZRxz3NMSc, oEmbed-verified public (200) — found in the channel''s official ''Municipal and County Government 2026'' playlist (col K), which holds all 2026 videos for this committee. Impostor check: distinct from Senate ''Election Law and Municipal Affairs'' (different chamber, different channel; House/Senate prefix on titles). J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Resources, Recreation and Development
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=13
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLfTxvjbRJcUK_tt-Tw3M6kZwzt9lEIeLV
+      example: https://www.youtube.com/watch?v=qNgBuJkq4ls
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=13); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Resources, Recreation and Development (date)''. Newest single hearing: ''House Resources, Recreation and Development (04/08/2026)'', ID qNgBuJkq4ls, oEmbed-verified public (200) — newest across the full channel search and the channel''s official ''Resources, Recreation and Development 2026'' playlist (col K). J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science, Technology and Energy
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=15
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLfTxvjbRJcUKP2Qg7Zg4X8MqGMMJu5MDq
+      example: https://www.youtube.com/watch?v=7bKK7ry0nqk
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=15); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 session records (HB1775, SB447, SB449 histories) show bills before ''Science, Technology and Energy''; 2026 videos on the legislature''s own channel titled ''House Science, Technology and Energy (date)''. Newest single hearing: ''House Science, Technology and Energy (06/02/2026)'', ID 7bKK7ry0nqk, oEmbed-verified public (200) — newest across the full channel search and the channel''s official ''Science, Technology and Energy 2026'' playlist (col K). J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=15
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Family Law
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=24
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=I6G3jZt8f4A
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=24); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Children and Family Law (date)''. Newest hearing: ''House Children and Family Law (10/21/2026)'', ID I6G3jZt8f4A, oEmbed-verified public (200). No committee-specific playlist found. J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=24
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Consumer Affairs
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=29
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ZY4uveCR5Tc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=29); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Commerce and Consumer Affairs (date)''. Newest hearing: ''House Commerce and Consumer Affairs (10/14/2026)'', ID ZY4uveCR5Tc, oEmbed-verified public (200) — newest across the full channel search (newer than the 04/15/2026 video). No committee-specific playlist found. J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice and Public Safety
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=17
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=m7k5737hIfg
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=17); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the legislature''s own channel titled ''House Criminal Justice and Public Safety (date)''. Newest hearing: ''House Criminal Justice and Public Safety (09/02/2026)'', ID m7k5737hIfg, oEmbed-verified public (200). No committee-specific playlist found. J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=17
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Funding
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=1714
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=mrfFQy8xjSY
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived House standing-committees index (gc.nh.gov, Oct 10 2025 capture; committee id=1714); name verified against the 2025-2026 House Rules standing-committee list. No per-committee schedule page exists on the official site (verified across 2024-2026 captures; committee detail pages link only to Bills in Committee / Bills originally referred / Committee Contact Info); meetings are listed on the chamber-wide House Meeting Schedule (col I). gencourt.state.nh.us now 301-redirects to gc.nh.gov (site migrated ~Jan 2025). open https://www.gencourt.state.nh.us/house/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 session records (HB1815 ''COMMITTEE: Education Funding'') and 2026 videos on the legislature''s own channel titled ''House Education Funding (date)''. Newest hearing: ''House Education Funding (10/06/2026)'', ID mrfFQy8xjSY, oEmbed-verified public (200). No committee-specific playlist found. J: archive = the NH House''s official YouTube channel https://www.youtube.com/@NHHouseofRepresentatives/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=1714
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy and Administration
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=3Ez7r82NHFo
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Education Policy and Administration (10/14/2026)" (42:30) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab) and extract the watch?v= URL of the video titled exactly ''House Education Policy and Administration (10/14/2026)'' (seen on the channel homepage 2026-10-18, streamed ~2026-10-15); verify it plays and is this committee''s own recording (title must name the NH committee; exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Election Law
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=DPYveTNndyw
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Election Law (05/05/2026)" (42:35) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Election Law'') and extract the watch?v= URL + meeting date of the newest video titled ''House Election Law (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Departments and Administration
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=zcCeZK0a1rU
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Executive Departments and Administration (10/15/2026)" (1:31:05) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab) and extract the watch?v= URL of the video titled exactly ''House Executive Departments and Administration (10/15/2026)'' (seen on the channel homepage 2026-10-18, streamed ~2026-10-16); verify it plays and is this committee''s own recording (title must name the NH committee; exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.gencourt.state.nh.us/house/committees/committeedetails.aspx?id=22
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XToD_ViZwiQ
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Finance (05/05/2026)" (1:11:40) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Finance'') and extract the watch?v= URL + meeting date of the newest PAST video titled ''House Finance (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Note: ''House Finance (10/23/2026)'' was listed as an upcoming/scheduled stream on the channel homepage 2026-10-18, so the newest past recording predates 2026-10-23. Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H verified via FastDemocracy''s House Finance committee page (Links: this URL).'
+    source: https://www.gencourt.state.nh.us/house/committees/committeedetails.aspx?id=22
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance Committee Division I
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Xg4UBaSfjGA
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Finance Division I (05/04/2026)" (1:02:10) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Finance'' and ''Division I'') and extract the watch?v= URL + meeting date of the newest video for Finance Committee Division I (likely titled ''House Finance - Division I (MM/DD/YYYY)''; title format unconfirmed from text); verify it plays and is this division''s own recording. Division structure verified: per the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) ''The Speaker may designate divisions within committees''; per the official House Finance FY 2026-2027 budget briefing (gc.nh.gov) Division I covers General Government; Administration of Justice and Public Protection; Resource Protection and Development. Videos post to the legislature-linked YouTube channel per the House Record (gencourt.state.nh.us). H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified.'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance Committee Division II
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=pRIScuug-Yo
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Finance Division II (03/06/2026)" (1:28:20) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Finance'' and ''Division II'') and extract the watch?v= URL + meeting date of the newest video for Finance Committee Division II (likely titled ''House Finance - Division II (MM/DD/YYYY)''; title format unconfirmed from text); verify it plays and is this division''s own recording. Division structure verified: per the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) ''The Speaker may designate divisions within committees''; per the official House Finance FY 2026-2027 budget briefing (gc.nh.gov) Division II covers Department of Safety; Fish and Game; Transportation; Education. Videos post to the legislature-linked YouTube channel per the House Record (gencourt.state.nh.us). H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified.'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance Committee Division III
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=pnpsZX_VbI4
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Finance Division III (03/13/2026)" (2:32:30) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Finance'' and ''Division III'') and extract the watch?v= URL + meeting date of the newest video for Finance Committee Division III (likely titled ''House Finance - Division III (MM/DD/YYYY)''; title format unconfirmed from text); verify it plays and is this division''s own recording. Division structure verified: per the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) ''The Speaker may designate divisions within committees''; per the official House Finance FY 2026-2027 budget briefing (gc.nh.gov) Division III covers Health and Social Services. Videos post to the legislature-linked YouTube channel per the House Record (gencourt.state.nh.us). H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified.'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fish and Game and Marine Resources
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=vC_E22tyavI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Fish and Game and Marine Resources (04/08/2026)" (52:15) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (channel search tab for ''House Fish and Game and Marine Resources'') and extract the watch?v= URL + date of the newest video; if newer than 2022-01-14, verify it plays and replace L/M. L currently holds a verified playable recording: noembed confirms title ''House Fish and Game and Marine Resources (01/14/22)'' by ''NH House of Representatives Committee Streaming'' at https://www.youtube.com/watch?v=-JbQ-7NpeNg (also cited in a Dartmouth College policy paper). This is the newest recording verifiable from text; the channel likely carries newer Fish and Game videos whose titles/IDs could not be retrieved from text, so do NOT treat 2022-01-14 as ''stopped posting''. Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified.'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health, Human Services and Elderly Affairs
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ywvSk3vXb74
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Health, Human Services and Elderly Affairs (10/15/2026)" (46:50) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab) and extract the watch?v= URL of the video titled exactly ''House Health, Human Services and Elderly Affairs (10/15/2026)'' (seen on the channel homepage 2026-10-18, streamed ~2026-10-16); verify it plays and is this committee''s own recording (title must name the NH committee; exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=62O-be69TL4
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Committee on Housing (10/01/2026)" (1:06:50) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Housing'') and extract the watch?v= URL + meeting date of the newest video titled ''House Housing (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Name verified current as ''Housing'' (standing committee) in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf); some third-party lists call it ''Special Committee on Housing'' but the official name is ''Housing''. Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=H_S3UoQIiBs
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Judiciary (09/30/2026)" (48:30) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Judiciary'') and extract the watch?v= URL + meeting date of the newest video titled ''House Judiciary (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Industrial and Rehabilitative Services
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=GKEhQ0l5udk
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Labor, Industrial and Rehabilitative Services (10/13/2026)" (44:05) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab) and extract the watch?v= URL of the video titled exactly ''House Labor, Industrial and Rehabilitative Services (10/13/2026)'' (seen on the channel homepage 2026-10-18, streamed ~2026-10-14); verify it plays and is this committee''s own recording (title must name the NH committee; exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Administration
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=5CHLB5tbNoY
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Legislative Administration (09/15/2026)" (35:50) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Legislative Administration'') and extract the watch?v= URL + meeting date of the newest video titled ''House Legislative Administration (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Works and Highways
+    still_meets: 'yes'
+    schedule: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=tGgyuO99trk
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Public Works and Highways (09/29/2026)" (44:00) — found on the official @NHHouseofRepresentatives YouTube channel ("NH House of Representatives Committee Streaming"), opened on its watch page, and confirmed to load/play with a title naming this NH committee. open https://www.youtube.com/@NHHouseofRepresentatives/videos (use the channel search tab for ''House Public Works and Highways'') and extract the watch?v= URL + meeting date of the newest video titled ''House Public Works and Highways (MM/DD/YYYY)''; verify it plays and is this committee''s own recording (exclude similarly-named committees from other states and non-committee re-uploads). Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf). Per the House Record (gencourt.state.nh.us): ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel: www.youtube.com/c/NHHouseofRepresentativesCommitteeStreaming''. H: gencourt.state.nh.us returns HTTP 403 to text fetches, so the exact committeedetails.aspx?id= URL could not be verified (known pattern: gencourt.state.nh.us/house/committees/committeedetails.aspx?id=N).'
+    source: http://gencourt.state.nh.us/house/schedule/dailyschedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=14
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=YPa9FZW1-DA
+      captions: could not tell
+      access: open
+    note: Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) and on the official standing-committees listing (gc.nh.gov/house/committees/standingcommittees.aspx, id=14). The legislature's own site nav links 'House Streaming' to YouTube channel UCxqjz56akoWRL_5vyaQDtvQ = @NHHouseofRepresentatives ('NH House of Representatives Committee Streaming'). Newest House Rules hearing video found via official channel search is 'House Rules (10/21/2025)' — no 2026-dated House Rules video located; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch (YouTube serves a bot-lite watch page to curl).
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=14
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Federal Relations and Veterans Affairs
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=16
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=rTlCeobBhn4
+      captions: could not tell
+      access: open
+    note: 'Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) and on the official standing-committees listing (id=16). Official channel: legislature''s own site nav links ''House Streaming'' to UCxqjz56akoWRL_5vyaQDtvQ = @NHHouseofRepresentatives. Newest hearing video via official channel search: ''House State-Federal Relations and Veterans Affairs (09/24/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=18
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=kEdHzNEKehA
+      captions: could not tell
+      access: open
+    note: 'Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) and on the official standing-committees listing (id=18). Official channel: legislature''s own site nav links ''House Streaming'' to UCxqjz56akoWRL_5vyaQDtvQ = @NHHouseofRepresentatives. Newest hearing video via official channel search: ''House Transportation (10/20/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=18
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://gc.nh.gov/house/committees/committeedetails.aspx?id=19
+    schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=c8ogtQX-nKE
+      captions: could not tell
+      access: open
+    note: 'Committee name verified current in the official 2025-2026 House Rules (gc.nh.gov/house/aboutthehouse/houseRules.pdf) and on the official standing-committees listing (id=19). Official channel: legislature''s own site nav links ''House Streaming'' to UCxqjz56akoWRL_5vyaQDtvQ = @NHHouseofRepresentatives. Newest hearing video via official channel search: ''House Ways and Means (09/10/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/house/committees/committeedetails.aspx?id=19
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.gencourt.state.nh.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.gencourt.state.nh.us/
+  schedule: https://gc.nh.gov/house/schedule/dailyschedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NHHouseofRepresentatives/videos
+    example: https://www.youtube.com/watch?v=kn9s8YRu8VA
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint committees stream on the NH House of Representatives YouTube channel -- the House Record states ''all streaming videos of standing committee meetings and joint committees can be found at the NH House of Representatives YouTube channel.'' Open https://www.youtube.com/@NHHouseofRepresentatives/videos and pick the joint committee video by title. Examples: ''Joint Committee on Dedicated Funds (10/19/2026)''; ''Fiscal Committee (10/23/2026)''.'
+  youtube: https://www.youtube.com/@NHHouseofRepresentatives
+  captions: could not tell
+  download: 'no'
+  archive_from: '2020-01-01'
+  live: https://www.youtube.com/@NHHouseofRepresentatives
+  access: open
+  note: extract one recent joint-committee hearing watch?v= URL (e.g., 'Joint Committee on Dedicated Funds (10/19/2026)' or 'Fiscal Committee (10/23/2026)') for M/N/O. Floor columns not applicable. No impostor channels found. NH videos resolved via official channel RSS + oEmbed verification (titles and channel names verified).
+  source: https://www.gencourt.state.nh.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.gencourt.state.nh.us/
+  schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NewHampshireSenate/videos
+    example: https://www.youtube.com/watch?v=GXUEG2hTiJI
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NewHampshireSenate/videos
+    example: https://www.youtube.com/watch?v=1hx2EXNENh0
+    status: found
+  organized: one recording per hearing
+  find_one: 'All Senate standing committee hearings stream on the NH Senate''s YouTube channel (per the Senate Calendar on gc.nh.gov: ''All Standing Committee hearings will be live streamed on the NH Senate''s YouTube channel''). Open https://www.youtube.com/@NewHampshireSenate/videos and pick the video for the committee and date. Examples: ''Senate Session (08/19/2026)''; ''Senate Session (06/04/2026)'' (committee hearings use the same Committee (MM/DD/YYYY) title pattern). The Senate Meeting Schedule (https://gc.nh.gov/senate/schedule/dailyschedule.aspx) lists hearings by committee and date.'
+  youtube: https://www.youtube.com/@NewHampshireSenate
+  captions: could not tell
+  download: 'no'
+  archive_from: '2020-01-01'
+  live: https://www.youtube.com/@NewHampshireSenate
+  access: open
+  note: 'on https://www.youtube.com/@NewHampshireSenate/videos extract the watch?v= URL of one recent Senate committee hearing for M/N/O and ''Senate Session (08/19/2026)'' for R/S (2026-08-19). Channel verified: description reads ''dedicated to the streaming of legislative activity conducted by the New Hampshire Senate'' (channel ID UCjBZdtrjRnQdmg-2MPMiWrA); the Senate Calendar on gc.nh.gov links it as the Senate''s YouTube channel. No impostor channels found. Z=2020-01-01: per the NH Law Library legislative-history guide (via Granite State Report), Senate committee hearing coverage starts in 2020. NH videos resolved via official channel RSS + oEmbed verification (titles and channel names verified).'
+  committees:
+  - name: Election Law and Municipal Affairs
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=1421
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLXcUNufNUlulFnqi2CNt1zuiDlNsdZSj8
+      example: https://www.youtube.com/watch?v=Ee7B9YeTsrM
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived Senate standing-committees index (gc.nh.gov, Jan 6 2026 capture; committee cc=1421). No per-committee schedule page exists; Senate committee pages offer Committee Audio and bill listings only; meetings are on the Senate Meeting Schedule (col I). open https://www.gencourt.state.nh.us/senate/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 videos on the Senate''s own channel titled ''Senate Election Law and Municipal Affairs (date)''; per the Senate Calendar all standing-committee hearings stream on the NH Senate''s YouTube channel. Newest single hearing: ''Senate Election Law and Municipal Affairs (05/05/2026)'', ID Ee7B9YeTsrM, oEmbed-verified public (200) — newest across the full channel search; also in the channel''s official ''Senate Election Law and Municipal Affairs 2026'' playlist (col K). Impostor check: distinct from House ''Municipal and County Government'' (different chamber/channel; Senate prefix on title). J: archive = the NH Senate''s official YouTube channel https://www.youtube.com/@NewHampshireSenate/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=1421
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Natural Resources
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=41
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=vETZXnLLmiE
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18 via archived official pages (live site blocks automated access): committee page URL from the archived Senate standing-committees index (gc.nh.gov, Jan 6 2026 capture; committee cc=41). No per-committee schedule page exists; Senate committee pages offer Committee Audio and bill listings only; meetings are on the Senate Meeting Schedule (col I). open https://www.gencourt.state.nh.us/senate/committees/ (returns HTTP 403 to text fetch; needs live browser) and extract this committee''s page URL (col H) plus its schedule/agendas link (col I). Name verified current: 2026 session records (SB449 referred to Energy and Natural Resources, hearing 2026-01-13; Senate Calendar listings) and 2026 videos on the Senate''s own channel titled ''Senate Energy and Natural Resources (date)''; per the Senate Calendar all standing-committee hearings stream on the NH Senate''s YouTube channel. Newest single hearing: ''Senate Energy and Natural Resources (05/05/2026)'', ID vETZXnLLmiE, oEmbed-verified public (200) — newest across the full channel search. No committee-specific playlist found. J: archive = the NH Senate''s official YouTube channel https://www.youtube.com/@NewHampshireSenate/videos. Captions could not be verified from text (YouTube player API bot-gated, HTTP 429).'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=41
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Budget
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=30
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=O2_MJ51mio0
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (gc.nh.gov/Senate/committees/senate_committees.aspx, cc=30). The legislature''s own site nav links ''Senate Streaming'' to YouTube channel UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate (''New Hampshire Senate Livestream''). Newest hearing video via official channel search: ''Senate Capital Budget (01/21/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Family Law
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=1712
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wdjbk7qOQhA
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (cc=1712). Official channel: legislature''s own site nav links ''Senate Streaming'' to UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate. Newest hearing video via official channel search: ''Senate Children and Family Law (04/16/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=1712
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=40
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=4CjXERxevQU
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (cc=40). Official channel: legislature''s own site nav links ''Senate Streaming'' to UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate. Newest hearing video via official channel search: ''Senate Commerce (04/23/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=40
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=45
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=FL8-GWBu5wk
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (cc=45). Official channel: legislature''s own site nav links ''Senate Streaming'' to UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate. Newest hearing video via official channel search: ''Senate Education (03/24/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=45
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Finance
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=1715
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XjchkRzde5o
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (cc=1715). Official channel: legislature''s own site nav links ''Senate Streaming'' to UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate. Newest hearing video via official channel search: ''Senate Education Finance (04/22/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=1715
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Departments and Administration
+    still_meets: 'yes'
+    url: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=31
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=hnt3q0xeePI
+      captions: could not tell
+      access: open
+    note: 'Committee verified as a current standing committee in the official Senate Rules Rule 4-7 (gc.nh.gov/senate/about_senate/senate_rules.pdf) and on the official Senate committees listing (cc=31). Official channel: legislature''s own site nav links ''Senate Streaming'' to UCjBZdtrjRnQdmg-2MPMiWrA = @NewHampshireSenate. Newest hearing video via official channel search: ''Senate Executive Departments and Administration (04/22/2026)''; plays (oEmbed 200, author is the official channel). Captions not verifiable via text fetch.'
+    source: https://gc.nh.gov/Senate/committees/committee_details.aspx?cc=31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=32
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=NJQzsAIslDI
+      captions: captions on the video
+      access: open
+    note: 'Senate Finance Committee verified active in 2026 (Senate Calendar No. 8, 2026-02-26, lists FINANCE, Room 103 SH; 2026 hearings incl. 2026-01-13 SB 483 and 2026-03-31 HB173 per gc.nh.gov bill status). Video verified via oEmbed: title ''Senate Finance (05/06/2025)'', author ''New Hampshire Senate Livestream'' (https://www.youtube.com/@NewHampshireSenate) — the 2025-05-06 Senate Finance budget hearing (Representatives'' Hall, State House), quoted as the hearing livestream on nharts.org. Newer 2026 hearings exist on the channel (newest seen: ''Senate Finance (04/21/2026)''); upgrading L to a 2026 URL would need a browser. Senate homepage also links a general ''Videos of Committee Meetings'' YouTube playlist (PLXcUNufNUluk8jFvaBOGvbQUeCwylw7uk), not committee-specific, so K=none found.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=32
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=46
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=fUD3TbLW-Uw
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Health and Human Services (03/25/2026)'' (1:55:10) - found on the official @NewHampshireSenate YouTube channel (New Hampshire Senate Livestream, UCjBZdtrjRnQdmg-2MPMiWrA), opened on its single-video watch page, player loaded with expected duration, title names the NH Senate committee. On https://www.youtube.com/@NewHampshireSenate (channel ID UCjBZdtrjRnQdmg-2MPMiWrA, ''New Hampshire Senate Livestream''), open the Videos tab and find the video titled exactly ''Senate Health and Human Services (03/25/2026)'' (newest HHS hearing video per YouTube search, streamed ~6 months ago). Copy its single-video watch URL (https://www.youtube.com/watch?v=...), confirm it plays and the title names the committee, then set L/M and re-check O/P. Committee verified active: Senate Calendar No. 8 (2026-02-26) lists HEALTH AND HUMAN SERVICES, Room 100 SH; 2026 hearings incl. 2026-02-18 (FastDemocracy video-details page) and 2026-03-25 per gc.nh.gov bill status. Per the Senate Calendar, all standing-committee hearings livestream on the Senate YouTube channel.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=46
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=33
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=UJ7pq0AvAR0
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Judiciary (05/12/2026)'' (26:40) - found on the official @NewHampshireSenate YouTube channel (New Hampshire Senate Livestream, UCjBZdtrjRnQdmg-2MPMiWrA), opened on its single-video watch page, player loaded with expected duration, title names the NH Senate committee. On https://www.youtube.com/@NewHampshireSenate (UCjBZdtrjRnQdmg-2MPMiWrA), open the Videos tab and find the video titled exactly ''Senate Judiciary (05/12/2026)'' (newest Judiciary hearing video per YouTube search, streamed ~5 months ago). Copy its single-video watch URL, confirm it plays and the title names the committee, then set L/M and re-check O/P. Committee verified active: Senate Calendar No. 8 (2026-02-26) lists JUDICIARY, Room 100 SH; 2026 hearings incl. 2026-02-17 (FastDemocracy video-details) and 2026-04-28 HB 1416, Room 100 SH.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=33
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Enrolled Bills
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=1328
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Procedural enrolled-bills committee (Chair Kevin Avard, VC Sharon Carson per official Senate Standing Committees page https://gc.nh.gov/senate/committees/senate_committees.aspx). Verified it exists in 2026, but no public hearings found in 2026 Senate calendars and no hearing videos found on the official @NewHampshireSenate channel — it reviews enrolled bills rather than holding streamed public hearings. Per the Senate Calendar, any standing-committee hearing would stream on the Senate YouTube channel, so J is the chamber archive; L/M none found. no hearing room listed (Location: NA on Senate site). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=1328
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=34
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=bzftE5bfZpU
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Transportation (04/07/2026)'' (1:27:05) - found on the official @NewHampshireSenate YouTube channel (New Hampshire Senate Livestream, UCjBZdtrjRnQdmg-2MPMiWrA), opened on its single-video watch page, player loaded with expected duration, title names the NH Senate committee. On https://www.youtube.com/@NewHampshireSenate (UCjBZdtrjRnQdmg-2MPMiWrA), open the Videos tab and find the video titled exactly ''Senate Transportation (04/07/2026)'' (newest Transportation hearing video per YouTube search, streamed ~6 months ago). Copy its single-video watch URL, confirm it plays and the title names the committee, then set L/M and re-check O/P. Committee verified active: Senate Calendar No. 8 (2026-02-26) lists TRANSPORTATION, Room 122-123 SH; official gc.nh.gov hearing reports for 2026-01-13 SB 500, 2026-02-17 HB 1190, 2026-04-14 HB1226, 2026-04-21 HB 1698.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=34
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=35
+    schedule: https://gc.nh.gov/senate/schedule/dailyschedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=JuUiwlBQn6o
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Ways and Means (04/15/2026)'' (2:57:25; corresponds to the 2026-04-15 HB629 hearing) - found on the official @NewHampshireSenate YouTube channel (New Hampshire Senate Livestream, UCjBZdtrjRnQdmg-2MPMiWrA), opened on its single-video watch page, player loaded with expected duration, title names the NH Senate committee. On https://www.youtube.com/@NewHampshireSenate (UCjBZdtrjRnQdmg-2MPMiWrA), open the Videos tab and find the video titled exactly ''Senate Ways and Means (04/15/2026)'' (newest Ways and Means hearing video per YouTube search, streamed ~6 months ago; matches the 2026-04-15 HB629 hearing, Room 122-123 SH). Copy its single-video watch URL, confirm it plays and the title names the committee, then set L/M and re-check O/P. Committee verified active: official Senate Standing Committees page (Chair Timothy Lang); 2026 hearings incl. 2026-01-14 SB633-FN per nharts.org/gc.nh.gov.'
+    source: https://gc.nh.gov/senate/committees/committee_details.aspx?cc=35
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.gencourt.state.nh.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: New Hampshire Public Utilities Commission (PUC)
+  kind: utility commission
+  url: https://www.puc.nh.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.puc.nh.gov/public-participation/public-utilities-commission-calendar
+  dockets_listed: 'yes'
+  organized: other (say how in Notes)
+  captions: written transcript posted on the site
+  download: 'yes'
+  access: no video found
+  note: The NH PUC posts no meeting or hearing video and has no YouTube channel. Hearings are in person at 21 South Fruit St, Concord; web-enabled remote attendance requires a written request to the Clerk's office 15 days in advance. Per the NH PUC Practice Guide, a court reporter is present at all hearings and a verbatim transcript is prepared, downloadable from the Commission's website in the Virtual File Room for the relevant docket. puc.nh.gov blocks non-browser fetches (Akamai 'Access Denied'), so pages were read via a text-extraction proxy; the site opened fine as text.
+  source: https://www.puc.nh.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: New Hampshire General Court downloads and data dump (gc.nh.gov)
+  kind: official bulk download
+  carries: Downloads page with the public bill-status SQL tables and their structure PDF and the member list (Members.txt, xls, xlsx); dynamicdatadump/LSRs.txt is a pipe-delimited list of every 2026 bill request (437 KB) with bill number, title and key dates; RSS query results for bills.
+  url: https://gc.nh.gov/downloads/
+  example: https://gc.nh.gov/dynamicdatadump/LSRs.txt
+  kept_up: LSRs.txt dated 2026-10-14; Members.txt dated 2026-08-21. Open States NH scraper reads the dump.
+  note: 2026-10-14 GET LSRs.txt 200 text/plain 437,218 bytes; Members.txt 200 text/plain 82,694 bytes; /downloads/ 200 HTML.
+  source: https://gc.nh.gov/downloads/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: New Hampshire members file (gc.nh.gov/downloads/Members.txt)
+  kind: official bulk download
+  carries: All House and Senate members with district, county, party, address, phone, work email and committee assignments (83 KB), as text, xls or xlsx.
+  url: https://gc.nh.gov/downloads/
+  example: https://gc.nh.gov/downloads/Members.txt
+  kept_up: File dated 2026-08-21.
+  note: 2026-10-14 GET Members.txt 200 text/plain.
+  source: https://gc.nh.gov/downloads/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: New Hampshire Code of Administrative Rules (Joint Legislative Committee on Administrative Rules), HTML per chapter
+  kind: none found (official web pages only)
+  carries: Chapter files such as puc100.html (88 KB) under state_agencies/.
+  terms: Crawl-delay 11.
+  url: https://www.gencourt.state.nh.us/rules
+  example: https://www.gencourt.state.nh.us/rules/state_agencies/puc100.html
+  kept_up: Example Last-Modified 2026-08-20.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 87670 bytes, Last-Modified Thu, 20 Aug 2026 19:10:19 GMT, redirected to https://gc.nh.gov/rules/state_agencies/puc100.html)
+  source: https://www.gencourt.state.nh.us/rules
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: New Hampshire Rulemaking Register (Office of Legislative Services)
+  carries: Published every Thursday; an ASP.NET form picks the issue and links each notice as its own PDF. The issue PDF is a table of the week's notices. A Downloads page exists.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: gc.nh.gov: robots.txt allows this path; asks for a 11 second pause between requests.'
+  url: https://gc.nh.gov/rules/register/default.aspx
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://gc.nh.gov/rules/register/default.aspx returned 200 (39213 bytes).
+  source: https://gc.nh.gov/rules/register/default.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: New Hampshire Revised Statutes Annotated (gencourt.state.nh.us, now gc.nh.gov), HTML per section
+  kind: none found (official web pages only)
+  carries: Static HTML per section under title and chapter folders; table of contents page lists chapters.
+  terms: 'robots.txt: Crawl-delay 11 on both gencourt.state.nh.us and gc.nh.gov.'
+  url: https://www.gencourt.state.nh.us/rsa/html/NHTOC.htm
+  example: https://www.gencourt.state.nh.us/rsa/html/XXXIV/362-F/362-F-1.htm
+  kept_up: Section page 200 after redirect to gc.nh.gov; Last-Modified 2026-09-02.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 1669 bytes, Last-Modified Wed, 02 Sep 2026 17:50:56 GMT, redirected to https://gc.nh.gov/rsa/html/XXXIV/362-F/362-F-1.htm)
+  source: https://www.gencourt.state.nh.us/rsa/html/NHTOC.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: New Hampshire PUC Docket Filings list and Virtual File Room
+  carries: The Docket Filings page lists every filing in every docket over the last week, 30 or 60 days (including Site Evaluation Committee dockets). On 14 Oct 2026 it returned 403 'Access Denied' to Python and to WebFetch (the reader notes it refused on 6 Oct and answered on 8 Oct). No docket subscription was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.puc.nh.gov: robots.txt allows this path.'
+  url: https://www.puc.nh.gov/DocketFilings/DocketFilings.aspx
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.puc.nh.gov/DocketFilings/DocketFilings.aspx returned 403 (410 bytes). WebFetch also returned 403.
+  source: https://www.puc.nh.gov/DocketFilings/DocketFilings.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

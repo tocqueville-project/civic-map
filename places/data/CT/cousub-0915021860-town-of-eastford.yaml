@@ -1,0 +1,38 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0915021860
+name: Town of Eastford
+kind: town
+state: CT
+county_id: us-ct/county-09150
+census:
+  geoid: 0915021860
+  cog_id: '161517'
+  gnis: '00213420'
+  census_name: Eastford town
+  cog_name: TOWN OF EASTFORD
+  funcstat: A
+  population: 1715
+  population_year: 2025
+  lat: 41.895254
+  lon: -72.092765
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.townofeastford.org/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

@@ -1,0 +1,40 @@
+name: Suggest a better way to find or map these
+description: A faster or surer method for finding where governments keep their codes, agendas or video.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One good method can fill thousands of blanks at once. SUGGESTIONS.md in this repository says what the
+        project already knows and which questions are still open.
+  - type: textarea
+    id: method
+    attributes:
+      label: The method
+      description: What it does, step by step, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: The official source it reads
+      description: For example a publisher's list of customers, a state's list of local governments, or a platform's public listing. Give the address.
+    validations:
+      required: true
+  - type: input
+    id: covers
+    attributes:
+      label: About how many governments it would cover
+  - type: textarea
+    id: tried
+    attributes:
+      label: What happened when you tried it
+      description: Which places you tried, what worked, and anything that refused you. Leave blank if you have not tried it.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The rules
+      options:
+        - label: The method reads official sources only, never signs in, and never passes or works around a bot check or a refusal.
+          required: true

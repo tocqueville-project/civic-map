@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-dc/place-1150000
+name: Washington
+kind: city
+state: DC
+county_id: us-dc/county-11001
+census:
+  geoid: '1150000'
+  cog_id: '124214'
+  gnis: 02390665
+  census_name: Washington city
+  cog_name: CITY OF WASHINGTON DC
+  lsad: '25'
+  funcstat: N
+  population: 693645
+  population_year: 2025
+  lat: 38.904243
+  lon: -77.016524
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.dc.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

@@ -1,0 +1,38 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-mn/cousub-2713724533
+name: Goodwill Township
+kind: township
+state: MN
+county_id: us-mn/county-27137
+census:
+  geoid: '2713724533'
+  cog_id: '252970'
+  gnis: 02833012
+  census_name: Goodwill township
+  cog_name: TOWNSHIP OF GOODWILL
+  funcstat: A
+  population: 80
+  population_year: 2025
+  lat: 47.938838
+  lon: -92.53476
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://goodwilltownship.org
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

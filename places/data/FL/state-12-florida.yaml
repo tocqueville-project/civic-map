@@ -1,0 +1,767 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-fl
+name: Florida
+kind: state
+state: FL
+census:
+  geoid: '12'
+law:
+- what: statutes
+  name: Florida Statutes
+  publisher: Florida Legislature
+  url: http://www.leg.state.fl.us/Statutes/
+  contents: http://www.leg.state.fl.us/Statutes/
+  unit: chapter (one HTML page)
+  link_pattern: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL={RRRR}-{RRRR}/{CCCC}/{CCCC}.html — ranges/chapter numbers from the title pages http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Index&Title_Request={ROMAN} (ROMAN = roman numeral title)
+  example: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/0316.html
+  pages: 49 titles / chapters numbered to 1015
+  format: HTML
+  current_through: 2026 Florida Statutes
+  bulk:
+    status: none found
+    format: Searchable digital copy of the current-year (2026) Florida Statutes and Laws; exact file format (ZIP/XML/PDF/installer) not stated on the page; no date shown
+    note: The address the research gave is the code's own pages, not a separate download.
+  terms:
+    text: 'leg.state.fl.us statutes pages: footer reads ''Copyright © 1995-2026 The Florida Legislature • Privacy Statement • Contact Us'' — no explicit restriction on copying/scraping/redistribution found on the statutes pages. flrules.org footer reads ''Copyright @ 2010'' — no explicit scraping/redistribution restriction found on the site pages reviewed. (The Privacy Statement page and the Department of State privacy policy URLs could not be resolved with text-fetch tools; no restriction text found.)'
+  crawl_delay: none (no Crawl-delay; robots.txt fetched)
+  note: No 'Download'/bulk link was found on the statutes pages (browser.find for 'Download' returned nothing); the BULK column lists the same TOC address, which is not a bulk download — treat as no true bulk download, so bulk_verified=false.
+  source: http://www.leg.state.fl.us/Statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-fl/fs
+    sections: 24993
+    current_to: The 2026 Florida Statutes
+    built: '2026-10-22'
+- what: agency rules
+  name: Florida Administrative Code
+  publisher: Florida Department of State
+  url: https://www.flrules.org/
+  contents: https://www.flrules.org/
+  unit: rule (one HTML page per rule number; full rule text opens as a Word .doc via the page's VIEW_RULE link)
+  link_pattern: 'https://flrules.org/gateway/ruleno.asp?id={RULE}&Section=0 — RULE = rule number as cited (e.g. 69U-105.606). Browse hierarchy: https://www.flrules.org/gateway/department.asp?id={DEPT} → division → chapter → rule, where DEPT = department number as shown on department pages (e.g. 61 = Business and Professional Regulation).'
+  example: http://flrules.org/gateway/ruleno.asp?id=69U-105.606&Section=0
+  pages: not stated on site (department numbers run ~1–73; rule count not stated)
+  format: HTML (rule metadata pages; full text via Word .doc)
+  current_through: not stated on site (rule pages carry individual effective dates)
+  bulk:
+    status: none found
+    format: N/A — no bulk download; FAC published as HTML (one page per rule, with per-rule .doc download), chapter-by-chapter browse, and full-text search; FAR published as daily PDF issues
+  terms:
+    text: 'leg.state.fl.us statutes pages: footer reads ''Copyright © 1995-2026 The Florida Legislature • Privacy Statement • Contact Us'' — no explicit restriction on copying/scraping/redistribution found on the statutes pages. flrules.org footer reads ''Copyright @ 2010'' — no explicit scraping/redistribution restriction found on the site pages reviewed. (The Privacy Statement page and the Department of State privacy policy URLs could not be resolved with text-fetch tools; no restriction text found.)'
+  crawl_delay: none (no Crawl-delay; robots.txt only disallows a handful of specific notice/file URLs)
+  blocks: none found (site threw one transient HTTP 429 rate-limit during research; some search-indexed pages carry SQL transaction-log error banners but pages still render)
+  note: Official state site (FL Department of State), not commercial. Rule pages show metadata/history; full text is a linked Word doc. The old master browse page /gateway/browse_all.asp is dead (HTTP 500).
+  source: https://www.flrules.org/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-fl/fac
+    sections: 31212
+    current_to: Florida Administrative Code chapters as saved from flrules.org on 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Florida
+  url: https://www.flsenate.gov/Laws/Constitution
+  source: https://www.flsenate.gov/Laws/Constitution
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-fl/const
+    sections: 206
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Florida Administrative Register (flrules.org) and JAPC FALCON
+  url: https://www.japc.state.fl.us/Pages/results.aspx?ruleNumber=62-&showAll=False&isTextSearch=False
+  example: https://www.flrules.org/
+  source: https://www.japc.state.fl.us/Pages/results.aspx?ruleNumber=62-&showAll=False&isTextSearch=False
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.flhouse.gov
+  schedule: https://www.FLhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-03-02'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://thefloridachannel.org/videos/
+    example: https://thefloridachannel.org/videos/2-12-26-house-agriculture-natural-resources-budget-subcommittee/
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://thefloridachannel.org/videos/
+    example: https://thefloridachannel.org/videos/6-2-26-house-session/
+    status: found
+  organized: one recording per hearing
+  find_one: 'Use the Video Library search at thefloridachannel.org/videos/ by event title or date; video URLs follow https://thefloridachannel.org/videos/<m-d-yy>-<slug>/. Examples: https://thefloridachannel.org/videos/2-12-26-house-agriculture-natural-resources-budget-subcommittee/ (''2/12/26 House Agriculture & Natural Resources Budget Subcommittee''); https://thefloridachannel.org/videos/6-2-26-house-session/ (''6/2/26 House Session'').'
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2016-03-15'
+  live: https://thefloridachannel.org/
+  access: open
+  note: 'Video is produced by The Florida Channel, the legislature-funded public-affairs network: flhouse.gov committee meeting notices state meetings ''will be livestreamed on https://thefloridachannel.org/''; flsenate.gov session calendars link to thefloridachannel.org for live/taped gavel-to-gavel coverage. One recording per event. Excluded a ''House Session - 10/14/2026'' YouTube video as an impostor (Michigan House, house.mi.gov). House Audio mp3 downloads are audio-only.'
+  committees:
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.myfloridahouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=2845
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-24-26-house-commerce-committee/
+      captions: captions on the video
+      access: open
+    note: 'Video archive is the Florida Channel (state public-affairs TV, linked from the legislature''s site; thefloridachannel.org/videos/). Newest: ''2/24/26 House Commerce Committee''. The FL House schedule page links instructions for enabling video captions, so captions are offered. Committee chaired by Rep. James Buchanan (Speaker announcement Nov 2024); met 2026-02-10 per House schedule (Sumner Hall).'
+    source: https://www.myfloridahouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=2845
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Infrastructure Subcommittee
+    still_meets: 'yes'
+    url: https://www.myfloridahouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=2845
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/1-28-26-house-economic-infrastructure-subcommittee/
+      captions: captions on the video
+      access: open
+    note: 'Video archive is the Florida Channel (state public-affairs TV). Newest: ''1/28/26 House Economic Infrastructure Subcommittee''. Subcommittee of the Commerce Committee (Nov 2024 Speaker announcement lists it under Commerce); met 2026-01-28 and in Feb 2026 weekly House schedules (Reed Hall). The subcommittee''s own detail page is JS-rendered on myfloridahouse.gov and its CommitteeId was not retrievable via text fetch, so H is the parent Commerce Committee page, which lists the subcommittee.'
+    source: https://www.myfloridahouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=2845
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources & Disasters Subcommittee
+    still_meets: 'yes'
+    url: https://www.myfloridahouse.gov/Sections/Committees/
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/1-20-26-house-natural-resources-disasters-subcommittee/
+      captions: captions on the video
+      access: open
+    note: 'Video archive is the Florida Channel (state public-affairs TV). Newest: ''1/20/26 House Natural Resources & Disasters Subcommittee''. Subcommittee of the State Affairs Committee (bill histories list ''Natural Resources & Disasters Subcommittee'' then ''State Affairs Committee''); met 2026-01-13 and 01-20, and 2026-02-04 (HB 4039 bill history: 16 Y, 0 N on 2/4/2026). The individual subcommittee detail page is JS-rendered on myfloridahouse.gov and its CommitteeId was not retrievable via text fetch, so H is the official House committees hub.'
+    source: https://www.myfloridahouse.gov/Sections/Committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3276
+    schedule: https://www.flhouse.gov/Sections/Documents/publications.aspx?CommitteeId=3276&SessionId=113&DocumentType=Meeting%20Notices&PublicationType=Committees
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-24-26-house-budget-committee/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video (House meeting notices state meetings ''will be livestreamed on https://thefloridachannel.org/''). Video verified as this committee''s own recording: page title ''2/24/26 House Budget Committee'' (opened and confirmed). Committee met 12/3/2025, 1/27/2026, 2/10/2026, 2/16/2026, and 2/24/2026 (per its 2026 meetings page); 2/24/2026 is the latest. CommitteeId=3276 confirmed via the committee''s 2026 meetings publications page.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3276
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Congressional Redistricting Select
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3364
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/4-28-26-house-select-committee-on-congressional-redistricting/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. Video verified as this committee''s own recording: page title ''4/28/26 House Select Committee on Congressional Redistricting''. Committee met 12/4/2025, 12/10/2025 (FL Channel videos exist for both), and 4/28/2026 (Special Session 2026D, HB 1-D reported favorable); 4/28/2026 is the latest. Committee page verified live (CommitteeId=3364, cited in court filing at redistricting.lls.edu); its on-demand video archive lists the same three meetings.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3364
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Employment
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3290
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-24-26-house-education-employment-committee/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. Video verified as this committee''s own recording: page title ''2/24/26 House Education & Employment Committee'' (opened and confirmed). Committee also met 2/26/2026 (Reed Hall, 102 HOB, per meeting notice); no Florida Channel video page for 2/26 found via text search. CommitteeId=3290 confirmed via House meeting-packet loaddoc URL.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3290
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3294
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-24-26-house-health-human-services-committee/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. Video verified as this committee''s own recording: page title ''2/24/26 House Health & Human Services Committee'' (opened and confirmed). FL Channel also has 1/21/26 and 2/3/26 HHS videos. Committee also met 2/26/2026 (per House Audio archive); no Florida Channel video page for 2/26 found via text search. CommitteeId=3294 confirmed via House meeting-bill-summary-report URL.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3294
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3298
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-17-26-house-judiciary-committee/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. Video verified as this committee''s own recording via search: page title ''2/17/26 House Judiciary Committee''. FL Channel also has 1/22/26 and 2/3/26 Judiciary videos. Committee also met 2/26/2026 (per House Audio archive); no Florida Channel video page for 2/26 found via text search. CommitteeId=3298 confirmed via the committee''s 2026 meetings publications page.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3298
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Property Taxes Select
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3355
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/11-20-25-house-select-committee-on-property-taxes/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. Video verified as this committee''s own recording: page title ''11/20/25 House Select Committee on Property Taxes'' (opened and confirmed). Committee met 5/2/2025, 5/13/2025, 9/22/2025, 9/23/2025, and 11/20/2025 (per its committee page on-demand video archives); 11/20/2025 is the latest. Committee page verified live (CommitteeId=3355).'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3355
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Ethics
+    still_meets: 'yes'
+    url: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3301
+    schedule: https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/6-1-26-house-rules-ethics-committee/
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: 6/1/2026 House Rules & Ethics Committee meeting (Special Session 2026F, 7:15 PM) found on both official sources; Florida Channel URL used for L (alt: https://www.flhouse.gov/VideoPlayer.aspx?eventID=11316). Also confirmed on the committee''s On Demand Video Archives alongside the 5/14/2026, 4/28/2026 and 3/10/2026 entries. The committee''s own page (https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3301, verified live) lists On Demand Video Archives through June 1, 2026 7:15 PM (Special Session 2026F; also 5/14/2026, 4/28/2026, 3/10/2026, etc.). Extract the playable single-video URL for the 6/1/2026 Rules & Ethics meeting (likely a flhouse.gov/VideoPlayer.aspx?eventID= page). Also check the Florida Channel video library (https://thefloridachannel.org/videos/) for a ''House Rules & Ethics Committee'' video -- none found via text search. The Florida Channel is the legislature-funded public-affairs TV channel carrying House committee video. CommitteeId=3301 confirmed via House meeting-bill-summary-report URL.'
+    source: https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3301
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Security and Threat Assessment
+    still_meets: 'yes'
+    url: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3307
+    schedule: https://www.FLhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: The Florida Channel is the legislature's public-affairs TV channel. This committee's meetings are closed secured briefings under House Rule 7.24(b); its flhouse.gov page has no On Demand Video Archive section and no Florida Channel recording was found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3307
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3302
+    schedule: https://www.FLhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-26-26-house-state-affairs-committee/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. The committee's own flhouse.gov on-demand archive lists a newer meeting (6/1/2026, Morris Hall, 17 HOB) but no Florida Channel video page was found for it; the newest Florida Channel video is 2/26/26.
+    source: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3302
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3306
+    schedule: https://www.FLhouse.gov/Sections/HouseSchedule/houseschedule.aspx
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-26-26-house-ways-means-committee/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. The committee's flhouse.gov archive shows its newest meeting was 2/26/2026; this is not the U.S. House Ways & Means Committee.
+    source: https://flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3306
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://thefloridachannel.org/videos/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.leg.state.fl.us
+  schedule: https://www.leg.state.fl.us
+  bills_listed: 'yes'
+  next_session: '2027-03-02'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://thefloridachannel.org/videos/
+    example: https://thefloridachannel.org/videos/4-28-26-joint-legislative-budget-commission/
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Use the Video Library search at thefloridachannel.org/videos/ by event title or date; video URLs follow https://thefloridachannel.org/videos/<m-d-yy>-<slug>/. Example: https://thefloridachannel.org/videos/4-28-26-joint-legislative-budget-commission/ (''4/28/26 Joint Legislative Budget Commission''); a second example: https://thefloridachannel.org/videos/2-12-26-house-agriculture-natural-resources-budget-subcommittee/.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2016-03-15'
+  live: https://thefloridachannel.org/
+  access: open
+  note: Joint/interim hearings (e.g. Joint Legislative Budget Commission) are covered by The Florida Channel; joint committee meeting notices are posted via flsenate.gov and Online Sunshine (leg.state.fl.us). Floor columns are not applicable per instructions.
+  committees:
+  - name: Administrative Procedures
+    still_meets: 'yes'
+    url: https://www.japc.state.fl.us/
+    schedule: http://www.leg.state.fl.us/Committees/application/viewReports/committeeReports.cfm?Tab=Committees&Submenu=4&Committee=japc&sessionYear=2026
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/5830
+      captions: could not tell
+      access: open
+    note: 'COORDINATOR QA 2026-10-17: L upgraded to the newest recording found — the Florida Senate''s own archive has the 12/8/2025 JAPC meeting (1:54) but The Florida Channel has no video of it; J changed accordingly. The Florida Channel is the legislature-funded public-affairs TV network. A newer JAPC recording (12/8/2025, 1:54) exists in the Florida Senate''s own video archive (https://www.flsenate.gov/Media/VideoPlayer/5830) but was not found on The Florida Channel; the TFC 2/17/2025 video is used per the Florida method.'
+    source: https://www.japc.state.fl.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Collective Bargaining Select
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/JSCB
+    schedule: https://www.flsenate.gov/Committees/Show/JSCB
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/5958
+      captions: captions on the video
+      access: open
+    note: No recording found on The Florida Channel after multiple title searches, so J = legislature website video player (deviation from the TFC method, documented here). The 1/20/2026 hearing (52:59) is on the Florida Senate's own video player. A 2021 meeting notice said meetings are livestreamed on thefloridachannel.org, so TFC coverage is possible but unconfirmed. Meeting locations have varied historically (Reed Hall/102 HOB, 412 Knott, Morris Hall/17 HOB, 212 Knott).
+    source: https://www.flsenate.gov/Committees/Show/JSCB
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Auditing
+    still_meets: 'yes'
+    url: https://leg.state.fl.us/cgi-bin/View_Page.pl?Directory=committees/joint/Jcla/&File=about.cfm
+    schedule: http://www.leg.state.fl.us/Committees/application/viewReports/committeeReports.cfm?Tab=Committees&Submenu=4&Committee=jcla&sessionYear=2026
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/12-8-25-joint-legislative-auditing-committee/
+      captions: could not tell
+      access: open
+    note: The Florida Channel is the legislature-funded public-affairs TV network. The 12/8/2025 hearing (Reed Hall, 102 HOB, per meeting notice) also has a recording in the Florida Senate's own video archive (https://www.flsenate.gov/Media/VideoPlayer/5832); the TFC video is used per the Florida method.
+    source: https://leg.state.fl.us/cgi-bin/View_Page.pl?Directory=committees/joint/Jcla/&File=about.cfm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget Commission
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/JLBC
+    schedule: https://www.flsenate.gov/Committees/Show/JLBC
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/4-28-26-joint-legislative-budget-commission/
+      captions: could not tell
+      access: open
+    note: The Florida Channel is the legislature-funded public-affairs TV network. The 4/28/2026 hearing (Toni Jennings Committee Room, 110 Senate Building, per meeting notice) is the newest found; JLBC also met 4/17/2026.
+    source: https://www.flsenate.gov/Committees/Show/JLBC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Counsel Oversight
+    still_meets: 'yes'
+    url: https://m.flsenate.gov/committees/show/jcpo/
+    schedule: http://www.leg.state.fl.us/Committees/application/viewReports/committeeReports.cfm?Tab=Committees&Submenu=4&Committee=jcpo&sessionYear=2026
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/5831
+      captions: could not tell
+      access: open
+    note: 'COORDINATOR QA 2026-10-17: L upgraded to the newest recording found — the Florida Senate''s own archive has the 12/8/2025 JCPO meeting (49:59) but The Florida Channel has no video of it; J changed accordingly. The Florida Channel is the legislature-funded public-affairs TV network. The committee also met 12/8/2025 (314H; recording in the Florida Senate''s own archive, https://www.flsenate.gov/Media/VideoPlayer/5831, 49:59) but no TFC video was found for that date; the TFC 2/17/2025 video (110 Senate Building) is used per the Florida method. Online Sunshine lists the committee as ''Committee on Public Service Commission Oversight''.'
+    source: https://m.flsenate.gov/committees/show/jcpo/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.leg.state.fl.us
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.flsenate.gov
+  schedule: https://www.flsenate.gov/Session/Calendars
+  bills_listed: 'yes'
+  next_session: '2027-03-02'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://thefloridachannel.org/videos/
+    example: https://thefloridachannel.org/videos/1-21-26-senate-appropriations-committee-on-higher-education/
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://thefloridachannel.org/videos/
+    example: https://thefloridachannel.org/videos/3-5-26-senate-session/
+    status: found
+  organized: one recording per hearing
+  find_one: 'Use the Video Library search at thefloridachannel.org/videos/ by event title or date; video URLs follow https://thefloridachannel.org/videos/<m-d-yy>-<slug>/. Examples: https://thefloridachannel.org/videos/1-21-26-senate-appropriations-committee-on-higher-education/ (''1/21/26 Senate Appropriations Committee on Higher Education''); https://thefloridachannel.org/videos/3-5-26-senate-session/ (''3/5/26 Senate Session'').'
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2016-03-15'
+  live: https://thefloridachannel.org/
+  access: open
+  note: Video is produced by The Florida Channel (see House row note for the legislature-site links to thefloridachannel.org). flsenate.gov meeting records also list 'Video (MP4)' downloads for sessions and committee meetings. One recording per event.
+  committees:
+  - name: Community Affairs
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/CA/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-3-26-senate-committee-on-community-affairs/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying Senate committee video (flsenate.gov calendars link to thefloridachannel.org). Video verified as this committee''s own recording: page title ''2/3/26 Senate Committee on Community Affairs''. Committee also met 2/9/2026 and 2/10/2026 (per Senate daily calendar and meeting coverage); no Florida Channel video page for those dates found via text search. Senate committee code CA verified via m.flsenate.gov/committees/show/ca.'
+    source: https://www.flsenate.gov/Committees/Show/CA/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Natural Resources
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/EN/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/6089
+      captions: captions on the video
+      access: open
+    note: 'COORDINATOR QA 2026-10-17: J corrected — L is the Florida Senate''s own Media/VideoPlayer page (its newest EN recording, 2/3/2026; TFC''s newest is only 1/20/26). The Florida Channel is the legislature-funded public-affairs TV channel carrying Senate committee video. The Florida Channel''s newest Environment and Natural Resources video is 1/20/26 (https://thefloridachannel.org/videos/1-20-26-senatecommitteeonenvironmentandnaturalresources/); the Senate''s own video archive has the newer 2/3/2026 meeting, used here as the most recent verified recording: page title ''Senate Committee on Environment and Natural Resources'', description ''Senate Committee Meeting held at 3:30 PM on 2/3/2026'', Source: Environment and Natural Resources; page notes closed-captioning options. Senate committee code EN verified via m.flsenate.gov/committees/show/en.'
+    source: https://www.flsenate.gov/Committees/Show/EN/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulated Industries
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/RI/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-3-26-senate-committee-on-regulated-industries/
+      captions: captions on the video
+      access: open
+    note: 'The Florida Channel is the legislature-funded public-affairs TV channel carrying Senate committee video. Video verified as this committee''s own recording: page title ''2/3/26 Senate Committee on Regulated Industries'' (opened and confirmed). Committee also met 12/9/2025 (flsenate.gov/Media/VideoPlayer/5845), 1/12/2026 (FL Channel video), 1/20/2026 (vaccine-advertisement bill, covered in FL Channel Capitol Update), and 2/10/2026 (executive appointments, 412 Knott Building); no Florida Channel video page found via text search for the 2/10/2026 meeting. Senate committee code RI verified via flsenate.gov/Committees/Show/RI/MeetingNotice/6139.'
+    source: https://www.flsenate.gov/Committees/Show/RI/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://m.flsenate.gov/Committees/AG
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-3-26-senate-committee-on-agriculture/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. Florida Channel videos also exist for 1/13/26 and 1/27/26; 2/3/26 is the newest.
+    source: https://m.flsenate.gov/Committees/AG
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/AP/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/6-1-26-senate-committee-on-appropriations/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. Full Appropriations Committee met 6/1/2026 during Special Session F; Florida Channel videos also exist for 2/5/26. Committee code AP confirmed via flsenate.gov meeting records.
+    source: https://www.flsenate.gov/Committees/Show/AP/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://flsenate.gov/Committees/show/BI
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-11-26-senate-committee-on-banking-and-insurance/
+      captions: could not tell
+      access: open
+    note: 'The Florida Channel. Committee''s 2026 meetings: 1/13, 1/28, 2/4, 2/11; 2/11 is the last.'
+    source: https://flsenate.gov/Committees/show/BI
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children, Families and Elder Affairs
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/CF/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-3-26-senate-committee-on-children-families-and-elder-affairs/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. Florida Channel videos also exist for 1/12/26 and 1/27/26; 2/3/26 is the newest. Meeting room varies by week (37, 301, or 401 Senate Building in 2026). Committee code CF confirmed via flsenate.gov meeting records.
+    source: https://www.flsenate.gov/Committees/Show/CF/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Tourism
+    still_meets: 'yes'
+    url: https://m.flsenate.gov/Committees/CM
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/6095
+      captions: could not tell
+      access: open
+    note: 'COORDINATOR QA 2026-10-17: J corrected — L is the Senate''s own Media/VideoPlayer page (no Florida Channel video-library page exists for any 2026 Commerce and Tourism meeting). The Florida Channel. No Florida Channel video-library page was found for any 2026 Commerce and Tourism meeting; the newest recording is the Florida Channel-produced video on the Senate''s own video player (Source: Commerce and Tourism; meeting held 10:30 AM 2/4/2026). Committee met 1/13, 1/28, and 2/4/26.'
+    source: https://m.flsenate.gov/Committees/CM
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/CJ/
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/1-26-26-senate-committee-on-criminal-justice/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. Committee also met 2/11/2026 (37 Senate Building) but no video was found for that meeting. Committee code CJ confirmed via flsenate.gov meeting records.
+    source: https://www.flsenate.gov/Committees/Show/CJ/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Postsecondary
+    still_meets: 'yes'
+    url: http://m.flsenate.gov/Committees/HE
+    schedule: https://www.flsenate.gov/Session/Calendars
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-4-26-senate-committee-on-education-postsecondary/
+      captions: could not tell
+      access: open
+    note: The Florida Channel. Florida Channel videos also exist for 1/13/26 and 1/21/26; 2/4/26 is the newest video found. Committee also met 2/10/2026 (301 Senate Building; reported CS/SB 1694) but no video was found for that meeting.
+    source: http://m.flsenate.gov/Committees/HE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Pre-K-12
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/ED/
+    schedule: https://www.flsenate.gov/Committees/Show/ED/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-10-26-senate-committee-on-education-prek-12/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Latest confirmed video 2026-02-10; committee also met 2026-02-03. Room per Senate weekly calendar week of 2026-02-09: 412 Knott Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/ED/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics and Elections
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/EE/
+    schedule: https://www.flsenate.gov/Committees/Show/EE/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-23-26-senate-committee-on-ethics-and-elections/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Latest confirmed video 2026-02-23; committee also met 2026-01-13 and 2026-01-21. Room per 2026-01-21 meeting notice: Mallory Horne Committee Room, 37 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/EE/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Tax
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/FT/
+    schedule: https://www.flsenate.gov/Committees/Show/FT/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-25-26-senate-committee-on-finance-and-tax/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Video page title verified: ''2/25/26 Senate Committee on Finance and Tax''. Meeting considered SPB 7046 and SPB 7048; room per meeting notice 301 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/FT/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Policy
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/FP/
+    schedule: https://www.flsenate.gov/Committees/Show/FP/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/3-2-26-senate-committee-on-fiscal-policy/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Latest confirmed video 2026-03-02; committee also met 2026-01-14, 2026-01-28, 2026-02-24. Room per 2026-01-14 meeting notice: Toni Jennings Committee Room, 110 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/FP/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Oversight and Accountability
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/GO/
+    schedule: https://www.flsenate.gov/Committees/Show/GO/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-11-26-senate-committee-on-governmental-oversight-and-accountability/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Latest confirmed video 2026-02-11; committee also met 2026-01-12, 2026-01-20, 2026-01-26, 2026-02-02. Room per 2026-02-11 meeting notice: Toni Jennings Committee Room, 110 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/GO/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Policy
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/HP/
+    schedule: https://www.flsenate.gov/Committees/Show/HP/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/1-26-26-senate-committee-on-health-policy/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Video page title verified: ''1/26/26 Senate Committee on Health Policy''; committee also met 2026-01-20. Room per 2026-01-26 meeting notice: Pat Thomas Committee Room, 412 Knott Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/HP/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/JU/
+    schedule: https://www.flsenate.gov/Committees/Show/JU/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-10-26-senate-committee-on-judiciary/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Video page title verified: ''2/10/26 Senate Committee on Judiciary''; committee also met 2026-01-20. No 2026-02-24 Florida Channel video exists (404). Room per Senate weekly calendar week of 2026-02-09: 110 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/JU/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs, Space and Domestic Security
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/MS/
+    schedule: https://www.flsenate.gov/Committees/Show/MS/
+    video:
+      platform: legislature website video player
+      example: https://www.flsenate.gov/Media/VideoPlayer/6155
+      captions: captions on the video
+      access: open
+    note: 'COORDINATOR QA 2026-10-17: J corrected from "state public affairs TV channel" to "legislature website video player" because L is the flsenate.gov Media/VideoPlayer page (the Florida Channel has no recording of this committee''s newest meeting). Video host: The Florida Channel is the Senate''s video system (legislature-funded public-affairs channel); its latest Florida Channel video for this committee is 2025-10-14 (linked in an FDVA newsletter). The committee''s newest meeting, 2026-02-11, is on the flsenate.gov video player (Source: Military and Veterans Affairs, Space, and Domestic Security, 12:51 min, closed-captioning options offered). Room per 2026-02-11 meeting notice: 301 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/MS/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/RC/
+    schedule: https://www.flsenate.gov/Committees/Show/RC/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/3-3-26-senate-committee-on-rules/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Latest confirmed video 2026-03-03 (took up SB 7034); committee also met 2026-02-17 and 2026-02-24. Room per 2026-02-17/02-24 meeting notices: Pat Thomas Committee Room, 412 Knott Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/RC/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.flsenate.gov/Committees/Show/TR/
+    schedule: https://www.flsenate.gov/Committees/Show/TR/
+    video:
+      platform: state public affairs TV channel
+      example: https://thefloridachannel.org/videos/2-10-26-senate-committee-on-transportation/
+      captions: could not tell
+      access: open
+    note: 'Video host: The Florida Channel (legislature-funded public-affairs channel; flsenate.gov calendars link to it for gavel-to-gavel coverage). Video page title verified: ''2/10/26 Senate Committee on Transportation''; committee also met 2026-02-03 (flsenate.gov video). Room per 2026-02-10 meeting notice: Mallory Horne Committee Room, 37 Senate Building. Committee page lists meetings with notices/agendas; meeting records also carry Video (MP4) downloads.'
+    source: https://www.flsenate.gov/Committees/Show/TR/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://thefloridachannel.org/videos/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Florida Public Service Commission (FPSC)
+  kind: utility commission
+  url: https://www.floridapsc.com/
+  holds_meetings: 'yes'
+  calendar: https://www.floridapsc.com/schedule-of-events
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: Granicus
+    url: https://www.floridapsc.com/schedule-of-events
+    example: https://psc-fl.granicus.com/videos/4872
+    status: found
+  hearings_video:
+    platform: Granicus
+    url: https://www.floridapsc.com/schedule-of-events
+    status: found
+  organized: one recording per meeting or hearing
+  captions: captions on the video
+  download: 'no'
+  archive_from: 2024 (earliest Granicus clip found; older PSC notices say audio archives are kept about three months)
+  access: open
+  note: 'Newest retrievable Granicus clip is the April 7, 2026 agenda conference; the Oct 6, 2026 Commission Conference was announced (with the 10-Year Site Plan Workshop) but its clip URL was not retrievable via search. The FPL rate-case hearings running Oct 6-17, 2026 are streamed the same way. Court-reporter transcripts are filed in case dockets - e.g., the July 29, 2026 FCG customer service hearing transcript in Docket 20260026-GU (Document 05080-2026). The FPSC schedule page also notes conferences air ''on WFSU/The Florida Channel in the Tallahassee Market''; The Florida Channel archives full agenda conferences gavel-to-gavel (newest found: 3/3/26 at https://thefloridachannel.org/videos/3-3-26-public-service-commission-agenda-conference/) and offers an RSS feed of new videos.'
+  source: https://www.floridapsc.com/schedule-of-events
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Florida Senate Tracker RSS (flsenate.gov/Tracker/RSS)
+  kind: official feed
+  carries: 'RSS for the Senate daily calendar of events, daily broadcast schedule and latest video archive. No bill-data API: the legislature''s FTP (ftp.leg.state.fl.us) asks for a user ID, and www.leg.state.fl.us/data/session returned 403. Bill pages exist at flsenate.gov and myfloridahouse.gov.'
+  url: https://www.flsenate.gov/Tracker/RSS
+  example: https://www.flsenate.gov/Tracker/RSS/DailyCalendar
+  kept_up: Feed live 2026-10-14.
+  note: 2026-10-14 GET /Tracker/RSS/DailyCalendar 200 text/xml; GET ftp.leg.state.fl.us anonymous login answered 530 Invalid userid/password; GET api.flsenate.gov does not resolve.
+  source: https://www.flsenate.gov/Tracker/RSS
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Florida Senate daily events and broadcast schedule RSS
+  kind: official feed
+  carries: RSS of the Senate daily calendar of events and the broadcast schedule; Senate only (the House posts meeting notices on flhouse.gov pages).
+  url: https://www.flsenate.gov/Tracker/RSS
+  example: https://www.flsenate.gov/Tracker/RSS/DailyCalendar
+  kept_up: Feed live 2026-10-14.
+  note: 2026-10-14 GET /Tracker/RSS/DailyCalendar 200 text/xml.
+  source: https://www.flsenate.gov/Tracker/RSS
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Florida Administrative Code and Register on flrules.org (Department of State)
+  kind: none found (official web pages only)
+  carries: Chapter pages in HTML with a per-rule Word download; Florida Administrative Register issues as daily PDFs.
+  url: https://www.flrules.org/
+  example: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=25-6
+  kept_up: Chapter page answered 200 (redirected to flrules.org without www).
+  note: 2026-10-14 GET example_call returned 200 (text/html, redirected to https://flrules.org/gateway/ChapterHome.asp?Chapter=25-6)
+  source: https://www.flrules.org/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Florida Administrative Register (flrules.org) and JAPC FALCON
+  carries: flrules.org loaded for Python today (26 KB home page) and offers MyFLRules, an account that sends notifications; the reader notes say the Register and Department of State pages put up a bot check. JAPC's FALCON search lists the rules under review by number prefix, with notice dates and control numbers but no notice text.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.japc.state.fl.us: no robots.txt (HTTP 200); www.flrules.org: robots.txt allows this path.'
+  url: https://www.japc.state.fl.us/Pages/results.aspx?ruleNumber=62-&showAll=False&isTextSearch=False
+  example: https://www.flrules.org/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.japc.state.fl.us/Pages/results.aspx?ruleNumber=62-&showAll=False&isTextSearch=False returned 200 (51312 bytes). flrules.org home returned 200; 'Create an account' and 'Subscribe for notifications' links are present.
+  source: https://www.japc.state.fl.us/Pages/results.aspx?ruleNumber=62-&showAll=False&isTextSearch=False
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Florida Advanced Legislative Search and Browse download (FLLawDL2026.zip)
+  kind: official bulk download
+  carries: 251 MB Windows installer holding proprietary Folio database files (fs2026.nxt is 242 MB) for the statutes, laws and constitutions; also .exe prerequisites.
+  url: https://www.leg.state.fl.us/Statutes/index.cfm?Mode=Statutes%20Download&Submenu=7&Tab=statutes
+  example: https://www.leg.state.fl.us/Statutes/FLLawDL2026.zip
+  kept_up: Zip Last-Modified 2026-08-25; contents listed from the zip directory only, nothing extracted or run.
+  note: 2026-10-14 GET example_call returned 200 (application/x-zip-compressed, 251319155 bytes, Last-Modified Tue, 25 Aug 2026 13:56:24 GMT); zip directory read with two range requests
+  source: https://www.leg.state.fl.us/Statutes/index.cfm?Mode=Statutes%20Download&Submenu=7&Tab=statutes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Florida Statutes on Online Sunshine (leg.state.fl.us), one HTML page per chapter
+  kind: none found (official web pages only)
+  carries: A whole chapter returns in one request (Chapter 366, 356 KB); about 640 chapters hold all 24,866 current sections (Vaquill count).
+  terms: robots.txt blocks only /employees/ for general crawlers.
+  url: https://www.leg.state.fl.us/Statutes/
+  example: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0366/0366.html
+  kept_up: Chapter page 200 on 2026-10-14; Statutes year selector shows 2026 as current.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 356138 bytes)
+  source: https://www.leg.state.fl.us/Statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Florida PSC Clerk's Office data service (pscweb.floridapsc.com/api)
+  kind: undocumented JSON on an official site
+  carries: JSON for dockets opened in a date range, dockets by type and industry, filings in a docket (PSCDocketFilingsDetails) and the schedule of events. The Clerk adds a person to a docket as an 'interested person' by request; that person then gets hearing notices and orders by email. No self-serve subscription was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.floridapsc.com: no robots.txt (HTTP 200); pscweb.floridapsc.com: no robots.txt (HTTP 404).'
+  url: https://www.floridapsc.com/dockets
+  example: https://pscweb.floridapsc.com/api/ClerkOffice/DocketDetailsByDate?pageNumber=1&pageSize=3&sortFieldName=&sortingOrder=&FromDate=2026-10-12&EndDate=2026-10-14
+  kept_up: Returned a docket opened 12 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.floridapsc.com/dockets returned 200 (34665 bytes). GET of DocketDetailsByDate returned 200 application/json.
+  source: https://www.floridapsc.com/dockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

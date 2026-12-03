@@ -1,0 +1,59 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0914080490
+name: Town of Watertown
+kind: town
+state: CT
+county_id: us-ct/county-09140
+census:
+  geoid: 0914080490
+  cog_id: '161484'
+  gnis: '00213527'
+  census_name: Watertown town
+  cog_name: TOWN OF WATERTOWN
+  funcstat: A
+  population: 22526
+  population_year: 2025
+  lat: 41.617245
+  lon: -73.114362
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.watertownct.org/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes:
+- what: code of ordinances
+  url: https://library.municode.com/ct/watertown/codes/code_of_ordinances
+  host: municode
+  source: https://www.watertownct.org/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current code.
+boards: []
+agendas:
+  url: https://www.watertownct.org/government/agendas_and_minutes/index.php
+  platform: own site
+  access: open
+  source: https://www.watertownct.org/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video:
+  url: https://www.youtube.com/channel/UCXBNF-Gtm9EQ5XY-INS9jMg
+  platform: YouTube
+  status: found
+  source: https://www.watertownct.org/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

@@ -1,0 +1,875 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nj
+name: New Jersey
+kind: state
+state: NJ
+census:
+  geoid: '34'
+law:
+- what: statutes
+  name: New Jersey Statutes
+  publisher: New Jersey Legislature
+  url: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+  contents: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+  unit: section (XML document rendered as HTML)
+  link_pattern: Gateway entry + search/browse; vid=Publish:10.1048/Enu selects the statutes publication. No stable per-section permalink exists — section documents are served via session-based hitdoc URLs that expire.
+  example: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+  pages: ~60 titles
+  format: HTML
+  current_through: UPDATED THROUGH P.L.2026, c.30, and J.R.1
+  bulk:
+    status: none found
+  crawl_delay: none (lis.njleg.state.nj.us/robots.txt allows / for all, no Crawl-delay)
+  blocks: Section URLs are session-based and expire; no stable permalink. No CAPTCHA/fee seen.
+  note: Official NJ Legislature Folios/NXT gateway — the given URL works. Breadcrumb on opened pages confirms 'NEW JERSEY GENERAL AND PERMANENT STATUTES (UPDATED THROUGH P.L.2026, c.30, and J.R.1)'. A live-browser session can browse sections, but URLs cannot be reused later.
+  source: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nj/njsa
+    sections: 56063
+    current_to: Updated through P.L.2026, c.50, and J.R.1
+    built: '2026-10-22'
+- what: agency rules
+  url: https://www.lexisnexis.com/hottopics/njcode/
+  contents: https://www.lexisnexis.com/hottopics/njcode/
+  unit: could not verify (site blocked); NJ DCA navigation guide describes Title > Chapter > Subchapter > Section
+  link_pattern: could not verify (site blocked)
+  example: https://www.lexisnexis.com/hottopics/njcode/
+  pages: could not verify
+  format: could not verify
+  current_through: could not verify
+  bulk:
+    status: none found
+  crawl_delay: could not fetch robots.txt (domain blocked by policy)
+  blocks: domain blocked by tool policy — could not check for CAPTCHA/fee
+  note: 'OFFICIAL-PUBLISHER CONFIRMATION (from official NJ sites): dep.nj.gov — ''LexisNexis is the publisher of the New Jersey Register (N.J.R.) and the New Jersey Administrative Code (N.J.A.C.)... The New Jersey Office of Administrative Law and LexisNexis provide free online public access''; nj.gov/parole confirms the same and adds the online version is NOT the official Code (official = print) and is updated quarterly. A live-browser visit to lexisnexis.com/hottopics/njcode can fill examples/pattern.'
+  source: https://www.lexisnexis.com/hottopics/njcode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: no free official copy
+    note: The only full copies online are on Westlaw or LexisNexis.
+- what: constitution
+  name: Constitution of New Jersey
+  url: https://www.njleg.state.nj.us/constitution
+  source: https://www.njleg.state.nj.us/constitution
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nj/const
+    sections: 214
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: New Jersey Register (public access copy on LexisNexis)
+  url: https://www.nj.gov/oal/rules/accessp/
+  source: https://www.nj.gov/oal/rules/accessp/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: General Assembly
+  website: https://www.njleg.state.nj.us/
+  schedule: https://njleg.state.nj.us/session-schedules?house=a
+  bills_listed: 'yes'
+  next_session: '2028-01-11'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.njleg.state.nj.us/archived-media
+    example: https://www.njleg.state.nj.us/archived-media/2026/ALA-meeting-list/media-player?committee=ALA&agendaDate=2026-09-14-10:00:00&agendaType=M&av=A
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.njleg.state.nj.us/archived-media
+    example: https://www.njleg.state.nj.us/archived-media/2026/assembly-session-list/media-player?committee=A&agendaDate=2026-09-24-12:00:00&agendaType=S&av=V
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open Archived Proceedings (https://www.njleg.state.nj.us/archived-media), pick a committee or voting session, then click the video icon on a past meeting row to open its media-player page. URL pattern: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list/media-player?committee=SBA&agendaDate=2026-06-28-19:00:00&agendaType=M&av=V (Senate Budget and Appropriations, 2026-06-28, cited in an 8/20/2026 NJ court filing); meeting-list example: https://www.njleg.state.nj.us/archived-media/2022/ASL-meeting-list (Assembly State and Local Government archive).'
+  captions: neither
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://www.njleg.state.nj.us/live-proceedings
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee item is Assembly Labor 2026-09-14 (audio only — player page says "(Audio Only)", audio streamed and played); most recent Assembly voting-session video is 2026-09-24 (newest video entry in the 2026-2027 Assembly Session list). No captions control and no download button/.mp4 link on any of the legislature''s media-player pages examined. open https://www.njleg.state.nj.us/archived-media, pick a 2026 Assembly committee (e.g., Assembly Labor, met 2026-09-14; Assembly Housing, met 2026-10-05) and the most recent Assembly voting session; extract one recent committee-hearing media-player URL + committee + date (for M/N/O) and one recent Assembly voting-session media-player URL + date (for R/S); confirm captions (X) and whether a download button/.mp4 is offered (Y). No official NJ Legislature YouTube channel exists -- only party-caucus channels (e.g., Assembly Democrats''), excluded as not the legislature''s. Z=2022-01-01: oldest archive year observed is 2022 (e.g., JCES meeting list covers 2022-09-20 onward); exact earliest date not established via text.'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AAN
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AAN-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AAN-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code AAN; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 6 meetings in 2026 (most recent 2026-09-17, Committee Room 14, State House Annex); every meeting row is audio-only (av=A, .m4a StreamLock stream) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AAN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Solid Waste
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AEN
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AEN-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AEN-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code AEN; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 6 meetings in 2026 (most recent 2026-09-17); every meeting row is audio-only (av=A, .m4a) — no video posted. Includes a joint meeting 2026-08-13 (type J, Lavallette Municipal Building, Lavallette NJ), also audio-only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AEN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ASL
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ASL-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ASL-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code ASL; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 7 meetings in 2026 (most recent 2026-10-15); every meeting row is audio-only (av=A, .m4a) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ASL
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Telecommunications and Utilities
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATU
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ATU-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ATU-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code ATU; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 6 meetings in 2026 (most recent 2026-10-05); every meeting row is audio-only (av=A, .m4a) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging and Human Services
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHU
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AHU-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AHU-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code AHU; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 6 meetings in 2026 (most recent 2026-10-15); every meeting row is audio-only (av=A, .m4a) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AAP
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AAP-meeting-list
+    video:
+      platform: same as the chamber's archive
+      example: https://www.njleg.state.nj.us/archived-media/2026/AAP-meeting-list/media-player?committee=AAP&agendaDate=2026-09-17-12:00:00&agendaType=M&av=V
+      captions: could not tell
+      access: open
+    note: Committee code AAP. Media-player URL verified via njleg.state.nj.us /api/videoRetrieval/getLegMedia — returns 'Assembly Appropriations' with working StreamLock video (720p/360p m3u8). 5 archived meetings in 2026, all video; most recent 2026-09-17. Captions could not be verified from text methods.
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AAP
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ABU
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ABU-meeting-list
+    video:
+      platform: same as the chamber's archive
+      example: https://www.njleg.state.nj.us/archived-media/2026/ABU-meeting-list/media-player?committee=ABU&agendaDate=2026-06-28-16:00:00&agendaType=M&av=V
+      captions: could not tell
+      access: open
+    note: Committee code ABU. Media-player URL verified via njleg.state.nj.us /api/videoRetrieval/getLegMedia — returns 'Assembly Budget' with working StreamLock video (720p/360p m3u8). Only 1 archived meeting in 2026 (2026-06-28), video. Captions could not be verified from text methods.
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ABU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children, Families and Food Security
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACF
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ACF-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/ACF-meeting-list/media-player?committee=ACF&agendaDate=2026-09-17-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code ACF. Verified as "Assembly Children, Families and Food Security", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 3 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Economic Development
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACE
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ACE-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/ACE-meeting-list/media-player?committee=ACE&agendaDate=2026-10-05-13:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code ACE. Verified as "Assembly Commerce and Economic Development", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 5 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACE
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Development and Women's Affairs
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACW
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ACW-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/ACW-meeting-list/media-player?committee=ACW&agendaDate=2026-10-05-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code ACW. Verified as "Assembly Community Development and Women's Affairs", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 6 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACW
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Affairs
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACO
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ACO-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/ACO-meeting-list/media-player?committee=ACO&agendaDate=2026-10-05-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code ACO. Verified as "Assembly Consumer Affairs", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 4 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ACO
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AED
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AED-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/AED-meeting-list/media-player?committee=AED&agendaDate=2026-10-15-11:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code AED. Verified as "Assembly Education", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 5 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AED
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions and Insurance
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AFI
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AFI-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/AFI-meeting-list/media-player?committee=AFI&agendaDate=2026-09-17-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code AFI. Verified as "Assembly Financial Institutions and Insurance", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 5 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AFI
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHE
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AHE-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/AHE-meeting-list/media-player?committee=AHE&agendaDate=2026-10-05-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code AHE. Verified as "Assembly Health", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 6 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHE
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Infrastructure
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHN
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AHN-meeting-list
+    video:
+      platform: audio only
+      example: https://www.njleg.state.nj.us/archived-media/2026/AHN-meeting-list/media-player?committee=AHN&agendaDate=2026-10-15-10:00:00&agendaType=M&av=A
+      captions: could not tell
+      access: open
+    note: Committee code AHN. Verified as "Assembly Health Infrastructure", Standing Reference committee in the 2026 session, via the legislature's official committee list (njleg.state.nj.us API /api/legislatorData/committeeInfo/A) and archived-media index. All 6 archived 2026 meetings are audio-only (.m4a served from the legislature's Wowza/StreamLock archive); none has video. L is the single-meeting official audio-player URL; the official getLegMedia API returns this meeting with a working StreamURL (HTTP 200, valid m3u8 playlist, no sign-in).
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHI
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=AHI
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AHI-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Higher Education Committee (AHI) in 2026 archived-media. Recordings are audio-only .m4a served as HLS (Wowza streamlock); no video. Latest archived audio 2026-10-05 verified playable (HTTP 200, valid #EXTM3U playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/AHI-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHI
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHO
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=AHO
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AHO-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Housing Committee (AHO) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-10-05 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/AHO-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AHO
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AJU
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=AJU
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AJU-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Judiciary Committee (AJU) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-10-15 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/AJU-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AJU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ALA
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=ALA
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ALA-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Labor Committee (ALA) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-09-14 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/ALA-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ALA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Revision Commission
+    still_meets: 'yes'
+    url: https://www.njlrc.org/
+    schedule: https://www.njleg.state.nj.us/committees/other-committees/schedules?committee=LRC
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Not a standing committee: active legislative commission (IsActive=1 in njleg commissions API). Meets monthly; official schedule on njleg shows meetings Jan 2026-Oct 2026; agendas/minutes posted on its official homepage. No archived audio/video in the legislature''s archived-media and none found on its own site. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.njlrc.org/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Services Commission
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/legislative-commissions
+    schedule: https://www.njleg.state.nj.us/committees/other-committees/schedules?committee=LSC
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Not a standing committee: the Legislative Services Commission oversees the Office of Legislative Services; active per njleg commissions API. No archived audio/video for LSC in the legislature''s archived-media; no public meeting recordings found. Schedule page (client-rendered) returns HTTP 200. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.njleg.state.nj.us/legislative-commissions
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans' Affairs
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AMV
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=AMV
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AMV-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Military and Veterans'' Affairs Committee (AMV) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-09-14 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/AMV-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AMV
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight, Reform and Federal Relations
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AOF
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=AOF
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AOF-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Oversight, Reform and Federal Relations Committee (AOF) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-09-10 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/AOF-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AOF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Preparedness
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=APS
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=APS
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/APS-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Public Safety and Preparedness Committee (APS) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-09-10 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/APS-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=APS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulated Professions
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ARP
+    schedule: https://www.njleg.state.nj.us/committees/assembly-committees/schedules?committee=ARP
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ARP-meeting-list
+      captions: neither
+      access: human check
+    note: 'Official name verified: Assembly Regulated Professions Committee (ARP) in 2026 archived-media. Audio-only .m4a HLS; no video. Latest archived audio 2026-10-05 verified playable (HTTP 200, valid playlist). Recordings listing: https://www.njleg.state.nj.us/archived-media/2026/ARP-meeting-list Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ARP
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science, Innovation and Technology
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AST
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/AST-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/AST-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code AST. ''Assembly Science, Innovation and Technology Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 3 meetings in 2026 (newest 2026-06-01, Committee Room 13, 4th Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=AST
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism, Gaming and the Arts
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATG
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ATG-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ATG-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code ATG. ''Assembly Tourism, Gaming and the Arts Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 5 meetings in 2026 (newest 2026-10-15, Committee Room 9, 3rd Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Independent Authorities
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATR
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/ATR-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/ATR-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code ATR. ''Assembly Transportation and Independent Authorities Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 6 meetings in 2026 (newest 2026-10-15, Committee Room 11, 4th Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/assembly-committees?committee=ATR
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.njleg.state.nj.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.njleg.state.nj.us/
+  schedule: https://www.njleg.state.nj.us/archived-media/2022/JCES-meeting-list
+  bills_listed: 'no'
+  next_session: '2028-01-11'
+  hearings_video:
+    platform: audio only
+    url: https://www.njleg.state.nj.us/archived-media/2022/JCES-meeting-list
+    example: https://www.njleg.state.nj.us/archived-media/2024/JCES-meeting-list/media-player?committee=JCES&agendaDate=2025-06-17-11:00:00&agendaType=M&av=A
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Open Archived Proceedings (https://www.njleg.state.nj.us/archived-media), pick the joint committee, then click the video icon on a past meeting row to open its media-player page. URL pattern: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list/media-player?committee=SBA&agendaDate=2026-06-28-19:00:00&agendaType=M&av=V (committee + agendaDate + agendaType=M + av=V); meeting-list example: https://www.njleg.state.nj.us/archived-media/2022/JCES-meeting-list (Joint Legislative Committee on Ethical Standards archive).'
+  captions: neither
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://www.njleg.state.nj.us/live-proceedings
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: JCES has no video for any meeting — all 8 listed JCES meetings (2022-2023 and 2024-2025 archives) are audio-only; the newest meeting is actually 2025-06-17 (newer than the 2023-12-19 previously cited). M is the audio player page for that meeting (audio did not buffer in the browser session). No captions control and no download button/.mp4 link on any of the legislature''s media-player pages examined. check whether the 2023-12-19 (or any newer) JCES meeting has a playable video; extract the media-player URL if so (for M/N/O); confirm captions (X) and download option (Y). Floor columns not applicable.'
+  committees:
+  - name: Apportionment Commission
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/other-committees?committee=APPC
+    schedule: https://www.njleg.state.nj.us/committees/other-committees/schedules?committee=APPC
+    video:
+      platform: same as the chamber's archive
+      example: https://www.njleg.state.nj.us/archived-media/2022/APPC-meeting-list/media-player?committee=APPC&agendaDate=2022-02-18-14:00:00&agendaType=M&av=V
+      captions: neither
+      access: open
+    note: Official name verified as 'Apportionment Commission' (code APPC) via legislature archived-media API. Newest recording is a video of the commission's own 2022-02-18 meeting (Friday, February 18, 2022 - 2:00 PM); HLS stream responds HTTP 200 with no caption/subtitle tracks in the manifest, so O=neither. Zero meetings in 2024 or 2026 - stopped posting video after 2022-02-18. Commission meets only in redistricting years.
+    source: https://www.njleg.state.nj.us/committees/other-committees?committee=APPC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Oversight
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/joint-committees?committee=JBOC
+    schedule: https://www.njleg.state.nj.us/committees/joint-committees/schedules?committee=JBOC
+    video:
+      platform: same as the chamber's archive
+      example: https://www.njleg.state.nj.us/archived-media/2026/JBOC-meeting-list/media-player?committee=JBOC&agendaDate=2026-08-27-11:00:00&agendaType=M&av=V
+      captions: neither
+      access: open
+    note: 'Official name verified as ''Joint Budget Oversight'' (code JBOC) via legislature archived-media API. Surprise: 2026-08-27 meeting is VIDEO (Thursday, August 27, 2026 - 11:00 AM, this committee''s own recording); HLS stream responds HTTP 200 with no caption/subtitle tracks in the manifest, so O=neither. 2026-03-23 meeting was audio-only. No location listed for the 2026-08-27 meeting.'
+    source: https://www.njleg.state.nj.us/committees/joint-committees?committee=JBOC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Schools
+    still_meets: 'yes'
+    url: https://www.nj.gov/treasury/statehouse-commission/
+    schedule: https://www.nj.gov/treasury/statehouse-commission/
+    video:
+      platform: legislature website video player
+      url: https://www.njleg.gov/archived-media/2026/JPS-meeting-list
+      captions: neither
+      access: human check
+    note: 'Treasury-housed body (N.J.S.A. 52:20-1 et seq.), meets quarterly; most recent meeting 2026-09-24 per legislative calendar (Room 7, State House Annex, Trenton). Official Treasury page posts meeting notices/agendas only - no video or audio found. Not in legislature archived-media archive. NJDEP property-conveyance pages post joint public-hearing videos, but those are NJDEP hearings, not Commission meetings. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.nj.gov/treasury/statehouse-commission/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Redistricting Commission
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/joint-committees?committee=JLSU
+    schedule: https://www.njleg.state.nj.us/committees/joint-committees/schedules?committee=JLSU
+    video:
+      platform: audio only
+      status: none found
+      captions: neither
+      access: no video found
+    note: Official name 'State Leasing and Space Utilization Committee' (JLSU), listed in 2026 joint-committee list. Newest archived meeting 2026-01-08 (audio .m4a); zero meetings in 2026-session archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.njleg.state.nj.us/committees/joint-committees?committee=JLSU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State House Commission
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/joint-committees?committee=JPS
+    schedule: https://www.njleg.state.nj.us/committees/joint-committees/schedules?committee=JPS
+    video:
+      platform: same as the chamber's archive
+      example: https://5b73e41adb3b9.streamlock.net/archive/_definst_/2026/JPS/1013-1200PM-M0-1.mp4/playlist.m3u8
+      captions: neither
+      access: open
+    note: 2026-10-13 12:00 PM meeting (video). Verified via legislature getLegMedia API as Joint Committee on the Public Schools; official stream URL, HEAD 200.
+    source: https://www.njleg.state.nj.us/committees/joint-committees?committee=JPS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Leasing and Space Utilization
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/other-committees?committee=REDC
+    schedule: https://www.njleg.state.nj.us/committees/other-committees/schedules?committee=REDC
+    video:
+      platform: same as the chamber's archive
+      example: https://5b73e41adb3b9.streamlock.net/archive/_definst_/2021/REDC/1205-1200PM-M0-1.mp4/playlist.m3u8
+      captions: neither
+      access: open
+    note: stopped posting video after 2021-12-05 (newest video recording; commission convenes decennially - archives exist for 2020 and 2010 cycles only). Newest archived meeting overall 2021-12-22 was audio-only. Official stream URL, HEAD 200.
+    source: https://www.njleg.state.nj.us/committees/other-committees?committee=REDC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.njleg.state.nj.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.njleg.state.nj.us/
+  schedule: https://www.njleg.state.nj.us/session-schedules
+  bills_listed: 'yes'
+  next_session: '2028-01-11'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.njleg.state.nj.us/archived-media
+    example: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list/media-player?committee=SBA&agendaDate=2026-06-28-19:00:00&agendaType=M&av=V
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.njleg.state.nj.us/archived-media
+    example: https://www.njleg.state.nj.us/archived-media/2026/senate-session-list/media-player?committee=S&agendaDate=2026-06-30-17:00:00&agendaType=S&av=V
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open Archived Proceedings (https://www.njleg.state.nj.us/archived-media), pick a committee or voting session, then click the video icon on a past meeting row to open its media-player page. URL pattern: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list/media-player?committee=SBA&agendaDate=2026-06-28-19:00:00&agendaType=M&av=V (Senate Budget and Appropriations, 2026-06-28, cited in an 8/20/2026 NJ court filing); meeting-list example: https://www.njleg.state.nj.us/archived-media/2022/SEN-meeting-list (Senate archive).'
+  captions: neither
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://www.njleg.state.nj.us/live-proceedings
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee video is Senate Budget and Appropriations 2026-06-28 (player page verified as the correct event with full player controls; the video stream stalled at 0% in the browser session but audio on the same platform streamed fine, so this looks like an environment/bandwidth limit, not a broken recording). Most recent Senate voting-session video is 2026-06-30. No captions control and no download button/.mp4 link on any of the legislature''s media-player pages examined. most recent Senate voting-session media-player URL + date (for R/S); confirm captions (X) and download option (Y). No official NJ Legislature YouTube channel exists -- only party-caucus channels, excluded. Z=2022-01-01: oldest archive year observed is 2022; exact earliest date not established via text.'
+  committees:
+  - name: Community and Urban Affairs
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SCU
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SCU-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SCU-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SCU; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 5 meetings in 2026 (most recent 2026-10-01); every meeting row is audio-only (av=A, .m4a) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SCU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Growth
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SEG
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SEG-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SEG-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SEG; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 4 meetings in 2026 (most recent 2026-10-08); every meeting row is audio-only (av=A, .m4a) — no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SEG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Energy
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SEN
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SEN-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SEN-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SEN; name verified on njleg.state.nj.us archived-media roster (2026 session). Archive lists 7 meetings in 2026 (most recent 2026-10-08); every meeting row is audio-only (av=A, .m4a) — no video posted. Includes a joint meeting 2026-08-13 (type J, Lavallette Municipal Building, Lavallette NJ), also audio-only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SEN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget and Appropriations
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SBA
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list
+    video:
+      platform: same as the chamber's archive
+      example: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list/media-player?committee=SBA&agendaDate=2026-10-05-10:00:00&agendaType=M&av=V
+      captions: could not tell
+      access: open
+    note: Committee code SBA. Media-player URL verified via the official njleg /api/videoRetrieval/getLegMedia - API names 'Senate Budget and Appropriations' with working StreamLock video (720p/360p m3u8, no sign-in). 5 archived meetings in 2026, all video; newest 2026-10-05. Captions could not be verified from text methods. Sibling code SBAB ('Budget Hearings Only') is a separate official entry and not used here.
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SBA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SCM
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SCM-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SCM-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SCM. ''Senate Commerce Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 5 meetings in 2026 (newest 2026-10-05, Committee Room 1, 1st Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SCM
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SED
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SED-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SED-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SED. ''Senate Education Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 4 meetings in 2026 (newest 2026-10-01, Committee Room 4, 1st Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SED
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health, Human Services and Senior Citizens
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SHH
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SHH-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SHH-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SHH. ''Senate Health, Human Services and Senior Citizens Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 5 meetings in 2026 (newest 2026-10-05, Committee Room 6, First Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SHH
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SHI
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SHI-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SHI-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SHI. ''Senate Higher Education Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 5 entries in 2026 (newest 2026-10-05, Committee Room 4, 1st Floor, State House Annex, Trenton, NJ); every row is audio-only (av=A, .m4a) - no video posted for this committee. One 2026-06-08 entry is flagged as a joint hearing (Agenda_Type=J) and is also listed under SLA; audio only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SHI
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SJU
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SJU-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SJU-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SJU. ''Senate Judiciary Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 8 meetings in 2026 (newest 2026-10-15, Committee Room 4, 1st Floor, State House Annex, Trenton, NJ); every meeting row is audio-only (av=A, .m4a) - no video posted for this committee. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SJU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLA
+    schedule: https://www.njleg.state.nj.us/archived-media/2026/SLA-meeting-list
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SLA-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Committee code SLA. ''Senate Labor Committee'' verified on the official njleg archived-media roster (2026 session). Archive lists 5 entries in 2026 (newest 2026-10-01, Committee Room 6, 1st Floor, State House Annex, Trenton, NJ); every row is audio-only (av=A, .m4a) - no video posted for this committee. One 2026-06-08 entry is flagged as a joint hearing (Agenda_Type=J) and is also listed under SHI; audio only. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law and Public Safety
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLP
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=SLP
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SLP-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Official name verified as ''Senate Law and Public Safety Committee'' via legislature archived-media API. 5 meetings in 2026, newest 2026-10-15, all audio-only (.m4a via legislature archived-media player). No video recordings found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLP
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLO
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=SLO
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SLO-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Official name verified as ''Senate Legislative Oversight'' via legislature archived-media API. 1 meeting in 2026 (2026-10-08), audio-only (.m4a). No video recordings found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SLO
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans' Affairs
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SMV
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=SMV
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SMV-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Official name verified as ''Senate Military and Veterans'' Affairs Committee'' via legislature archived-media API. 4 meetings in 2026, newest 2026-10-15, all audio-only (.m4a). No video recordings found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SMV
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SSC
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=SSC
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Official name verified as 'Senate Select Committee' (code SSC) via legislature archived-media API. No meetings in 2026; newest recordings are 2025-03-28 and 2025-04-25, both audio-only (.m4a). No video recordings found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SSC
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government, Wagering, Tourism and Historic Preservation
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=SSG
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=SSG
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/SSG-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Official name ''Senate State Government, Wagering, Tourism & Historic Preservation Committee'' (ampersand styling) matches blue-column name. 4 meetings in 2026, newest 2026-10-15, all audio-only (.m4a). No video recordings found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=SSG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.njleg.state.nj.us/committees/senate-committees?committee=STR
+    schedule: https://www.njleg.state.nj.us/committees/senate-committees/schedules?committee=STR
+    video:
+      platform: audio only
+      url: https://www.njleg.gov/archived-media/2026/STR-meeting-list
+      captions: could not tell
+      access: human check
+    note: 'Official name verified as ''Senate Transportation Committee'' via legislature archived-media API. 5 meetings in 2026, newest 2026-10-01, all audio-only (.m4a). No video recordings found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the committee''s 2026 list of meetings in the Legislature''s archived media, read in a browser; each meeting''s audio or video plays in the archive''s player, which loads a Google reCAPTCHA check.'
+    source: https://www.njleg.state.nj.us/committees/senate-committees?committee=STR
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.njleg.state.nj.us/archived-media/2026/SBA-meeting-list
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: New Jersey Board of Public Utilities (BPU)
+  kind: utility commission
+  url: https://www.nj.gov/bpu/
+  holds_meetings: 'yes'
+  calendar: https://www.nj.gov/bpu/agenda/2026calendar/approved/calendar_archive.html
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@newjerseyboardofpublicutil7727
+    example: https://www.youtube.com/watch?v=Ste98DCu6cw
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@newjerseyboardofpublicutil7727
+    example: https://www.youtube.com/watch?v=0X4LW4G0Xpc
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@newjerseyboardofpublicutil7727
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCX8pm95LSaAy3x8y3gnjq4A
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2025-01-29'
+  access: open
+  note: Regular agenda meetings are held Wednesdays at 10:00 a.m. at 44 South Clinton Ave, Trenton, and streamed live to the Board's own YouTube channel (authorship verified via oEmbed). Quarterly public meetings (Zoom + YouTube) and legislative-type hearings are posted on the same channel. No standing live-stream page found - each meeting's public notice carries its own stream link. Archive shows older recordings back to at least 2025-01-29 (quarterly meeting, https://youtu.be/SoLnyluqdGQ).
+  source: https://www.nj.gov/bpu/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: New Jersey Legislature downloads site and bill-search JSON (njleg.state.nj.us)
+  kind: official bulk download
+  carries: The Downloads page offers bills, laws (statutes), votes from 1988 and bill-tracking databases in Microsoft Access format (pub.njleg.state.nj.us/leg-databases/), with a read-me in each folder. The site's own JSON (api/billSearch/allBills/{session}, api/billDetail/billText|billHistory|billSponsors/{bill}) returns every bill, 6.3 MB for 2026-27.
+  url: https://www.njleg.state.nj.us/downloads
+  example: https://www.njleg.state.nj.us/api/billSearch/allBills/2026
+  kept_up: Session list shows 2026-2027 current; Open States NJ scraper (pushed 2026-10-14) uses the JSON and the downloads.
+  note: 2026-10-14 GET /api/downloads/sessions 200 JSON; GET /api/billSearch/allBills/2026 200 JSON (6,289,261 bytes); /downloads 200 HTML; pub.njleg.state.nj.us/leg-databases/ 200 directory listing.
+  source: https://www.njleg.state.nj.us/downloads
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: New Jersey Register (public access copy on LexisNexis)
+  carries: The free copy of the Register is published through LexisNexis, whose first page fingerprints the browser before serving text (reader notes). No official second route was found. The page itself loads in WebFetch and lists the LexisNexis and State Library links.
+  terms: Public record; no license, API terms or reuse terms found on the pages read.
+  url: https://www.nj.gov/oal/rules/accessp/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.nj.gov/oal/rules/accessp/ returned 200 (28982 bytes).
+  source: https://www.nj.gov/oal/rules/accessp/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: New Jersey Permanent Statutes Database, daily zip (STATUTES-TEXT.zip containing the whole code)
+  kind: official bulk download
+  carries: A 41 MB zip refreshed daily with the full statutes (the zip's first entry is STATUTES.TXT; Vaquill's script says RTF; 68 titles, about 55,910 distinct sections per Vaquill's parse); earlier research missed it.
+  url: https://njleg.state.nj.us/legislative-downloads?downloadType=Statutes
+  example: https://pub.njleg.state.nj.us/Statutes/STATUTES-TEXT.zip
+  kept_up: Zip Last-Modified 2026-10-14 10:00 GMT, the same day as this check.
+  note: 2026-10-14 GET example_call returned 200 (application/x-zip-compressed, 41443778 bytes, Last-Modified Wed, 14 Oct 2026 10:00:47 GMT)
+  source: https://njleg.state.nj.us/legislative-downloads?downloadType=Statutes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: New Jersey BPU Public Document Search and public notice pages
+  carries: 'The Public Document Search (publicaccess.bpu.state.nj.us) home page loads for Python today (200) but the reader notes say its searches refuse scripts. The page links a Comment and Subscription Service user guide (a PowerPoint of screenshots), so docket subscriptions exist; how they are delivered and whether an account is needed is not in the guide text. Five open pages stand in: the public notices table, the weekly Newly Docketed Matters PDF, the hearing schedule PDF, meeting agenda PDFs and the rules page.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.nj.gov: robots.txt allows this path.'
+  url: https://www.nj.gov/bpu/newsroom/public/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.nj.gov/bpu/newsroom/public/ returned 200 (123207 bytes).
+  source: https://www.nj.gov/bpu/newsroom/public/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

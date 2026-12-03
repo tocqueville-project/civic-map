@@ -1,0 +1,1424 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nc
+name: North Carolina
+kind: state
+state: NC
+census:
+  geoid: '37'
+law:
+- what: statutes
+  name: General Statutes of North Carolina
+  publisher: North Carolina General Assembly
+  url: https://www.ncleg.gov/Laws/GeneralStatutesTOC
+  contents: https://ncleg.gov/Laws/GeneralStatutesTOC
+  unit: chapter (whole chapter as one HTML page; matching chapter PDF also linked from TOC)
+  link_pattern: https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_{CHAPTER}.html — CHAPTER = chapter number including letter suffixes (e.g. 1E, 17C, 113B); PDF at .../Statutes/PDF/ByChapter/Chapter_{CHAPTER}.pdf
+  example: https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_113B.html
+  pages: not stated on site (chapters numbered 1–168 plus lettered variants)
+  format: HTML, PDF
+  current_through: S.L. 2026-30
+  bulk:
+    status: none found
+    format: per-chapter HTML+PDF; current through S.L. 2026-30
+  terms:
+    text: https://www.ncleg.gov/Disclaimer - web pages 'not intended to replace any official source'; information 'as is', no warranties. No restriction on copying/scraping found.
+    url: https://www.ncleg.gov/Disclaimer
+  crawl_delay: 'Crawl-delay: 2'
+  note: TOC links each chapter to both HTML and PDF versions. The robots.txt also disallows /WHPTest/ and /Ethics/ (not statute pages).
+  source: https://www.ncleg.gov/Laws/GeneralStatutesTOC
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nc/gs
+    sections: 28064
+    current_to: General Assembly chapter pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: North Carolina Administrative Code
+  publisher: North Carolina Office of Administrative Hearings
+  url: http://reports.oah.state.nc.us/ncac.asp
+  contents: http://reports.oah.state.nc.us/ncac.asp
+  unit: individual rule (one PDF per rule; TOC browses Title > Chapter > Subchapter)
+  link_pattern: http://reports.oah.state.nc.us/ncac/title {TITLE} - {agency name}/chapter {CH} - {chapter name}/[subchapter {SC}/]{RULE}.pdf — all lowercase, spaces as in the title/chapter/subchapter names; RULE like '15a ncac 02l .0507.pdf'
+  example: http://reports.oah.state.nc.us/ncac/title
+  pages: ~30 titles (Title 01 through Title 30)
+  format: PDF
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse by title; no date shown
+  terms:
+    text: https://www.ncleg.gov/Disclaimer - web pages 'not intended to replace any official source'; information 'as is', no warranties. No restriction on copying/scraping found.
+    url: https://www.ncleg.gov/Disclaimer
+  crawl_delay: none (no robots.txt — 404)
+  note: 'VERIFY-CONFIRMED: the old-looking host reports.oah.state.nc.us/ncac.asp IS the current official NC Administrative Code site (Office of Administrative Hearings). It opened fine and serves current rule PDFs (e.g. a rule effective 2025-07-01). Rules with periods in subchapter designations live under a subchapter folder.'
+  source: http://reports.oah.state.nc.us/ncac.asp
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nc/ncac
+    sections: 29422
+    current_to: Office of Administrative Hearings' chapter PDFs as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of North Carolina
+  url: https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+  source: https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nc/const
+    sections: 154
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: North Carolina Register (Office of Administrative Hearings, 1st and 15th)
+  url: https://www.oah.nc.gov/rules-division/north-carolina-register
+  source: https://www.oah.nc.gov/rules-division/north-carolina-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.ncleg.gov/House
+  schedule: https://webservices.ncleg.gov/CurrentCalendarDoc/H
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UC-MHnEY6_Ha-PrivtOcofaw
+    example: https://www.youtube.com/watch?v=JSsuy0pMRF0
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/playlist?list=PLxuiJQ5a0qNngrvdOAYtGKEy70BC1Y2yP
+    example: https://www.youtube.com/watch?v=AgJaHho6RnI
+    status: found
+  organized: one recording per hearing
+  find_one: 'Committee hearings are posted as individual videos on the official ''North Carolina General Assembly'' YouTube channel (linked in the ncleg.gov footer), titled ''House: [Committee]'' / ''Senate: [Committee]''. Floor sessions are archived one-per-day in the ''Video Archives'' playlist linked from ncleg.gov/House, titled ''YYYY-MM-DD House Session Archive''. Examples: House State and Local Government 2026-06-16 https://www.youtube.com/watch?v=JSsuy0pMRF0 ; 2026-10-07 House session https://www.youtube.com/watch?v=AgJaHho6RnI .'
+  youtube: https://www.youtube.com/channel/UCl2eLJPmjLrBTn-hXRjoBgw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC-MHnEY6_Ha-PrivtOcofaw
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-04-07'
+  live: https://dashboard.ncleg.gov/
+  access: open
+  note: 'Both YouTube channels verified via RSS: ''North Carolina General Assembly'' (UC-MHnEY6_Ha-PrivtOcofaw, linked in the ncleg.gov footer; carries livestreams plus committee-hearing videos) and ''NC House of Representatives Chamber Video Archive'' (UCl2eLJPmjLrBTn-hXRjoBgw; per-day session archives back to 2025-04-07). Committee notices on ncleg.gov LegislativeCalendarEvent pages list bills and have Video/Audio sections, but concluded meetings show no playable archive there — the archive lives on YouTube. Two playlist entries are future-dated 2026-10-26 (likely scheduled placeholders; not used). Committee videos posted by NC Health News / Citizen Portal on YouTube are their own unofficial recordings — excluded.'
+  committees:
+  - name: Agriculture and Environment
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/225
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/225
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Public Utilities
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/40
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=hNDthLNU3Xs
+      captions: neither
+      access: open
+    note: 'Video titled "House: Energy and Public Utilities" on the official North Carolina General Assembly channel (UC-MHnEY6_Ha-PrivtOcofaw; verified via oEmbed author_name and player API channelId); dateText "Streamed live on May 20, 2026"; description: "643 LOB @ 3:00 PM" plus committee webpage link. Only 24 seconds long -- a vestigial remnant of the live hearing stream, not a full hearing archive. Impostor excluded: "Energy Subcommittee Chair Duncan''s Opening Statement at North Carolina Field Hea..." is by House Committee on Energy and Commerce (US House), not NCGA. Captions: could not tell (no caption tracks in player API, but playback not verifiable via text methods). BROWSER-VERIFIED 2026-10-18: live browser opened the watch URL as a logged-out guest — page loads with no sign-in wall or error; player duration 0:24; visible content is only a static title card reading ''North Carolina General Assembly / HOUSE COMMITTEE'' over the state seal (identical at 0:00 and 0:05) — no committee room, nameplates, or hearing discussion; captions verified unavailable (''Subtitles/closed captions unavailable''); the Play button did not advance the playhead in this environment, but seeking rendered frames normally, so the file is intact. Confirmed: 24-second vestigial live-stream remnant, not a full hearing recording.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/40
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/228
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=JSsuy0pMRF0
+      captions: neither
+      access: open
+    note: 'Video titled "House: State and Local Government" on the official North Carolina General Assembly channel (UC-MHnEY6_Ha-PrivtOcofaw; verified via oEmbed author_name and player API channelId); dateText "Streamed live on Jun 16, 2026"; description: "423 LOB @ 2:00 PM" plus committee webpage link. Only 10 seconds long -- a vestigial remnant of the live hearing stream, not a full hearing archive. Captions: could not tell (no caption tracks in player API, but playback not verifiable via text methods). BROWSER-VERIFIED 2026-10-18: live browser opened the watch URL as a logged-out guest — page loads with no sign-in wall or error; player duration 0:10; visible content is only a static title card reading ''North Carolina General Assembly / HOUSE COMMITTEE'' over the state seal (identical at 0:00 and 0:05) — no committee room, nameplates, or hearing discussion; captions verified unavailable (''Subtitles/closed captions unavailable''); the Play button did not advance the playhead in this environment, but seeking rendered frames normally, so the file is intact. Confirmed: 10-second vestigial live-stream remnant, not a full hearing recording.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/228
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alcoholic Beverage Control
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/4
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/4
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/6
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/6
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Agriculture and Natural and Economic Resources
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/12
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Capital and Information Technology
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/227
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/227
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Education
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/7
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/7
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, General Government
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/9
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/9
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Health and Human Services
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/10
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Searched the official NCGA YouTube channel for this committee: site-wide youtubei search for exact title "House: [Committee]" filtered to channel owner "North Carolina General Assembly" returned no match; channel RSS feed 404s and the uploads playlist returns 0 videos (NC committee streams are ephemeral -- they disappear when the livestream ends). No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/10
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Justice and Public Safety
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/11
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/11). Official ''North Carolina General Assembly'' YouTube channel (@NorthCarolinaGeneralAssembly, UC-MHnEY6_Ha-PrivtOcofaw, linked in ncleg.gov footer) holds only 13 public uploads total; channel search for ''Appropriations, Justice and Public Safety'' returned no video, and full uploads listing contains no ''House: Appropriations, Justice and Public Safety'' title. Committee meetings are audio-streamed live only (Audio/AudioArchives links on committee page); no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Transportation
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/13
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/13). Official NCGA channel holds only 13 public uploads; channel search for ''Appropriations, Transportation'' returned no video, and full uploads listing contains no ''House: Appropriations, Transportation'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Blockchain and Digital Assets Select
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/231
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Select list (CommitteeInfo/HouseSelect/231, ''Blockchain and Digital Assets''). Official NCGA channel holds only 13 public uploads; channel search for ''Blockchain'' returned no video, and full uploads listing contains no ''House: Blockchain'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/231
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Economic Development
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/16
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/16). Official NCGA channel holds only 13 public uploads; channel search for ''Commerce'' returned no video, and full uploads listing contains no ''House: Commerce and Economic Development'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Education: K-12'
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/166
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/166); official rendering is ''Education - K-12'' (hyphen, not colon — punctuation only, not a rename). Official NCGA channel holds only 13 public uploads; channel search for ''Education'' / ''K-12'' returned no video, and full uploads listing contains no ''House: Education - K-12'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/166
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Election Law
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/21
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/21). Official NCGA channel holds only 13 public uploads; channel search for ''Election Law'' returned only ''Senate: Elections'' (wrong body, excluded) — no ''House: Election Law'' video; full uploads listing confirms. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/21
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Management and Disaster Recovery
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/212
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/212). Official NCGA channel holds only 13 public uploads; channel search for ''Emergency'' / ''Disaster'' returned no video, and full uploads listing contains no ''House: Emergency Management and Disaster Recovery'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/212
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/23
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/23). Official NCGA channel holds only 13 public uploads; channel search for ''Ethics'' returned no video, and full uploads listing contains no ''House: Ethics'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/23
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal Relations and American Indian Affairs
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/206
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/206). Official NCGA channel holds only 13 public uploads; channel search for ''Federal Relations'' / ''American Indian'' returned no video, and full uploads listing contains no ''House: Federal Relations and American Indian Affairs'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/206
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/24
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/24). Official NCGA channel holds only 13 public uploads; channel search for ''Finance'' returned no video, and full uploads listing contains no ''House: Finance'' title. Committee page links Audio/AudioArchives — House committees are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/24
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Efficiency Select
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/229
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Select list (CommitteeInfo/HouseSelect/229, ''Government Efficiency''). Official NCGA channel holds only 13 public uploads; channel search for ''Government Efficiency'' returned no video, and full uploads listing contains no ''House: Government Efficiency'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/229
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/26
+    schedule: https://www.ncleg.gov/LegislativeCalendar/
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified current on ncleg.gov House Standing list (CommitteeInfo/HouseStanding/26). Official NCGA channel holds only 13 public uploads; channel search for ''Health'' returned no video, and full uploads listing contains no ''House: Health'' title. Committee meetings are audio-streamed live only; no video archive posted. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/26
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Helene Recovery
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/220
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/220
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov Committees page (House Select Committee on Helene Recovery). Searched the official NCGA YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) via youtubei search for exact title ''House: Helene Recovery'' (relevance and date-sorted, paginated): no official video found. Helene documentaries on other channels (FRONTLINE, PBS NC) are impostors, excluded. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/220
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/226
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/226
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Higher Education, House Standing). Searched official NCGA channel for ''House: Higher Education'' (relevance + date sort, paginated): no official video found. Other states'' Higher Education committee videos (MN, TN) excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/226
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Development
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/207
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/207
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Housing and Development, House Standing). Searched official NCGA channel for ''House: Housing and Development'': no official video found. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/207
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/28
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/28
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Insurance, House Standing). Searched official NCGA channel for ''House: Insurance'': no official video found. ''NC General Assembly - House Insurance Committee'' videos found are on the NC Health News channel (reposts), excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/28
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Involuntary Commitment and Public Safety Select
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/232
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/232
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED: official name is now ''Involuntary Commitment and Public Safety'' (still a House select committee; Sept 2026 Open States list used ''Involuntary Commitment and Public Safety Select''). Searched official NCGA channel under both names: no official video found. NC Health News archives this committee''s 2026 hearings (e.g., 2026-04-14, 2026-03-18) on its own channel - impostors, excluded. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/232
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary 1
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/35
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/35
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Judiciary 1, House Standing). Searched official NCGA channel for ''House: Judiciary 1'': no official video found. US House Judiciary videos excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/35
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary 2
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/202
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/202
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Judiciary 2, House Standing). Searched official NCGA channel for ''House: Judiciary 2'': no official video found. US House Judiciary videos excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/202
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary 3
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/194
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/194
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Judiciary 3, House Standing). Searched official NCGA channel for ''House: Judiciary 3'': no official video found. US House Judiciary videos excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/194
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/94
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/94
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED: official name is now ''Homeland Security and Military and Veterans Affairs'' (House Standing); Sept 2026 Open States list used ''Military and Veterans Affairs''. Searched official NCGA channel under both the new and old names (''House: Homeland Security and Military and Veterans Affairs'', ''House: Military and Veterans Affairs''): no official video found. NC Health News repost (1 year ago) excluded as impostor. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/94
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/213
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/213
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Oversight, House Standing). Searched official NCGA channel for ''House: Oversight'': no official video found (only ''House: Session'' floor video on the channel). US House Oversight videos excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/213
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight and Reform Select
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/230
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/230
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'RENAMED: official name is now ''Oversight and Reform'' (still a House select committee; Sept 2026 Open States list used ''Oversight and Reform Select''). Searched official NCGA channel for ''House: Oversight and Reform'': no official video found. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/230
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions and Retirement
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/169
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/169
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee name verified on ncleg.gov (Pensions and Retirement, House Standing). Searched official NCGA channel for ''House: Pensions and Retirement'': no official video found. ''NC General Assembly - House Pensions & Retirement'' videos found are on the NC Health News channel (reposts), excluded as impostors. Method: youtubei search endpoint against official channel UC-MHnEY6_Ha-PrivtOcofaw (channel link verified in ncleg.gov footer); exact-title queries proven to surface official ''House: [Committee]'' videos (control: found ''House: State and Local Government'' and ''House: Energy and Public Utilities''). YouTube RSS feed 404s (bot-blocked); channel uploads playlist only renders 13 newest items to bots with no pagination. NC Health News (Apr 2025) states House committee meetings are not archived by the House itself. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/169
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Property Tax Reduction and Reform Select
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/236
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/236/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''House Select Committee on Property Tax Reduction and Reform''. Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/236
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Redistricting Select
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/234
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/234/Documents
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=BX4SuqW0b5s
+      captions: neither
+      access: open
+    note: 'Official page title: ''House Select Committee on Redistricting''. Newest video ''House: House Select Committee on Redistricting'' (video id BX4SuqW0b5s), channel author verified ''North Carolina General Assembly'' via player API, ''Streamed live on Oct 21, 2025''. Description: ''643 LOB @ 2:00 PM''. Player API shows no caption tracks and no transcript. Only committee video for this body on the channel.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/234
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Reform
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/133
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/133/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''Regulatory Reform'' (House Standing). Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/133
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules, Calendar and Operations of the House
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/2
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/2/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''Rules, Calendar, and Operations of the House'' (House Standing). Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/2
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee to Investigate Alleged Misconduct and Other Matters Included in Charges Against Representative Cecil Brockman
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/235
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/235/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman'' (House Select) - matches blue body. Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/235
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/45
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/45/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''Transportation'' (House Standing). Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/45
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Future Select
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/233
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/233/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''House Select Committee on North Carolina''s Transportation Future'' (House Select) - matches blue body. Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseSelect/233
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildlife Resources
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/162
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/162/Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title: ''Wildlife Resources'' (House Standing). Committee name verified current on ncleg.gov committee list; the official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads list is complete at 13 videos (no continuation): ''House: Session'' x5, ''House: State and Local Government'', ''House: Energy and Public Utilities'', ''House: House Select Committee on Redistricting'', ''Senate: Elections'', 2x Child Fatality Task Force, 1x press conference. No video titled ''House: [this committee]'' exists; channel search tab for the committee name also returned no match. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/162
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.ncleg.gov/House
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.ncleg.gov
+  schedule: https://webservices.ncleg.gov/ViewDocSiteFile/100706
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UC-MHnEY6_Ha-PrivtOcofaw
+    example: https://www.youtube.com/watch?v=-vhKkvsIoM4
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim/joint committee meetings stream on the official ''North Carolina General Assembly'' YouTube channel as individual videos (titles name the committee or task force); the 2025-26 Master Interim Committee Scheduling Calendar lists which interim committees meet when. Example: Child Fatality Task Force, Unintentional Death Prevention Committee https://www.youtube.com/watch?v=-vhKkvsIoM4 .'
+  youtube: https://www.youtube.com/channel/UCl2eLJPmjLrBTn-hXRjoBgw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC-MHnEY6_Ha-PrivtOcofaw
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-10-22'
+  live: https://dashboard.ncleg.gov/
+  access: open
+  note: 'O=2026-10-13 is the video''s YouTube publish date (the legislative calendar had listed this task-force meeting for 2026-09-15, so there may be upload lag). Joint oversight committee videos from Mar 2026 (e.g. Joint Legislative Oversight Committee on Medicaid) circulate on NC Health News'' YouTube channel — those are unofficial recordings, excluded. Z=2025-10-22 is the oldest interim/select-committee video seen (''House: House Select Committee on Redistricting'').'
+  committees:
+  - name: Agriculture and Forestry Awareness Study Commission
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/78
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current for 2025-26 (co-chairs Sen. Lisa S. Barnes, Rep. Jimmy Dixon, Rep. Karl E. Gillespie, Sen. Brent Jackson, Rep. Jeffrey C. McNeely, Rep. Howard Penny, Jr., Sen. Norman W. Sanderson); S.L. 2026-11 (Farm Act) directs it to study low-hanging communication lines, report before the 2027 session. No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this commission) or on the committee page; no stream links on the page. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/78
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture and Natural and Economic Resources Legislative Oversight
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6658
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current for 2025-26 (co-chairs Rep. Jimmy Dixon, Rep. Karl E. Gillespie, Sen. Brent Jackson; authority G.S. 120-310). No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this committee). Some 2026 joint-oversight meeting videos circulate on the third-party NC Health News YouTube channel - excluded (not the committee''s own recording). No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6658
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: America's Semiquincentennial
+    still_meets: 'yes'
+    url: https://sites.ncleg.gov/americassemiquincentennialcommittee/
+    schedule: https://www.ncleg.gov/Committees/NoticeDocument/10715/Americas-Semiquincentennial-Committee----UPDATED-200-PM
+    video:
+      platform: legislature website video player
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name: America''s Semiquincentennial Committee (co-chairs Sen. W. Ted Alexander, Rep. Hugh Blackwell); met 11/13/2025 and 12/16/2025, meeting notice issued for 7/28/2026 - still active, though the ncleg.gov Committees index lists it under ''Expired Non-Standing''. 7/28/2026 meeting notice states a ''limited livestream'' is ''posted for the public on the Legislative Calendar'' (live-only); no archived video found on the official NCGA YouTube channel or committee site. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://sites.ncleg.gov/americassemiquincentennialcommittee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Improvements Legislative Oversight
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6659
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current for 2025-26 (co-chairs Rep. Dean Arp, Rep. Kelly E. Hastings, Sen. Brent Jackson; authority G.S. 120-261). No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this committee) or on the committee page; no stream links on the page. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6659
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Fatality Task Force
+    still_meets: 'yes'
+    url: https://sites.ncleg.gov/nccftf/
+    schedule: https://www.ncleg.gov/Documents/512/12650
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Task Force active (G.S. 7B-1402; site updated 2026-04-15). Committee meetings stream on the official NCGA YouTube channel: two committee meetings are scheduled there as premieres for 2026-10-20 (Intentional Death Prevention Committee 10:00 AM; Unintentional Death Prevention Committee 1:30 PM) - upcoming, not playable recordings. No past playable recording of any CFTF meeting found on the channel (13 uploads total) or committee site. Full Task Force also meets in person (e.g., 8/27/2026 at 1915 Health Services Way, Raleigh, with livestream link posted on the committee website). No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://sites.ncleg.gov/nccftf/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy Policy Legislative Commission
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6576
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name per G.S. 120-285 and ncleg.gov: ''Joint Legislative Commission on Energy Policy'' (2025-26 co-chairs Rep. Dean Arp, Sen. Timothy D. Moffitt; vice chair Sen. Buck Newton). No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this commission) or on the committee page; no stream links on the page.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6576
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Review Commission
+    still_meets: 'yes'
+    url: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/140
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current for 2025-26 (co-chairs Rep. Jimmy Dixon, Sen. Norman W. Sanderson; authority G.S. 120-70.41). No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this commission) or on the committee page; no stream links on the page. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/140
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government Legislative Oversight
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6637
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current for 2025-26 (co-chairs Sen. Carl Ford, Rep. Donnie Loftis, Rep. Dennis Riddell, Rep. John A. Torbett). Committee posts meeting audio (not video) in its Documents folder - e.g., ''Joint Legislative Oversight Committee on Government 01-03-19.mp3'' for the 2019-01-03 meeting (ncleg.gov/Documents/281/7011). No video found. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6637
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Statutes Commission
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/151
+    schedule: https://www.ncleg.gov/Committees/NoticeDocument/10728/General-Statutes-Commission-1000-AM
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page current (chair Peter G. Pappas; created 1945, G.S. 164-12). 10/2/2026 meeting notice: public may ''listen to a livestream audio'' via https://www.ncleg.gov/Audio/1228/1327 or the Legislative Calendar - audio only by design. No video found. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/151
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Operations Commission
+    still_meets: renamed (new name in Notes)
+    url: https://sites.ncleg.gov/govops/
+    schedule: https://www3.ncleg.gov/LegislativeCalendar
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name per G.S. 120-73 and ncleg.gov: ''Joint Legislative Commission on Governmental Operations'' (2025-26 co-chairs Sen. Phil Berger, Rep. Destin Hall; 42 members). Own site at sites.ncleg.gov/govops/; committee page also at ncleg.gov/Committees/CommitteeInfo/NonStanding/152. No meeting videos found on the official NCGA YouTube channel (13 uploads total, none for this commission) or on the committee site.'
+    source: https://sites.ncleg.gov/govops/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services Legislative Oversight
+    still_meets: 'yes'
+    url: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/6507/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Oversight Committee on Health and Human Services'' (2025-2026 co-chairs Sen. Jim Burgin, Rep. Carla D. Cunningham, Rep. Donny Lambeth, Rep. Larry W. Potts); met 2026-01-13 (agendas posted) and 2026-04-07 (meeting notice, 643 LOB). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. Third-party NC Health News copy of the 2026-03-10 meeting (audio only - ''technical difficulty with the video'') excluded per job rules. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/6507/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Legislative Oversight
+    still_meets: 'yes'
+    url: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/716/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Oversight Committee on Information Technology'' (2025-2026 co-chairs Sen. Ralph Hise, Rep. Jake Johnson, Rep. Matthew Winslow). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/716/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Justice and Public Safety Legislative Oversight
+    still_meets: 'yes'
+    url: https://library.ncleg.gov/Committees/CommitteeInfo/NonStanding/427/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Oversight Committee on Justice and Public Safety'' (2025-2026 co-chairs Sen. Danny Earl Britt Jr., Rep. Ted Davis Jr., Rep. Carson Smith). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://library.ncleg.gov/Committees/CommitteeInfo/NonStanding/427/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Administrative Procedure Oversight
+    still_meets: 'yes'
+    url: https://library.ncleg.gov/Committees/CommitteeInfo/NonStanding/472/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Administrative Procedure Oversight Committee'' (2025-2026 co-chairs Rep. Allen Chesser, Sen. Amy S. Galey). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://library.ncleg.gov/Committees/CommitteeInfo/NonStanding/472/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Economic Development and Global Engagement Oversight
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6266/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Economic Development and Global Engagement Oversight Committee'' (2025-2026 co-chairs Sen. David W. Craven Jr., Rep. Erin Paré, Rep. Stephen M. Ross). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6266/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Education Oversight
+    still_meets: 'yes'
+    url: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/110/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Education Oversight Committee'' (2025-2026 co-chairs Rep. Hugh Blackwell, Rep. Tricia Ann Cotham, Sen. Brad Overcash). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/110/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Elections Oversight
+    still_meets: 'yes'
+    url: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/6409/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Elections Oversight Committee'' (2025-2026 co-chairs Rep. Hugh Blackwell, Sen. Warren Daniel). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/6409/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Emergency Management Oversight
+    still_meets: 'yes'
+    url: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/6580/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Joint Legislative Emergency Management Oversight Committee'' (2025-2026 co-chairs Rep. John R. Bell IV, Sen. Todd Johnson, Rep. Mark Pless). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/6580/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics
+    still_meets: 'yes'
+    url: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/141/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Legislative Ethics Committee'' (2025-2026 co-chairs Rep. Charles W. Miller, Sen. Benton G. Sawrey). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. (Ethics committee business is typically not publicly webcast.) No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://ncleg.gov/Committees/CommitteeInfo/NonStanding/141/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Research Commission
+    still_meets: 'yes'
+    url: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/167/
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official page title ''Legislative Research Commission'' (2025-2026 co-chairs Rep. Destin Hall, Sen. Bill Rabon). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, oEmbed-verified author_name) uploads playlist checked in full via browse API: 13 videos total, no continuation; none titles this committee. Committee has no own video archive/playlist. No video means no stale-date flag applies. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www3.ncleg.gov/Committees/CommitteeInfo/NonStanding/167/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Services Commission
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/168
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified exact on official ncleg.gov Non-Standing committee list and committee page (/NonStanding/168; authority G.S. 120-31). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw, linked in ncleg.gov footer) holds only 13 public uploads per its uploads playlist (UU-MHnEY6_Ha-PrivtOcofaw, checked 2026-10-18) - none for this body; committee Documents tab is empty (''No files or folders have been added yet''). No playable hearing video found on official sources; third-party channels excluded. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/168
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Transportation Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/468
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/468; authority G.S. 120-70.50): ''Joint Legislative Transportation Oversight Committee''. Met 2025-11-06 in 643 LOB with a STREAM marker on the official legislative calendar (live-streamed, not archived). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/468
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government Legislative
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6508
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/6508; authority G.S. 120-157.1): ''Joint Legislative Committee on Local Government''. Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6508
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6660
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/6660; authority G.S. 120-209): ''Joint Legislative Oversight Committee on Medicaid''. Recent meetings per committee Documents/agendas: 2025-10-14, 2026-01-13, 2026-03-10, 2026-04-07 (643 LOB). A 2026-03-10 meeting video circulates only on NC Health News'' third-party YouTube channel - excluded per job rules (official sources only). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No official playable hearing video found.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6660
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue Laws Study
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/673
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/673; authority G.S. 120-70.105): ''Revenue Laws Study Committee''. Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/673
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Services Regional Supervision and Collaboration Working Group
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6688
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official title on ncleg.gov Non-Standing committee list and committee page (/NonStanding/6688; authority SL2017-41 sec. 1.2): ''Social Services Regional Supervision and Collaboration Working Group (2017)''. Established 2017 by S.L. 2017-41; submitted its final Stage Two report 2019-03-31 to the Joint Legislative Oversight Committee on Health and Human Services; listed members are former legislators - appears inactive/defunct, though still carried under Non-Standing rather than Expired. Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this body. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6688
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Lottery Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6638
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/6638; authority G.S. 120-295): ''Joint Legislative Oversight Committee on the North Carolina State Lottery''. Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6638
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Unemployment Insurance Legislative Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6596
+    schedule: https://www.ncleg.gov/LegislativeCalendar/LegislativeCalendar.pl?view=TOC
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'Official name on ncleg.gov Non-Standing committee list and committee page (/NonStanding/6596; authority G.S. 120-70.155): ''Joint Legislative Oversight Committee on Unemployment Insurance''. Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) uploads playlist holds only 13 uploads (checked 2026-10-18) - none for this committee. No playable hearing video found on official sources; third-party channels excluded.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/NonStanding/6596
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.ncleg.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.ncleg.gov/Senate
+  schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UC-MHnEY6_Ha-PrivtOcofaw
+    example: https://www.youtube.com/watch?v=67p7bbT8EYw
+    status: found
+  floor_video:
+    platform: audio only
+    url: https://www.ncleg.gov/Audio/Senate
+    status: found
+  organized: one recording per hearing
+  find_one: 'Senate committee hearings are posted as individual videos on the official ''North Carolina General Assembly'' YouTube channel, titled ''Senate: [Committee]''. Floor sessions are audio-only: live audio and audio archives via the Senate Audio page (ncleg.gov/Audio/Senate); audio of the current biennium is also available from the Senate clerk on request. Example: Senate Elections committee 2025-10-21 https://www.youtube.com/watch?v=67p7bbT8EYw .'
+  youtube: https://www.youtube.com/channel/UCl2eLJPmjLrBTn-hXRjoBgw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC-MHnEY6_Ha-PrivtOcofaw
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-10-21'
+  live: https://dashboard.ncleg.gov/
+  access: open
+  note: Senate floor sessions are audio-only (live audio on ncleg.gov; no video archive — the Senate page lists Audio but no Video Archives, confirmed by Daily Tar Heel reporting 2026-04). Senate committee hearings do appear as videos on the official NCGA YouTube channel (channel name verified via RSS as 'North Carolina General Assembly'). Committee-meeting audio for the current biennium is available via the Legislative Library (delivered on flash drive, not online). Z=2025-10-21 is the oldest Senate-committee video seen in the channel's recent feed; the channel itself dates to 2018.
+  committees:
+  - name: Agriculture, Energy and Environment
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/1162
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/1162#Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) search tab for ''Agriculture'': 0 results. Channel-wide ''Senate'' search returns exactly one video: ''Senate: Elections'' (67p7bbT8EYw, streamed 2025-10-20) — a different committee, excluded. No ''Senate: Agriculture, Energy and Environment'' video exists. Committee verified current on ncleg.gov (official page title: ''Agriculture, Energy, and Environment Senate Standing Committee'' — exact official spelling includes ''and'' before Environment). Meeting documents posted regularly through 6-17-2026 (Documents RSS 445). Impostor exclusions: NC Health News channel videos ''NC General Assembly - Senate Agriculture Energy, and Environment'' (DotKu0vb0qc) and ''NC General Assembly - Senate Agriculture, Energy & Environment Committee, Feb 11'' (_-DhQl_AatE); NC Family Secret channel videos ''North Carolina Senate Committee Hearing on Agriculture, Energy, and Environment 4/18/23'' (14-zTtvpwVk) and ''FULL NC AGRICULTURE, ENERGY & ENVIRONMENT COMMITTEE MEETING (6/7/23)'' (HwSeGf01yMk) — all third-party, not the official legislature channel, excluded. Context: NC Senate committees are audio-only by design (Daily Tar Heel 2025: no video recordings of Senate proceedings; committee audio via Legislative Library). No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/1162
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/149
+    schedule: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/149#Documents
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw) search tab for ''State and Local Government'': 1 result — ''House: State and Local Government'' (JSsuy0pMRF0), a House committee video, excluded per ''House: [committee]'' rule. No ''Senate: State and Local Government'' video exists. Channel-wide ''Senate'' search returns only ''Senate: Elections'' (67p7bbT8EYw, streamed 2025-10-20) — different committee, excluded. Committee verified current on ncleg.gov (''State and Local Government Senate Standing Committee'', SenateStanding/149); meeting documents posted through 7-27-2026 (Documents RSS 489). Impostor exclusion: NC Family Secret channel video ''North Carolina Senate: State and Local Government Committee Meeting - FULL (6/6/23)'' (qUhwW6kYn0I) — third-party, not the official legislature channel, excluded. Context: NC Senate committees are audio-only by design (Daily Tar Heel 2025: no video recordings of Senate proceedings; committee audio via Legislative Library). No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/149
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Base Budget
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/136
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (listed as ''Appropriations/Base Budget''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). Third-party recordings exist (e.g. NC Family Secret ''NORTH CAROLINA SENATE APPROPRIATIONS/BASE BUDGET MEETING (2023-UNEDITED)'') but are not on the official channel — excluded. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/136
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on Agriculture, Natural and Economic Resources
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/145
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (listed as ''Appropriations on Agriculture, Natural, and Economic Resources''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on Agriculture'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/145
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on Department of Transportation
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/140
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (''Appropriations on Department of Transportation''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on Transportation'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/140
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on Education and Higher Education
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/141
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (listed as ''Appropriations on Education/Higher Education''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on Education'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/141
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on General Government and Information Technology
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/142
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (''Appropriations on General Government and Information Technology''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on General Government'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/142
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on Health and Human Services
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/143
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (''Appropriations on Health and Human Services''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on Health'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/143
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations on Justice and Public Safety
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/144
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (''Appropriations on Justice and Public Safety''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Appropriations on Justice'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). No recording of this committee on the official channel. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/144
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Insurance
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/137
+    schedule: https://webservices.ncleg.gov/ViewDocSiteFile/92776
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified current on ncleg.gov Senate Standing list 2026-10-18 (''Commerce and Insurance''). Official ''North Carolina General Assembly'' YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw): channel search for ''Senate: Commerce and Insurance'' returns 0 videos; the channel''s only Senate-titled video is ''Senate: Elections'' (2025-10-20). Third-party recordings exist (NC Health News ''NC General Assembly - Senate Commerce Insurance, April 15, 2025''; NC Family Secret ''NC SENATE Commerce & Insurance Committee Meeting - FULL, UNEDITED (6/6/23)'') but are not on the official channel — excluded. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/137
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Higher Education
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/134
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      captions: could not tell
+      access: no video found
+    note: Official name is Education/Higher Education (page title verified 2026-10-18; Sept 2026 list phrasing 'Education and Higher Education' is a variant). NC Senate posts essentially no committee video — audio-only by design (Daily Tar Heel 2025); Senate floor audio at ncleg.gov/Audio/senate; committee meeting folders carry audio files on the committee page's Documents tab. Third-party committee-hearing videos (NC Health News, NC Family Secret) excluded per rules.
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/134
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/154
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=67p7bbT8EYw
+      captions: captions on the video
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-18: the video plays successfully (2:17:08, time advanced, auto-generated captions) on the official North Carolina General Assembly YouTube channel; streamed live Oct 20, 2025; title "Senate: Elections"; description reads "643 LOB @ 10:00 AM" and links the committee webpage; on-screen nameplates show the Senate Elections committee co-chairs (Sen. Daniel, Sen. Hise) — the committee''s own recording, no impostor indicators. https://www.youtube.com/watch?v=67p7bbT8EYw — confirm the video actually plays and confirm its upload date. ''Senate: Elections'' on the official North Carolina General Assembly YouTube channel (https://www.youtube.com/channel/UC-MHnEY6_Ha-PrivtOcofaw) — the only Senate-titled video among the channel''s 13 uploads (uploads-playlist browse API, verified 2026-10-18). Hearing: 2025-10-20 10:00 AM, S.B. 249 (2025 Congressional Plan Criteria), room 643 LOB, corroborated by the ncleg.gov Legislative Calendar and a federal court filing (M.D.N.C. redistricting case) stating the recording is on the NCGA YouTube channel. youtubei microformat publishDate 2025-10-21T00:39:38-07:00 (hearing date 2025-10-20 per calendar/court filing). Caveat: from text, youtubei returns UNPLAYABLE / oEmbed ''Unauthorized'' — bot-gating vs removed/unlisted unclear; one click needed. Auto-generated (asr) English caption track present per youtubei. No committee-specific playlist — video lives in the chamber''s uploads, so K is none found.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/154
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/138
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Finance Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Finance-titled video on the official channel''s 13 uploads. Third-party videos excluded per rules. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/138
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/139
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Health Care Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. Impostor exclusion: NC Health News archives health-committee hearing videos on its own channel — third-party, excluded per rules. No Health Care-titled video on the official channel''s 13 uploads. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/139
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/147
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Judiciary Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Judiciary-titled video on the official channel''s 13 uploads. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/147
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Nominations Select
+    still_meets: renamed (new name in Notes)
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateSelect/1164
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      captions: could not tell
+      access: no video found
+    note: Official name is Select Committee on Nominations (Senate Select; committee page titled 'Nominations', verified 2026-10-18). NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page's Documents tab. No Nominations-titled video on the official channel's 13 uploads.
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateSelect/1164
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions and Retirement and Aging
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/153
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Pensions and Retirement and Aging Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Pensions-titled video on the official channel''s 13 uploads. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/153
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Reform
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/1166
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Regulatory Reform Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Regulatory Reform-titled video on the official channel''s 13 uploads. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/1166
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Operations of the Senate
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/148
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Rules and Operations of the Senate Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Rules-titled video on the official channel''s 13 uploads. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/148
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/150
+    schedule: https://calendars.ncleg.gov/CurrentCalendarDoc/S
+    video:
+      platform: audio only
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Transportation Senate Standing Committee page verified 2026-10-18. NC Senate posts essentially no committee video — audio-only by design; meeting folders carry audio files on the committee page''s Documents tab. No Transportation-titled video on the official channel''s 13 uploads. Impostor exclusion: the House Select Committee on North Carolina''s Transportation Future is a House select committee, not this Senate committee. No kept recording, checked 12 Nov 2026 by Tocqueville Project hearing tools: committee meetings stream live on the General Assembly''s YouTube channel (UC-MHnEY6_Ha-PrivtOcofaw), which keeps only a handful of them, and the Audio Archives on ncleg.gov (https://www.ncleg.gov/AudioArchives) hold House floor sessions only.'
+    source: https://www.ncleg.gov/Committees/CommitteeInfo/SenateStanding/150
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Property Tax Reform
+    url: https://www.ncleg.gov/Committees/CommitteeInfo/SenateSelect/1167
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nc/committees/upper-Select-Committee-on-Property-Tax-Reform-23bcd8a6-b82e-4fcd-91be-241e3c154577.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.ncleg.gov/Senate
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: North Carolina Utilities Commission (NCUC)
+  kind: utility commission
+  url: https://www.ncuc.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.ncuc.gov/Hearings/hearings.html
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NCUtilitiesCommission
+    example: https://www.youtube.com/watch?v=LGK3ebdRNpY
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NCUtilitiesCommission
+    example: https://www.youtube.com/watch?v=1fS5p1tzBoU
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@NCUtilitiesCommission
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UClS8n5r_PHfNOgtLNC24gDg
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-08-11'
+  live: https://www.youtube.com/@NCUtilitiesCommission
+  access: open
+  note: 'The Commission streams and archives its weekly ''Staff Conference'' (decision/regular session) videos on YouTube -- e.g. Staff Conference - 10/12/2026, 10/5/2026, 9/28/2026 -- so the voting-meeting video lane exists despite decisions being issued as written orders. Commission Rule R1-02 (ncrules.state.nc.us) sets Monday for executive sessions (making/formulating orders and decisions) and Tue-Fri public sessions for hearings and conferences. Hearings: expert-witness hearings and some public hearings are streamed/recorded (remote public-witness hearings use WebEx with advance registration instead). recordings_back_to is the oldest in the channel''s 15-video RSS window; the channel holds older videos (a 2020-04-30 channel video exists), so the true archive start is earlier but not verified.'
+  source: https://www.ncuc.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: North Carolina General Assembly Webservices (webservices.ncleg.gov)
+  kind: official API
+  carries: Documented URLs for active committees, bill history (RSS per bill), legislative calendars (RSS), all bills by year, filed bills by chamber or date, bills on calendar, last action, chaptered bills, keyword bills, fiscal notes and the legislative publications document site.
+  url: https://www.ncleg.gov/About/Webservices
+  example: https://webservices.ncleg.gov/AllBills/2025
+  kept_up: Page lists 2025 endpoints; FiledBillsFeed RSS 1.7 MB current. ftp.ncleg.gov timed out (not confirmed).
+  note: 2026-10-14 GET /AllBills/2025 200 JSON; /AllActiveCommittees/2025/true 200 JSON; /BillHistory/2025/H1/RSS 200 RSS; /CalendarList/2025/H/RSS 200 RSS.
+  source: https://www.ncleg.gov/About/Webservices
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: North Carolina legislative calendar RSS (webservices.ncleg.gov)
+  kind: official feed
+  carries: House and Senate calendars for the session as RSS (60 KB for the House 2025 list); committees list as JSON.
+  url: https://www.ncleg.gov/About/Webservices
+  example: https://webservices.ncleg.gov/CalendarList/2025/H/RSS
+  kept_up: Page lists 2025 endpoints.
+  note: 2026-10-14 GET /CalendarList/2025/H/RSS 200 application/rss+xml.
+  source: https://www.ncleg.gov/About/Webservices
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: North Carolina Administrative Code (Office of Administrative Hearings), browse by title
+  kind: none found (official web pages only)
+  carries: Title and subchapter browsing pages with a document per subchapter; the host timed out once on robots.txt and the newer oah.nc.gov address I guessed returned 404.
+  url: https://www.oah.nc.gov/
+  example: http://reports.oah.state.nc.us/ncac.asp
+  kept_up: Browsing page answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 15508 bytes)
+  source: https://www.oah.nc.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: North Carolina Register (Office of Administrative Hearings, 1st and 15th)
+  carries: One searchable PDF per issue linked from the issue list (file names vary). No feed or subscription link was found on the page; the site's REST address returns 403.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.oah.nc.gov: robots.txt allows this path.'
+  url: https://www.oah.nc.gov/rules-division/north-carolina-register
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.oah.nc.gov/rules-division/north-carolina-register returned 200 (50268 bytes).
+  source: https://www.oah.nc.gov/rules-division/north-carolina-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: North Carolina General Statutes, one PDF and one HTML file per chapter (ncleg.gov)
+  kind: official bulk download
+  carries: About 400 chapter files in each format under /EnactedLegislation/Statutes/PDF/ByChapter and /HTML/ByChapter (Chapter 62 Public Utilities PDF is 2.7 MB); by-section files also exist.
+  terms: 'robots.txt: Crawl-delay 2.'
+  url: https://www.ncleg.gov/Laws/GeneralStatutesTOC
+  example: https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/ByChapter/Chapter_62.pdf
+  kept_up: Chapter 62 Last-Modified 2026-04-17.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 2700685 bytes, Last-Modified Fri, 17 Apr 2026 04:35:45 GMT); HTML twin Chapter_62.html also 200
+  source: https://www.ncleg.gov/Laws/GeneralStatutesTOC
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: North Carolina Utilities Commission docket portal (starw1.ncuc.gov)
+  carries: The docket portal answers scripts with a bot check and WebFetch got 403. The Commission's hearings page (ncuc.gov/Hearings/hearings.html) is open and lists every hearing with docket numbers. The NCUC subscription guide (PDF) says a state NCID account is needed; subscriptions can be by company type or by docket, for all filings, all orders or both, delivered every 15 minutes or daily at 6 p.m.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.ncuc.gov: no robots.txt (HTTP 404).'
+  url: https://www.ncuc.gov/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.ncuc.gov/Hearings/hearings.html returned 200 (266486 bytes). WebFetch of starw1.ncuc.gov returned 403; the subscription guide PDF (8 pages) was read.
+  source: https://www.ncuc.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

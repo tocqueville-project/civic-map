@@ -1,0 +1,860 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-mn
+name: Minnesota
+kind: state
+state: MN
+census:
+  geoid: '27'
+law:
+- what: statutes
+  name: Minnesota Statutes
+  publisher: Minnesota Revisor of Statutes
+  url: https://www.revisor.mn.gov/statutes/
+  contents: https://www.revisor.mn.gov/statutes/
+  unit: section (one HTML page per section; PDF per section via /pdf variant)
+  link_pattern: 'https://www.revisor.mn.gov/statutes/cite/{SECTION} (current 2025 edition) or https://www.revisor.mn.gov/statutes/{YEAR}/cite/{SECTION} — SECTION = section number as cited (e.g. 216B.0993). Chapter pages: https://www.revisor.mn.gov/statutes/cite/{CHAPTER}. PDF: append /pdf.'
+  example: https://www.revisor.mn.gov/statutes/cite/216B.0993
+  pages: ~105 chapter groupings (section count not stated on site)
+  format: HTML (PDF per section available)
+  current_through: 2025 legislative session (site labels the edition '2025 MN Statutes')
+  bulk:
+    status: none found
+    format: No bulk download found. Published as HTML (table of chapters -> chapter pages -> one page per section); authenticated per-chapter and per-section PDFs via dated 'versions' pages. Current edition 2025; current chapter version electronically published 2025-10-19 (e.g. ch. 216C).
+  terms:
+    text: none found — no terms-of-use page found; pages carry only a copyright notice ('Copyright (c) [year] by the Revisor of Statutes, State of Minnesota. All Rights Reserved.') or 'Official Publication of the State of Minnesota / Revisor of Statutes'.
+  crawl_delay: none (no Crawl-delay; disallows only /alpha/, /beta/, and some search/status endpoints)
+  note: Official Publication of the State of Minnesota, Revisor of Statutes.
+  source: https://www.revisor.mn.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mn/stat
+    sections: 53954
+    current_to: Minnesota Statutes 2025
+    built: '2026-10-22'
+- what: agency rules
+  name: Minnesota Rules
+  publisher: Minnesota Revisor of Statutes
+  url: https://www.revisor.mn.gov/rules/
+  contents: https://www.revisor.mn.gov/rules/
+  unit: part (one HTML page per part, e.g. /rules/7843.0500); whole chapter on one page via /full
+  link_pattern: 'https://www.revisor.mn.gov/rules/{PART} — PART = part number (e.g. 7843.0500). Whole chapter: https://www.revisor.mn.gov/rules/{CHAPTER}/full — CHAPTER = 4-digit chapter. Dated versions: https://www.revisor.mn.gov/rules/{CHAPTER}/version/{DATE}/full. PDFs under /rules/pdf/....'
+  example: https://www.revisor.mn.gov/rules/7843.0500
+  pages: not stated on site (~100 agency listings with chapter ranges)
+  format: HTML (PDF available)
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: No bulk download found. Published as HTML grouped by agency -> chapter -> part, with per-part PDFs (e.g. part 8840.5700 PDF dated 2023-09-14) and an 'Authenticate Rule PDF' verification tool; prior-year archives available. No whole-code 'current through' date shown.
+  terms:
+    text: none found — no terms-of-use page found; pages carry only a copyright notice ('Copyright (c) [year] by the Revisor of Statutes, State of Minnesota. All Rights Reserved.') or 'Official Publication of the State of Minnesota / Revisor of Statutes'.
+  crawl_delay: none (no Crawl-delay; same robots.txt as statutes)
+  note: Official Publication of the State of Minnesota, Revisor of Statutes. Rules TOC also offers prior-year editions and an 'Authenticate Rule PDF' tool.
+  source: https://www.revisor.mn.gov/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mn/rules
+    sections: 35887
+    current_to: Revisor of Statutes' full chapter pages as saved 14 and 16 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Minnesota
+  url: https://www.revisor.mn.gov/constitution/
+  source: https://www.revisor.mn.gov/constitution/
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-mn/const
+    sections: 137
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Minnesota State Register (Revisor of Statutes)
+  url: https://www.revisor.mn.gov/state_register/
+  example: https://www.revisor.mn.gov/state_register/50/
+  source: https://www.revisor.mn.gov/state_register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.house.mn.gov/
+  schedule: https://www.house.mn.gov/htv/schedule.asp
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: YouTube
+    url: https://house.leg.state.mn.us/Committees/archives/Page/1/LSYear/0
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@MNHouseInfo
+    status: found
+  organized: one recording per hearing
+  find_one: 'Find the meeting in the House Audio & Video Archive (house.leg.state.mn.us/Committees/archives, 2025-2026 Regular Session, most recent first) by committee and date, where each entry links its video; or search the verified @MNHouseInfo YouTube channel for ''<Committee> <M/D/YY>''. Example: Ways and Means 5/15/2026 and House Floor Session 5/18/26 are both on @MNHouseInfo (exact watch URLs need a browser).'
+  youtube: https://www.youtube.com/@MNHouseInfo
+  feed: http://www.house.leg.state.mn.us/rss/rss.asp
+  captions: captions on the video
+  download: 'no'
+  archive_from: '1998-01-01'
+  live: https://www.house.mn.gov/htv/schedule.asp
+  access: open
+  note: 'NEEDS_BROWSER: M and R are currently the channel URL only. Open https://www.youtube.com/@MNHouseInfo/videos, copy the watch?v= URL for ''House Ways and Means Committee 5/15/26'' into M and for ''House Floor Session 5/18/26'' into R. Text methods confirm both videos exist on the verified official channel but cannot extract watch URLs (YouTube search pages and channel pages do not render video IDs in text; RSS/oEmbed fetches returned empty). Z=1998-01-01 is the year the Legislative Reference Library gives for the start of House video archives (exact oldest day unverified). W is the House RSS index page (includes committee audio feeds) per the official leg.mn.gov/leg/elists page.'
+  committees:
+  - name: Agriculture Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94001
+    schedule: https://www.house.mn.gov/schedules/committee/94001/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94001
+      example: https://www.youtube.com/watch?v=no7JZvtCAOM
+      captions: captions on the video
+      access: open
+    note: 'Watch page verified: title ''Cat declawing prohibited 3/18/26''; description states the bill ''was rejected along party lines by the House Agriculture Finance and Policy Committee. 3/18/26''; channel is verified official @MNHouseInfo (MN House Public Information Services). Committee meets Mon/Wed 1 p.m. in Capitol G3. Note: this is a Session Daily clip from the 3/18/2026 hearing, not the full hearing. The full-hearing upload ''House Agriculture Finance and Policy Committee 4/15/26'' exists on @MNHouseInfo (confirmed via YouTube search) — its watch URL needs a browser: open https://www.house.mn.gov/Committees/archives/94001 and click the ''view on Youtube'' link for the 4/15/2026 meeting.'
+    source: https://www.house.mn.gov/Committees/home/94001
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94008
+    schedule: https://www.house.mn.gov/schedules/committee/94008/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94008
+      example: https://www.youtube.com/watch?v=EtUqlN7RorA
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Energy Finance and Policy Committee 4/14/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Energy Finance and Policy Committee 4/14/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 201 views, published ~6 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94008 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/14/2026 TWENTY-EIGHTH MEETING (Room 123, Capitol; HF4560/HF4559/HF4374/HF2317/HF3179/HF4880/HF2862 heard), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-14.'
+    source: https://www.house.mn.gov/Committees/home/94008
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Natural Resources Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94009
+    schedule: https://www.house.mn.gov/schedules/committee/94009/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94009
+      example: https://www.youtube.com/watch?v=jgFSVODmkO4
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Environment and Natural Resources Finance and Policy Committee 4/16/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Environment and Natural Resources Finance and Policy Committee 4/16/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 271 views, published ~6 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94009 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/16/2026 THIRTIETH MEETING (Tue/Thu 1 p.m., Capitol G3), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-16.'
+    source: https://www.house.mn.gov/Committees/home/94009
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Investment
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94002
+    schedule: https://www.house.mn.gov/schedules/committee/94002/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94002
+      example: https://www.youtube.com/watch?v=w3CHnHnlQAY
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Capital Investment Committee 4/21/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Capital Investment Committee 4/21/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 211 views, published ~5 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94002 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/21/2026 THIRTY-EIGHTH MEETING (Tue/Thu 10:15 a.m., Capitol G23), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-21.'
+    source: https://www.house.mn.gov/Committees/home/94002
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94003
+    schedule: https://www.house.mn.gov/schedules/committee/94003/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94003
+      example: https://www.youtube.com/watch?v=d6ZgE4iyYTA
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Children and Families Finance and Policy Committee 4/15/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Children and Families Finance and Policy Committee 4/15/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 288 views, published ~6 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94003 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/15/2026 THIRTY-THIRD MEETING (Tue/Wed 3 p.m., Capitol 123), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-15.'
+    source: https://www.house.mn.gov/Committees/home/94003
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94004
+    schedule: https://www.house.mn.gov/schedules/committee/94004/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94004
+      example: https://www.youtube.com/watch?v=Fpw_OJT6QfY
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Commerce Finance and Policy Committee 4/15/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Commerce Finance and Policy Committee 4/15/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 150 views, published ~6 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94004 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/15/2026 FORTY-FIRST MEETING (Tue/Wed/Thu 8:15 a.m., Capitol 120), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-15.'
+    source: https://www.house.mn.gov/Committees/home/94004
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Finance
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94005
+    schedule: https://www.house.mn.gov/schedules/committee/94005/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94005
+      example: https://www.youtube.com/watch?v=bEQqtmbqnXk
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "House Education Finance Committee 4/16/26" verified playable on the official @MNHouseInfo YouTube channel. full hearing ''House Education Finance Committee 4/16/26'' confirmed on verified official @MNHouseInfo (YouTube''s own search returns it, 125 views, published ~6 months ago). Resolve the single watch URL: open https://www.house.mn.gov/Committees/archives/94005 (committee''s own archive; each entry carries a ''view on Youtube'' link) and take the YouTube URL for the 4/16/2026 THIRTY FIRST MEETING (Tue/Thu 1 p.m., Capitol 120), or search @MNHouseInfo for the exact title. Verify it plays and the title names the committee; record L and M=2026-04-16.'
+    source: https://www.house.mn.gov/Committees/home/94005
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94006
+    schedule: https://www.house.mn.gov/schedules/committee/94006/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94006
+      example: https://www.house.leg.state.mn.us/hjvid/94/899963
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Peggy Bennett/Sydney Jordan, 2025-2026 Regular Session). Most recent hearing in the House''s own htv committee archive: 2026-03-25 (27th meeting); L is the legislature''s official single-hearing Archive Video page for that date (agenda matches the Education Policy 3/25/2026 archive entry: HF60, HF3067, HF3730, HF3638). Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Tue/Wed 3 p.m. in Capitol G23 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94006
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections Finance and Government Operations
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94007
+    schedule: https://www.house.mn.gov/schedules/committee/94007/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94007
+      example: https://www.house.leg.state.mn.us/hjvid/94/899959
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Duane Quam/Mike Freiberg). Most recent hearing in the House''s own htv committee archive: 2026-03-25; L is the legislature''s official single-hearing Archive Video page for that date (agenda matches the Elections Finance and Government Operations 3/25/2026 archive entry: HF4348, HF4202, HF4186, HF4455, HF3883, HF4242, HF2688, HF3295, HF3862). Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Mon/Wed 1 p.m. in Capitol G23 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94007
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94010
+    schedule: https://www.house.mn.gov/schedules/committee/94010/All
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Greg Davids/Kelly Moller). Official per-committee archive checked: house.mn.gov/Committees/archives/94010 lists 4 meetings in 2025-2026 (5/1/2026, 4/28/2026, 4/10/2025, 3/27/2025); none has a television recording link (page states ''If there is a television recording of the meeting links to that format will be available below'' - none shown). No recorded hearings found; left as none found per brief (ethics committees rarely meet on camera). Meets at call of the Chair in Capitol G23. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.house.mn.gov/Committees/home/94010
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fraud Prevention and State Agency Oversight Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94025
+    schedule: https://www.house.mn.gov/schedules/committee/94025/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94025
+      example: https://www.house.leg.state.mn.us/hjvid/94/900147
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Chair Kristin Robbins). Most recent hearing in the House''s own htv committee archive: 2026-05-13 (26th meeting, resolution to adopt committee majority report); L is the legislature''s official single-hearing Archive Video page naming the House Fraud Prevention and State Agency Oversight Policy Committee, 2026-05-13. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Monday 8:15 a.m. in Capitol 120 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94025
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94011
+    schedule: https://www.house.mn.gov/schedules/committee/94011/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94011
+      example: https://www.house.leg.state.mn.us/hjvid/94/900098
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Jeff Backer/Robert Bierman). Most recent hearing in the House''s own htv committee archive: 2026-04-28 (32nd meeting, HCMC finances/UCare shutdown/HF4841/HF4892); L is the legislature''s official single-hearing Archive Video page naming the House Health Finance and Policy Committee, 2026-04-28. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Mon/Wed 1 p.m. in Capitol 120 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94011
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94012
+    schedule: https://www.house.mn.gov/schedules/committee/94012/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94012
+      example: https://www.house.leg.state.mn.us/hjvid/94/900073
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Dan Wolgamott/Kristin Robbins). Most recent hearing in the House''s own htv committee archive: 2026-04-16 (HF4252 Office of Higher Education policy); L is the legislature''s official single-hearing Archive Video page naming the House Higher Education Finance and Policy Committee, 2026-04-16. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Tue/Thu 1 p.m. in Capitol G23 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94012
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94013
+    schedule: https://www.house.mn.gov/schedules/committee/94013/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94013
+      example: https://www.house.leg.state.mn.us/hjvid/94/900060
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Spencer Igo/Michael Howard). The htv archive page''s newest entry (5/12/2026) is a Conference Committee on HF1141 (a different body), so L/M use the committee''s own most recent hearing: 2026-04-15 (32nd meeting, HF1141 housing finance and policy); L is the legislature''s official single-hearing Archive Video page naming the House Housing Finance and Policy Committee, 2026-04-15. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Tue/Wed 3 p.m. in Capitol G3 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94013
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94014
+    schedule: https://www.house.mn.gov/schedules/committee/94014/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94014
+      example: https://www.house.leg.state.mn.us/hjvid/94/900066
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Dawn Gillman/Mohamud Noor). Most recent hearing in the House''s own htv committee archive: 2026-04-16 (49th meeting, HF4338 human services finance bill dedicated to program integrity); L is the legislature''s official single-hearing Archive Video page naming the House Human Services Finance and Policy Committee, 2026-04-16. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Tue/Wed/Thu 8:15 a.m. in Capitol 123 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94014
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary Finance and Civil Law
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94015
+    schedule: https://www.house.mn.gov/schedules/committee/94015/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94015
+      example: https://www.house.leg.state.mn.us/hjvid/94/900068
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Peggy Scott/Tina Liebling). Most recent hearing in the House''s own htv committee archive: 2026-04-16 (HF3874 judicial branch supplemental finance, HF962); L is the legislature''s official single-hearing Archive Video page naming the House Judiciary Finance and Civil Law Committee, 2026-04-16. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Tue/Thu 10:15 a.m. in Capitol G3 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94015
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legacy Finance
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94017
+    schedule: https://www.house.mn.gov/schedules/committee/94017/All
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94017
+      example: https://www.house.leg.state.mn.us/hjvid/94/900054
+      captions: captions on the video
+      access: open
+    note: 'Name verified on the official 94th-session House committees page (Co-Chairs Joe McDonald/Samantha Vang). Most recent hearing in the House''s own htv committee archive: 2026-04-15 (15th meeting, HF3879 outdoor heritage fund); L is the legislature''s official single-hearing Archive Video page naming the House Legacy Finance Committee, 2026-04-15. Captions: House archive pages state all video events are closed captioned with automatically generated captions. Meets Wednesday 10:15 a.m. in Capitol G3 per committee home page.'
+    source: https://www.house.mn.gov/Committees/home/94017
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94018
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94018/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94018
+      example: https://www.youtube.com/watch?v=UzVjT6cXNts
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive (most-recent-first): THIRTY-FOURTH MEETING 4/15/2026; archive labels it ''House Public Safety Finance and Policy Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Public Safety Finance and Policy Committee 4/15/26'' by MNHouseInfo (the verified channel the legislature''s archive links to). House''s own video player copy: https://www.house.mn.gov/hjvid/94/900061. Committee home page says it meets Tuesday and Wednesday 3 p.m. in Capitol 120. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94018
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Legislative Administration
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94019
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94019/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94019
+      example: https://www.youtube.com/watch?v=RLhu-CDLHdA
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: meeting of Saturday 5/16/2026 (12:15 PM); archive labels it ''House Rules and Legislative Administration Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Rules and Legislative Administration Committee 5/16/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900186. Committee home page says it meets Wednesday 10:15 a.m. in Capitol G23. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94019
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94020
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94020/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94020
+      example: https://www.youtube.com/watch?v=Za0uNof-02s
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 4/16/2026; archive labels it ''House State Government Finance and Policy Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House State Government Finance and Policy Committee 4/16/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900067. Committee home page says it meets Tuesday and Thursday 8:15 a.m. in Capitol G23. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94020
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxes
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94022
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94022/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94022
+      example: https://www.youtube.com/watch?v=hW5nS-HG9XQ
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 5/5/2026; archive labels it ''House Taxes Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Taxes Committee 5/5/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900133. Committee home page says it meets Tuesday, Wednesday and Thursday 10:15 a.m. in Capitol 120. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94022
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94023
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94023/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94023
+      example: https://www.youtube.com/watch?v=9Wlrt3PGiyM
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 4/15/2026; archive labels it ''House Transportation Finance and Policy Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Transportation Finance and Policy Committee 4/15/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900058. Committee home page says it meets Monday and Wednesday 1 p.m. in Capitol 123. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94023
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs Division
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94021
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94021/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94021
+      example: https://www.youtube.com/watch?v=SQsJWV2gCi4
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 4/15/2026; archive labels it ''House Veterans and Military Affairs Division'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Veterans and Military Affairs Division 4/15/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900049. Committee home page says it meets Wednesday 8:15 a.m. in Capitol G23. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94021
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94024
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94024/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94024
+      example: https://www.youtube.com/watch?v=x5nEHk5ZMQg
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 5/15/2026; archive labels it ''House Ways and Means Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Ways and Means Committee 5/15/26'' by MNHouseInfo. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900180. Committee home page says it meets Monday 10:15 a.m. in Capitol 120. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94024
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce, Labor and Economic Development Finance and Policy
+    still_meets: 'yes'
+    url: https://www.house.mn.gov/Committees/home/94016
+    schedule: https://www.house.leg.state.mn.us/schedules/committee/94016/all
+    video:
+      platform: same as the chamber's archive
+      url: https://www.house.mn.gov/Committees/archives/94016
+      example: https://www.youtube.com/watch?v=pU8l8DllZLo
+      captions: captions on the video
+      access: open
+    note: 'Most recent hearing with video per the House Audio & Video Archive: 4/16/2026; archive labels it ''House Workforce, Labor, and Economic Development Finance and Policy Committee'' with an official ''view on Youtube'' link; YouTube oEmbed confirms title ''House Workforce, Labor, and Economic Development Finance and Policy Committee 4/16/26'' by MNHouseInfo. NOTE: the committee''s own pages title it ''Workforce, Labor, and Economic Development Finance and Policy'' (Oxford comma) vs the blue-column ''Workforce, Labor and Economic Development Finance and Policy'' — punctuation variant only, same committee. House''s own video player copy: https://www.house.mn.gov/hjvid/94/900065. Committee home page says it meets Tuesday, Wednesday and Thursday 8:15 a.m. in Capitol G3. Archive pages state ''All video events are closed captioned with automatically generated captions'' (auto-captions). MP3 audio also posted per meeting.'
+    source: https://www.house.mn.gov/Committees/home/94016
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.house.mn.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.leg.mn.gov/
+  schedule: https://www.senate.mn/schedule/senate/upcoming-all
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: YouTube
+    url: https://house.leg.state.mn.us/Committees/archives/Page/1/LSYear/0
+    example: https://www.youtube.com/watch?v=FrEAAdKSdxY
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Conference committees are listed in the House Audio & Video Archive with a ''view on Youtube'' link per meeting. Example: Conference Committee on HF3426, 5/13/2026 (House had the gavel): https://www.youtube.com/watch?v=FrEAAdKSdxY.'
+  youtube: https://www.youtube.com/@MNHouseInfo
+  feed: http://www.house.leg.state.mn.us/rss/rss.asp
+  captions: captions on the video
+  download: 'no'
+  archive_from: '1998-01-01'
+  live: https://www.house.mn.gov/htv/schedule.asp
+  access: open
+  note: 'M URL was obtained by following the archive''s official ''view on Youtube'' link (the YouTube watch page itself returned HTTP 429 to text fetch, so the video title could not be text-verified; the archive entry names the committee, bill HF3426, and date 5/13/2026, and the video sits on the verified @MNHouseInfo channel). NEEDS_BROWSER: open the M URL and confirm the title names the Conference Committee on HF3426. A more recent interim option for the browser to consider: Legislative Audit Commission 10/6/26 on @MNHouseInfo.'
+  source: https://www.leg.mn.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.senate.mn/
+  schedule: https://www.senate.mn/schedule/senate/upcoming-all
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: Granicus
+    url: https://mnsenate.granicus.com/ViewPublisher.php?view_id=1
+    example: https://www.youtube.com/watch?v=yjqwN9bIr7E
+    status: found
+  floor_video:
+    platform: Granicus
+    url: https://mnsenate.granicus.com/ViewPublisher.php?view_id=1
+    status: found
+  organized: one recording per hearing
+  find_one: 'On the Granicus archive (mnsenate.granicus.com/ViewPublisher.php?view_id=1), browse by date to the committee or floor session; each entry has a Video link. Or search the verified @MnSenateMedia YouTube channel. Example: Health and Human Services 10/1/2026 (agenda: health care system mergers): https://www.youtube.com/watch?v=yjqwN9bIr7E, taken from the official senate.mn/media page embed.'
+  youtube: https://www.youtube.com/@MnSenateMedia
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2007-01-01'
+  live: https://www.senate.mn/
+  access: open
+  note: 'NEEDS_BROWSER: R is currently the channel URL only. Find the playable URL for ''Senate Floor Session - Part 6'' dated 2026-05-18, either on the Granicus archive (mnsenate.granicus.com/ViewPublisher.php?view_id=1) or on @MnSenateMedia, and replace R. Text methods confirm the title/date on Granicus but cannot extract the clip URL. Z=2007-01-01 is the year the Legislative Reference Library gives for the start of Senate video (exact oldest day unverified). No Senate RSS feed for recordings found (video alerts go via mailing lists per leg.mn.gov/leg/elists).'
+  committees:
+  - name: Energy, Utilities, Environment and Climate
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3122&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3122/biennium
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/player/clip/13700?view_id=1&redirect=true
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Committee on Energy, Utilities, Environment and Climate" verified playable on the Granicus player from the official Senate archive mnsenate.granicus.com/ViewPublisher.php?view_id=1. Senate Granicus archive https://mnsenate.granicus.com/ViewPublisher.php?view_id=1 lists ''Committee on Energy, Utilities, Environment and Climate | Apr 13, 2026 - 2:01 PM | 00h 35m'' with a Video link (Granicus player). Open that entry''s Video link and record the playable URL as L, M=2026-04-13. Alternative: find the same hearing on the verified official @MnSenateMedia YouTube channel. Committee meets Mon/Wed 12:30-2:30 p.m. in Room 1150 MSB.'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3122&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment, Climate and Legacy
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3130&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3130/biennium
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/player/clip/13716?view_id=1&redirect=true
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Committee on Environment, Climate and Legacy" verified playable on the Granicus player from the official Senate archive mnsenate.granicus.com/ViewPublisher.php?view_id=1. Senate Granicus archive https://mnsenate.granicus.com/ViewPublisher.php?view_id=1 lists ''Committee on Environment, Climate and Legacy | Apr 14, 2026 - 6:22 PM | 01h 53m'' with a Video link (Granicus player). Open that entry''s Video link and record the playable URL as L, M=2026-04-14. Alternative: find the same hearing on the verified official @MnSenateMedia YouTube channel. Committee meets Tue/Thu 3:00-5:00 p.m. in Room 1150 MSB.'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3130&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3134
+    schedule: https://www.senate.mn/schedule/committee/3134/biennium
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/player/clip/13818?view_id=1&redirect=true
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Committee on State and Local Government" verified playable on the Granicus player from the official Senate archive mnsenate.granicus.com/ViewPublisher.php?view_id=1. Senate Granicus archive https://mnsenate.granicus.com/ViewPublisher.php?view_id=1 lists ''Committee on State and Local Government | May 7, 2026 - 11:23 AM | 00h 38m'' with a Video link (Granicus player). Open that entry''s Video link and record the playable URL as L, M=2026-05-07. Alternative: find the same hearing on the verified official @MnSenateMedia YouTube channel. Committee meets Tue/Thu 12:30-2:30 p.m. in Room 1200 MSB.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3134
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture, Veterans, Broadband and Rural Development
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3135&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13726
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium, 94th Legislature (official form ''Agriculture, Veterans, Broadband, and Rural Development'' with Oxford comma; row name matches). Newest 2026 hearing in Granicus archive: ''Committee on Agriculture, Veterans, Broadband and Rural Development'', Apr 15, 2026, 01h 12m. Single-hearing clip extracted via the archive''s Agenda link (AgendaViewer.php?view_id=1&clip_id=13726; agenda page titled ''Committee on Agriculture, Veterans, Broadband and Rural Development - SENATE WEBCAST - Wednesday, April 15, 2026''); L is the matching MediaPlayer clip URL, whose page renders the committee title with ''Full Video''. No per-committee video page or playlist; the committee page links the Legislative Reference Library ''Committee Audio and Video'' catalog page (lrl.mn.gov) listing all recorded meetings. No stale flag (newest 2026-04-15).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3135&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Investment
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=1002&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13860
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing: ''Joint Meeting: Senate Committee and House Committee on Capital Investment'', May 17, 2026, 00h 43m (newest solo meeting Apr 23, 2026). Agenda page titled ''Joint Meeting: Senate Committee and House Committee on Capital Investment - SENATE WEBCAST - Sunday, May 17, 2026'' (clip_id=13860); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-05-17).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=1002&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Consumer Protection
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3118&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13791
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing in Granicus archive: ''Committee on Commerce and Consumer Protection'', Apr 28, 2026, 02h 13m. Agenda page titled ''Committee on Commerce and Consumer Protection - SENATE WEBCAST - Tuesday, April 28, 2026'' (clip_id=13791); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-04-28).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3118&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Finance
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3119&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13812
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing: ''Joint Hearing: Committee on Education Policy and Committee on Education Finance'', May 6, 2026, 01h 20m (informational hearing on the 250th anniversary of the Declaration of Independence; newest solo meeting Apr 16, 2026). Agenda page titled ''Joint Hearing: Committee on Education Policy and Committee on Education Finance - SENATE WEBCAST - Wednesday, May 6, 2026'' (clip_id=13812); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-05-06).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3119&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Policy
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3120&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13812
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing: ''Joint Hearing: Committee on Education Policy and Committee on Education Finance'', May 6, 2026, 01h 20m (informational hearing on the 250th anniversary of the Declaration of Independence; newest solo meeting Apr 30, 2026). Agenda page titled ''Joint Hearing: Committee on Education Policy and Committee on Education Finance - SENATE WEBCAST - Wednesday, May 6, 2026'' (clip_id=13812); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-05-06).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3120&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3121&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13651
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing in Granicus archive: ''Committee on Elections'', Mar 26, 2026, 01h 21m (clip_id=13651; the matching AgendaViewer page did not render text, but the MediaPlayer page renders the title ''Committee on Elections'' with ''Full Video''). L is the MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-03-26).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3121&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=1007&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13856
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing in Granicus archive: ''Committee on Finance'', May 16, 2026 — only 00h 04m (very short; next newest May 15, 2026, 02h 02m). Agenda page titled ''Committee on Finance - SENATE WEBCAST - Saturday, May 16, 2026'' (clip_id=13856); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-05-16).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=1007&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3123&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=yjqwN9bIr7E
+      captions: captions on the video
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing: ''Committee on Health and Human Services'', Oct 1, 2026, 02h 34m (agenda: health care system mergers) — posted on the verified official @MnSenateMedia YouTube channel (channel description: ''Senate Media Services, a nonpartisan department of the Minnesota Senate'') and embedded on the official senate.mn/media page as ''NEXT: Committee on Health and Human Services - 10/01/26''. L is the single-video watch URL; also in the Granicus archive. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-10-01).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3123&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.php?cmte_id=3124&ls=94
+    schedule: https://www.senate.mn/schedule/senate/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://mnsenate.granicus.com/MediaPlayer.php?view_id=1&clip_id=13693
+      captions: could not tell
+      access: open
+    note: 'Name verified on senate.mn/committees, 2025-2026 biennium. Newest 2026 hearing in Granicus archive: ''Committee on Higher Education'', Apr 9, 2026, 00h 22m (short; next Apr 7, 2026, 01h 07m). Agenda page titled ''Committee on Higher Education - SENATE WEBCAST - Thursday, April 9, 2026'' (clip_id=13693); L is the matching MediaPlayer clip URL. No per-committee video page or playlist; committee page links the LRL ''Committee Audio and Video'' catalog (lrl.mn.gov). No stale flag (newest 2026-04-09).'
+    source: https://www.senate.mn/committees/committee_bio.php?cmte_id=3124&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Homelessness Prevention
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3125&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3125/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CecwBGNHn_c
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel (description: ''Senate Media Services, a nonpartisan department of the Minnesota Senate''; sameAs www.senate.mn/media) and the Granicus archive mnsenate.granicus.com/ViewPublisher.php?view_id=1. Video verified via oEmbed: title ''Committee on Housing and Homelessness Prevention - 04/14/26'', author Minnesota Senate Media Services. Captions per chamber finding on this same channel (wave-1 MN Senate chambers row); watch pages are bot-gated so caption tracks could not be re-inspected per video.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3125&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3126&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3126/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RLWHJ_yaUH8
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel (see row 1025 note) and Granicus. Newest hearing (''Committee on Human Services - 09/09/26'') found on the channel''s home page; YouTube channel search results were stale and did not include it. Video verified via oEmbed: title ''Committee on Human Services - 09/09/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3126&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Jobs and Economic Development
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3127&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3127/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=GN2aP-aXO3Q
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. Video verified via oEmbed: title ''Committee on Jobs and Economic Development - 04/15/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3127&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Public Safety
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3128&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3128/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=xDdny1uI0yM
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. The 2026-04-24 hearing was split into Part 1 (linked here, xDdny1uI0yM) and Part 2 (rpu_BvC0Gq4); Part 1 used as the single hearing''s own recording. Video verified via oEmbed: title ''Committee on Judiciary and Public Safety - Part 1 - 04/24/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3128&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3129&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3129/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=mtLKL6_Cf5I
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. Video verified via oEmbed: title ''Committee on Labor - 04/16/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3129&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Administration
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=1017&ls=94
+    schedule: https://www.senate.mn/schedule/committee/1017/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Hr-WRF9Hu0M
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. Regular meeting schedule is ''On Call'', Room 123 Capitol. Video verified via oEmbed: title ''Committee on Rules and Administration - 04/10/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=1017&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxes
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=1019&ls=94
+    schedule: https://www.senate.mn/schedule/committee/1019/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Mt7aXn-KCtc
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. Video verified via oEmbed: title ''Committee on Taxes - 04/08/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=1019&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.senate.mn/committees/committee_bio.html?cmte_id=3132&ls=94
+    schedule: https://www.senate.mn/schedule/committee/3132/upcoming-all
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Q6QTnrf2N-A
+      captions: captions on the video
+      access: open
+    note: 'Name verified against the 2025-2026 biennium list at senate.mn/committees. No per-committee video page; hearings posted to the verified official @MnSenateMedia YouTube channel and Granicus. Video verified via oEmbed: title ''Committee on Transportation - 04/15/26'', author Minnesota Senate Media Services.'
+    source: https://www.senate.mn/committees/committee_bio.html?cmte_id=3132&ls=94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.senate.mn/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Minnesota Public Utilities Commission (PUC)
+  kind: utility commission
+  url: https://mn.gov/puc/
+  holds_meetings: 'yes'
+  calendar: https://mn.gov/puc/about-us/calendar/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/playlist?list=PL-rd-jSYBDOFgpftdLOsxXaGphPMDH5XA
+    example: https://www.youtube.com/playlist?list=PL-rd-jSYBDOFgpftdLOsxXaGphPMDH5XA
+    status: found
+  hearings_video:
+    platform: the body's own website video player
+    url: https://mn.gov/puc/about-us/calendar/
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/playlist?list=PL-rd-jSYBDOFgpftdLOsxXaGphPMDH5XA
+  feed: https://public.govdelivery.com/accounts/MNPUBUC/widgets/Latest_Press_Releases.rss
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2024-09-26'
+  live: https://mn.gov/puc/about-us/calendar/
+  access: open
+  note: 'Weekly agenda meetings (Thursdays), livestreamed and archived. Agendas are on Granicus (legistar.granicus.com/minnesotapuc) with docket numbers -- e.g., the 2026-04-23 agenda PDF lists E999/CI-23-151, E111/M-25-442, etc. Meetings-and-Hearings page: ''Past webcasts can be viewed and downloaded in the Commission''s archives. Video and audio recordings may be downloaded for free.'' Captions are YouTube auto-generated (not individually verified). the PUC''s Sept 2025 newsletter links a recording, but that govdelivery bulletin returned HTTP 403 when fetched, so no direct hearing-video URL could be captured. One mn.gov archive path (puc/activities/meetings/index.jsp) hit a Radware browser-verification check; the non-JSP page and YouTube opened fine.'
+  source: https://mn.gov/puc/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Minnesota Revisor of Statutes bill web service (api.revisor.mn.gov)
+  kind: official API
+  carries: Bill search results as XML (add format=xml to a status_result.php search) and a full XML status record per bill with companion bills, authors, actions and committee referrals, plus text links.
+  url: https://www.revisor.mn.gov/bills/service
+  example: https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/10/
+  kept_up: Service answering; session 94 is the 2025-26 Legislature.
+  note: 2026-10-14 GET api.revisor.mn.gov/bills/v1/94/2025/0/HF/10/ 200 text/xml (20 KB); GET status_result.php search with format=xml 200 text/xml.
+  source: https://www.revisor.mn.gov/bills/service
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Minnesota Rules (Revisor of Statutes), 'Full Chapter Text' view
+  kind: none found (official web pages only)
+  carries: A single request returns every part of a rule chapter (about 830 chapters); no bulk file or XML.
+  url: https://www.revisor.mn.gov/rules/
+  example: https://www.revisor.mn.gov/rules/7829/full
+  kept_up: Answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.revisor.mn.gov/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Minnesota State Register (Revisor of Statutes)
+  kind: official bulk download
+  carries: Weekly issues grouped by volume (a volume starts each July) at predictable volume pages; each issue is a PDF with a contents page. The Legislature's e-lists page offers email and RSS for legislative items, not the Register.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.revisor.mn.gov: robots.txt allows this path.'
+  url: https://www.revisor.mn.gov/state_register/
+  example: https://www.revisor.mn.gov/state_register/50/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.revisor.mn.gov/state_register/ returned 200 (75206 bytes). HEAD of /state_register/50/ returned 200.
+  source: https://www.revisor.mn.gov/state_register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Minnesota Statutes (Office of the Revisor of Statutes), HTML or PDF per chapter
+  kind: none found (official web pages only)
+  carries: A whole chapter comes as HTML or as a PDF (chapter 216B answered 200); no XML, JSON or bulk path was found (the /data/ path I tried returned 404).
+  url: https://www.revisor.mn.gov/statutes/
+  example: https://www.revisor.mn.gov/statutes/2025/cite/216B/pdf
+  kept_up: Chapter PDF 200 on 2026-10-14; page title shows the 2025 Statutes.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 3800365 bytes); /statutes/cite/216B.1691 also 200; /data/ returned 404
+  source: https://www.revisor.mn.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Minnesota eDockets and PUC pages
+  carries: eDockets returns 403 (AWS load balancer) to scripts and the PUC pages (mn.gov/puc, including search/json.jsp and xml.jsp) redirect to a Radware captcha page. Email subscriptions to a docket need an eDockets account (PUC guide). No API or feed was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: mn.gov: robots.txt allows this path.'
+  url: https://mn.gov/puc/edockets
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://efiling.web.commerce.state.mn.us/documents returned 403 (118 bytes). WebFetch also returned 403 for efiling.web.commerce.state.mn.us and a redirect to a Radware bot manager for mn.gov/puc.
+  source: https://mn.gov/puc/edockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

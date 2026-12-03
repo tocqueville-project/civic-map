@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-tx/place-4834018
+name: Hillcrest Village
+kind: city
+state: TX
+county_id: us-tx/county-48039
+census:
+  geoid: '4834018'
+  cog_id: '191598'
+  gnis: 02413558
+  census_name: Hillcrest Village city
+  cog_name: CITY OF HILLCREST VILLAGE
+  lsad: '25'
+  funcstat: A
+  population: 684
+  population_year: 2025
+  lat: 29.392079
+  lon: -95.2226
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.cityofhillcrestvillage.org
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

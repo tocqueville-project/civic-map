@@ -1,0 +1,583 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us
+name: United States
+kind: federal
+state: US
+law:
+- what: statutes
+  name: United States Code
+  publisher: Office of the Law Revision Counsel, U.S. House of Representatives (uscode.house.gov)
+  url: https://uscode.house.gov/download/download.shtml
+  source: https://uscode.house.gov/download/download.shtml
+  checked: '2026-10-21'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us/usc
+    sections: 51574
+    current_to: Public Law 119-120 (release point of 2026-10-07)
+    built: '2026-10-21'
+- what: agency rules
+  name: Code of Federal Regulations
+  publisher: Office of the Federal Register and U.S. Government Publishing Office (ecfr.gov)
+  url: https://www.ecfr.gov/
+  source: https://www.ecfr.gov/
+  checked: '2026-10-21'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us/cfr
+    sections: 222585
+    current_to: eCFR as of 2026-10-08 (titles 1 to 39) and 2026-10-09 (titles 40 to 50)
+    built: '2026-10-21'
+- what: constitution
+  name: Constitution of the United States
+  url: https://www.govinfo.gov/content/pkg/CDOC-110hdoc50/pdf/CDOC-110hdoc50.pdf
+  source: https://www.govinfo.gov/content/pkg/CDOC-110hdoc50/pdf/CDOC-110hdoc50.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us/const
+    sections: 73
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: 'Federal Register API v1: documents search, facets, agencies, issues'
+  url: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  source: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature: []
+agencies: []
+feeds:
+- for: bills
+  name: Congress.gov RSS feeds
+  kind: official feed
+  carries: RSS for most-viewed bills, bills presented to the President and similar lists.
+  terms: Library of Congress site; no stated terms for feeds.
+  url: https://www.congress.gov/rss/
+  example: https://www.congress.gov/rss/most-viewed-bills.xml
+  kept_up: Feed dated 2026-10-14.
+  note: 2026-10-14 GET most-viewed-bills.xml 200 application/xml.
+  source: https://www.congress.gov/rss/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: bills
+  name: GovInfo bulk data repository (BILLS, BILLSTATUS, BILLSUM, PLAW, STATUTE, COMPS)
+  kind: official bulk download
+  carries: Bill status XML (sponsors, cosponsors, actions, committees, titles, summaries) and bill text XML per Congress and bill type, with one ZIP per type (for example BILLSTATUS-119-hr.zip). Also bill summaries, public laws and statutes in USLM XML.
+  terms: Federal publication, no key and no stated limit. Bulk user guides at github.com/usgpo/bulk-data and github.com/usgpo/bill-status.
+  url: https://www.govinfo.gov/bulkdata
+  example: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml
+  kept_up: Directory pages current (file dated 2026-07-10 on a 2026 enrolled bill); usgpo/bulk-data guides pushed 2026-06-11.
+  note: 2026-10-14 GET /bulkdata/BILLSTATUS/119/hr 200 HTML index; GET BILLSTATUS-119hr1.xml 200 XML; GET BILLS-119hr1enr XML 200. Hearings (CHRG) and Congressional Record (CREC) are not in /bulkdata (404); use the package links row.
+  source: https://www.govinfo.gov/bulkdata
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: bills
+  name: House Bills This Week (Rules Committee Atom feed and week XML)
+  kind: official feed
+  carries: Atom feed of the Majority Leader and Rules Committee weekly floor notices with links to bill text XML on govinfo.gov (last updated 2026-09-15 when the House last met).
+  terms: Federal publication, no stated terms.
+  url: https://docs.house.gov/floor/
+  example: https://docs.house.gov/BillsThisWeek-RSS.xml
+  kept_up: Feed file dated 2026-09-15.
+  note: 2026-10-14 GET BillsThisWeek-RSS.xml 200 text/xml. The weekly XML download path shown on the page returned 404 for a guessed URL.
+  source: https://docs.house.gov/floor/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: bills
+  name: House Clerk roll call vote XML
+  kind: official feed
+  carries: One XML file per House roll call with every member's vote, bill number and question.
+  terms: Federal publication, no stated terms.
+  url: https://clerk.house.gov/Votes
+  example: https://clerk.house.gov/evs/2026/roll001.xml
+  kept_up: Current-year files published as votes occur.
+  note: 2026-10-14 GET /evs/2026/roll001.xml 200 application/xml 95 KB.
+  source: https://clerk.house.gov/Votes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: bills
+  name: Senate roll call vote XML
+  kind: official feed
+  carries: One XML file per Senate roll call with every senator's vote, plus a vote menu XML (vote_menu_119_2.xml) listing all votes in the session.
+  terms: Federal publication, no stated terms.
+  url: https://www.senate.gov/legislative/votes_new.htm
+  example: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00001.xml
+  kept_up: Vote menu dated 2026-10-01.
+  note: 2026-10-14 GET vote_119_2_00001.xml 200 text/xml 29 KB; GET vote_menu_119_2.xml 200 text/xml.
+  source: https://www.senate.gov/legislative/votes_new.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal law text
+  name: Federal Register full text by document (XML and plain text)
+  kind: official API
+  carries: The full text of any Federal Register document as structured XML or plain text; the URL comes from the full_text_xml_url and raw_text_url fields in the documents API.
+  terms: Public.
+  url: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  example: https://www.federalregister.gov/documents/full_text/xml/2026/07/23/2026-14878.xml
+  kept_up: Served the 2026-07-23 FERC final rule text.
+  note: 2026-10-14 GET full_text/xml and full_text/text for FERC rule 2026-14878 returned 200.
+  source: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal law text
+  name: GovInfo API (collections, packages, published-since feed)
+  kind: official API
+  carries: Search and metadata over FR, CFR, USCODE, PLAW, STATUTE, BILLS and CRPT, with a collections endpoint that lists packages added or changed since a date and links to the XML or PDF of each.
+  key: free key, self sign-up
+  terms: Key from api.data.gov via https://www.govinfo.gov/api-signup. Public domain content.
+  url: https://api.govinfo.gov/docs/
+  example: https://api.govinfo.gov/collections?api_key=YOUR_KEY
+  kept_up: Docs page served; service is current.
+  note: 2026-10-14 GET /collections without a key returned 401 API_KEY_MISSING as expected (key not used); GET /docs/ returned 200.
+  source: https://api.govinfo.gov/docs/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal law text
+  name: 'GovInfo bulk data: eCFR titles, CFR annual, Public Laws, Statutes at Large, bills'
+  kind: official bulk download
+  carries: 'Collections: ECFR (one XML per title), CFR (annual editions, 2007 to 2026 listed), FR (daily XML and monthly zips), PLAW (public and private laws by Congress, 113 to 119 listed), STATUTE (Statutes at Large by volume), BILLS (bill text), BILLSTATUS (bill status XML), BILLSUM, plus others.'
+  terms: Public domain GPO data; no key.
+  url: https://www.govinfo.gov/bulkdata
+  example: https://www.govinfo.gov/bulkdata/ECFR/title-18/ECFR-title18.xml
+  kept_up: eCFR title 18 file dated 2026-08-25; FR file dated 2026-10-14.
+  note: 2026-10-14 GET /bulkdata, /bulkdata/PLAW, /bulkdata/PLAW/119, /bulkdata/CFR, /bulkdata/STATUTE, /bulkdata/FR/2026/10, /bulkdata/ECFR/title-18 all 200; HEAD of ECFR-title18.xml 200. /bulkdata/USCODE returned 404 (the US Code is at uscode.house.gov).
+  source: https://www.govinfo.gov/bulkdata
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal law text
+  name: U.S. Code bulk download from the Office of the Law Revision Counsel
+  kind: official bulk download
+  carries: The whole United States Code in USLM XML, XHTML, PCC and PDF, as one zip or one file per title, at each release point. The current release is through Public Law 119-120 (October 7, 2026); earlier release points are kept. The all-titles XML zip is about 109 MB.
+  terms: Public domain; the site is run by the House.
+  url: https://uscode.house.gov/download/download.shtml
+  kept_up: Zip dated 2026-10-11. The site banner says it is 'operating in a temporary format' with some features unavailable; downloads still worked.
+  note: 2026-10-14 GET /download.html (200, file list read) and HEAD of the all-titles XML zip (200, 108,675,360 bytes, Last-Modified 2026-10-11).
+  source: https://uscode.house.gov/download/download.shtml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal law text
+  name: eCFR API (versioner, structure, search, full text)
+  kind: official API
+  carries: 'The Code of Federal Regulations as amended daily: a list of titles with up-to-date dates, the structure tree of each title, full XML for any title, part or section as of any date, a version history for a title, and a search endpoint that returns hits with hierarchy.'
+  terms: Public. Full-text calls must send an Accept-Encoding header that allows compression, or the server answers 406.
+  url: https://www.ecfr.gov/developers/documentation/api/v1
+  example: https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-18.xml?part=35&section=35.28
+  kept_up: Titles list showed data up to date as of 2026-10-09.
+  note: 2026-10-14 GET titles.json, search/v1/results?query=zoning, versions/title-18.json, structure/2026-10-01/title-18.json (all 200 JSON) and full/2026-10-01/title-18.xml with gzip header (200 XML); the same call without the header returned 406.
+  source: https://www.ecfr.gov/developers/documentation/api/v1
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Commerce ITA ACCESS (AD/CVD case system) and ITA developer APIs
+  kind: official feed
+  carries: No API, feed or bulk export for AD/CVD cases was found. ITA's developer platform (developer.trade.gov) lists export and screening APIs, not trade remedy cases. Commerce case notices publish in the Federal Register.
+  terms: Public site.
+  url: https://access.trade.gov/
+  example: https://access.trade.gov/
+  note: 2026-10-14 access.trade.gov 200 (no data links), developer.trade.gov 200 (no trade remedy APIs).
+  source: https://access.trade.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Department of Energy news RSS (energy.gov/rss)
+  kind: official feed
+  carries: DOE news releases as RSS (latest items dated 2026-10-14). DOE rules and notices come through the Federal Register.
+  terms: Public.
+  url: https://www.energy.gov/rss
+  example: https://www.energy.gov/rss
+  kept_up: Newest item 2026-10-14.
+  note: 2026-10-14 GET /rss returned 200 application/rss+xml with items; per-office feed guesses returned 404.
+  source: https://www.energy.gov/rss
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: EPA Envirofacts API and ECHO web services
+  kind: official API
+  carries: 'Envirofacts: facility tables (Toxics Release Inventory, hazardous waste, air permits) queryable by path. ECHO: facility compliance and enforcement search by state and industry code (SIC 3674 returned 5 Indiana facilities).'
+  terms: Public.
+  url: https://www.epa.gov/enviro/envirofacts-data-service-api
+  example: https://data.epa.gov/efservice/tri_facility/state_abbr/IN/rows/0:2/JSON
+  kept_up: Both answered 2026-10-14.
+  note: 2026-10-14 GET Envirofacts tri_facility (200 JSON) and ECHO get_facilities (200 JSON).
+  source: https://www.epa.gov/enviro/envirofacts-data-service-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: EPA eGRID and EPA EIS database
+  kind: official bulk download
+  carries: 'eGRID: power plant emissions and grid region data, newest edition 2023 (revised June 2025). The EPA EIS database page lists environmental impact statements and notices of availability with search but no API was found.'
+  terms: Public.
+  url: https://www.epa.gov/egrid/download-data
+  example: https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx
+  kept_up: eGRID 2023 file linked 2026-10-14.
+  note: 2026-10-14 eGRID download page 200 (file link read, file not fetched); cdxapps.epa.gov EIS search page 200.
+  source: https://www.epa.gov/egrid/download-data
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: FERC Electric Quarterly Reports and Form 1 bulk data (via PUDL archive and the EQR viewer)
+  kind: open dataset
+  carries: EQR contract and transaction data (wholesale power sales) as parquet on PUDL's public bucket, and FERC Form 1 in PUDL tables. The FERC viewer gives summary PDFs and a zip by year and quarter.
+  terms: PUDL data is published under CC BY 4.0 (check the PUDL licensing page); FERC's own EQR viewer asks for a name and email and emails a zip link.
+  url: https://eqrreportviewer.ferc.gov/
+  example: https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/?list-type=2&delimiter=/&prefix=ferceqr/
+  kept_up: PUDL bucket had a v2026.10.0 release folder on 2026-10-14.
+  note: 2026-10-14 S3 listing of pudl.catalyst.coop root returned 200 and showed a ferceqr/ prefix; eqrreportviewer.ferc.gov returned 200. www.ferc.gov itself returned a Cloudflare challenge page ('Just a moment...') to both WebFetch and a plain request, so FERC's own Form 1 and EQR pages could not be read.
+  source: https://eqrreportviewer.ferc.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: FERC.gov news, RSS and form download pages
+  kind: official feed
+  carries: 'Expected: FERC news releases and RSS. Could not be read.'
+  terms: 'Not applicable: blocked.'
+  url: https://www.ferc.gov/rss
+  example: https://www.ferc.gov/rss
+  note: 2026-10-14 WebFetch and plain request to https://www.ferc.gov/rss and https://www.ferc.gov/ both returned 403 with a Cloudflare 'Just a moment...' page. Blocked.
+  source: https://www.ferc.gov/rss
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: 'Federal Register API v1: documents search, facets, agencies, issues'
+  kind: official API
+  carries: 'Every Federal Register document from 1994 on as JSON: title, abstract, agencies, docket ids, RINs, comment close date, CFR parts, and links to PDF, XML and plain text. Also facets (counts by agency or type), an agency list and a table of contents for each issue.'
+  terms: Public federal documents; no key. The docs page and some human pages send script requests to a request-access page, so the published rate limits could not be read; the API itself answered normally.
+  url: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  kept_up: 'Current: returned the 2026-10-14 issue and documents published that morning. In production use from GitHub Actions per the brief.'
+  note: Docs page redirected to unblock.federalregister.gov for a script request and was not followed.
+  source: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Federal Register daily bulk XML on GovInfo
+  kind: official bulk download
+  carries: One XML file per issue day with every document in full, plus a monthly zip (2026 months verified; older years not listed here). The 2026-10-14 issue was posted by 06:27 that morning.
+  terms: Public domain GPO data.
+  url: https://www.govinfo.gov/bulkdata/FR
+  example: https://www.govinfo.gov/bulkdata/FR/2026/10/FR-2026-10-14.xml
+  kept_up: Updated daily; 2026-10-14 file dated that morning.
+  note: 2026-10-14 GET directory pages /bulkdata/FR/2026/10 (200) and HEAD of FR-2026-10-14.xml (200, Last-Modified 2026-10-14 06:27 GMT).
+  source: https://www.govinfo.gov/bulkdata/FR
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Federal Register public inspection API (rules posted before they publish)
+  kind: official API
+  carries: Documents filed for public inspection, usually one to a few business days before they publish, with agency, type, filing date, scheduled publication date and a PDF link. 81 documents were listed on the day checked.
+  terms: Public; same terms as the Federal Register API.
+  url: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  example: https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
+  kept_up: 'Current: listing dated 2026-10-14.'
+  note: 2026-10-14 GET public-inspection-documents/current.json returned 200 JSON, count 81.
+  source: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Federal Register suggested searches
+  kind: official API
+  carries: The Federal Register's own curated topic searches (for example Dodd-Frank, climate, energy) with a description and a ready-made search query for each.
+  terms: Public.
+  url: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  example: https://www.federalregister.gov/api/v1/suggested_searches.json
+  kept_up: Served 2026-10-14; content is editorial and changes rarely.
+  note: 2026-10-14 GET suggested_searches.json returned 200 JSON (about 92 KB).
+  source: https://www.federalregister.gov/reader-aids/developer-resources/rest-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: IRS and Treasury RSS or data feeds
+  kind: official feed
+  carries: No RSS feed found for Internal Revenue Bulletins, draft forms, news releases or Treasury press releases. Treasury and IRS regulations also publish in the Federal Register, which we read.
+  terms: IRS offers email and text alerts through GovDelivery.
+  url: https://www.irs.gov/subscribe
+  example: https://www.irs.gov/subscribe
+  note: 2026-10-14 irs.gov newsroom, subscribe, internal-revenue-bulletins and draft-tax-forms pages showed no feed links; guessed Treasury feed URLs returned 404.
+  source: https://www.irs.gov/subscribe
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: 'IRS: pub/irs-drop and pub/irs-dft file directories'
+  kind: undocumented JSON on an official site
+  carries: Directory listings (about 50 files a page, newest first) of the IRS drop folder, where notices, revenue rulings and revenue procedures post as PDFs (the first page showed n-26-63, rr-26-20 and rp-26-22), and of the draft forms folder (irs-dft). Weekly bulletin PDFs follow a fixed pattern, for example /pub/irs-irbs/irb26-41.pdf.
+  terms: Public IRS web files.
+  url: https://www.irs.gov/pub/irs-drop/
+  example: https://www.irs.gov/pub/irs-drop/
+  kept_up: Listings served 2026-10-14.
+  note: 2026-10-14 GET /pub/irs-drop/ and /pub/irs-dft/ returned 200 HTML with 50 file links each; /irb/2026-41_IRB 200 HTML; /pub/irs-irbs/irb26-41.pdf 200 PDF.
+  source: https://www.irs.gov/pub/irs-drop/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: NERC standards and requests for comment
+  kind: official feed
+  carries: No RSS, Atom, calendar or JSON feed was found. The comment table sits inside the page's own data; NERC offers a newsletter and a weekly Standards, Compliance and Enforcement Bulletin by email.
+  terms: Public web pages.
+  url: https://www.nerc.com/our-work/requests-for-comments
+  example: https://www.nerc.com/our-work/requests-for-comments
+  kept_up: Page served 2026-10-14.
+  note: 2026-10-14 GET requests-for-comments (200, no feed link in the page), standards/news (200), Standards-Under-Development (200). Guessed /rss and RSS.aspx paths returned 404. A web search found only an RSS feed for the newsletter, not for standards.
+  source: https://www.nerc.com/our-work/requests-for-comments
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: Regulations.gov v4 API (dockets, documents, comments, attachments)
+  kind: official API
+  carries: Documents, dockets and public comments with metadata and attachment links for every participating agency; comment text for most agencies.
+  key: free key, self sign-up
+  terms: Key from api.data.gov. Page size is capped at 250 and a query returns at most 5,000 records (20 pages). To get more comments, sort by lastModifiedDate and repeat the query from the last timestamp (marked beta). Attachments only appear with include=attachments. The page states no limit for read requests and points to the api.data.gov default; commenting (POST) is 50 per minute and 500 per hour.
+  url: https://open.gsa.gov/api/regulationsgov/
+  kept_up: Current; key held. In production use from GitHub Actions per the brief.
+  note: 2026-10-14 GET without a key returned 403 API_KEY_MISSING as expected (key not used); documentation page open.gsa.gov/api/regulationsgov read 200. The regulations.gov website and downloads.regulations.gov returned 403 to a plain script request.
+  source: https://open.gsa.gov/api/regulationsgov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: 'reginfo.gov: Paperwork Reduction Act information collection XML (inventory, pending, concluded)'
+  kind: official feed
+  carries: All information collection requests pending at OMB (updated daily, about 2 MB and growing), the full approved inventory, an expiration report (monthly) and reviews concluded in the last 30 days.
+  terms: Public.
+  url: https://www.reginfo.gov/public/do/PRAXML
+  example: https://www.reginfo.gov/public/do/PRAXML?type=pending
+  kept_up: RUNDATE 14 OCT 2026.
+  note: 2026-10-14 GET PRAXML?type=pending returned 200 XML (first 2 MB read).
+  source: https://www.reginfo.gov/public/do/PRAXML
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: 'reginfo.gov: Unified Agenda of regulatory actions (RIN data XML)'
+  kind: official bulk download
+  carries: 'The semiannual Unified Agenda for every agency: each planned rule with its RIN, stage, abstract and projected dates for the next step. One XML file per agenda back to 1995. The newest link is labeled ''2026 Data'' (file REGINFO_RIN_DATA_202510.xml, run date 2026-07-03).'
+  terms: Public.
+  url: https://www.reginfo.gov/public/do/eAgendaXmlReport
+  example: https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_202510.xml
+  kept_up: Newest file RUN_DATE 2026-07-03.
+  note: 2026-10-14 GET REGINFO_RIN_DATA_202510.xml returned 200 XML (read first 2 MB); list page eAgendaXmlReport 200.
+  source: https://www.reginfo.gov/public/do/eAgendaXmlReport
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: federal rules
+  name: 'reginfo.gov: rules under review at OIRA (EO 12866 XML)'
+  kind: official feed
+  carries: Rules now under White House review (updated daily). Sister files cover reviews completed in the last 30 days, this year to date, and one file per calendar year back to 2010, plus EO 12866 meeting data.
+  terms: Public.
+  url: https://www.reginfo.gov/public/do/XMLReportList
+  example: https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml
+  kept_up: Run date 2026-10-14. In production use per the brief.
+  note: 2026-10-14 GET EO_RULES_UNDER_REVIEW.xml (200, RUNDATE 2026-10-14) and EO_RULE_COMPLETED_30_DAYS.xml (200). The EO_REVIEWS_COMPLETED.xml name I first tried returned an HTML page; the list page names the right files.
+  source: https://www.reginfo.gov/public/do/XMLReportList
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: Census Bureau Geocoder API (geocoding.geo.census.gov)
+  kind: official API
+  carries: Turns an address or a point into state, county, place, county subdivision and tract with FIPS codes; batch file endpoint also exists.
+  terms: US government data; no separate terms page read.
+  url: https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html
+  example: https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-86.1581&y=39.7684&benchmark=Public_AR_Current&vintage=Current_Current&layers=Counties
+  kept_up: Benchmark Public_AR_Current.
+  note: 2026-10-14 coordinates lookup for downtown Indianapolis returned 200 JSON (Indianapolis city balance, GEOID 1836003).
+  source: https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: Census Data API (api.census.gov/data), including county and county subdivision names and populations
+  kind: official API
+  carries: Decennial and ACS tables by county, place and county subdivision.
+  key: free key, self sign-up
+  terms: Public domain; a key is required (sign-up is self-serve on the Census site).
+  url: https://www.census.gov/data/developers/data-sets.html
+  example: https://api.census.gov/data/2020/dec/pl?get=NAME&for=county:*&in=state:18
+  kept_up: Current.
+  note: 2026-10-14 GET without a key returned a 200 HTML 'Missing Key' page for both the 2020 and ACS calls, so a key is needed now. None was requested.
+  source: https://www.census.gov/data/developers/data-sets.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: Census TIGERweb REST services
+  kind: official API
+  carries: ArcGIS feature services for states, counties, county subdivisions (townships), places, tracts, with geometry as GeoJSON or JSON.
+  terms: US government data; no separate terms page read.
+  url: https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html
+  example: https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1/query?where=STATE%3D%2718%27+AND+COUNTY%3D%27097%27&outFields=NAME
+  kept_up: Current vintage services.
+  note: 2026-10-14 query for Marion County IN (STATE 18, COUNTY 097) returned 200 JSON with one feature, GEOID 18097.
+  source: https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: Census cartographic boundary files and TIGER/Line shapefiles (county, county subdivision)
+  kind: official bulk download
+  carries: National county shapes (11.6 MB), counties with congressional districts, and per-state county subdivision shapes (Indiana 488 KB); full TIGER/Line in TIGER2025 folders.
+  terms: Public domain.
+  url: https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+  example: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip
+  kept_up: 2024 cartographic files; TIGER2025 folder present.
+  note: 2026-10-14 all four URLs tried returned 200 with sizes shown.
+  source: https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: Census county FIPS list (national_county2020.txt) and Gazetteer files (counties, county subdivisions, places)
+  kind: official bulk download
+  carries: All counties with state and county FIPS and names; Gazetteer files add land and water area and centroid; 2025 vintage counties and county subdivisions exist.
+  terms: Public domain.
+  url: https://www.census.gov/geographies/reference-files.html
+  example: https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt
+  kept_up: 2025 Gazetteer vintage present.
+  note: 2026-10-14 national_county2020.txt 200 text; 2025_Gaz_counties_national.zip 200 (139 KB); 2025_Gaz_cousubs_national.zip 200.
+  source: https://www.census.gov/geographies/reference-files.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: geography
+  name: HIFLD Open county and township boundaries (Homeland Infrastructure Foundation-Level Data)
+  kind: official bulk download
+  carries: Was a federal GIS layer set that included US county boundaries.
+  url: https://portal.datarescueproject.org/datasets/hifld-open-us-county-boundaries/
+  kept_up: Discontinued. Archives of the county layer sit at the Data Rescue Project and ICPSR; a community project called HIFLD Next exists.
+  note: 2026-10-14 the old hub address returned 404 and an old ArcGIS URL returned 'Invalid URL'; shutdown date from a web search.
+  source: https://portal.datarescueproject.org/datasets/hifld-open-us-county-boundaries/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: House Clerk MemberData.xml
+  kind: official feed
+  carries: Current House members, party, district, offices and committee assignments in one XML file (publish date October 1, 2026).
+  terms: Federal publication, no stated terms.
+  url: https://clerk.house.gov/Members
+  example: https://clerk.house.gov/xml/lists/MemberData.xml
+  kept_up: File dated 2026-09-29.
+  note: 2026-10-14 GET MemberData.xml 200 text/xml 557 KB.
+  source: https://clerk.house.gov/Members
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Senate.gov senator and committee membership XML
+  kind: official feed
+  carries: All senators with party, state, office address, phone, web form and Bioguide ID; committee membership by committee code (committee_membership_SSEG.xml is Energy and Natural Resources).
+  terms: Federal publication, no stated terms.
+  url: https://www.senate.gov/general/contact_information/senators_cfm.xml
+  example: https://www.senate.gov/general/contact_information/senators_cfm.xml
+  kept_up: senators_cfm.xml dated 2026-10-08; committee membership dated 2026-10-14.
+  note: 2026-10-14 GET senators_cfm.xml 200 text/xml 53 KB; GET committee_membership_SSEG.xml 200 text/xml.
+  source: https://www.senate.gov/general/contact_information/senators_cfm.xml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: GovInfo hearing packages and sitemaps (CHRG) by direct link
+  kind: official bulk download
+  carries: Printed congressional hearing records (House and Senate) as text/HTML/PDF plus MODS metadata at /metadata/pkg/{id}/mods.xml, listed by year in sitemaps (234 packages listed for 2026 on this date). Congressional Record packages are not reachable the same way.
+  terms: Federal publication; no key for direct package links and sitemaps. GovInfo robots rules apply; /rss returned 403 to a plain request.
+  url: https://www.govinfo.gov/sitemap/CHRG_sitemap_index.xml
+  example: https://www.govinfo.gov/content/pkg/CHRG-119hhrg62598/html/CHRG-119hhrg62598.htm
+  kept_up: Sitemap lastmod 2026-10-14.
+  note: 2026-10-14 GET CHRG_sitemap_index.xml 200 (70 yearly sitemaps); GET CHRG-119hhrg62598 htm 200; GET mods.xml 200.
+  source: https://www.govinfo.gov/sitemap/CHRG_sitemap_index.xml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: House Committee Repository (docs.house.gov) with per-meeting XML
+  kind: official feed
+  carries: House committee meeting calendar by day or week, meeting documents, witness lists and testimony. The help page says an XML file exists for each posted meeting (status S, R, P or C for scheduled, rescheduled, postponed, cancelled), but the calendar pages carry no feed, RSS or XML link and I did not find a URL pattern for the XML.
+  terms: Federal publication, no stated terms.
+  url: https://docs.house.gov/Committee/Help.aspx
+  example: https://docs.house.gov/Committee/Calendar/ByWeek.aspx
+  kept_up: Calendar pages current on 2026-10-14.
+  note: 2026-10-14 GET ByDay.aspx 200 HTML, ByWeek.aspx 200 HTML, Help.aspx described by WebFetch; no feed links found in page HTML.
+  source: https://docs.house.gov/Committee/Help.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Senate committee hearing schedule XML
+  kind: official feed
+  carries: 'Upcoming Senate committee meetings: committee code, date (ISO), time, room, subject matter, video link. Updated through the day (dated 2026-10-14 20:00 GMT, empty that day because no hearings were scheduled).'
+  terms: Federal publication, no stated terms.
+  url: https://www.senate.gov/general/committee_schedules/hearings.xml
+  example: https://www.senate.gov/general/committee_schedules/hearings.xml
+  kept_up: File dated 2026-10-14 20:00 GMT.
+  note: 2026-10-14 GET hearings.xml 200 text/xml 407 bytes (one placeholder entry, no hearings that day).
+  source: https://www.senate.gov/general/committee_schedules/hearings.xml
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: FARA eFile API and bulk data (Foreign Agents Registration Act)
+  kind: official API
+  carries: Registrants, foreign principals, short forms and filed documents as JSON or XML, plus full CSV and XML zips (for example FARA_All_Registrants.csv.zip).
+  terms: Department of Justice public data; no stated limits or license.
+  url: https://efile.fara.gov/ords/fara/r/fara_ws/api/fara-api
+  example: https://efile.fara.gov/api/v1/Registrants/json/Active
+  kept_up: Active registrants list shows registrations dated 2026-10-12; bulk zip dated 2026-10-14.
+  note: 2026-10-14 GET /api/v1/Registrants/json/Active 200 JSON; GET /bulk/zip/FARA_All_Registrants.csv.zip 200 zip.
+  source: https://efile.fara.gov/ords/fara/r/fara_ws/api/fara-api
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: FEC API (OpenFEC)
+  kind: official API
+  carries: Candidates, committees, receipts (Schedule A), disbursements (Schedule B), independent expenditures (Schedule E), filings and totals from 1980s to present, updated within hours of filing.
+  key: free key, self sign-up
+  terms: Key through api.data.gov. A registered key allows about 1,000 calls per hour with 100 results per page (a higher 7,200 per hour tier is available on request); DEMO_KEY allows 30 per hour and 50 per day per api.data.gov manual. FEC law bars using individual contributor names and addresses to solicit money or for commercial purposes.
+  url: https://api.open.fec.gov/developers/
+  example: https://api.open.fec.gov/v1/candidates/?per_page=20&api_key=YOUR_KEY
+  kept_up: openFEC repo pushed 2026-10-14, 536 stars; license listed as NOASSERTION (public domain work).
+  note: 2026-10-14 GET api.open.fec.gov/v1/candidates with no key returned 403 JSON API_KEY_MISSING (service is up). Rate limits are from search results about api.data.gov, not read from an FEC page.
+  source: https://api.open.fec.gov/developers/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: FEC bulk data files
+  kind: official bulk download
+  carries: Candidate and committee masters, linkages, individual contributions (indiv26.zip is 2.27 GB), committee-to-committee transfers, independent expenditures, operating expenditures, lobbyist bundling, daily .fec filings and PostgreSQL dumps for Schedules A, B and E.
+  terms: Page states individual contributor names and addresses 'may not be sold or used for commercial purposes'. Other files carry no stated limit.
+  url: https://www.fec.gov/data/browse-data/?tab=bulk-data
+  example: https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip
+  kept_up: Files updated daily to weekly; indiv26.zip dated 2026-10-11.
+  note: 2026-10-14 GET indiv26.zip returned 200 application/zip (first bytes read only, 2,271,096,137 bytes).
+  source: https://www.fec.gov/data/browse-data/?tab=bulk-data
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: House Legislative Resource Center lobbying disclosure site
+  kind: official feed
+  carries: Search pages and forms for House lobbying filings. The older XML download page (ldxmlrelease.aspx) now returns a server error; the data are merged into the LDA.gov API.
+  terms: Federal publication.
+  url: https://lobbyingdisclosure.house.gov/
+  example: https://lobbyingdisclosure.house.gov/
+  kept_up: Site current (file dated 2026-10-13).
+  note: 2026-10-14 GET site root 200 HTML; GET /ld/ldxmlrelease.aspx returned 500.
+  source: https://lobbyingdisclosure.house.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: LDA.gov REST API (Senate Lobbying Disclosure Act reports, moved from lda.senate.gov)
+  kind: official API
+  carries: All LD-1 registrations, LD-2 quarterly activity reports (clients, lobbyists, issues, bills named, income and expense) and LD-203 contribution reports from 1999 (1,981,743 filings), plus lookups of registrants, clients, lobbyists and issue codes. Registrant records carry House registrant IDs, so House and Senate filings appear together.
+  terms: 'Terms at lda.gov/api/tos/: 15 requests per minute without a key, 120 per minute with a free registered key. Users must cite the date data was retrieved and may not modify content and still cite LDA.gov. ''Data accessed through LDA.gov do not, and should not, include controls over its end use.'' Redistribution and commercial use are not addressed.'
+  url: https://lda.gov/api/redoc/v1/
+  example: https://lda.gov/api/v1/filings/?filing_year=2026&filing_type=Q3&page_size=25
+  kept_up: 'Live and current: Q3 2026 filings present (3,305 on this date). lda.senate.gov redirects to lda.gov.'
+  note: 2026-10-14 GET lda.senate.gov/api/v1/filings redirected to lda.gov and returned 200 JSON; GET lda.gov/api/v1/filings/?filing_year=2026&filing_type=Q3 200 JSON; contributions and registrants endpoints 200 JSON. Key sign-up page /api/register/ exists; not used.
+  source: https://lda.gov/api/redoc/v1/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: Senate Office of Public Records bulk XML zips (soprweb.senate.gov/downloads)
+  kind: official bulk download
+  carries: Quarterly XML files of LD-1 and LD-2 filings from 1999 that the Senate download page still lists.
+  terms: Federal publication.
+  url: https://www.senate.gov/legislative/Public_Disclosure/database_download.htm
+  example: http://soprweb.senate.gov/downloads/2025_4.zip
+  kept_up: Download page still lists the old links.
+  note: 2026-10-14 GET soprweb.senate.gov zip URLs failed with DNS error (host does not resolve). lda.gov/system/public/downloads and similar guessed paths returned 404.
+  source: https://www.senate.gov/legislative/Public_Disclosure/database_download.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

@@ -1,0 +1,33 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-il/cousub-1706765240
+name: Rocky Run-Wilcox Township
+kind: township
+state: IL
+county_id: us-il/county-17067
+census:
+  geoid: '1706765240'
+  cog_id: '162945'
+  gnis: 02797203
+  census_name: Rocky Run-Wilcox township
+  cog_name: TOWNSHIP OF ROCKY RUN-WILCOX
+  funcstat: A
+  population: 275
+  population_year: 2025
+  lat: 40.269615
+  lon: -91.434246
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

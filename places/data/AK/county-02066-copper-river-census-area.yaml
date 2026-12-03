@@ -1,0 +1,30 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ak/county-02066
+name: Copper River Census Area
+kind: county
+state: AK
+county_id:
+has_government: false
+census:
+  geoid: '02066'
+  cog_id:
+  gnis: 02804401
+  census_name: Copper River Census Area
+  population: 2666
+  population_year: 2025
+  lat: 62.034479
+  lon: -143.922167
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+zoning:
+  answer: 'no'
+  how_sure: confirmed
+  quote: Census areas are statistical entities. ... Alaska has 11 statistical entities called "census areas." Census areas are statistical areas established in cooperation with state government for reporting data in the portion of the state outside any borough. These areas are sometimes referred to as the "unorganized borough" and are administered by the state.
+  source: https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/alaska.html
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+notes:
+- This census area is part of Alaska's unorganized borough, which has no borough government; the state and the cities inside it govern.
+updated: '2026-11-12'

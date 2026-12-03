@@ -1,0 +1,1285 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-wi
+name: Wisconsin
+kind: state
+state: WI
+census:
+  geoid: '55'
+law:
+- what: statutes
+  name: Wisconsin Statutes
+  publisher: Wisconsin Legislative Reference Bureau
+  url: https://docs.legis.wisconsin.gov/statutes/statutes
+  contents: https://docs.legis.wisconsin.gov/statutes/statutes
+  unit: n/a — bulk download covers full code
+  link_pattern: n/a — bulk download covers full code
+  pages: n/a — bulk download covers full code
+  format: JSON (site also serves HTML and PDF per section)
+  current_through: not stated on TOC; the .json folder feed carried internal_timestamp 2026-09-30T21:02:49Z; chapters tagged 2025 biennium
+  bulk:
+    url: https://docs.legis.wisconsin.gov/statutes/statutes.json
+    status: found
+    format: JSON API feed (per-page .json), internal_timestamp 2026-09-30; statutes current through 2025 Wisconsin Act 247, published 2026-10-01
+  terms:
+    text: 'none found — no dedicated terms/copyright page on docs.legis.wisconsin.gov. Closest: the Machine Readable Data doc''s ''Lack of Warranty'' note (https://docs-preview.legis.wisconsin.gov/document/help/machine-readable-data.pdf) and the certified-status statement on the statutes preface page (https://docs.legis.wisconsin.gov/statutes/prefaces/toc)'
+    url: https://docs-preview.legis.wisconsin.gov/document/help/machine-readable-data.pdf
+  note: 'Verified bulk: appending .json to any docs.legis.wisconsin.gov page returns JSON. The statutes.json folder feed lists ~460 chapter children, and a per-chapter .json (e.g. statutes/196.json, 4,311 lines) holds that chapter''s full text.'
+  source: https://docs.legis.wisconsin.gov/statutes/statutes
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wi/stats
+    sections: 18153
+    current_to: Updated through 2025 Wisconsin Act 247; published October 1, 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Wisconsin Administrative Code
+  publisher: Wisconsin Legislative Reference Bureau
+  url: https://docs.legis.wisconsin.gov/code/admin_code
+  contents: https://docs.legis.wisconsin.gov/code/admin_code
+  unit: n/a — bulk download covers full code
+  link_pattern: n/a — bulk download covers full code
+  pages: n/a — bulk download covers full code
+  format: JSON (site also serves HTML and PDF per section)
+  current_through: Current through Register, September 2026, No. 849
+  bulk:
+    url: https://docs.legis.wisconsin.gov/code/admin_code.json
+    status: found
+    format: JSON API feed (per-page .json); code current through Register, September 2026, No. 849 — no exact date shown
+  terms:
+    text: 'none found — no dedicated terms/copyright page on docs.legis.wisconsin.gov. Closest: the Machine Readable Data doc''s ''Lack of Warranty'' note (https://docs-preview.legis.wisconsin.gov/document/help/machine-readable-data.pdf) and the certified-status statement on the statutes preface page (https://docs.legis.wisconsin.gov/statutes/prefaces/toc)'
+    url: https://docs-preview.legis.wisconsin.gov/document/help/machine-readable-data.pdf
+  note: 'Verified bulk: admin_code.json folder feed opened with agency children and internal_timestamp 2026-10-01T03:26:38Z. Minor caveat: did not open an agency-level .json to confirm full text payload (done for row 43, not row 44).'
+  source: https://docs.legis.wisconsin.gov/code/admin_code
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wi/adm
+    sections: 23586
+    current_to: Legislative Reference Bureau Administrative Code data service as saved 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Wisconsin
+  url: https://docs.legis.wisconsin.gov/constitution/wi_unannotated
+  source: https://docs.legis.wisconsin.gov/constitution/wi_unannotated
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-wi/const
+    sections: 161
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Wisconsin Administrative Register JSON
+  url: https://docs.legis.wisconsin.gov/code/register
+  example: https://docs.legis.wisconsin.gov/code/register.json
+  source: https://docs.legis.wisconsin.gov/code/register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: Assembly
+  website: https://legis.wisconsin.gov/
+  schedule: https://legis.wisconsin.gov/today
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    url: https://legis.wisconsin.gov/today
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: http://legis.wisconsin.gov/assembly/asgt/session/
+    status: found
+  organized: live only, no recordings kept
+  find_one: Floor sessions stream live via the 'watch the session' link at the top of the Assembly Session page (insession.legis.wisconsin.gov also carries Assembly video+audio); no recordings are archived since WisconsinEye went dark in Dec 2025. Committee hearings have no official video -- see Notes.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: http://legis.wisconsin.gov/assembly/asgt/session/
+  access: open
+  note: 'WisconsinEye, the former host (broadcast every floor session since 2007 and many committee hearings), shut down mid-Dec 2025 over a funding shortfall (AP, Jan 2026); its 30,000+ hour archive site is dark. Legislature pages still reference WisconsinEye but it is defunct. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Since the shutdown, the public has been barred from recording hearings in Capitol hearing rooms (Wisconsin NewsMedia Assn, Jan 2026); only credentialed media may record. J=yes: hearing notices on docs.legis.wisconsin.gov list bill numbers (e.g., Assembly Jobs and Economy notice lists AB430, AB824). SB807/SB994 (2025-26) propose a new state public affairs network but are not enacted. P is live-only per the Senate Live terms (''observing the proceedings in real time''); AP reported in Jan 2026 that WI was the only state not routinely making floor video public, so treat live availability as intermittent.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2910
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/2910
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/19/assembly-committee-on-agriculture-35/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (Assembly Rule 9(1)(a) via AR2, docs.legis.wisconsin.gov/2025/related/proposals/ar2; also listed on the official Assembly Committees index, docs.legis.wisconsin.gov/2025/committees/assembly). H = official committee page (lists bills and hearing notices; no video links). I = same page (hearing notices section). IMPORTANT UPDATE to the chamber premise: WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee — the committee page has no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods; a live-browser check of wiseye.org''s archive for this committee''s hearings is recommended as follow-up. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Agriculture" (2026-02-19).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2910
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Utilities
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2918
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/2918
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/12/10/assembly-committee-on-energy-and-utilities-23/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (Assembly Rule 9(1)(hm) via AR2, docs.legis.wisconsin.gov/2025/related/proposals/ar2; also listed on the official Assembly Committees index, docs.legis.wisconsin.gov/2025/committees/assembly). H = official committee page (lists bills and hearing notices; no video links; page returned an empty body to text fetch but the URL is confirmed from the official committees index). I = same page (hearing notices section). IMPORTANT UPDATE to the chamber premise: WisconsinEye shut down Dec 15, 2025 (archive offline), BUT resumed broadcasting Feb 2, 2026 and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee. The legislature''s hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and ''do not use unofficial channels,'' J=none found. No committee-specific WisconsinEye video verifiable via text; a live-browser check of wiseye.org''s archive for this committee''s hearings is recommended as follow-up. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Energy and Utilities" (2025-12-10).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2918
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2919
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/2919
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/05/12/assembly-committee-on-environment-16/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (Assembly Rule 9(1)(i) via AR2, docs.legis.wisconsin.gov/2025/related/proposals/ar2; also listed on the official Assembly Committees index, docs.legis.wisconsin.gov/2025/committees/assembly). H = official committee page (lists bills and hearing notices; no video links). I = same page (hearing notices section). IMPORTANT UPDATE to the chamber premise: WisconsinEye shut down Dec 15, 2025 (archive offline), BUT resumed broadcasting Feb 2, 2026 and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee. The legislature''s hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and ''do not use unofficial channels,'' J=none found. No committee-specific WisconsinEye video verifiable via text; a live-browser check of wiseye.org''s archive for this committee''s hearings is recommended as follow-up. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Environment" (2026-05-12).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2919
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2928
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/2928
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/10/29/assembly-committee-on-local-government-22/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (Assembly Rule 9(1)(p) via AR2, docs.legis.wisconsin.gov/2025/related/proposals/ar2; also listed on the official Assembly Committees index, docs.legis.wisconsin.gov/2025/committees/assembly). H = official committee page (lists bills and a Hearing Notices section with 2025–2026 dates; no video links). I = same page (hearing notices section). IMPORTANT UPDATE to the chamber premise: WisconsinEye shut down Dec 15, 2025 (archive offline), BUT resumed broadcasting Feb 2, 2026 and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee. The legislature''s hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and ''do not use unofficial channels,'' J=none found. No committee-specific WisconsinEye video verifiable via text; a live-browser check of wiseye.org''s archive for this committee''s hearings is recommended as follow-up. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Local Government" (2025-10-29).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2928
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Audit
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3028
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: no video links; committee currently has no items in or out). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Audit" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3028
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Campaigns and Elections
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2911
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/11/06/assembly-committee-on-campaigns-and-elections-50/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only items in/out of committee, no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Campaigns and Elections" (2025-11-06).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2911
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2912
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/11/assembly-committee-on-children-and-families-34/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only items in/out of committee, no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Children and Families" (2026-02-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2912
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Colleges and Universities
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2913
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/10/assembly-committee-on-colleges-and-universities-56/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only items in/out of committee, no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Colleges and Universities" (2026-02-10).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2913
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2939
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/10/02/assembly-committee-on-commerce/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only items in/out of committee, no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Commerce" (2025-10-02).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2939
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Jobs and Economy
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2941
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/06/04/assembly-committee-on-jobs-and-economy-3/
+      captions: could not tell
+      access: sign in required
+    note: 'Official title is ''Assembly Committee on Jobs and Economy'' (sheet omits the house prefix; same committee, G=yes). WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only items in/out of committee, no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule hub: committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Jobs and Economy" (2025-06-04).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2941
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Constitution and Ethics
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3017
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2022/02/01/assembly-committee-on-constitution-and-ethics-15/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: ''Upcoming meetings (Calendar view)'' to committeeschedule.legis.wisconsin.gov, members/clerk/staff, no items; no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Constitution and Ethics" (2022-02-01).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3017
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2914
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/04/08/assembly-committee-on-consumer-protection-23/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Consumer Protection''); committee still meets under this name. Committee page carries zero video links; the page''s only media-related link is ''Schedule of Committee Activities'' at committeeschedule.legis.wisconsin.gov. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but per job rule it is an unofficial channel and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Consumer Protection" (2025-04-08).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2914
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2915
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/11/18/assembly-committee-on-corrections-23/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Corrections''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Corrections" (2025-11-18).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2915
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice and Public Safety
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2916
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/03/assembly-committee-on-criminal-justice-and-public-safety-63/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Criminal Justice and Public Safety''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Criminal Justice and Public Safety" (2026-02-03).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2916
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2917
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/05/assembly-committee-on-education-100/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Education''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Education" (2026-02-05).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2917
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Employment Relations
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/3029
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Employment Relations''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Employment Relations" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/3029
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/3027
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Finance''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Finance" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/3027
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2921
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/05/assembly-committee-on-financial-institutions-21/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Financial Institutions''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Financial Institutions" (2026-02-05).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2921
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Forestry, Parks and Outdoor Recreation
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2922
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/08/26/assembly-committee-on-forestry-parks-and-outdoor-recreation-15/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Forestry, Parks and Outdoor Recreation''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Forestry, Parks and Outdoor Recreation" (2025-08-26).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2922
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations, Accountability and Transparency
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2940
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/04/15/assembly-committee-on-government-operations-accountability-and-transparency-6/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page, which renders it as ''2025 Committee on Government Operations, Accountability, and Transparency'' (Oxford comma; blue column omits the second comma -- punctuation only, same committee). Committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Government Operations, Accountability, and Transparency" (2026-04-15).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2940
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health, Aging and Long-Term Care
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2923
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/11/assembly-committee-on-health-aging-and-long-term-care-26/
+      captions: could not tell
+      access: sign in required
+    note: 'Name verified on official 2025 Assembly Committees list and the committee''s own docs.legis.wisconsin.gov page (''2025 Committee on Health, Aging and Long-Term Care''); committee still meets under this name. Committee page carries zero video links; media-related link is only the Committee Schedule. WisconsinEye (independent nonprofit, not legislature-hosted) shut down mid-Dec 2025 and resumed Feb 2, 2026; wiseye.org is live, but it is an unofficial channel per job rule and WI committee pages carry no video links, so J/L stay ''none found''. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Hearing notices point the public to wiseye.org. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Health, Aging and Long-Term Care" (2026-02-11).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2923
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Real Estate
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2924
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/05/assembly-committee-on-housing-and-real-estate-18/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17; per-committee ''Upcoming meetings'' links from committee pages point there). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Housing and Real Estate" (2026-02-05).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2924
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2925
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/12/04/assembly-committee-on-insurance-20/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Insurance" (2025-12-04).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2925
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2927
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/18/assembly-committee-on-judiciary-45/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Judiciary" (2026-02-18).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2927
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health and Substance Abuse Prevention
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2929
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/09/03/assembly-committee-on-mental-health-and-substance-abuse-prevention-5/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Mental Health and Substance Abuse Prevention" (2025-09-03).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2929
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Organization
+    still_meets: renamed (new name in Notes)
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3018
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'G=renamed: this committee''s official name is ''Assembly Committee on Assembly Organization'' (official 2025 Assembly committee roster at docs.legis.wisconsin.gov/2025/committees/assembly; page title ''2025 Committee on Assembly Organization''). VIDEO SITUATION (WI-wide): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3018
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Benefit Reform
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2942
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/04/15/assembly-committee-on-public-benefit-reform-16/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Public Benefit Reform" (2025-04-15).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2942
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Licensing Reform
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2930
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/04/09/assembly-committee-on-regulatory-licensing-reform-18/
+      captions: could not tell
+      access: sign in required
+    note: 'PAGE-RENDER CAVEAT on H: the H link was taken directly from the official 2025 Assembly committee roster (the roster''s own link for ''Assembly Committee on Regulatory Licensing Reform'' resolved to docs.legis.wisconsin.gov/document/committee/2025/2930); the page body did not render on 2026-10-17 (server returned an empty body). Committee''s existence and roster listing are verified; G=yes. VIDEO SITUATION (WI-wide): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Regulatory Licensing Reform" (2025-04-09).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2930
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Review of Administrative Rules
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2909
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee''s official full name on the roster is ''Assembly Committee for Review of Administrative Rules'' (page title ''2025 Committee for Review of Administrative Rules''); the sheet''s short name matches. VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Review of Administrative Rules" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2909
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2943
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2009/01/23/assembly-committee-on-rules/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster. Hearing schedule search: committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Rules" (2009-01-23).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2943
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Development
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2931
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2023/05/25/assembly-committee-on-rural-development-9/
+      captions: could not tell
+      access: sign in required
+    note: 'VIDEO SITUATION (WI-wide, applies to all Assembly committees): the Wisconsin Legislature posts no official committee hearing video -- committee pages on docs.legis.wisconsin.gov carry zero video links, and the Legislative Council guide states there is ''no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (wiseye.org), the nonprofit that historically covered WI capitol proceedings, shut down mid-Dec 2025, RESUMED operations Feb 2, 2026, and is live with Oct 2026 coverage (checked 2026-10-17: ''Rewind: Your Week in Review for October 2'' dated 2026-10-02 and the Legislative Council Study Committee on Cryptocurrency dated 2026-10-15). But WisconsinEye is an independent nonprofit, not legislature-hosted, so per job rules J/K/L/M are ''none found'' here; the legislature''s own hearing notices point the public to wiseye.org. Committee confirmed on the official 2025 Assembly committee roster; its page''s ''Upcoming meetings'' link points to committeeschedule.legis.wisconsin.gov (verified live 2026-10-17). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Rural Development" (2023-05-25).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2931
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science, Technology and AI
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2944
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/04/assembly-committee-on-science-technology-and-ai-7/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: official name is ''Assembly Committee on Science, Technology, and AI'' (sheet omits ''and''); committee page /document/committee/2025/2944 verified active with no video links. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Science, Technology, and AI" (2026-02-04).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2944
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business Development
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2945
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/03/06/assembly-committee-on-small-business-development-4/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: page /document/committee/2025/2945 verified; hearing notice 3/6/2025 10:00 AM (Public Hearing, revised) with no video links. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Small Business Development" (2025-03-06).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2945
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Speaker's Task Force on Elder Services
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3035
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: Speaker''s Task Force on Elder Services created Oct 2025 by Speaker Robin Vos (appointments in 2025-10-01 Assembly Journal; chaired by Rep. Pat Snyder). Its page /document/committee/2025/3035 lists hearing notices 10/30/2025, 11/17/2025, 11/20/2025 (all now past). It remains on the official 2025 Assembly committee list on docs.legis.wisconsin.gov, so G=yes. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Speaker''s Task Force on Elder Services" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3035
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Speaker's Task Force on Government Efficiency and Modernization
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: Speaker''s Task Force on Government Efficiency and Modernization created Oct 2025 by Speaker Robin Vos (2025-10-01 Assembly Journal; chaired by Rep. Jim Piwowarczyk); its work produced legislation incl. AB 908 (Feb 2026). It remains on the official 2025 Assembly committee list on docs.legis.wisconsin.gov, so G=yes. No dedicated docs.legis committee page resolves for this task force, so H is the official list page where it is named. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Speaker''s Task Force on Government Efficiency and Modernization" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Speaker's Task Force on Protecting Kids
+    still_meets: 'yes'
+    url: https://legis.wisconsin.gov/assembly/27/brill/task-force/assembly-speakers-task-force-on-protecting-kids/
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: Speaker''s Task Force on Protecting Kids created Oct 2025 by Speaker Robin Vos (2025-10-01 Assembly Journal; chaired by Rep. Lindee Brill); held four hearings (family, law enforcement, education, mental health); final report released Jan 22, 2026; 12 new bills introduced (e.g., AB 965). Work appears concluded but it remains on the official 2025 Assembly committee list on docs.legis.wisconsin.gov, so G=yes. H = official task force page on the chair''s legis.wisconsin.gov site. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Speaker''s Task Force on Protecting Kids" found no hearing page.'
+    source: https://legis.wisconsin.gov/assembly/27/brill/task-force/assembly-speakers-task-force-on-protecting-kids/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Speaker's Task Force on Rulemaking
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3034
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: Speaker''s Task Force on Rulemaking created Oct 2025 by Speaker Robin Vos (2025-10-01 Assembly Journal; chaired by Rep. Brent Jacobson). Page /document/committee/2025/3034 exists (''No items currently in this committee''); it remains on the official 2025 Assembly committee list, so G=yes. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Assembly Committee on Speaker''s Task Force on Rulemaking" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3034
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sporting Heritage
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2932
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2024/02/13/assembly-committee-on-sporting-heritage-7/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: page /document/committee/2025/2932 verified (items in/out of committee, e.g., CWD, wolf management, hunting bills); no video links on page. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Sporting Heritage" (2024-02-13).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2932
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2933
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/11/assembly-committee-on-state-affairs-55/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: page /document/committee/2025/2933 verified; no video links on page. (Its item list includes bills to fund WisconsinEye via an endowment and create an Office of the Public Affairs Network, plus a public-affairs-network RFP.) Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on State Affairs" (2026-02-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2933
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Federal Relations
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2946
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/11/assembly-committee-on-state-and-federal-relations-2/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: page /document/committee/2025/2946 verified; no video links on page. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on State and Federal Relations" (2026-02-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2946
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2934
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/03/26/assembly-committee-on-tourism-6/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye (the legislature''s former broadcast partner) shut down mid-Dec 2025 over a funding shortfall and resumed operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. It is an independent nonprofit, NOT legislature-hosted, and zero video links appear on any legislature committee page, so J=''none found''. The legislature''s own hearing notices still point the public to wiseye.org (Assembly Sergeant at Arms page: ''Smile! You may be on Wiseye.org which broadcasts many legislative hearings.''). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Public recording has been barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). ROW-SPECIFIC: page /document/committee/2025/2934 verified (e.g., tourism promotion improvement districts, amusement-ride bills); no video links on page. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Tourism" (2025-03-26).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2934
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2935
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/03/assembly-committee-on-transportation-58/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (official Assembly Committees index, docs.legis.wisconsin.gov/2025/committees/assembly; Assembly Rule 9(1)(w) via AR2). Committee page opened: lists Items In/Out of Committee; no video links. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Transportation" (2026-02-03).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2935
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Revitalization
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2947
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/09/09/assembly-committee-on-urban-revitalization-2/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (official index; Assembly Rule 9(1)(wm) via AR2). Committee page opened: Members + Hearing Notices (e.g., 9/9/2025) and an ''Upcoming meetings'' link to committeeschedule.legis.wisconsin.gov; no video links. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Urban Revitalization" (2025-09-09).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2947
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/assembly/2936
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/04/assembly-committee-on-veterans-and-military-affairs-16/
+      captions: could not tell
+      access: sign in required
+    note: 'BROWSER-RESOLVED 2026-10-18: official page captured by clicking the committee link on the official docs.legis.wisconsin.gov 2025 committee index — page heading "2025 Assembly Committee on Veterans and Military Affairs". open https://docs.legis.wisconsin.gov/2025/committees/assembly and click ''Assembly Committee on Veterans and Military Affairs'' to extract that committee page''s URL for H (rate-limit blocked the text fetch of that link; H here is the official Assembly committees index as best effort). Name verified as a 2025-2026 Assembly standing committee (official Assembly Committees index fetched in text; Assembly Rule 9(1)(x) via AR2). Committee is active: official public-hearing notice for 2026-01-29 (417 North, GAR Hall) and ROCP records on docs.legis.wisconsin.gov. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Veterans and Military Affairs" (2026-02-04).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/assembly/2936
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/Assembly/2937
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/10/02/assembly-committee-on-ways-and-means-49/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (official index; Assembly Rule 9(1)(y) via AR2). Committee page URL verified via search-result title ''2025 Committee on Ways and Means'' on docs.legis.wisconsin.gov (verbatim official URL); page not opened in text. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Ways and Means" (2025-10-02).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/Assembly/2937
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce Development, Labor and Integrated Employment
+    still_meets: 'yes'
+    url: https://docs.legis.Wisconsin.gov/document/committee/2025/2938
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/11/13/assembly-committee-on-workforce-development-labor-and-integrated-employment-7/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Assembly standing committee (official index; Assembly Rule 9(1)(z) via AR2). Official name uses the Oxford comma (''Workforce Development, Labor, and Integrated Employment''); the sheet''s comma-less spelling is the same committee. Committee page URL verified via search-result title on docs.legis.wisconsin.gov (verbatim official URL); page not opened in text. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Assembly Committee on Workforce Development, Labor, and Integrated Employment" (2025-11-13).'
+    source: https://docs.legis.Wisconsin.gov/document/committee/2025/2938
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: http://legis.wisconsin.gov/assembly/asgt/session/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legis.wisconsin.gov/
+  schedule: https://legis.wisconsin.gov/today
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    url: https://legis.wisconsin.gov/today
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: other (say how in Notes)
+  find_one: Joint/interim committee hearings (e.g., Joint Committee on Finance) are listed on the committee schedule at legis.wisconsin.gov/today, but no video or livestream exists for them since WisconsinEye's shutdown.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  access: no video found
+  note: 'T=''other'': joint committee hearings have no video or livestream at all since WisconsinEye went dark in Dec 2025 (previously the Joint Committee on Finance provided audio links for hearings). Z=''live only'' is the closest allowed value; in fact no live or archived video of joint committee hearings exists now. Public recording is barred in Capitol hearing rooms since Jan 2026 (Wisconsin NewsMedia Assn). No official legislature YouTube channel found. J=yes: committee schedules list bill numbers.'
+  committees:
+  - name: Criminal Penalties Review
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2956
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Joint Review Committee on Criminal Penalties (sheet name ''Criminal Penalties Review'' is shorthand; official name per docs.legis.wisconsin.gov/2025/committees/joint) is a current statutory joint committee, NOT a defunct study body: its 2025 biennium page lists co-chairs Sen. Hutton and Rep. Krug plus members (Sen. Drake, Rep. Novak, Rep. McGuire) and staff, so G=yes. However it is dormant this biennium: zero feed items, ''No items currently in this committee,'' no hearings page (URL 404s), no 2025-26 meeting notices posted. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page carries zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Joint Committee on Criminal Penalties Review" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2956
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Employment Relations
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2963
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/employment_relations
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/12/11/joint-committee-on-employment-relations-20/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; Public Hearing 12/11/2025 Executive Session) and author index (committee 2963). Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Committee pages carry zero video links. WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source and carries no WI committee video links on committee pages; per job rule J = none found and no unofficial channels used. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Joint Committee on Employment Relations" (2025-12-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2963
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2920
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/finance
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/11/10/joint-committee-on-finance-193/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; newest Executive Session 9/1/2026) and author index (committee 2920); LFB joint-finance landing page at legis.wisconsin.gov/lfb/joint-committee-on-finance/joint-finance-landing-page/. Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Joint Committee on Finance" (2026-11-10).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2920
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Policy and Technology
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/information_policy_and_technology
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/information_policy_and_technology
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/10/28/joint-committee-on-information-policy-and-technology-5/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; Public Hearing 10/28/2025), created under Wis. Stat. s. 13.58; staffed via the Legislative Council (hearing materials at docs.legis.wisconsin.gov/misc/lc/misc/joint_committee_on_information_policy_and_technology_documents/). Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Joint Committee on Information Policy and Technology" (2025-10-28).'
+    source: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/information_policy_and_technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/joint_legislative_audit_committee
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/joint_legislative_audit_committee
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/08/25/joint-legislative-audit-committee-55/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; newest hearings Public Hearing + Executive Session 8/25/2026), created under Wis. Stat. s. 13.53; also covered on the Legislative Audit Bureau site (legis.wisconsin.gov/Lab/joint-legislative-audit-committee/hearings/). Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Joint Legislative Audit Committee" (2026-08-25).'
+    source: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/joint_legislative_audit_committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3009
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/3009
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2025/02/26/joint-legislative-council-8/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 author index (committee 3009) and joint-hearings index (2025-26 session), created under Wis. Stat. s. 13.81. Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Joint Legislative Council" (2025-02-26).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3009
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Organization
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2973
+    schedule: https://docs.legis.wisconsin.gov/document/committee/2025/2973
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 author index (committee 2973; established floor periods for 2025-26 session via SJR1). Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Joint Committee on Legislative Organization" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2973
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement Systems Survey
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/retirement_systems
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/retirement_systems
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; Executive Session 6/30/2025), created under Wis. Stat. s. 13.50; reported on SB 45 (2025-26 budget) 7/1/2025 per Senate Journal. Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Joint Committee on Retirement Systems Survey" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/retirement_systems
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Review of Administrative Rules
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2908
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/administrative_rules
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; newest Executive Session 5/27/2026) and author index (committee 2908). Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Joint Committee on Review of Administrative Rules" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2908
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tax Exemptions Survey
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/tax_exemptions
+    schedule: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/tax_exemptions
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on official docs.legis.wisconsin.gov 2025 joint-hearings index (2025-26 session; newest Executive Session 3/16/2026), created under Wis. Stat. s. 13.52; reported on SB 45 (2025-26 budget) 7/1/2025 per Senate Journal. Per Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' WisconsinEye (independent nonprofit, not legislature-hosted) resumed operations Feb 2, 2026 after its mid-Dec 2025 shutdown and wiseye.org is live with Oct 2026 coverage, but is not an official legislature source; per job rule J = none found and no unofficial channels used. Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Joint Committee on Tax Exemptions Survey" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/2025/related/hearings/joint/tax_exemptions
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council Study Committee on Cemeteries
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3037
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-Cemeteries-abd851fb-7374-4aaf-b005-a3dac2f1dc38.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council Study Committee on Cryptocurrency
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3038
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-Cryptocurrency-86e0c89f-4a34-4950-be75-8033079c14ac.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council Study Committee on District Attorney Funding Formula
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3039
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-District-Attorney-Funding-Formula-9edbccae-c3db-4ea6-b77d-f5e1730a4b5f.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council Study Committee on Floodplain Restoration
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3040
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-Floodplain-Restoration-c7f9d4e0-1e45-4221-8598-96f738e1e3be.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council Study Committee on State Veterans’ Benefits
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3041
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-State-Veterans-Benefits-46e09002-79a0-45c7-aff6-d77097b36f3c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council Study Committee on the Use of Artificial Intelligence in Health Care
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3042
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-Legislative-Council-Study-Committee-on-the-Use-of-Artificial-Intelligence-in-Health-Care-cf9326bd-98cd-4c09-ba78-d93c4dc43f00.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: State-Tribal Relations Special
+    url: https://docs.legis.wisconsin.gov/misc/lc/study/2026/3043
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wi/committees/legislature-State-Tribal-Relations-Special-2906da2a-44a8-4471-a28a-d581909a2741.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://legis.wisconsin.gov/today
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legis.wisconsin.gov/
+  schedule: https://legis.wisconsin.gov/today
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    url: https://legis.wisconsin.gov/today
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://legis.wisconsin.gov/senate/live/
+    status: found
+  organized: live only, no recordings kept
+  find_one: Senate floor sessions stream live on the legislature's own Senate Live page (accept terms, then 'Load Stream'); no recordings are archived since WisconsinEye went dark in Dec 2025. Committee hearings have no official video -- see Notes.
+  captions: could not tell
+  download: 'no'
+  archive_from: live only
+  live: https://legis.wisconsin.gov/senate/live/
+  access: open
+  note: 'WisconsinEye, the former host (broadcast every floor session since 2007 and many committee hearings), shut down mid-Dec 2025 over a funding shortfall (AP, Jan 2026); its 30,000+ hour archive site is dark. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Since the shutdown, the public has been barred from recording hearings in Capitol hearing rooms (Wisconsin NewsMedia Assn, Jan 2026). J=yes: hearing notices on docs.legis.wisconsin.gov list bill numbers (e.g., committeeschedule.legis.wisconsin.gov table has an Items column with bill numbers). P is live-only per the Senate Live terms (''observing the proceedings in real time''); AP reported in Jan 2026 that WI was the only state not routinely making floor video public, so treat live availability as intermittent.'
+  committees:
+  - name: Agriculture and Revenue
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3010
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/10/senate-committee-on-agriculture-and-revenue-6/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: only committee business items, no video/YouTube links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Schedule via the committee page''s ''Upcoming meetings (Calendar view)'' link to committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Agriculture and Revenue" (2026-03-10).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3010
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Local Government
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/2025/committees/senate/2996
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/10/senate-committee-on-transportation-and-local-government-21/
+      captions: could not tell
+      access: sign in required
+    note: 'BROWSER-RESOLVED 2026-10-18: official page captured by clicking the committee link on the official docs.legis.wisconsin.gov 2025 committee index — page heading "2025 Senate Committee on Transportation and Local Government". the committee''s own docs.legis.wisconsin.gov page (linked from the official Senate committee index https://docs.legis.wisconsin.gov/2025/committees/senate) returned an empty page on text fetch; the name was verified current on that official index (still meets under this name). Use live browser on that index link if a per-committee H URL is required. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Transportation and Local Government" (2026-03-10).'
+    source: https://docs.legis.wisconsin.gov/2025/committees/senate/2996
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities, Technology and Tourism
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3016
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/10/senate-committee-on-utilities-technology-and-tourism-6/
+      captions: could not tell
+      access: sign in required
+    note: 'WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and WI committee pages carry zero video links (this committee''s docs.legis.wisconsin.gov page verified: ''Upcoming meetings (Calendar view)'' to committeeschedule.legis.wisconsin.gov, ''Feed for authored items'', hearing notices, items in/out of committee; no video links). Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Utilities, Technology and Tourism" (2026-03-10).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3016
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Rules
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2948
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified as a 2025-2026 Senate standing committee (official Senate Committees index, docs.legis.wisconsin.gov/2025/committees/senate). Committee page opened: lists Items In/Out of Committee; no video links. Note: distinct from the Joint Committee for Review of Administrative Rules. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Checked 2026-11-12 by Tocqueville Project hearing tools: WisconsinEye''s own site search for "Senate Committee on Administrative Rules" found no hearing page.'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2948
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2960
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/03/senate-committee-on-education-50/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Senate standing committee (official Senate index). Committee page opened: lists Items In/Out of Committee (incl. appointment referrals, e.g., Educational Communications Board); no video links. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Education" (2026-03-03).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2960
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2964
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2008/03/20/senate-committee-on-finance/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Senate standing committee (official Senate index). Committee page opened (currently shows no items in/out); no video links. Note: distinct from the Joint Committee on Finance. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Finance" (2008-03-20).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2964
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions and Sporting Heritage
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2965
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/04/senate-committee-on-financial-institutions-and-sporting-heritage-13/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Senate standing committee (official Senate index). Committee page opened: lists Items In/Out of Committee; no video links. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Financial Institutions and Sporting Heritage" (2026-03-04).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2965
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations, Labor and Economic Development
+    still_meets: 'yes'
+    url: https://docs.legis.Wisconsin.gov/document/committee/2025/3011
+    schedule: https://committeeschedule.legis.wisconsin.gov
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/03/senate-committee-on-government-operations-labor-and-economic-development-9/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee verified as a 2025-2026 Senate standing committee (official Senate index). Committee page URL verified via search-result title ''2025 Committee on Government Operations, Labor and Economic Development'' on docs.legis.wisconsin.gov (verbatim official URL); page not opened in text. I = committeeschedule.legis.wisconsin.gov (committee pages link their ''Upcoming meetings'' to that domain; the committee page also carries the Hearing Notices section). WisconsinEye (Wisconsin''s public-affairs network) shut down Dec 15, 2025 and its 30,000-hour archive went offline (UW Wisblawg 2025-11-25; AP Jan 2026), BUT it resumed broadcasting Feb 2, 2026 (State Bar of Wisconsin Rotunda Report) and wiseye.org is currently operating with recent legislative coverage (e.g., Oct 2026). WisconsinEye is an independent nonprofit, not a legislature-hosted archive, and no legislature-hosted video archive exists for this committee -- the committee page carries no video links. The legislature''s own hearing notices direct the public to WisconsinEye (wiseye.org), but per the job''s official-sources rule and the ''do not use unofficial channels'' instruction, J=none found. No committee-specific WisconsinEye video was verifiable via text methods. Per the Legislative Council: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Government Operations, Labor and Economic Development" (2026-03-03).'
+    source: https://docs.legis.Wisconsin.gov/document/committee/2025/3011
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2966
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/08/18/senate-committee-on-health-32/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Health verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' The legislature''s own hearing notices point the public to wiseye.org. Per job rule, unofficial channels are not used: J=none found. Latest meeting: public hearing 2026-08-18 in Room 411 South (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/health/2001642.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Health" (2026-08-18).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2966
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance, Housing, Rural Issues and Forestry
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3012
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/02/senate-committee-on-insurance-housing-rural-issues-and-forestry-5/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Insurance, Housing, Rural Issues and Forestry verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: executive session 2026-03-09 in Room 123 South (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/insurance_housing_rural_issues_and_forestry/1977227.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Insurance, Housing, Rural Issues and Forestry" (2026-03-02).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3012
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Public Safety
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2972
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/04/senate-committee-on-judiciary-and-public-safety-76/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Judiciary and Public Safety verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: executive session 2026-03-12 in Room 122 South (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/judiciary_and_public_safety/1977779.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Judiciary and Public Safety" (2026-03-04).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2972
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensing, Regulatory Reform, State and Federal Affairs
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3013
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/11/senate-committee-on-licensing-regulatory-reform-state-and-federal-affairs-8/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Licensing, Regulatory Reform, State and Federal Affairs verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: executive session 2026-03-12 in Room 118 South (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/licensing_regulatory_reform_state_and_federal_affairs/1977780.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Licensing, Regulatory Reform, State and Federal Affairs" (2026-03-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3013
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health, Substance Abuse Prevention, Children and Families
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2975
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/11/senate-committee-on-mental-health-substance-abuse-prevention-children-and-families-18/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Mental Health, Substance Abuse Prevention, Children and Families verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: public hearing 2026-04-16 in Room 412 East (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/mental_health_substance_abuse_prevention_children_and_families/1986842.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Mental Health, Substance Abuse Prevention, Children and Families" (2026-03-11).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2975
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources, Veteran and Military Affairs
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3014
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/02/17/senate-committee-on-natural-resources-veteran-and-military-affairs-8/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Natural Resources, Veteran and Military Affairs verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: public hearing 2026-05-28 in Room 412 East (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/natural_resources_veteran_and_military_affairs/1994240.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Natural Resources, Veteran and Military Affairs" (2026-02-17).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3014
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Organization
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/2986
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2011/02/21/senate-committee-on-organization-4/
+      captions: could not tell
+      access: sign in required
+    note: 'Committee on Senate Organization (sheet name ''Organization'' is shorthand; official full name is Senate Committee on Senate Organization) verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page carries zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Organization handles floor-scheduling business (no public hearing notices posted); N=none found. Schedule via the committee page''s ''Upcoming meetings (Calendar view)'' link to committeeschedule.legis.wisconsin.gov. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Organization" (2011-02-21).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/2986
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Committee on Oversight of the Department of Justice
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3036
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/03/31/senate-special-committee-on-oversight-of-the-department-of-justice-3/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Special Committee on Oversight of the Department of Justice verified to still exist and be active in the 2025-26 biennium (not time-limited/defunct): page lists members (Felzkowski Chair, Tomczyk Vice-Chair, Jacque, Wimberger, Habush Sinykin, Ratcliff) and four meetings: exec session 2026-03-31, public hearings 2026-02-24 and 2026-02-25, exec session 2025-12-18. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: executive session 2026-03-31 in Room 411 South (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/oversight_of_the_department_of_justice/1985886.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Special Committee on Oversight of the Department of Justice" (2026-03-31).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3036
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Universities and Technical Colleges
+    still_meets: 'yes'
+    url: https://docs.legis.wisconsin.gov/document/committee/2025/3015
+    schedule: https://committeeschedule.legis.wisconsin.gov/
+    video:
+      platform: WisconsinEye
+      url: https://wiseye.org/category/committees/
+      example: https://wiseye.org/2026/04/09/senate-committee-on-universities-and-technical-colleges-16/
+      captions: could not tell
+      access: sign in required
+    note: 'Senate Committee on Universities and Technical Colleges verified active on docs.legis.wisconsin.gov/2025/committees/senate. WisconsinEye, the former video host for legislature proceedings, shut down mid-Dec 2025 over a funding shortfall, then RESUMED operations Feb 2, 2026; wiseye.org is live with Oct 2026 coverage. But WisconsinEye is an independent nonprofit, not legislature-hosted, and this committee''s docs.legis.wisconsin.gov page and RSS feed (100 items) carry zero video links. Legislative Council guide: ''There is no official recording, transcript, or minutes prepared for a legislative hearing in Wisconsin.'' Per job rule, unofficial channels are not used: J=none found. Latest meeting: public hearing 2026-04-09 in Room 330 SW (notice PDF docs.legis.wisconsin.gov/2025/related/hearings/senate/universities_and_technical_colleges/1987605.pdf). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on WisconsinEye, whose archived video plays only for a signed in account is "Senate Committee on Universities and Technical Colleges" (2026-04-09).'
+    source: https://docs.legis.wisconsin.gov/document/committee/2025/3015
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legis.wisconsin.gov/senate/live/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Service Commission of Wisconsin (PSC)
+  kind: utility commission
+  url: https://psc.wi.gov/
+  holds_meetings: 'yes'
+  calendar: https://apps.psc.wi.gov/APPS/calendar/external
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UCQB--fmEP5PPKmVZ5hj1u_Q
+    example: https://www.youtube.com/watch?v=Q3nBKki_VnE
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@PSCWI-Hearings
+    example: https://www.youtube.com/watch?v=g8bWiyi58C0
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/channel/UCQB--fmEP5PPKmVZ5hj1u_Q
+  captions: could not tell
+  download: 'no'
+  archive_from: '2024'
+  access: open
+  note: Weekly Thursday open meetings stream on the main channel; public and party hearings stream on the separate hearings channel, titled by docket number. Transcript practice not confirmed.
+  source: https://psc.wi.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Wisconsin Legislature RSS feeds (docs.legis.wisconsin.gov/feed)
+  kind: official feed
+  carries: RSS for recently introduced proposals, introduced proposal text, introductions and committee actions by chamber, statutes and the administrative code. committeeschedule.legis.wisconsin.gov lists hearings as a web page.
+  url: https://docs.legis.wisconsin.gov/feed
+  example: https://docs.legis.wisconsin.gov/feed/custom/introduced
+  kept_up: Feed index dated 2026-10-14.
+  note: 2026-10-14 GET /feed 200 HTML; GET /feed/custom/introduced 200 application/rss+xml (52 KB).
+  source: https://docs.legis.wisconsin.gov/feed
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Wisconsin Administrative Code and Register JSON (docs.legis.wisconsin.gov/code)
+  kind: official API
+  carries: Agency JSON (psc.json lists chapters), chapter JSON (psc/116.json is 15.9 KB) and register.json; the Administrative Register is in the same feed.
+  url: https://docs.legis.wisconsin.gov/code/admin_code
+  example: https://docs.legis.wisconsin.gov/code/admin_code/psc/116.json
+  kept_up: Chapter 116 and register.json both answered 200 JSON on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 15899 bytes); register.json also 200
+  source: https://docs.legis.wisconsin.gov/code/admin_code
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Wisconsin Administrative Register JSON
+  kind: official feed
+  carries: Register issues listed as JSON in the same feed.
+  url: https://docs.legis.wisconsin.gov/code/register
+  example: https://docs.legis.wisconsin.gov/code/register.json
+  kept_up: register.json answered 200 JSON on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 3401 bytes)
+  source: https://docs.legis.wisconsin.gov/code/register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Wisconsin Administrative Register RSS (Legislature documents site)
+  kind: official feed
+  carries: 'RSS with 100 items (newest dated 12 Oct 2026): each statement of scope, hearing notice, emergency rule and submittal notice linked to its own page. The feed index also lists Administrative Code and bill feeds.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: docs.legis.wisconsin.gov: robots.txt allows this path.'
+  url: https://docs.legis.wisconsin.gov/code/register
+  example: https://docs.legis.wisconsin.gov/feed/code/register
+  kept_up: Newest item 12 Oct 2026
+  note: 2026-10-14 plain Python GET https://docs.legis.wisconsin.gov/code/register returned 200 (21533 bytes). GET of the feed returned 200 application/rss+xml, 100 items.
+  source: https://docs.legis.wisconsin.gov/code/register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Wisconsin Statutes JSON (docs.legis.wisconsin.gov, add .json to any page)
+  kind: official API
+  carries: Chapter JSON returns the whole chapter's text in a 'content' field plus a children tree (Chapter 196 is 690 KB, biennium 2025, modified 2026-06-01); statutes.json is the navigation tree of about 470 chapters.
+  url: https://docs.legis.wisconsin.gov/statutes/statutes
+  example: https://docs.legis.wisconsin.gov/statutes/statutes/196.json
+  kept_up: Chapter 196 modify_date 2026-06-01; host sets Last-Modified 2026-10-14 on its home page.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 690548 bytes)
+  source: https://docs.legis.wisconsin.gov/statutes/statutes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Wisconsin PSC (ERF, calendar and highlighted cases)
+  carries: The docket system, filing search and calendar (apps.psc.wi.gov) sit behind a bot check and are not read. The PSC offers ERF EZ Subscriptions (email when new documents are filed in a docket) and Commission Calendar subscriptions (email about hearings and deadlines in contested cases). Its psc.wi.gov pages are open and carry highlighted construction cases. No RSS was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: psc.wi.gov: no robots.txt (HTTP 404).'
+  url: https://psc.wi.gov/Pages/NewsEvents/StayInformed.aspx
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://psc.wi.gov/Pages/CommissionActions/HighlightedCases.aspx returned 200 (117197 bytes).
+  source: https://psc.wi.gov/Pages/NewsEvents/StayInformed.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

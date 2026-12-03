@@ -1,0 +1,42 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-co/place-0812900
+name: Central
+kind: city
+state: CO
+county_id: us-co/county-08047
+counties:
+- us-co/county-08047
+- us-co/county-08019
+census:
+  geoid: 0812900
+  cog_id: '101399'
+  gnis: 02409427
+  census_name: Central city
+  cog_name: CITY OF CENTRAL CITY
+  lsad: '25'
+  funcstat: A
+  population: 807
+  population_year: 2025
+  lat: 39.79538
+  lon: -105.508982
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.centralcitycolorado.us
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

@@ -1,0 +1,50 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0915040500
+name: Town of Killingly
+kind: town
+state: CT
+county_id: us-ct/county-09150
+census:
+  geoid: 0915040500
+  cog_id: '201543'
+  gnis: '00213447'
+  census_name: Killingly town
+  cog_name: TOWN OF KILLINGLY
+  funcstat: A
+  population: 18177
+  population_year: 2025
+  lat: 41.829902
+  lon: -71.849097
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.killinglyct.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://www.killinglyct.gov/planning-zoning-commission
+  source: https://www.killinglyct.gov/planning-zoning-commission
+  checked: '2026-10-14'
+  by: 'earlier research: town agenda pages noted during county research (Oct 2026)'
+  note: Recorded during county research as this government's agenda page, matched by the name in the address. Confirm it from the government's own site.
+video:
+  url: https://www.youtube.com/channel/UCUT8mByfPfMQAqR9Q8-PiSg
+  platform: YouTube
+  status: found
+  source: https://www.killinglyct.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

@@ -1,0 +1,1180 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nd
+name: North Dakota
+kind: state
+state: ND
+census:
+  geoid: '38'
+law:
+- what: statutes
+  name: North Dakota Century Code
+  publisher: North Dakota Legislative Council
+  url: https://ndlegis.gov/general-information/north-dakota-century-code
+  contents: https://ndlegis.gov/general-information/north-dakota-century-code
+  unit: chapter (one HTML page per chapter listing all sections; per-chapter PDF also available)
+  link_pattern: https://ndlegis.gov/cencode/t{TITLE}c{CHAPTER}.html — TITLE like 23-1, 47, 57, 26-1; CHAPTER like 01, 10, 23; title-level index at https://ndlegis.gov/cencode/t{TITLE}.html; per-chapter PDF at http://ndlegis.gov/prod/cencode/t{TITLE}c{CHAPTER}.pdf
+  example: https://ndlegis.gov/cencode/t23-1c01.html
+  pages: not stated on site
+  format: HTML, PDF
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: per-title PDF/HTML; no date shown
+  terms:
+    text: https://ndlegis.gov/disclaimer - no warranty of accuracy/reliability/timeliness; use at own risk. No restriction on copying/scraping found.
+    url: https://ndlegis.gov/disclaimer
+  crawl_delay: none (no Crawl-delay; disallows only core/admin/search paths)
+  blocks: none found (one transient timeout on the general-information TOC page; cencode pages opened fine)
+  note: Both example pages opened and show real statute content. The whole-code TOC page timed out during this session, so toc is reported from per-title index pages instead.
+  source: https://ndlegis.gov/general-information/north-dakota-century-code
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nd/ndcc
+    sections: 29113
+    current_to: Legislative Council data file last updated 2026-09-15
+    built: '2026-10-22'
+- what: agency rules
+  name: North Dakota Administrative Code
+  publisher: North Dakota Legislative Council
+  url: https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/
+  contents: https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/
+  unit: chapter (one PDF per chapter holds all sections of the chapter)
+  link_pattern: https://ndlegis.gov/prod/acdata/pdf/{TITLE}-{ARTICLE}-{CHAPTER}.pdf — e.g. 50-05-02.pdf, 33-30-05.pdf
+  example: http://ndlegis.gov/prod/acdata/pdf/50-05-02.pdf
+  pages: not stated on site (TOC shows titles 1 through 112+)
+  format: PDF
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse by title/article/chapter; no date shown
+  terms:
+    text: https://ndlegis.gov/disclaimer - no warranty of accuracy/reliability/timeliness; use at own risk. No restriction on copying/scraping found.
+    url: https://ndlegis.gov/disclaimer
+  crawl_delay: none (no Crawl-delay; disallows only core/admin/search paths)
+  note: Prefer the chapter PDF over per-section pages — the PDFs carry the full chapter text with history notes, general authority, and law-implemented citations.
+  source: https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nd/ndac
+    sections: 13740
+    current_to: Legislative Council's Administrative Code files as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of North Dakota
+  url: https://ndlegis.gov/constit/a01.pdf
+  source: https://ndlegis.gov/constit/a01.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nd/const
+    sections: 191
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: North Dakota DEQ public notice RSS (North Dakota has no register)
+  url: https://deq.nd.gov/publicnotice.aspx
+  example: https://deq.nd.gov/PublicNoticesRSSFeed.aspx
+  source: https://deq.nd.gov/publicnotice.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://ndlegis.gov
+  schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://ndlegis.gov/assembly/69-2025/regular/member-video/index.html
+    example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34232&MediaStart=2025-04-23T08:31:40-06:00
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://ndlegis.gov/2025-26-legislator-video
+    example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=7948000&ContentEntityId=34470&MediaStart=2025-05-03T01:43:34-06:00
+    status: found
+  organized: one recording per hearing
+  find_one: 'Every legislator''s Member Video index page (ndlegis.gov/assembly/69-2025/regular/member-video/...) and every bill''s Video page list each floor and committee segment with date, time, chamber/committee, description, and a timestamped View Video link that opens the video.ndlegis.gov (Sliq) player at the exact moment. Examples: House Appropriations 2025-04-23 http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34232&MediaStart=2025-04-23T08:31:40-06:00 ; House floor 2025-05-03 http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=7948000&ContentEntityId=34470&MediaStart=2025-05-03T01:43:34-06:00 .'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2025-01-10'
+  live: https://video.ndlegis.gov/
+  access: open
+  note: video.ndlegis.gov is the legislature's Sliq/Harmony-based portal (PowerBrowser player); interim meeting notices state each meeting 'can be viewed online at https://video.ndlegis.gov'. The player offers Audio/HD/SD streams and Audio/Video download. ND holds regular sessions in odd years (69th assembly = 2025, newest floor video 2025-05-03); it also held Jan 2026 and Sep 2026 special sessions — a Sep 2026 special-session joint appropriations video (2026-09-02) is used for the joint/interim row. No official legislature YouTube channel found. Older assemblies' video archives are linked from ndlegis.gov/assembly (back to 2009).
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/agriculture
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsagr_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33394&MediaStart=2025-03-14T08:56:21-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Rep. Beltz, committee chair); the index row names North Dakota Legislative Branch and House Agriculture and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/agriculture
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Natural Resources
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/energy-and-natural-resources
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsnatres_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33959&MediaStart=2025-04-10T10:52:45-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Rep. Porter, committee chair); the index row names North Dakota Legislative Branch and House Energy and Natural Resources and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/energy-and-natural-resources
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Political Subdivisions
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/political-subdivisions
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hspolsub_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33532&MediaStart=2025-03-21T09:10:40-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Rep. Longmuir, committee chair); the index row names North Dakota Legislative Branch and House Political Subdivisions and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/political-subdivisions
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsappr_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34232&MediaStart=2025-04-23T08:35:52-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Rep. Vigesaa, committee chair); the index row names North Dakota Legislative Branch and House Appropriations and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Education and Environment Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-education-and-environment-division
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsappr_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34112&MediaStart=2025-04-16T09:44:38-06:00
+      captions: could not tell
+      access: open
+    note: Official name on ndlegis.gov is 'Appropriations - Education and Environment Division' (the Sept-list name uses a colon instead of a dash). Schedule page hsappr_1 covers all Appropriations divisions. Latest 2025 hearing from the official member-video index (Rep. Nathe, division chair); the index row names North Dakota Legislative Branch and the division and the recording is that division's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-education-and-environment-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Government Operations Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-government-operations-division
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsappr_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33955&MediaStart=2025-04-08T15:32:38-06:00
+      captions: could not tell
+      access: open
+    note: Official name on ndlegis.gov is 'Appropriations - Government Operations Division' (the Sept-list name uses a colon instead of a dash). Schedule page hsappr_1 covers all Appropriations divisions. Latest 2025 hearing from the official member-video index (Rep. Monson, division chair); the index row names North Dakota Legislative Branch and the division and the recording is that division's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-government-operations-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Human Resources Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-human-resources-division
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/hsappr_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34060&MediaStart=2025-04-14T15:33:40-06:00
+      captions: could not tell
+      access: open
+    note: Official name on ndlegis.gov is 'Appropriations - Human Resources Division' (the Sept-list name uses a colon instead of a dash); committee page confirms Rep. Jon O. Nelson is Chairman. Schedule page hsappr_1 covers all Appropriations divisions. Latest 2025 hearing from the official member-video index (Rep. Stemen, Vice Chairman); the index row names North Dakota Legislative Branch and the division and the recording is that division's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/appropriations-human-resources-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/education
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33674&MediaStart=2025-03-25T15:32:18-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Education'' segment found in chair Rep. Heinert''s 69th-assembly member video index on ndlegis.gov: 03/25/2025, Heinert proposed amendment. Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Usually meets in Coteau AB per 2025 hearing notices. 2025 date expected for odd-year session; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/education
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Taxation
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/finance-and-taxation
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33957&MediaStart=2025-04-09T10:04:45-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Finance and Taxation'' segment in chair Rep. Headland''s 69th-assembly member video index on ndlegis.gov: 04/09/2025, Headland proposed amendment LC# 25.0911.04003. Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Usually meets in Room 327E per 2025 hearing notices. 2025 date expected; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/finance-and-taxation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government and Veterans Affairs
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/government-and-veterans-affairs
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33435&MediaStart=2025-03-14T11:51:50-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Government and Veterans Affairs'' segment found in member Rep. C. Brown''s 69th-assembly video index on ndlegis.gov: 03/14/2025 (Brown seconded). Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Meets Thu/Fri in Pioneer Room (official committee page + 2025 minutes). Later hearings may exist; this is the newest verifiable segment in checked indexes. 2025 date expected; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/government-and-veterans-affairs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/human-services
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33967&MediaStart=2025-04-09T10:52:31-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Human Services'' segment in vice-chair Rep. Frelich''s 69th-assembly member video index on ndlegis.gov: 04/09/2025, Frelich moved Do Pass as Amended. Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Usually meets in Pioneer Room per 2025 hearing schedule. 2025 date expected; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/human-services
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Industry, Business and Labor
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/industry-business-and-labor
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34008&MediaStart=2025-04-08T15:26:33-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Industry, Business and Labor'' segment in chair Rep. Warrey''s 69th-assembly member video index on ndlegis.gov: 04/08/2025 (Warrey chairman). Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Usually meets in Room 327C per 2025 hearing notices. 2025 date expected; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/industry-business-and-labor
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/judiciary
+    schedule: https://www.legis.nd.gov/legend/committee/hearings/public-schedule/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33808&MediaStart=2025-03-31T09:23:16-06:00
+      captions: could not tell
+      access: open
+    note: 'Latest ''House Judiciary'' segment in chair Rep. Klemin''s 69th-assembly member video index on ndlegis.gov: 03/31/2025, Klemin proposed amendment. Link is the committee''s own video.ndlegis.gov (Sliq/Harmony PowerBrowser) hearing recording. Usually meets in Room JW327B per 2025 committee minutes. 2025 date expected; no stale flag.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/judiciary
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Memorial Resolutions
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/memorial-resolutions
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Firm none-found. ''Memorial Resolutions'' is a House procedural committee with its own official page (members: Longmuir (C), Meier (VC), Bolinske, Hager, Hauck, McLeod, Olson, Rohr, Satrom). Checked all 9 members'' official member-video pages for the 2025 regular session: zero segments tagged ''Memorial Resolutions'' (the video system only tags floor, standing committees, and conference committees). The committee page''s Meetings tab states ''No committee meetings have been scheduled.'' No hearing schedule exists for this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/memorial-resolutions
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/rules
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Firm none-found. House procedural Rules committee verified on its official page (members: Hagert (C, resigned 2/9/2026), Ista, Jonas, McLeod, Novak, Swiontek, Weisz). Checked all 7 members'' official member-video pages for the 2025 regular session plus the Jan 2026 and Sep 2026 special sessions: zero segments tagged ''House Rules''. The committee page''s Meetings tab states ''No committee meetings have been scheduled.'' No hearing schedule exists for this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/rules
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/house/transportation
+    schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33694&MediaStart=2025-03-27T15:13:25-06:00
+      captions: could not tell
+      access: open
+    note: 'Newest House Transportation hearing with video, found by scanning all 14 committee members'' official member-video pages: 2025-03-27 3:13 PM (Rep. Morton seconded). Player page verified, titled ''North Dakota Legislative Branch Video - House Transportation''. Later hearing-index entries through 2025-04-29 are conference committees (tagged ''Conference Committee'' in video). 2025 newest is expected (ND holds regular sessions in odd years), not stale. Committee meets Thu-Fri in room JW327E per its official page. Player offers Audio/HD/SD streams and Audio/Video download.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/house/transportation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Arrangements for House Committee Rooms
+    url: https://ndlegis.gov/assembly/68-2023/committees/house/arrangements-house-committee-rooms
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nd/committees/lower-Arrangements-for-House-Committee-Rooms-7a6018fe-eeaf-45d9-9bf4-ffad29b6c9ed.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Correction and Revision of the Journal
+    url: https://ndlegis.gov/assembly/68-2023/committees/house/correction-and-revision-journal
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nd/committees/lower-Correction-and-Revision-of-the-Journal-76f9c463-6913-4dc7-a2b4-a6866655f5f7.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Delayed Bills
+    url: https://ndlegis.gov/assembly/68-2023/committees/house/delayed-bills
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nd/committees/lower-Delayed-Bills-3ae00ec9-7ac5-4f7f-a616-ff40749cc1d6.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Employment
+    url: https://ndlegis.gov/assembly/68-2023/committees/house/employment
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nd/committees/lower-Employment-91d28613-bb32-4c09-839a-c871f35dbb5d.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://ndlegis.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://ndlegis.gov
+  schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://ndlegis.gov/assembly/69-2025/special-2/member-video/index.html
+    example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=35075&MediaStart=2026-09-02T17:26:45-06:00
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim and special-session joint committee meetings are announced in meeting notices on ndlegis.gov (each notice states the meeting ''can be viewed online at https://video.ndlegis.gov'') and appear with timestamped View Video links on the special-session Member Video index pages. Example: Joint Appropriations, Sep 2026 special session, 2026-09-02 http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=35075&MediaStart=2026-09-02T17:26:45-06:00 .'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2026-09-02'
+  live: https://video.ndlegis.gov/
+  access: open
+  note: Interim committee meetings (e.g. Legislative Procedure and Arrangements Committee 2026-04-22) are posted with video via video.ndlegis.gov per their official meeting notices. The 2026-09-02 video is the Sep 2026 special session's joint appropriations meeting (listed as 'House Joint App' on the member video page). Z=2026-09-02 covers the special-session set; regular-session archives go back to 2025-01-10 and older assemblies to 2009.
+  committees:
+  - name: Administrative Rules
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/administrative-rules-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/administrative-rules-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260911/-1/35085
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Administrative Rules Committee'' (2025-26 interim committee; listed under Interim Information on ndlegis.gov). Meeting 2026-09-14, 10:00 am to 11:30 am CDT; official meeting notice: ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Administrative Rules Committee'' (event metadata date 2026-09-14). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page (committee''s own archive, not a separate video page/playlist). Room per latest notice (27.5189.01000). Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/administrative-rules-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Advanced Nuclear Energy
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/advanced-nuclear-energy-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/advanced-nuclear-energy-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260814/-1/35046
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Advanced Nuclear Energy Committee'' (2025-26 interim committee). Meeting 2026-08-19, 10:00 a.m.; official meeting notice (27.5174.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Advanced Nuclear Energy Committee'' (event metadata date 2026-08-19). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/advanced-nuclear-energy-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture and Water Management
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/agriculture-and-water-management-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/agriculture-and-water-management-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260908/-1/35082
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Agriculture and Water Management Committee'' (2025-26 interim committee). Meeting 2026-09-08, 1:00 p.m.; official meeting notice (27.5185.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Agriculture and Water Management Committee''. Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/agriculture-and-water-management-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35099
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section'' (2025-26 interim; interim committees meet June 2025 through 2026). Meeting 2026-09-30, 9:30 a.m.; official meeting notice (27.5195.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section'' (event metadata date 2026-09-30). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Commerce and Legal Services Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-commerce-and-legal-services-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-commerce-and-legal-services-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV2/20260623/-1/34938
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Commerce and Legal Services Division'' (Sept-list name differs only by dash). Meeting 2026-06-24, 1:00 p.m.; official meeting notice (27.5157.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Commerce and Legal Service Division'' (note: event title uses singular ''Legal Service''). Event metadata date 2026-06-24. Newest meeting with video on the committee page; agendas, notices, minutes, and ''Meeting Video'' links are on the committee page. Room per latest notice.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-commerce-and-legal-services-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Education and Environment Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-education-and-environment-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-education-and-environment-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35101
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Education and Environment Division'' (Sept-list name differs only by dash). Meeting 2026-09-30, 1:00 p.m.; official meeting notice (27.5205.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Education and Environment Division'' (event metadata date 2026-09-30). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-education-and-environment-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Government Operations Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-government-operations-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-government-operations-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35103
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Government Operations Division'' (Sept-list name differs only by dash). Meeting 2026-09-30, 1:00 p.m.; official meeting notice (27.5204.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Government Operations Division'' (event metadata date 2026-09-30). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-government-operations-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Human Resources Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-human-resources-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-human-resources-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260930/-1/35100
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Human Resources Division'' (Sept-list name differs only by dash). Meeting 2026-09-30, 1:00 p.m.; official meeting notice (27.5198.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Human Resources Division''. Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-human-resources-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Leadership Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-leadership-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-leadership-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35102
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Leadership Division'' (Sept-list name differs only by dash). Meeting 2026-09-30, 1:00 p.m.; official meeting notice (27.5206.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Leadership Division'' (event metadata date 2026-09-30). Agendas, notices, minutes, and per-meeting ''Meeting Video'' links are on the committee page. Room per latest notice. Player chrome mentions caption settings but no caption tracks found on the event page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-leadership-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget Section Regulatory Division
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-regulatory-division
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-regulatory-division
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV2/20260618/-1/34937
+      captions: could not tell
+      access: open
+    note: 'Official name on ndlegis.gov: ''Budget Section - Regulatory Division'' (Sept-list name differs only by dash). Meeting 2026-06-24, 1:00 p.m.; official meeting notice (27.5163.01000): ''Video: This meeting can be viewed online at https://video.ndlegis.gov.'' Event page title: ''North Dakota Legislative Branch Video - Budget Section Regulatory Division'' (event metadata date 2026-06-24). Newest meeting with video on the committee page; agendas, notices, minutes, and ''Meeting Video'' links are on the committee page. Room per latest notice.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/budget-section-regulatory-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Custody Review Task Force
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/child-custody-review-task-force
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/child-custody-review-task-force
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260413/4302/34832
+      captions: captions on the video
+      access: open
+    note: 'Name matches official ndlegis.gov interim committees list exactly. Task force met 4 times this interim (2025-09-24, 2025-12-11, 2026-02-23, 2026-04-13), all archived with video; newest is 2026-04-13 in the Roughrider Room. Meeting notices state ''This meeting can be viewed online at https://video.ndlegis.gov.'' Direct HLS stream verified HTTP 206: vodstream.ndlegis.gov VOD playlist for event 34832; 5,324 timed caption entries embedded on the event page. Player offers Audio/HD/SD streams plus Audio/Video download. Task force report to Legislative Management was due 2026-06-30 (SB 2186); no meetings after 2026-04-13 but it remains listed on the official 2025-26 interim committees page. No stale flag (2026 interim date).'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/child-custody-review-task-force
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/education-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/education-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260915/4323/35088
+      captions: captions on the video
+      access: open
+    note: Official name is 'Education Committee' (per ndlegis.gov/assembly/69-2025/session-interim interim committees list and video portal category 4323). Newest archived meeting 2026-09-15, Roughrider Room; 3 interim meetings archived total (2025-10-15, 2026-04-01, 2026-09-15). Event page title 'North Dakota Legislative Branch Video - Education Committee'. Direct HLS stream verified HTTP 206; 7,674 timed caption entries on the event page; Audio/HD/SD + download offered. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/education-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Response Services
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/emergency-response-services-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/emergency-response-services-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261013/4303/35123
+      captions: captions on the video
+      access: open
+    note: Official name is 'Emergency Response Services Committee' (ndlegis.gov interim list; portal category 4303). Newest REAL meeting 2026-10-13, Roughrider Room; a 2026-10-16 entry titled 'TEST MEETING - Emergency Response Services Committee - TEST MEETING' is an impostor and was excluded. 5 real interim meetings archived (2025-08-20 through 2026-10-13). Event page title 'North Dakota Legislative Branch Video - Emergency Response Services Committee'. Direct HLS stream verified HTTP 206; 7,163 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/emergency-response-services-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Employee Benefits Programs
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/employee-benefits-programs-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/employee-benefits-programs-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261001/4282/35105
+      captions: captions on the video
+      access: open
+    note: 'Official name is ''Employee Benefits Programs Committee'' (ndlegis.gov interim list; portal category 4282). Newest meeting 2026-10-01; 3 interim meetings archived (2025-10-30, 2026-05-07, 2026-10-01). Event page title ''North Dakota Legislative Branch Video - Employee Benefits Programs Committee''. Direct HLS stream verified HTTP 206; 8,743 timed caption entries on the event page. Note: category 4282 sits under the 69th-assembly ''Senate'' node in the portal nav but its events are the interim Employee Benefits Programs Committee (page title and scheduled meetings confirm). No stale flag (2026 interim date).'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/employee-benefits-programs-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy Development and Transmission
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/energy-development-and-transmission-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/energy-development-and-transmission-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261008/4314/35119
+      captions: captions on the video
+      access: open
+    note: Official name is 'Energy Development and Transmission Committee' (ndlegis.gov interim list; portal category 4314). Newest meeting is day 2 of the 2026-10-07/08 meeting in Watford City; the official agenda PDF (27.5210.02000, 'ENERGY DEVELOPMENT AND TRANSMISSION COMMITTEE', Watford City) is attached as an event handout, and the meeting notice states it can be viewed at video.ndlegis.gov. 6 interim meetings archived (2025-08-27 through 2026-10-08). Event page title 'North Dakota Legislative Branch Video - Energy Development and Transmission Committee'. Direct HLS stream verified HTTP 206 (206 range response); full timed transcript/captions embedded on the page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/energy-development-and-transmission-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Finance
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/government-finance-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/government-finance-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261001/4315/35106
+      captions: captions on the video
+      access: open
+    note: Official name is 'Government Finance Committee' (ndlegis.gov interim list; portal category 4315). Newest meeting 2026-10-01, Roughrider Room; 5 interim meetings archived (2025-09-25 through 2026-10-01). Event page title 'North Dakota Legislative Branch Video - Government Finance Committee'. Direct HLS stream verified HTTP 206; 6,816 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/government-finance-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/health-care-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/health-care-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261006/4316/35117
+      captions: captions on the video
+      access: open
+    note: Official name is 'Health Care Committee' (ndlegis.gov interim list; portal category 4316). Newest meeting 2026-10-06; official agenda 27.5199.02000 confirms 'HEALTH CARE COMMITTEE, Tuesday, October 6, 2026, Room 327B, State Capitol, Bismarck'. 5 interim meetings archived (2025-08-18 through 2026-10-06). Event page title 'North Dakota Legislative Branch Video - Health Care Committee'. Direct HLS stream verified HTTP 206; 9,057 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/health-care-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education Funding Review
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-funding-review-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-funding-review-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20261006/4304/35118
+      captions: captions on the video
+      access: open
+    note: Official name is 'Higher Education Funding Review Committee' (ndlegis.gov interim list; portal category 4304). Newest meeting 2026-10-06; official agenda 27.5203.02000 confirms 'HIGHER EDUCATION FUNDING REVIEW COMMITTEE, Tuesday, October 6, 2026, Room 327E, State Capitol, Bismarck'. 7 interim meetings archived (2025-08-27 through 2026-10-06). Event page title 'North Dakota Legislative Branch Video - Higher Education Funding Review Committee'. Direct HLS stream verified HTTP 206; 3,977 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-funding-review-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education Institutions
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-institutions-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-institutions-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260922/4305/35092
+      captions: captions on the video
+      access: open
+    note: Official name is 'Higher Education Institutions Committee' (ndlegis.gov interim list; portal category 4305). Newest meeting is day 2 of the 2026-09-21/22 campus meeting (Sept 21 at Lake Region State College, Devils Lake - also archived as event 35091; Sept 22 at UND Grand Forks); official agenda 27.5181.02000 confirms locations. 11 interim meetings archived (2025-08-21 through 2026-09-22). Event page title 'North Dakota Legislative Branch Video - Higher Education Institutions Committee'. Direct HLS stream verified HTTP 206; 9,843 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/higher-education-institutions-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/human-services-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/human-services-committee
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260909/4317/35083
+      captions: captions on the video
+      access: open
+    note: Official name is 'Human Services Committee' (ndlegis.gov interim list; portal category 4317). Newest meeting 2026-09-09, Roughrider Room; 5 interim meetings archived (2025-09-04 through 2026-09-09). Event page title 'North Dakota Legislative Branch Video - Human Services Committee'. Direct HLS stream verified HTTP 206; 9,667 timed caption entries on the event page. No stale flag (2026 interim date).
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/human-services-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/information-technology-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/information-technology-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260915/-1/35094
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Information Technology Committee''. Video player title ''North Dakota Legislative Branch Video - Information Technology Committee'' (impostor check passed). Meeting date 2026-09-24 taken from committee event page (ndlegis.gov/events/2026/09/24); PowerBrowser URL date segment 20260915 differs — true date is the event date. Meeting list shows 2026-07-08 had no video link. Captions confirmed via caption-settings UI text on the player page.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/information-technology-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/judiciary-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/judiciary-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260814/-1/35044
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Judiciary Committee''. Video player title ''North Dakota Legislative Branch Video - Judiciary Committee'' (impostor check passed). Meeting date 2026-08-18 from committee event page; URL date segment 20260814 differs — true date is the event date. Five of seven listed meetings carry Meeting Video links; 2025-11-20 and 2025-12-02 list no video.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/judiciary-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legacy and Budget Stabilization Fund Advisory Board
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/legacy-and-budget-stabilization-fund-advisory-board
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/legacy-and-budget-stabilization-fund-advisory-board
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV2/20260806/-1/35032
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Legacy and Budget Stabilization Fund Advisory Board''. Video player title ''North Dakota Legislative Branch Video - Legacy and Budget Stabilization Fund Advisory Board'' (impostor check passed). Meeting date 2026-08-12 from committee event page; URL date segment 20260806 differs — true date is the event date. Meeting list also shows a future meeting 2026-10-28 with only a generic video.ndlegis.gov link (live stream, no archive video yet).'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/legacy-and-budget-stabilization-fund-advisory-board
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit and Fiscal Review
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-audit-and-fiscal-review-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-audit-and-fiscal-review-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260915/-1/35093
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Legislative Audit and Fiscal Review Committee''. Video player title ''North Dakota Legislative Branch Video - Legislative Audit and Fiscal Review Committee'' (impostor check passed). Meeting date 2026-09-22 from committee event page; URL date segment 20260915 differs — true date is the event date. Meeting-video archive runs back through a 2024-12-03 meeting (prior interim); newest is 2026-09-22.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-audit-and-fiscal-review-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Management
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-management
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-management
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260814/-1/35047
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Legislative Management''. Video player title ''North Dakota Legislative Branch Video - Legislative Management'' (impostor check passed). Meeting date 2026-08-17 from committee event page; URL date segment 20260814 differs — true date is the event date. Meeting list also shows a future meeting 2026-11-12 with no video yet, and the 2026-01-27 meeting has a local ''legislative-management-january-27-2026-meeting-videos'' page instead of a Sliq link.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-management
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Procedure and Arrangements
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-procedure-and-arrangements-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-procedure-and-arrangements-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260910/-1/35086
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Legislative Procedure and Arrangements Committee'' (matches Sept 2026 list). Video player title ''North Dakota Legislative Branch Video - Legislative Procedure and Arrangements'' (impostor check passed). Meeting date 2026-09-14 from committee event page; URL date segment 20260910 differs — true date is the event date. The 2026-01-08 meeting uses a local ''legislative-procedure-and-arrangements-committee-january-8-2026-meeting-videos'' page rather than a Sliq link.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-procedure-and-arrangements-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Task Force on Government Efficiency
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-task-force-government-efficiency
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-task-force-government-efficiency
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35098
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Legislative Task Force on Government Efficiency''. Video player title ''North Dakota Legislative Branch Video - Legislative Task Force on Government Efficiency'' (impostor check passed). Meeting date 2026-09-29 from committee event page; URL date segment 20260924 differs — true date is the event date. All seven listed meetings carry Meeting Video links.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/legislative-task-force-government-efficiency
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Protection and Victim Services
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/protection-and-victim-services-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/protection-and-victim-services-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35104
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Protection and Victim Services Committee''. Video player title ''North Dakota Legislative Branch Video - Protection and Victim Services Committee'' (impostor check passed). Meeting date 2026-10-01 from committee event page; URL date segment 20260924 differs — true date is the event date. Four of six listed meetings carry Meeting Video links; 2025-09-15 and 2026-04-29 list no video.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/protection-and-victim-services-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Health Transformation
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/rural-health-transformation-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/rural-health-transformation-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV2/20251204/-1/34605
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Rural Health Transformation Committee''. Video player title ''North Dakota Legislative Branch Video - Rural Health Transformation Committee'' (impostor check passed). Meeting date 2025-12-04 from committee event page; URL date segment 20251204 coincides here. Committee last met 2026-01-13 (event page lists no video for that meeting); newest recording 2025-12-04 is not pre-2025 so no stale flag, but noted the committee has not posted video since.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/rural-health-transformation-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Education Funding
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/special-education-funding-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/special-education-funding-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260910/-1/35089
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Special Education Funding Committee''. Video player title ''North Dakota Legislative Branch Video - Special Education Funding Committee'' (impostor check passed). Meeting date 2026-09-16 from committee event page; URL date segment 20260910 differs — true date is the event date. All five listed meetings carry Meeting Video links.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/special-education-funding-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tax Reform and Relief Advisory
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/tax-reform-and-relief-advisory-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/tax-reform-and-relief-advisory-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260924/-1/35097
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Tax Reform and Relief Advisory Committee''. Video player title ''North Dakota Legislative Branch Video - Tax Reform and Relief Advisory Committee'' (impostor check passed). Meeting date 2026-09-29 from committee event page; URL date segment 20260924 differs — true date is the event date. All six listed meetings carry Meeting Video links.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/tax-reform-and-relief-advisory-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tribal and State Relations
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/tribal-and-state-relations-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/tribal-and-state-relations-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260923/-1/35096
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Tribal and State Relations Committee''. Video player title ''North Dakota Legislative Branch Video - Tribal and State Relations Committee'' (impostor check passed). Meeting date 2026-09-24 from committee event page; URL date segment 20260923 differs — true date is the event date. All six listed meetings carry Meeting Video links.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/tribal-and-state-relations-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Topics Overview
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/water-topics-overview-committee
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/interim/water-topics-overview-committee
+    video:
+      platform: Sliq or Harmony
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20260910/-1/35087
+      captions: captions on the video
+      access: open
+    note: 'Official name on interim committees listing: ''Water Topics Overview Committee''. Video player title ''North Dakota Legislative Branch Video - Water Topics Overview Committee'' (impostor check passed). Meeting date 2026-09-17 from committee event page; URL date segment 20260910 differs — true date is the event date. All five listed meetings carry Meeting Video links.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/interim/water-topics-overview-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Artificial Intelligence and Data Center
+    url: https://ndlegis.gov/assembly/69-2025/committees/interim/artificial-intelligence-and-data-center-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/nd/committees/legislature-Artificial-Intelligence-and-Data-Center-5f5895f6-e248-46d8-b3b8-e50dffbfec9c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://ndlegis.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://ndlegis.gov
+  schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://ndlegis.gov/assembly/69-2025/regular/member-video/index.html
+    example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33936&MediaStart=2025-04-10T10:42:15-06:00
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://ndlegis.gov/2025-26-legislator-video
+    example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=6510000&ContentEntityId=34433&MediaStart=2025-05-01T19:50:15-06:00
+    status: found
+  organized: one recording per hearing
+  find_one: 'Every senator''s Member Video index page (ndlegis.gov/assembly/69-2025/regular/member-video/senator/...) and every bill''s Video page list each floor and committee segment with date, time, chamber/committee, description, and a timestamped View Video link that opens the video.ndlegis.gov (Sliq) player at the exact moment. Examples: Senate Appropriations (Education and Environment Division) 2025-04-10 http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33936&MediaStart=2025-04-10T10:42:15-06:00 ; Senate floor 2025-05-01 http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=6510000&ContentEntityId=34433&MediaStart=2025-05-01T19:50:15-06:00 .'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2025-01-10'
+  live: https://video.ndlegis.gov/
+  access: open
+  note: video.ndlegis.gov is the legislature's Sliq/Harmony-based portal; the player offers Audio/HD/SD streams and Audio/Video download. ND holds regular sessions in odd years (69th assembly = 2025); Jan 2026 and Sep 2026 special sessions also have video. No official legislature YouTube channel found. Committee hearing schedule table lists bill numbers per hearing (J=yes).
+  committees:
+  - name: Agriculture and Veterans Affairs
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/agriculture-and-veterans-affairs
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/ssava_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=33935&MediaStart=2025-04-10T09:11:50-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Sen. Luick, committee chair); the index row names North Dakota Legislative Branch and Senate Agriculture and Veterans Affairs and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/agriculture-and-veterans-affairs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Natural Resources
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/energy-and-natural-resources
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/ssnatres_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34059&MediaStart=2025-04-17T10:01:22-06:00
+      captions: could not tell
+      access: open
+    note: Latest 2025 hearing from the official member-video index (Sen. Patten, committee chair); the index row names North Dakota Legislative Branch and Senate Energy and Natural Resources and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/energy-and-natural-resources
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/state-and-local-government
+    schedule: https://ndlegis.gov/legend/committee/hearings/public-schedule/ssslg_1/
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34208&MediaStart=2025-04-22T14:49:15-06:00
+      captions: could not tell
+      access: open
+    note: Latest substantive 2025 hearing from the official member-video index (Sen. Roers, committee chair); the index row names North Dakota Legislative Branch and Senate State and Local Government and the recording is that committee's own meeting in the legislature's Sliq/Harmony archive. 2025 is the 69th assembly regular session, so 2025 dates are expected.
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/state-and-local-government
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations
+    schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34267&MediaStart=2025-04-25T08:14:49-06:00
+      captions: could not tell
+      access: open
+    note: 'Newest full Senate Appropriations hearing with video, found by scanning all 16 committee members'' official member-video pages: 2025-04-25 8:14 AM (Sen. Wanzek seconded). Player page verified, titled ''North Dakota Legislative Branch Video - Senate Appropriations''. 2025 newest is expected (odd-year session), not stale. Committee meets Mon-Fri in the Harvest Room per its official page. Player offers Audio/HD/SD streams and Audio/Video download.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Education and Environment Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-education-and-environment-division
+    schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34081&MediaStart=2025-04-14T10:43:16-06:00
+      captions: could not tell
+      access: open
+    note: 'Official name uses a dash: ''Senate Appropriations - Education and Environment Division'' (Sept-list name used a colon). Newest division hearing with video, found by scanning all 5 division members'' official member-video pages: 2025-04-14 10:43 AM (Sen. Schaible - Will Carry the Bill). Player page verified, titled ''North Dakota Legislative Branch Video - Senate Appropriations - Education and Environment Division''. 2025 newest expected, not stale. Division meets Mon-Fri in the Sakakawea Room. Player offers Audio/HD/SD streams and Audio/Video download.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-education-and-environment-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Government Operations Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-government-operations-division
+    schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34117&MediaStart=2025-04-16T16:17:43-06:00
+      captions: could not tell
+      access: open
+    note: 'Official name uses a dash: ''Senate Appropriations - Government Operations Division'' (Sept-list name used a colon). Newest division hearing with video, found by scanning all 5 division members'' official member-video pages: 2025-04-16 4:17 PM (Sen. Dwyer seconded). Player page verified, titled ''North Dakota Legislative Branch Video - Senate Appropriations - Government Operations Division''. 2025 newest expected, not stale. Division meets Mon-Fri in the Red River Room. Player offers Audio/HD/SD streams and Audio/Video download.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-government-operations-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Appropriations: Human Resources Division'
+    still_meets: renamed (new name in Notes)
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-human-resources-division
+    schedule: https://ndlegis.gov/2025-26-standing-committee-hearings
+    video:
+      platform: same as the chamber's archive
+      example: http://video.ndlegis.gov/Dispatcher.aspx?page=pb2/powerbrowser.aspx&wowzaplaystart=0&ContentEntityId=34087&MediaStart=2025-04-15T09:17:20-06:00
+      captions: could not tell
+      access: open
+    note: 'Official name uses a dash: ''Senate Appropriations - Human Resources Division'' (Sept-list name used a colon). Newest division hearing with video, found by scanning all 5 division members'' official member-video pages: 2025-04-15 9:17 AM (Sen. Davison, Committee Work - HB 1619). Player page verified, titled ''North Dakota Legislative Branch Video - Senate Appropriations - Human Resources Division''. 2025 newest expected, not stale. Division meets Mon-Fri in the Harvest Room. Player offers Audio/HD/SD streams and Audio/Video download.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/appropriations-human-resources-division
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Arrangements for Senate Committee Rooms
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/arrangements-senate-committee-rooms
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Firm none-found. ''Arrangements for Senate Committee Rooms'' is a Senate procedural committee (Senate Rule 501) with its own official page (members: Axtman (C), Davison, Powers). Checked all 3 members'' official member-video pages for the 2025 regular session plus the Sep 2026 special session: zero segments tagged ''Arrangements for Senate Committee Rooms''. No hearing schedule exists for this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/arrangements-senate-committee-rooms
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/committees
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Firm none-found. Senate Rule 501 names it ''the Committee on Committees''; the legislature''s site titles its page ''Committees'' (members: Hogue (C), Braunberger, Burckhard, Dwyer, Hogan, Mathern, Meyer, Myrdal). Checked all 8 members'' official member-video pages for the 2025 regular session plus the Sep 2026 special session: zero segments tagged ''Committee on Committees''. No hearing schedule exists for this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/committees
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Correction and Revision of the Journal
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/correction-and-revision-journal
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Firm none-found. ''Correction and Revision of the Journal'' is a Senate procedural committee with its own official page (members: Beard (C), Cleary, Weston). Checked all 3 members'' official member-video pages for the 2025 regular session plus the Sep 2026 special session: zero segments tagged ''Correction and Revision of the Journal''. No hearing schedule exists for this committee. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/correction-and-revision-journal
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Delayed Bills
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/delayed-bills
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/delayed-bills
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Procedural committee confirmed in 69-2025 Senate Rules (pp. 9-10): Delayed Bills, (R) Myrdal (C); Conley; Klein; Meyer (D) Mathern. Approves late bill introductions; no public hearings held or recorded. Chair (Myrdal) plus member member-video index pages on ndlegis.gov show zero rows naming Senate Delayed Bills. No per-committee schedule page resolves post-session; committee page used for I. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/delayed-bills
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/education
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/education
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250331/-1/33838
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Education - 216, (R) Beard (C); Lemm (VC); Axtman; Gerhardt; Wobbema (D) Boschee. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Beard''s page) as Senate Education on 2025-03-31; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/education
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Employment
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/employment
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/employment
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Procedural committee confirmed in 69-2025 Senate Rules (pp. 9-10): Employment, (R) Dever (C); Axtman; Barta; Burckhard (D) Boschee. Handles legislative employee positions/salaries via concurrent resolution; no public hearings held or recorded. Chair (Dever) plus member member-video index pages on ndlegis.gov show zero rows naming Senate Employment. No per-committee schedule page resolves post-session; committee page used for I. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/employment
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Taxation
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/finance-and-taxation
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/finance-and-taxation
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250416/-1/34121
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Finance and Taxation - Fort Totten, (R) Weber (C); Rummel (VC); Patten; Powers; Walen (D) Marcellais. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Weber''s page) as Senate Finance and Taxation on 2025-04-16; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/finance-and-taxation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/human-services
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/human-services
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250331/-1/33872
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Human Services - Fort Lincoln, (R) Lee (C); Weston (VC); Clemens; Roers; Van Oosting (D) Hogan. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Lee''s page) as Senate Human Services on 2025-03-31; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/human-services
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Industry and Business
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/industry-and-business
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/industry-and-business
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250402/-1/33884
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Industry and Business - Fort Union, (R) Barta (C); Boehm (VC); Enget; Kessel; Klein. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Barta''s page) as Senate Industry and Business on 2025-04-02; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/industry-and-business
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/judiciary
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/judiciary
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250326/-1/33647
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Judiciary - Peace Garden, (R) Larson (C); Paulson (VC); Castaneda; Cory; Luick; Myrdal (D) Braunberger. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Larson''s page) as Senate Judiciary on 2025-03-26; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/judiciary
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Memorial Resolutions
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/memorial-resolutions
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/memorial-resolutions
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Procedural committee confirmed in 69-2025 Senate Rules (pp. 9-10): Memorial Resolutions (members appointed ad hoc; handles memorial resolutions for deceased members, e.g. SMR 8001). No public hearings held or recorded. Member-video index pages on ndlegis.gov show zero rows naming Senate Memorial Resolutions. No per-committee schedule page resolves post-session; committee page used for I. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/memorial-resolutions
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/rules
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/rules
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Procedural committee confirmed in 69-2025 Senate Rules (pp. 9-10): Rules, (R) Klein (C); Bekkedahl; Cory; Davison; Dwyer; Larson (D) Boschee; Hogan. No recorded hearings found: chair (Klein) plus two members'' (Bekkedahl, Larson) member-video index pages on ndlegis.gov show zero rows naming Senate Rules. No per-committee schedule page resolves post-session; committee page used for I. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/rules
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/transportation
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/transportation
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250314/-1/33365
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Transportation - Fort Totten, (R) Clemens (C); Cory (VC); Klein; Paulson; Rummel (D) Hogan. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Clemens''s page) as Senate Transportation on 2025-03-14; player page (200) names the committee. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/transportation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce Development
+    still_meets: 'yes'
+    url: https://ndlegis.gov/assembly/69-2025/committees/senate/workforce-development
+    schedule: https://ndlegis.gov/assembly/69-2025/committees/senate/workforce-development
+    video:
+      platform: same as the chamber's archive
+      example: https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV3/20250123/-1/32493
+      captions: could not tell
+      access: open
+    note: 'Standing committee per 69-2025 Senate Rules: Workforce Development - Fort Lincoln, (R) Wobbema (C); Axtman (VC); Larson; Powers (D) Boschee. Hearing video via the legislature''s video.ndlegis.gov Sliq/Harmony PowerBrowser archive (same as chamber). Hearing listed on the official member-video index (Sen. Wobbema''s page) as Senate Workforce Development on 2025-01-23; player page (200) names the committee. 2025 date is expected for ND (odd-year sessions), not stale. No per-committee schedule page resolves post-session; committee page used for I.'
+    source: https://ndlegis.gov/assembly/69-2025/committees/senate/workforce-development
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://ndlegis.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: North Dakota Public Service Commission
+  kind: utility commission
+  url: https://www.psc.nd.gov
+  holds_meetings: 'yes'
+  calendar: https://www.psc.nd.gov/meetings-news/meetings-agendas-minutes
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: audio only
+    url: https://apps.psc.nd.gov/events/schedules
+    example: https://www.psc.nd.gov/webdocs/meeting/audio/2026/6515e7365d2s1.mp3
+    status: found
+  hearings_video:
+    platform: audio only
+    url: https://apps.psc.nd.gov/events/schedules
+    example: https://www.psc.nd.gov/webdocs/meeting/audio/2026/6333e7161d2s1.mp3
+    status: found
+  organized: one recording per meeting or hearing
+  captions: could not tell
+  download: 'yes'
+  live: https://www.psc.nd.gov/meetings-news/livestream
+  access: open
+  note: 'No archived video kept: the site keeps mp3 audio of Regular, Administrative, and Informal meetings/hearings on its own site (''Listen to archived PSC Commission Meetings and Informal Hearings''); the YouTube videos titled after ND PSC meetings (e.g. the Nov. 15 Summit CO2 decision) are posted by BoldNebraska, an advocacy org, not the body, so they were excluded. Live stream is a Vimeo event embed (https://vimeo.com/event/4743140/embed/70bf9fcb8c) on the livestream page; the Vimeo event ID may rotate per meeting. Formal hearing audio is filed in the case docket and retrievable through Case Search (https://apps.psc.nd.gov/cases/pscasesearch); the case-search POST timed out via text fetch on 2026-10-17, so the recent-hearing example is the 09/23/2026 Informal Audio instead. Archive year selector offers 2022-2026 but the earliest actual recording date was not verified. Captions: no transcripts observed; mp3s only. The Commission meets in formal session about every two weeks.'
+  source: https://www.psc.nd.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: North Dakota Legislative Assembly bills JSON (ndlegis.gov/api)
+  kind: undocumented JSON on an official site
+  carries: One 7.8 MB JSON file for the whole assembly with every bill's actions, sponsors, versions and hearings, rebuilt through the day. A CSV export of the public committee hearing schedule is at ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv.
+  url: https://ndlegis.gov/
+  example: https://ndlegis.gov/api/assembly/69-2025/data/bills.json
+  kept_up: File last_updated 2026-10-14 15:32; Open States ND scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET /api/assembly/69-2025/data/bills.json 200 application/json 7,816,189 bytes; hearings CSV export 200 text/csv.
+  source: https://ndlegis.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: North Dakota public committee hearing schedule CSV
+  kind: undocumented JSON on an official site
+  carries: CSV of hearing date and time, bill, committee, subcommittee, room and bill description.
+  url: https://www.ndlegis.gov/legend/committee/hearings/public-schedule/
+  example: https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv
+  kept_up: Open States ND events scraper uses it.
+  note: 2026-10-14 GET ?export=csv 200 text/csv (1.2 KB, rows dated September 2026).
+  source: https://www.ndlegis.gov/legend/committee/hearings/public-schedule/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: North Dakota Administrative Code, one PDF per chapter (ndlegis.gov/information/acdata/pdf)
+  kind: official bulk download
+  carries: More than 2,000 chapter PDFs linked from the Administrative Code page, named <article>-<chapter>.pdf (example 69-09-01, Public Service Commission, 170 KB).
+  url: https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/
+  example: https://ndlegis.gov/information/acdata/pdf/69-09-01.pdf
+  kept_up: Example Last-Modified 2026-10-05.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 169836 bytes, Last-Modified Mon, 05 Oct 2026 20:04:00 GMT)
+  source: https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: North Dakota DEQ public notice RSS (North Dakota has no register)
+  kind: official feed
+  carries: 'RSS with 31 items: the department''s notices of intent to amend its rules (air, water, waste) beside permit notices; also an email subscription. North Dakota has no register; other agencies'' rule notices are PDFs on ndlegis.gov with no listing page.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: deq.nd.gov: no robots.txt (HTTP 200).'
+  url: https://deq.nd.gov/publicnotice.aspx
+  example: https://deq.nd.gov/PublicNoticesRSSFeed.aspx
+  kept_up: Newest item dated 12 Oct 2026
+  note: 2026-10-14 plain Python GET https://deq.nd.gov/publicnotice.aspx returned 200 (74830 bytes). GET of the feed returned 200 application/xml, 31 items.
+  source: https://deq.nd.gov/publicnotice.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: North Dakota Century Code as one JSON file (ndlegis.gov legislative API)
+  kind: official bulk download
+  carries: 70 MB file holding every title, chapter and section with plain text and HTML, source PDF URL and repealed flag; last_updated 2026-09-15.
+  terms: 'Docs page: static JSON files, "No authorization key is required."'
+  url: https://ndlegis.gov/legislative-api-documentation
+  example: https://ndlegis.gov/api/data/century_code.json
+  kept_up: last_updated field 2026-09-15; file Last-Modified 2026-09-15.
+  note: 2026-10-14 GET example_call returned 200 (application/json, 70043454 bytes, Last-Modified Tue, 15 Sep 2026 16:20:50 GMT)
+  source: https://ndlegis.gov/legislative-api-documentation
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

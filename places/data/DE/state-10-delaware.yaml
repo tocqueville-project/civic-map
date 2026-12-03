@@ -1,0 +1,822 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-de
+name: Delaware
+kind: state
+state: DE
+census:
+  geoid: '10'
+law:
+- what: statutes
+  name: Delaware Code
+  publisher: Delaware Code Online (Delaware Code Revisors and Division of Legislative Services)
+  url: https://delcode.delaware.gov/
+  contents: https://delcode.delaware.gov/
+  unit: whole title as one PDF
+  link_pattern: https://delcode.delaware.gov/title{TITLE}/title{TITLE}.pdf — TITLE = 1 to 31
+  example: https://delcode.delaware.gov/title17/title17.pdf
+  pages: 31 titles
+  format: PDF
+  current_through: acts enacted as of 2026-09-10, through 85 Del. Laws, c. 518
+  bulk:
+    url: https://delcode.delaware.gov/title17/title17.pdf
+    status: found
+    format: Authenticated PDF set, one PDF per title (URL pattern /titleN/titleN.pdf); code current through acts enacted 2026-09-10 (85 Del. Laws, c. 518)
+  terms:
+    text: 'http://delcode.delaware.gov/ — disclaimer: ''neither the State of Delaware nor any of its employees, makes any warranty, express or implied, including the warranties of merchantability and fitness for a particular purpose, or assumes any legal liability or responsibility for the usefulness of any information''; no copying/scraping restriction stated'
+    url: http://delcode.delaware.gov/
+  crawl_delay: could not fetch robots.txt (HTTP 404 — no robots.txt on origin)
+  note: 'BULK CORRECTION: the listed bulk link https://delcode.delaware.gov/title17/title17.pdf is a single-title (Title 17) PDF, NOT a full-code bulk download — bulk_verified = false. Real offering: authenticated per-title PDFs for all 31 titles. Site is UELMA-compliant (authenticated PDFs), prepared by the Delaware Code Revisors with LexisNexis editorial staff and the Division of Legislative Services — official-publisher arrangement confirmed on site.'
+  source: https://delcode.delaware.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-de/code
+    sections: 23135
+    current_to: All acts enacted as of 10 Sep 2026, up to and including 85 Del. Laws, c. 518
+    built: '2026-10-22'
+- what: agency rules
+  name: Delaware Administrative Code
+  publisher: Delaware Registrar of Regulations
+  url: https://regulations.delaware.gov/AdminCode/
+  contents: https://regulations.delaware.gov/AdminCode/
+  unit: regulation (whole regulation as one PDF/view)
+  link_pattern: Title pages link per-regulation viewers at https://regulations.delaware.gov/api/AdminCode/title{TITLE}/{REG}/{doc-id} (doc-id is a non-derivable UUID); archive PDFs at https://archive.regulations.delaware.gov/AdminCode/title{TITLE}/{GROUP}/.../{REG}.pdf (group-folder depth varies, e.g. title7/1000/1100/1147.pdf) — TITLE = 1 to 20
+  example: https://regulations.delaware.gov/api/AdminCode/title7/1147/9eb7a9ee-0a07-4db7-b67e-6b010e130e61
+  pages: 20 titles; hundreds of regulations (exact count not verified)
+  format: PDF / HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: 'http://delcode.delaware.gov/ — disclaimer: ''neither the State of Delaware nor any of its employees, makes any warranty, express or implied, including the warranties of merchantability and fitness for a particular purpose, or assumes any legal liability or responsibility for the usefulness of any information''; no copying/scraping restriction stated'
+    url: http://delcode.delaware.gov/
+  crawl_delay: could not fetch robots.txt (no robots.txt file; /robots.txt path returns the site homepage)
+  note: Official Delaware site; Administrative Code is stated on site to be the official version of the regulations. Example 1 is Title 7 Reg 1147 (CO2 Budget Trading Program); The Register of Regulations is published monthly on the same site.
+  source: https://regulations.delaware.gov/AdminCode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-de/dac
+    sections: 9293
+    current_to: Registrar of Regulations' Administrative Code app as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Delaware
+  url: https://delcode.delaware.gov/constitution/constitution-01.html
+  source: https://delcode.delaware.gov/constitution/constitution-01.html
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-de/const
+    sections: 190
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Delaware Public Meeting Calendar API (carries regulation hearings) and Register of Regulations site
+  url: https://publicmeetings.delaware.gov/
+  example: https://api.publicmeetings.delaware.gov/api/public/MeetingsByWeek/?week=2026-10-12&AgencyID=
+  source: https://publicmeetings.delaware.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://legis.delaware.gov/
+  schedule: https://legis.delaware.gov/MeetingNotice/33766
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://legis.delaware.gov/WatchAndListen
+    example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/222/6808
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://legis.delaware.gov/WatchAndListen
+    example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/221/6520
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open Watch & Listen (https://legis.delaware.gov/WatchAndListen) and use Filter to choose the General Assembly (e.g., 153rd), chamber (House/Senate/Joint) and Committee/Chamber; each listed meeting links its recording. Examples: (1) the Watch & Listen page filtered to 153rd General Assembly > Joint > Committee lists Joint Finance Committee meetings (per the site''s own user guide); (2) a committee meeting notice such as https://legis.delaware.gov/MeetingNotice/33816 (Senate Judiciary, 2026-03-11) states recordings are posted under Meetings & Archives > Committee Meetings: Recordings.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://legis.delaware.gov/WatchAndListen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee hearing is House Ethics Committee 2026-10-07 (event page confirms; adjourned into executive session after roll call); floor session is House Legislative Session 42nd Legislative Day 2026-06-30 (15h31m, full bill-by-bill agenda). Both have searchable caption transcripts; no recording download offered. Found via the official Harmony archive filter 153rd GA > House. open https://legis.delaware.gov/WatchAndListen, filter 153rd General Assembly > House > Committee (or Chamber), extract one recent House committee hearing''s playable recording URL + committee + date (for M/N/O) and one recent House chamber session recording URL + date (for R/S); confirm captions/transcript (X) and download option (Y). The Watch & Listen page renders via JS -- text fetch shows no recording links. Z=2022-01-01: per the GA''s FOIA page, archived House/Senate committee recordings are posted beginning January 2022 (chamber sessions since spring 2020). V: the legislature''s pre-2021 YouTube channels were supplanted by the GA website player (recordings remain on the channels but are stale); no current official channel linked from the site.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/Committees/House
+    schedule: https://legis.delaware.gov/CommitteeMeetings/House
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260617/224/6411
+      captions: captions on the video
+      access: open
+    note: 'Newest archived meeting 2026-06-17 (22-min video, CC enabled). Single-event PowerBrowserV3 page titles it ''Delaware General Assembly - House Agriculture Committee Meeting''. Note: host serves HTTP only - HTTPS returns empty reply.'
+    source: https://legis.delaware.gov/Committees/House
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Energy
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/Committees/House
+    schedule: https://legis.delaware.gov/CommitteeMeetings/House
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260624/236/6467
+      captions: captions on the video
+      access: open
+    note: 'Newest archived meeting 2026-06-24 (2h13m video, CC enabled). Single-event PowerBrowserV3 page titles it ''Delaware General Assembly - House Natural Resources & Energy Committee Meeting''. Note: host serves HTTP only - HTTPS returns empty reply.'
+    source: https://legis.delaware.gov/Committees/House
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=623
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=623
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6466
+      captions: captions on the video
+      access: open
+    note: 'House Administration Committee meeting 2026-06-24 (agenda: SS 1 for SB 284, SB 231, SS 1 for SB 212). Event page names ''House Administration Committee Meeting'' (actual 11:01 AM-12:09 PM); CC captions shown on the Harmony player. Link taken from the camera icon on the official meeting-notice page (MeetingNotice?committeeMeetingId=34014). Committee page verified as 153rd GA ''House Administration'' (Present).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=623
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=625
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=625
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6460
+      captions: captions on the video
+      access: open
+    note: 'House Appropriations Committee meeting 2026-06-23 (agenda: SB 219, SB 9, SS 1 for SB 168, SB 325, SS 1 for SB 120, SS 2 for SB 1, HS 1 for HB 404). Event page names ''House Appropriations Committee Meeting'' (actual 10:00-11:03 AM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=34008). Committee page verified as 153rd GA ''House Appropriations'' (Present).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=625
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Infrastructure
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=626
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=626
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Still a 153rd GA standing committee (CommitteeDetail?committeeId=626, '153rd General Assembly (Present)'; 153rd House Rules list it as '(3) Capital Infrastructure (formerly Bond Bill)'). All bond-bill hearings are run by the separate JOINT Capital Improvement Committee (12-member joint body) — not this committee. The committee reported HB 270 out 2026-01-28 (4 Favorable) and HB 275 (FY27 bond bill) was assigned to it 2026-01-29, but no House-only meeting notices or recordings found for the 153rd GA (checked the committee detail page, meeting-notice PDFs, and bill history). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=626
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=627
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=627
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6464
+      captions: captions on the video
+      access: open
+    note: 'House Corrections Committee meeting 2026-06-24 (agenda: SB 309 w/SA 1). Event page names ''House Corrections Committee Meeting'' (actual 10:00-10:26 AM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=34012). Committee page verified as 153rd GA ''House Corrections'' (Present).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=627
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Banking, Insurance and Commerce
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=628
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=628
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6463
+      captions: captions on the video
+      access: open
+    note: 'Official site styling is ''House Economic Development/Banking/Insurance & Commerce'' (153rd GA, Present) — punctuation variant of the list name, not a rename. Meeting 2026-06-23 (agenda: SS 1 for SB 319, SB 315 w/SA 1 + HA 1). Event page names the committee (actual 12:01-12:18 PM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=34011).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=628
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=629
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=629
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6160
+      captions: captions on the video
+      access: open
+    note: 'Newest recording found: House Education Committee meeting 2026-05-06 (agenda: SB 273, SB 246 w/SA 2, HB 379); event page names ''House Education Committee Meeting'' (actual 3:00-3:14 PM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=33902). (An earlier meeting, 2026-03-25, is also recorded at .../222/5992.) Committee page verified as 153rd GA ''House Education'' (Present).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=629
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections and Government Affairs
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=661
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=661
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6360
+      captions: captions on the video
+      access: open
+    note: 'Official site styling is ''House Elections & Government Affairs'' (153rd GA, Present) — punctuation variant of the list name, not a rename. Meeting 2026-06-10 (agenda: HB 444 w/HA 1, HB 448). Event page names ''House Elections & Government Affairs Committee Meeting'' (actual 12:30-1:16 PM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=33962). Impostor check: Senate Elections & Government Affairs notices (e.g., 2026-06-10, 2026-06-25) excluded — House only.'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=661
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=630
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=630
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/222/6808
+      captions: captions on the video
+      access: open
+    note: House Ethics Committee meeting 2026-10-07; event page names 'House Ethics Committee Meeting' (actual 9:30-9:35 AM), CC captions on player. Per the DE chamber row's 2026-10-17 browser resolution, the committee voted to close the investigation into outgoing Rep. Ortega and adjourned into executive session after roll call. Committee page verified as 153rd GA 'House Ethics' (Present).
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=630
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming and Parimutuels
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/631
+    schedule: https://legis.delaware.gov/CommitteeDetail/631
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/4269
+      captions: captions on the video
+      access: open
+    note: 'stopped posting video after 2024-06-12 — official 153rd GA detail page (CommitteeDetail/631, ''153rd General Assembly (Present)'') lists no past meetings in the 153rd GA; no House Gaming & Parimutuels meeting notices found for 2025-2026 (HB 335 was assigned to the committee 2026-03-26 but never heard). Newest playable recording is the 152nd-GA meeting 2024-06-12 (agenda: HB 389); event page names ''House Gaming & Parimutuels Committee Meeting'' (actual 10:30-11:17 AM); CC captions on player. Link from camera icon on the official meeting notice (MeetingNotice?committeeMeetingId=33395). Committee remains a 153rd GA standing committee per House Rules.'
+    source: https://legis.delaware.gov/CommitteeDetail/631
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Development
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=632
+    schedule: https://legis.delaware.gov/CommitteeDetail?committeeId=632
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261018/222/6415
+      captions: captions on the video
+      access: open
+    note: 'Official site styling is ''House Health & Human Development'' (153rd GA, Present) — punctuation variant of the list name, not a rename. Meeting 2026-06-18 (agenda: SS 1 for SB 278, SB 313, SB 340, SB 296, SS 1 for SB 13, SB 341, SB 257, SJR 20). Event page names ''House Health & Human Development Committee Meeting'' (actual 11:30 AM-12:38 PM); CC captions on player. Link from camera icon on official meeting notice (MeetingNotice?committeeMeetingId=33989).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=632
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=634
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260616/233/6402
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Housing Committee Meeting'' (Harmony event Id 6402, HTTP 200, playable HLS on event page). Name verified current: legis.delaware.gov Committee Detail page ''House Housing | 153rd General Assembly (Present)'' (committeeId=634). Most recent meeting known: 2026-06-16 10:00 AM, House Majority Hearing Room (H217) — official Harmony feed event 6402; earlier 2026 notices: 4/21/26 (JFC Hearing Room), 4/14/26 (House Chamber). Meetings live-streamed per official meeting notices (''public may view this committee meeting by clicking the camera icon''). Recordings archive exists but per-meeting URLs are behind the JS archive grid, not extractable via text fetch. Impostor exclusion: ''House Housing Community Affairs'' is the 152nd-GA-era name (notice committeeMeetingId=22728) — excluded; Senate Housing & Land Use excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=634
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=635
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260617/234/6407
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Judiciary Committee Meeting'' (Harmony event Id 6407, HTTP 200). Name verified current: ''House Judiciary | 153rd General Assembly (Present)'' (committeeId=635). Most recent meeting known: 2026-06-17 10:30 AM, House Majority Hearing Room (H217) — Harmony event 6407; meeting notice 2026-03-25 (chair Krista Griffith). Meetings live-streamed per official notices (camera icon; phone password JUDICIARY). Per-meeting archive URLs behind the JS grid, not extractable via text fetch.'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=635
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=636
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260610/235/6366
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Labor Committee Meeting'' (Harmony event Id 6366, HTTP 200). Name verified current: ''House Labor | 153rd General Assembly (Present)'' (committeeId=636). Most recent meeting known: 2026-06-10 11:30 AM, House Chamber — Harmony event 6366. Per-meeting archive URLs behind the JS grid, not extractable via text fetch. Impostor exclusion: Senate Labor (Id 656) excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=636
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Homeland Security
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=638
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260616/237/6403
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Public Safety & Homeland Security Committee Meeting'' (Harmony event Id 6403, HTTP 200). Name verified current: ''House Public Safety & Homeland Security | 153rd General Assembly (Present)'' (committeeId=638); official notices use ''HOUSE PUBLIC SAFETY & HOMELAND SECURITY COMMITTEE'' (chair Franklin D. Cooke). Most recent meeting known: 2026-06-16 11:00 AM, House Majority Caucus Room — Harmony event 6403; also 2026-06-09. Per-meeting archive URLs behind the JS grid, not extractable via text fetch. Impostor exclusion: Senate Corrections & Public Safety excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=638
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Finance
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=639
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260617/238/6432
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Revenue - Finance Committee Meeting'' (Harmony event Id 6432, HTTP 200). Name verified current: ''House Revenue & Finance | 153rd General Assembly (Present)'' (committeeId=639); official notices use ''HOUSE REVENUE & FINANCE COMMITTEE'' (chair Madinah Wilson-Anton). Most recent meeting known: 2026-06-17 1:00 PM, JFC Hearing Room — Harmony event 6432; Committee Detail past-meetings list: 6/17/26, 6/10/26, 5/20/26, 5/6/26, 3/25/26, 3/18/26, 3/11/26. Per-meeting archive URLs behind the JS grid, not extractable via text fetch.'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=639
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=633
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20251107/239/5631
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Rules Committee Meeting'' (Harmony event Id 5631, HTTP 200); newest archive event for the committee (2025-11-07 extraordinary session). Name verified current: ''House Rules | 153rd General Assembly (Present)'' (committeeId=633). Bills actively assigned to it in the 153rd GA (e.g., HR 21, HR 22 assigned 2026-01-13). Most recent meeting known: 2025-11-07, 11:00 AM, Joint Finance Chamber — House Rules heard HB 255 + HR 19 in the extraordinary-session lead-up; proceedings streamed per housegop.delaware.gov (published 2025-11-06). No Rules events in the Harmony upcoming-events feed. No stale flag (newest is 2025, after 2025-01-01). Per-meeting archive URLs behind the JS grid, not extractable via text fetch. Impostor exclusion: Senate Rules & Ethics excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=633
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Property Reassessment
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=662
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20251202/370/5665
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Special Property Reassessment & Senate Special Property Reassessment Joint Committee Meeting'' (Harmony event Id 5665, HTTP 200); archive''s newest event is 2025-12-02 (a 2025-12-15 meeting notice exists but has no newer archive event). Name verified current: ''House Special Property Reassessment | 153rd General Assembly (Present)'' (committeeId=662). Most recent meeting known: 2025-12-15 9:00 AM — joint meeting notice ''Senate Special Property Reassessment (DISBANDED) & House Special Property Reassessment Joint Meeting Notice'' (legis.delaware.gov/MeetingNotice/33983); livestreamed per notice (''A livestream of this meeting will also broadcast directly on the General Assembly website''); Senate counterpart (committeeId=663) is DISBANDED — excluded as impostor; record only the House committee''s recording. No stale flag (newest 2025-12-15). Room not confirmed in sources checked — N none found. Per-meeting archive URLs behind the JS grid, not extractable via text fetch.'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=662
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sunset Committee (Policy Analysis and Government Accountability)
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=640
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260611/240/6369
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Sunset Committee (Policy Analysis & Government Accountability) Committee Meeting'' (Harmony event Id 6369, HTTP 200). Name verified current: ''House Sunset Committee (Policy Analysis & Government Accountability) | 153rd General Assembly (Present)'' (committeeId=640); matches Sept 2026 list name. Most recent meeting known: 2026-06-11 10:00 AM, House Majority Caucus Room — Harmony event 6369; also 2026-05-19. Per-meeting archive URLs behind the JS grid, not extractable via text fetch. Impostor exclusion: Senate Legislative Oversight & Sunset excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=640
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology and Telecommunications
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=641
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260421/241/6085
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Technology & Telecommunications Committee Meeting'' (Harmony event Id 6085, HTTP 200); the Harmony feed shows this 2026-04-21 event is newer than the 2025-03-11 meeting previously known. Name verified current: ''House Technology & Telecommunications | 153rd General Assembly (Present)'' (committeeId=641); official notices use ''HOUSE TECHNOLOGY & TELECOMMUNICATIONS COMMITTEE'' (chair Cyndie Romer). Most recent meeting known: 2025-03-11 11:00 AM, House Majority Caucus Room (notice committeeMeetingId=33516) — no 2026 meetings found in official sources; no stale flag (newest after 2025-01-01). Its minutes note ''This committee meeting has been recorded and may be accessed via legis.delaware.gov'', but the recording URL is not exposed in text mode. Impostor exclusion: Senate Banking, Business, Insurance & Technology excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=641
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail?committeeId=642
+    schedule: https://legis.delaware.gov/WatchAndListen/all-meeting-recording-archives
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260617/242/6401
+      captions: captions on the video
+      access: open
+    note: 'VERIFIED 2026-10-18: event page title ''Delaware General Assembly - House Transportation Committee Meeting'' (Harmony event Id 6401, HTTP 200). Name verified current: ''House Transportation | 153rd General Assembly (Present)'' (committeeId=642). Most recent meeting known: 2026-06-17 10:00 AM, House Majority Caucus Room — Harmony event 6401; also 2026-05-20. Per-meeting archive URLs behind the JS grid, not extractable via text fetch. Impostor exclusion: Senate Environment, Energy & Transportation excluded (different chamber).'
+    source: https://legis.delaware.gov/CommitteeDetail?committeeId=642
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/643
+    schedule: https://legis.delaware.gov/CommitteeMeetings/House
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260610/222/6358
+      captions: captions on the video
+      access: open
+    note: 'Official name ''House Veterans Affairs'' verified on legis.delaware.gov/CommitteeDetail/643 and in the legislature''s own Harmony taxonomy (cat 243). Event page title: ''Delaware General Assembly - House Veterans Affairs Committee Meeting''; verified 2026-10-18 it carries a playable archive HLS stream with captions enabled (sg004-live.sliq.net 200). HTTPS host blocks non-browser TLS handshakes; the legislature''s Watch & Listen page officially redirects to the HTTPS Harmony URL, so a normal browser opens the HTTPS variant fine.'
+    source: https://legis.delaware.gov/CommitteeDetail/643
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legis.delaware.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legis.delaware.gov/
+  schedule: https://legis.delaware.gov/json/MeetingNoticeController/GenerateCommitteeAgendaPdf?committeeMeetingId=33750&chamberId=3&fileName=JointFinanceCommitteeMeeting
+  bills_listed: 'no'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://legis.delaware.gov/WatchAndListen
+    example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/267/5760
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Open Watch & Listen (https://legis.delaware.gov/WatchAndListen) and use Filter to choose the General Assembly (e.g., 153rd), Joint, Committee; each listed meeting links its recording. Examples: (1) the Watch & Listen page filtered to 153rd General Assembly > Joint > Committee lists Joint Finance Committee meetings (per the site''s own user guide); (2) the JFC meeting notice for 2026-02-10 (https://legis.delaware.gov/json/MeetingNoticeController/GenerateCommitteeAgendaPdf?committeeMeetingId=33750&chamberId=3&fileName=JointFinanceCommitteeMeeting) states all hearings are livestreamed at legis.delaware.gov/WatchAndListen.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://legis.delaware.gov/WatchAndListen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: JFC hearing is 2026-02-19 (FY2027 budget hearings, Judicial-budget day, 6h45m). Searchable caption transcript; no recording download. Found via the official Harmony archive filter 153rd GA > Joint > Committee > Joint Finance. on Watch & Listen filter 153rd GA > Joint > Committee, extract one recent JFC hearing recording URL + date (for M/N/O); JFC held FY2027 budget hearings 2026-02-04 through 2026-02-19 (e.g., 2026-02-10, 2026-02-12, 2026-02-17, 2026-02-19). Floor columns not applicable. JFC agendas list agencies, not bill numbers (J=no).'
+  committees:
+  - name: Capital Improvement
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/Committee/CapitalImprovement
+    schedule: https://legis.delaware.gov/Committee/CapitalImprovement
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260624/266/6499
+      captions: captions on the video
+      access: open
+    note: 'G=renamed: official page heading is ''Capital Improvement (Bond) Committee'' (''The Joint Committee on Capital Improvement (Bond Committee) is responsible for writing the annual Bond Bill''); Sept 2026 list shortens to ''Capital Improvement''. Newest archived hearing: 2026-06-24 ''Joint Capital Improvement Committee Meeting'', Joint Finance Hearing Room Backup (Harmony event 6499, category 266). Event page 200-verified: playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/Committee/CapitalImprovement
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/Committee/JointFinance
+    schedule: https://legis.delaware.gov/Committee/JointFinance
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260625/267/6454
+      captions: captions on the video
+      access: open
+    note: 'G=renamed: official name is ''Joint Finance Committee (JFC)'' (Sept 2026 list shortens to ''Finance''). Newest archived hearing: 2026-06-25 ''Joint Finance Committee Meeting'', JFC Hearing Room (Harmony event 6454, category 267). Event page 200-verified: playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page. JFC meets year-round on the budget; agendas list agencies not bills.'
+    source: https://legis.delaware.gov/Committee/JointFinance
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/Committee/LegislativeCouncil
+    schedule: https://legis.delaware.gov/Committee/LegislativeCouncil
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260929/268/6720
+      captions: captions on the video
+      access: open
+    note: 'Official page is ''Legislative Council'' (Sept 2026 list matches), current. Newest archived hearing: 2026-09-29 ''Joint Legislative Council Committee Meeting'', Joint Finance Hearing Room Backup (Harmony event 6720, category 268). Event page 200-verified: committee-named title, playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/Committee/LegislativeCouncil
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight and Sunset
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/Committee/Sunset
+    schedule: https://legis.delaware.gov/Committee/Sunset
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260528/269/5837
+      captions: captions on the video
+      access: open
+    note: 'G=renamed: ''Name Update: As of May 2026, the Joint Legislative Oversight and Sunset Committee, sometimes referred to as the Sunset Committee, is now the Joint Legislative Oversight Committee (JLOC)'' (official /Committee/Sunset page). Newest archived hearing: 2026-05-28 ''Joint Legislative Oversight and Sunset Committee Meeting'' (titled under the pre-May-2026 name), Senate Hearing Room (Harmony event 5837, category 269). Event page 200-verified: playable HLS VOD stream, caption UI present. No JLOC-named archive category yet. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/Committee/Sunset
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legis.delaware.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legis.delaware.gov/
+  schedule: https://legis.delaware.gov/MeetingNotice/33816
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://legis.delaware.gov/WatchAndListen
+    example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV2/20261017/246/5936
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://legis.delaware.gov/WatchAndListen
+    example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/245/6801
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open Watch & Listen (https://legis.delaware.gov/WatchAndListen) and use Filter to choose the General Assembly (e.g., 153rd), chamber (House/Senate/Joint) and Committee/Chamber; each listed meeting links its recording. Examples: (1) the Watch & Listen page filtered to 153rd General Assembly > Joint > Committee lists Joint Finance Committee meetings (per the site''s own user guide); (2) a committee meeting notice such as https://legis.delaware.gov/MeetingNotice/33816 (Senate Judiciary, 2026-03-11, agenda item SB 232) states recordings are posted under Meetings & Archives > Committee Meetings: Recordings.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2022-01-01'
+  live: https://legis.delaware.gov/WatchAndListen
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee hearing is Senate Judiciary 2026-03-11 (agenda SB 232, matches official meeting notice); floor session is Senate Special Session 2, 3rd Legislative Day 2026-10-01 (executive nominations). Closed captions offered; no recording download. Found via the official Harmony archive filter 153rd GA > Senate. open https://legis.delaware.gov/WatchAndListen, filter 153rd General Assembly > Senate > Committee (or Chamber), extract one recent Senate committee hearing''s playable recording URL + committee + date (for M/N/O) and one recent Senate chamber session recording URL + date (for R/S); confirm captions/transcript (X) and download option (Y). The Watch & Listen page renders via JS -- text fetch shows no recording links. Senate Judiciary met 2026-03-11 (notice https://legis.delaware.gov/MeetingNotice/33816, agenda SB 232) -- a likely recent recording. Z=2022-01-01: per the GA''s FOIA page, archived committee recordings posted beginning January 2022.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/Committees/Senate
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260720/247/6697
+      captions: captions on the video
+      access: open
+    note: 'Newest archived recording 2026-07-20 is a ~2-min fragment (CC enabled); most recent full meeting 2026-05-20. Single-event PowerBrowserV3 page titles it ''Delaware General Assembly - GA 153 Senate Agriculture Committee''. Note: host serves HTTP only - HTTPS returns empty reply.'
+    source: https://legis.delaware.gov/Committees/Senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment, Energy and Transportation
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/Committees/Senate
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260721/253/6689
+      captions: captions on the video
+      access: open
+    note: 'Newest archived recording 2026-07-21 is a ~2.5-min fragment (CC enabled); most recent full meeting 2026-06-23. Single-event PowerBrowserV3 page titles it ''Delaware General Assembly - GA 153 Senate Environment-Energy-Transportation Cm''. Note: host serves HTTP only - HTTPS returns empty reply.'
+    source: https://legis.delaware.gov/Committees/Senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking, Business, Insurance and Technology
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/649
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260728/246/6698
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Banking, Business, Insurance & Technology'' verified on legis.delaware.gov/CommitteeDetail/649 and in the legislature''s own Harmony taxonomy (cat 248). Event page title: ''Delaware General Assembly - GA 153 Senate Banking-Business-Insurance-Tech Comm''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/649
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Improvement
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/650
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists ('Senate Capital Improvement', CommitteeDetail/650) but has zero events in the legislature's Watch & Listen/Harmony Senate-committee archive (cat 249 empty; full Senate committee root scan found no Capital Improvement hearings). Recorded capital-project hearings are posted under the separate JOINT Capital Improvement committee (Harmony cat 266), a different body - excluded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legis.delaware.gov/CommitteeDetail/650
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Public Safety
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/651
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260722/246/6692
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Corrections & Public Safety'' verified on legis.delaware.gov/CommitteeDetail/651 and in the legislature''s own Harmony taxonomy (cat 250). Event page title: ''Delaware General Assembly - GA 153 Senate Corrections-Public Safety Committee''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/651
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/646
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260806/246/6726
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Education'' verified on legis.delaware.gov/CommitteeDetail/646 and in the legislature''s own Harmony taxonomy (cat 251). Event page title: ''Delaware General Assembly - GA 153 Senate Education Committee''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/646
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections and Government Affairs
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/653
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260731/246/6691
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Elections & Government Affairs'' verified on legis.delaware.gov/CommitteeDetail/653 and in the legislature''s own Harmony taxonomy (cat 252). Event page title: ''Delaware General Assembly - GA 153 Senate Elections-Gov. Affairs Committee''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/653
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/644
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260929/246/6792
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Executive'' verified on legis.delaware.gov/CommitteeDetail/644 and in the legislature''s own Harmony taxonomy (cat 254). Event page title: ''Delaware General Assembly - Senate Executive Committee Meeting''; playable archive HLS stream (IsLive false, 3h26m) with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/644
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/647
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists ('Senate Finance', CommitteeDetail/647) but has zero events in the legislature's Watch & Listen/Harmony Senate-committee archive (cat 255 empty; full Senate committee root scan found no Senate Finance hearings). Budget hearings are posted under the separate JOINT Finance committee (Harmony cat 267), a different body - excluded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legis.delaware.gov/CommitteeDetail/647
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Social Services
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/654
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260807/246/6727
+      captions: captions on the video
+      access: open
+    note: 'Official name ''Senate Health & Social Services'' verified on legis.delaware.gov/CommitteeDetail/654 and in the legislature''s own Harmony taxonomy (cat 256). Event page title: ''Delaware General Assembly - GA 153 Senate Health-Social Services Committee''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/654
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/CommitteeDetail/659
+    schedule: https://legis.delaware.gov/CommitteeMeetings/Senate
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260811/246/6725
+      captions: captions on the video
+      access: open
+    note: 'Official name on legis.delaware.gov/CommitteeDetail/659 and in the legislature''s own Harmony taxonomy (cat 257) is ''Senate Housing & Land Use'' (Sept 2026 list shortens to ''Housing''). Event page title: ''Delaware General Assembly - GA 153 Senate Housing Committee''; playable archive HLS stream with captions enabled, verified 2026-10-18. HTTPS note as row 2310.'
+    source: https://legis.delaware.gov/CommitteeDetail/659
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/655
+    schedule: https://legis.delaware.gov/CommitteeDetail/655
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260731/258/6694
+      captions: captions on the video
+      access: open
+    note: 'Official 153rd GA page is ''Senate Judiciary'' (CommitteeDetail/655), current. Newest archived hearing: 2026-07-31 ''GA 153 Senate Judiciary Committee'', S165 (Harmony event 6694, category 258). Event page 200-verified: title names the DE committee, playable HLS VOD stream on sg004-live.sliq.net (playlist.m3u8 HEAD 200), caption UI present. Shared chamber archive (tenant 00329, listed via Watch & Listen); no per-committee video page. CommitteeDetail page carries the Upcoming/Past Meetings tables (schedule).'
+    source: https://legis.delaware.gov/CommitteeDetail/655
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/656
+    schedule: https://legis.delaware.gov/CommitteeDetail/656
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260827/259/6728
+      captions: captions on the video
+      access: open
+    note: 'Official 153rd GA page is ''Senate Labor'' (CommitteeDetail/656), current. Newest archived hearing: 2026-08-27 ''GA 153 Senate Labor Committee'', S165 (Harmony event 6728, category 259). Event page 200-verified: committee-named title, playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/CommitteeDetail/656
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight and Sunset
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/CommitteeDetail/648
+    schedule: https://legis.delaware.gov/CommitteeDetail/648
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260720/260/6695
+      captions: captions on the video
+      access: open
+    note: 'G=renamed: official 153rd GA name is ''Senate Legislative Oversight & Sunset'' (CommitteeDetail/648); Sept 2026 list uses ''and'' instead of ''&''. Newest archived hearing: 2026-07-20 ''GA 153 Senate Leg. Oversight-Sunset Committee'', S165 (Harmony event 6695, category 260). Event page 200-verified: playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/CommitteeDetail/648
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Ethics
+    still_meets: renamed (new name in Notes)
+    url: https://legis.delaware.gov/CommitteeDetail/657
+    schedule: https://legis.delaware.gov/CommitteeDetail/657
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'G=renamed: official 153rd GA name is ''Senate Rules & Ethics'' (CommitteeDetail/657); Sept 2026 list uses ''and'' instead of ''&''. Zero events in the chamber''s Harmony archive under both the 153rd GA category (261) and the 152nd GA category (116) via the unauthenticated GetListViewData API — the committee posts no hearing video. CommitteeDetail/657 page exists with meeting tables.'
+    source: https://legis.delaware.gov/CommitteeDetail/657
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Property Reassessment
+    still_meets: merged or gone
+    url: https://legis.delaware.gov/CommitteeDetail/663
+    schedule: https://legis.delaware.gov/CommitteeDetail/663
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20251215/371/5678
+      captions: captions on the video
+      access: open
+    note: 'G=merged or gone: official 153rd GA page is ''Senate Special Property Reassessment (DISBANDED)'' (CommitteeDetail/663). Newest recording naming the committee: the joint 2025-12-15 ''Senate Special Property Reassessment & House Special Property Reassessment Joint Committee Meeting'', Senate Chamber (Harmony event 5678, archive category ''Special Committee on Property Reassessment'' 371). Event page 200-verified: committee-named title, playable HLS VOD stream, caption UI present. No standalone Senate-committee meetings in the archive. Not an impostor: the title names this DE committee''s joint meeting with the House counterpart.'
+    source: https://legis.delaware.gov/CommitteeDetail/663
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs
+    still_meets: 'yes'
+    url: https://legis.delaware.gov/CommitteeDetail/658
+    schedule: https://legis.delaware.gov/CommitteeDetail/658
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00329/Harmony/en/PowerBrowser/PowerBrowserV3/20260929/263/6791
+      captions: captions on the video
+      access: open
+    note: 'Official 153rd GA page is ''Senate Veterans Affairs'' (CommitteeDetail/658), current. Newest archived hearing: 2026-09-29 ''Senate Veterans Affairs Committee Meeting'', Senate Hearing Room (Harmony event 6791, category 263). Event page 200-verified: committee-named title, playable HLS VOD stream, caption UI present. Shared chamber archive (tenant 00329); no per-committee video page.'
+    source: https://legis.delaware.gov/CommitteeDetail/658
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legis.delaware.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Delaware Public Service Commission (PSC)
+  kind: utility commission
+  url: https://depsc.delaware.gov/
+  holds_meetings: 'yes'
+  calendar: https://depsc.delaware.gov/commission-meetings/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@stateofdelaware-publicserv8477
+    example: https://www.youtube.com/watch?v=YNN7tWtH1_U
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@stateofdelaware-publicserv8477
+    example: https://www.youtube.com/watch?v=IwMYIaLCNK8
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@stateofdelaware-publicserv8477
+  feed: https://www.youtube.com/feeds/videos.xml?playlist_id=PL-RUJu9rE90r-p-F763FMluwxWeDX4Iff
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2020-12-02'
+  access: open
+  note: 'Commission meetings (1st and 3rd Wednesdays) and public comment sessions are posted on the PSC''s own YouTube channel - authorship verified via oEmbed as ''State of Delaware - Public Service Commission''. Caution: web searches surface identically titled ''Commission Meeting'' videos from other bodies (e.g., City of Richmond KY) - the PSC''s own channel/playlist is the reliable source. Archived proceedings not on YouTube are available by email request to the Commission Secretary. No dedicated live-stream page found; recent public comment sessions (e.g., Oct 20/21, 2026 sessions on Docket 25-1555) offer virtual-access options per meeting.'
+  source: https://depsc.delaware.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Delaware General Assembly RSS feeds (legis.delaware.gov/RssFeed)
+  kind: official feed
+  carries: 'Eight RSS feeds: introduced, in committee, out of committee, in lieu, stricken, House passed, Senate passed, governor signed. Each item carries the bill number, title, synopsis and a BillDetail?legislationId= link. The feed is large (299 KB) and slow (about a minute).'
+  url: https://legis.delaware.gov/RssFeed
+  example: https://legis.delaware.gov/RSSFeeds/IntroducedLegislation
+  kept_up: Feed pubDate 2026-10-05. The site also has internal POST JSON calls under /json/ that the Open States scraper reaches only through a proxy.
+  note: 2026-10-14 GET /RssFeed 200 HTML listing the feeds; GET /RSSFeeds/IntroducedLegislation timed out at 30 seconds twice and returned 200 XML (299 KB) at 90 seconds.
+  source: https://legis.delaware.gov/RssFeed
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Delaware Administrative Code (Registrar of Regulations), Angular application
+  kind: none found (official web pages only)
+  carries: Title index pages load through scripts; no download list, API or feed found in the page.
+  url: https://regulations.delaware.gov/AdminCode/
+  example: https://regulations.delaware.gov/AdminCode/title26/index.shtml
+  kept_up: Index page Last-Modified 2026-09-29.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 4065 bytes, Last-Modified Tue, 29 Sep 2026 13:40:13 GMT)
+  source: https://regulations.delaware.gov/AdminCode/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Delaware Public Meeting Calendar API (carries regulation hearings) and Register of Regulations site
+  kind: undocumented JSON on an official site
+  carries: JSON of every agency's meetings for a week (title, purpose, building, agency); DNREC and PSC regulation hearings carry docket numbers. The Register of Regulations site (regulations.delaware.gov) loaded for Python today (65 KB) but the reader notes say it refuses scripts on deeper pages.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: publicmeetings.delaware.gov: robots.txt allows this path; api.publicmeetings.delaware.gov: robots.txt disallows this path for all agents.'
+  url: https://publicmeetings.delaware.gov/
+  example: https://api.publicmeetings.delaware.gov/api/public/MeetingsByWeek/?week=2026-10-12&AgencyID=
+  kept_up: Returned the week of 12 Oct 2026
+  note: 2026-10-14 plain Python GET https://publicmeetings.delaware.gov/ returned 200 (3237 bytes). GET of MeetingsByWeek returned 200 application/json, 102 KB.
+  source: https://publicmeetings.delaware.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: 'Delaware Code Online: one authenticated PDF per title (and HTML per section)'
+  kind: official bulk download
+  carries: Each title is a single PDF (Title 26 Public Utilities is 552 KB); the index page lists every title with its PDF.
+  url: https://delcode.delaware.gov/
+  example: https://delcode.delaware.gov/title26/title26.pdf
+  kept_up: Title 26 PDF Last-Modified 2026-10-06; index page the same day.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 551950 bytes, Last-Modified Tue, 06 Oct 2026 15:53:59 GMT)
+  source: https://delcode.delaware.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Delaware PSC DelaFile, plus the PSC's WordPress media list
+  kind: undocumented JSON on an official site
+  carries: 'DelaFile is ASP.NET: the reader submits the page''s own form and uses its JSON page method. Separately, the PSC website is WordPress and its REST media list returns every uploaded PDF with a timestamp; many are named by docket number and date (for example 26-0391-Oct-14-2026.pdf). A PSC training deck mentions a ''DelaFile subscription process'' but no current public instructions were found.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: delafile.delaware.gov: robots.txt disallows this path for all agents; depsc.delaware.gov: robots.txt allows this path.'
+  url: https://delafile.delaware.gov/AdvancedSearch/AdvancedSearchDocket.aspx
+  example: https://depsc.delaware.gov/wp-json/wp/v2/media?per_page=3&_fields=id
+  kept_up: Media list showed uploads from 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://delafile.delaware.gov/AdvancedSearch/AdvancedSearchDocket.aspx returned 200 (224879 bytes). GET of the media list returned 200 JSON with files uploaded 14 Oct 2026.
+  source: https://delafile.delaware.gov/AdvancedSearch/AdvancedSearchDocket.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

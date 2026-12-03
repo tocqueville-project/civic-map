@@ -1,0 +1,796 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-az
+name: Arizona
+kind: state
+state: AZ
+census:
+  geoid: '04'
+law:
+- what: statutes
+  name: Arizona Revised Statutes
+  url: https://www.azleg.gov/arstitle/
+  contents: https://www.azleg.gov/arstitle/
+  unit: section (one page per section)
+  link_pattern: https://www.azleg.gov/ars/{TITLE}/{SECTION}.htm — TITLE = 1–49; SECTION = section number zero-padded with -NN suffixes where applicable (e.g. 01164-03). Also works via the viewdocument wrapper.
+  example: https://www.azleg.gov/viewdocument/?docName=https%3A%2F%2Fwww.azleg.gov%2Fars%2F43%2F01164-03.htm
+  pages: ~49 titles
+  format: HTML
+  current_through: 57th Legislature, 2nd Regular Session; next update after the 58th Legislature, 1st Regular Session (convenes Jan 2027)
+  bulk:
+    status: none found
+    format: No bulk format; HTML/Word one page per section; current through 57th Legislature, 2nd Regular Session (no YYYY-MM-DD vintage date shown)
+  terms:
+    text: https://apps.azsos.gov/public_services/CodeTOC.htm -- 'Administrative Code Chapters are posted as a public courtesy online, and are for private use only. Those who wish to use the contents for resale or profit should contact the Office about Commercial Use fees. For information on commercial use fees review A.R.S. 39-121.03 and 1 A.A.C. 1, R1-1-113.' No separate terms-of-use or copyright page found on azleg.gov.
+    url: https://apps.azsos.gov/public_services/CodeTOC.htm
+  crawl_delay: 'Crawl-delay: 120 (applies to all user agents on azleg.gov)'
+  note: 'Site disclaimer: ''The official version of the Arizona Revised Statutes is published by Thomson Reuters'' (commercial as official publisher); the online version is maintained for legislative drafting and is effective Jan 1 of the year following the session.'
+  source: https://www.azleg.gov/arstitle/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-az/ars
+    sections: 24987
+    current_to: Volunteer mirror of azleg.gov as read 14 Sep 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Arizona Administrative Code
+  publisher: Arizona Secretary of State
+  url: https://apps.azsos.gov/public_services/Title_00/Title_Index.htm
+  contents: https://azsos.gov/rules/arizona-administrative-code
+  unit: chapter as one PDF (largest unit holding full text; SOS states 'The Office publishes by Chapter, not by individual rule Section')
+  link_pattern: https://apps.azsos.gov/public_services/Title_{TITLE}/{TITLE}-{CHAPTER}.pdf (e.g. Title_14/14-02.pdf) — confirmed via verbatim URLs on official site
+  example: http://apps.azsos.gov/public_services/Title_14/14-02.pdf
+  pages: '~20 titles (per SOS order form: ''appearing within 20 Titles'')'
+  format: PDF
+  current_through: quarterly supplements; latest seen Supp. 26-2 (rules filed 2026-04-01–2026-06-30)
+  bulk:
+    status: none found
+    format: No whole-code bulk format; PDF per chapter (digitally certified), plus RTF per chapter; current quarter Supp. 26-2 (April-June 2026); no vintage date on a bulk file shown
+  terms:
+    text: https://apps.azsos.gov/public_services/CodeTOC.htm -- 'Administrative Code Chapters are posted as a public courtesy online, and are for private use only. Those who wish to use the contents for resale or profit should contact the Office about Commercial Use fees. For information on commercial use fees review A.R.S. 39-121.03 and 1 A.A.C. 1, R1-1-113.' No separate terms-of-use or copyright page found on azleg.gov.
+    url: https://apps.azsos.gov/public_services/CodeTOC.htm
+  crawl_delay: none (azsos.gov/robots.txt has no Crawl-delay; only disallows /core/, /profiles/, admin paths)
+  note: Chapters digitally authenticated since Supp. 18-2 (certificate ID). Given TOC 404s — corrected to the azsos.gov landing page plus the chapter-PDF pattern.
+  source: https://apps.azsos.gov/public_services/Title_00/Title_Index.htm
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-az/aac
+    sections: 19285
+    current_to: Secretary of State's chapter PDFs as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Arizona
+  url: https://www.azleg.gov/const/arizona_constitution.pdf
+  source: https://www.azleg.gov/const/arizona_constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-az/const
+    sections: 296
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Arizona Administrative Register (Secretary of State weekly PDF)
+  url: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  example: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  source: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.azleg.gov/
+  schedule: https://www.azleg.gov/standing-committees
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.azleg.gov/archivedmeetings/
+    example: https://www.azleg.gov/videoplayer/?eventID=2026061025
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.azleg.gov/archivedmeetings/
+    example: https://www.azleg.gov/videoplayer/?eventID=2026061023
+    status: found
+  organized: one recording per hearing
+  find_one: 'On azleg.gov/archivedmeetings, meetings are listed by date (newest first), one row per meeting with Video and Download; filter by category/date range and click Video. Videoplayer URLs follow https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=<id>; eventIDs are printed in official committee minutes. Examples: eventID=2026031038 (Senate Appropriations, Transportation and Technology, 2026-03-10); eventID=2026081000 (Legislative Council, 2026-08-18).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2021-04-20'
+  live: https://www.azleg.gov/liveproceedings/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: videoplayer eventIDs pulled from azleg.gov/archivedmeetings Video buttons and title/date/duration confirmed on each videoplayer page. pull the videoplayer eventIDs from the Video buttons at https://www.azleg.gov/archivedmeetings/ (eventIDs are JS-bound; the Video/Download links do not render in text view). M is the archive listing as placeholder - target video is the 06/12/2026 House Rules hearing. R is the archive listing as placeholder - target is the 06/12/2026 House Floor Session (10h47m). K/P: Arizona Capitol Television (ACTV), housed in the Legislative Broadcast Center, an office of the Arizona State Legislature (also on Cox/Xfinity/Roku channel 123). V: azleg.gov/actv pages embed individual YouTube videos but link no YouTube channel - none found. Z: 2021-04-20 is the oldest eventID seen (2021041051, cited in a third-party article); the archive''s full depth is not determinable in text view; A.R.S. 41-1106 requires 3-year retention of committee/floor records. Y: the archive listing shows a Download column per meeting.'
+  committees:
+  - name: Land, Agriculture and Rural Affairs
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031103
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons (category/date filters available on-page). Committee posts no separate page; agendas via azleg.gov/standing-committees (click committee name to filter). This meeting''s official agenda (https://www.azleg.gov/agendas/0323012187130.pdf) is titled ''COMMITTEE ON LAND, AGRICULTURE & RURAL AFFAIRS'', dated Monday March 23, 2026, HHR 3, and prints the videoplayer livestream link with eventID. Most recent 2026 meeting per agenda listing.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources, Energy and Water
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031074
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons. Committee posts no separate page; agendas via azleg.gov/standing-committees. Official agenda (https://www.azleg.gov/agendas/0317012176130.pdf) titled ''COMMITTEE ON NATURAL RESOURCES, ENERGY & WATER'', Tuesday March 17, 2026, HHR 3, prints the videoplayer livestream link with eventID. Most recent 2026 meeting per agenda listing.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031156
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons. Committee posts no separate page; agendas via azleg.gov/standing-committees. Official agenda (https://www.azleg.gov/agendas/0331012139130.pdf) titled ''COMMITTEE ON APPROPRIATIONS'', special meeting Tuesday March 31, 2026, HHR 1, prints the videoplayer livestream link with eventID. Note: the committee also met jointly with the Senate Appropriations, Transportation and Technology Committee on 2026-04-28 (minutes: azleg.gov/legtext/57leg/2R/comm_min/Senate/04282026 JOINT SENATE ATT AND HOUSE APPROP.pdf).'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Artificial Intelligence and Innovation
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031093
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons. Committee posts no separate page; agendas via azleg.gov/standing-committees. Official agenda (https://www.azleg.gov/agendas/0319012280130.pdf) titled ''COMMITTEE ON ARTIFICIAL INTELLIGENCE & INNOVATION'', Thursday March 19, 2026, HHR 3, prints the videoplayer livestream link with eventID. Most recent 2026 meeting per agenda listing (the 03-12-2026 meeting was cancelled).'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031077
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons. Committee posts no separate page; agendas via azleg.gov/standing-committees. Official agenda (https://www.azleg.gov/agendas/0317012169130.pdf) titled ''COMMITTEE ON COMMERCE'', Tuesday March 17, 2026, HHR 5, prints the videoplayer livestream link with eventID. Most recent 2026 meeting per agenda listing.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031068
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists one row per meeting with Video and Download buttons. Committee posts no separate page; agendas via azleg.gov/standing-committees. Official agenda (https://www.azleg.gov/agendas/0317012170130.pdf) titled ''COMMITTEE ON EDUCATION'', Tuesday March 17, 2026, HHR 1, prints the videoplayer livestream link with eventID. Most recent 2026 meeting per agenda listing.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federalism, Military Affairs and Elections
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2185
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2185
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031120
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Official name styled ''Federalism, Military Affairs & Elections'' on azleg.gov. Latest 2026 meeting 2026-03-25; eventID from that meeting''s official House agenda, which names the AZ House and the committee. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2185
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2171
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2171
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031137
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-03-26; eventID from that meeting''s official House agenda, which names the AZ House and the Committee on Government. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2171
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2172
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2172
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031104
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Official name styled ''Health & Human Services'' on azleg.gov (House committee; the Senate''s is ''Health and Human Services''). Latest 2026 meeting 2026-03-23; eventID from that meeting''s official House agenda, which names the AZ House and the committee. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2172
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: International Trade
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2186
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2186
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026021106
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-02-18 (later dates on the agenda list were NOT MEETING); eventID from that meeting''s official House agenda, which names the AZ House and the Committee on International Trade. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2186
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2173
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2173
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031127
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-03-26; eventID from that meeting''s official House agenda, which names the AZ House and the Committee on Judiciary. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2173
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Law Enforcement
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2188
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2188
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031097
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Official name styled ''Public Safety & Law Enforcement'' on azleg.gov. Latest 2026 meeting 2026-03-23; eventID from that meeting''s official House agenda, which names the AZ House and the committee. Committee page had a transient network error on text fetch; alternate official committee page: https://www.azleg.gov/alispdfs/57leg/2R/House/SummaryPSLE.pdf. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2188
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Oversight
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2237
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2237
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026021011
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-02-03 (all later agenda entries through 2026-03-24 were NOT MEETING); eventID from that meeting''s official House agenda, which names the AZ House and the Committee on Regulatory Oversight. Committee page had a transient network error on text fetch. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2237
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2179
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2179
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026061025
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-06-12 (10:15 A.M., HHR 4); eventID taken from the archive''s own ''06/12/2026 - House Rules'' row Video link. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2179
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Economic Development
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2281
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2281
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031138
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Latest 2026 meeting 2026-03-26 (9:00 A.M., HHR 4); eventID from that meeting''s official House agenda, which names the AZ House and the Committee on Rural Economic Development. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2281
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science and Technology
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2189
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2189
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031117
+      captions: could not tell
+      access: open
+    note: 'State public-affairs TV channel: Arizona Capitol Television (ACTV); hearings sit in the chamber archive at azleg.gov/archivedmeetings (Invintus player, Video + Download buttons per meeting). Official name styled ''Science & Technology'' on azleg.gov. Latest 2026 meeting 2026-03-25; eventID from that meeting''s official House agenda, which names the AZ House and the committee. No committee-owned playlist.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2189
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Infrastructure
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/House/SummaryTI.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031132
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026031132 printed in the official revised agenda (https://www.azleg.gov/agendas/0325012180130.pdf) headed ''ARIZONA HOUSE OF REPRESENTATIVES ... COMMITTEE ON TRANSPORTATION & INFRASTRUCTURE'', 03/25/2026 2:00 PM HHR 3; committee actions (TI 3/25/2026 DPA) confirm the meeting happened; recording also listed at azleg.gov/archivedmeetings. Videoplayer page is JS-rendered so committee/title verified via the official agenda.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/House/SummaryTI.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/House/SummaryWM.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031131
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026031131 printed in the official revised agenda (https://www.azleg.gov/agendas/0325012181130.pdf) headed ''ARIZONA HOUSE OF REPRESENTATIVES ... COMMITTEE ON WAYS & MEANS'', 03/25/2026 10:00 AM HHR 3; committee actions (WM 3/25/2026 DP) confirm the meeting happened; recording also listed at azleg.gov/archivedmeetings. Videoplayer page is JS-rendered so committee/title verified via the official agenda.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/House/SummaryWM.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.azleg.gov/archivedmeetings/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.azleg.gov/
+  schedule: https://www.azleg.gov/interim-committee-minutes/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.azleg.gov/archivedmeetings/
+    example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026081000
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Interim/joint committee meetings are archived alongside standing committees at azleg.gov/archivedmeetings (one row per meeting with Video/Download); interim minutes are indexed at azleg.gov/interim-committee-minutes. Videoplayer URLs follow https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=<id>, with eventIDs printed in official minutes - e.g., eventID=2026081000 (Legislative Council, 2026-08-18).
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2021-04-20'
+  live: https://www.azleg.gov/liveproceedings/
+  access: open
+  note: 'M is a joint House+Senate committee (Legislative Council) interim meeting; eventID verified in the official minutes (see AC). Recent interim videos also listed at archivedmeetings (e.g., 10/01/2026 Substance Use Disorder Treatment Standards study committee; 09/29/2026 Joint Legislative Ad Hoc Committee on State Land Oversight). K: Arizona Capitol Television (ACTV). Z: 2021-04-20 oldest eventID seen; caveat as in row 8.'
+  committees:
+  - name: Budget Legislative
+    still_meets: 'yes'
+    url: https://www.azjlbc.gov/
+    schedule: https://www.azjlbc.gov/jlbc-meetings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.azjlbc.gov/jlbc-meetings/
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026091003
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). Committee's own archive at azjlbc.gov/jlbc-meetings/ lists the 09/30/2026 meeting under 'Joint Legislative Budget Committee (JLBC)' with a Video link resolving to eventID 2026091003; also listed at azleg.gov/archivedmeetings (1h24m). Met 1:30 PM, Senate Hearing Room 109 (Senate Appropriations, Room 109).
+    source: https://www.azjlbc.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Review
+    still_meets: 'yes'
+    url: https://www.azjlbc.gov/
+    schedule: https://www.azjlbc.gov/jlbc-meetings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.azjlbc.gov/jlbc-meetings/
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026051012
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). Committee's own archive at azjlbc.gov/jlbc-meetings/ lists the 05/06/2026 meeting under 'Joint Committee on Capital Review (JCCR)' with a Video link to eventID 2026051012; also listed at azleg.gov/archivedmeetings (8 min). Met 10:35 AM, Senate Hearing Room 109. (Videoplayer page text fetch hit a transient network error on 2026-10-17; the URL is the official link target from azjlbc.gov.)
+    source: https://www.azjlbc.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Department of Economic Security Block Grants Legislative
+    still_meets: 'yes'
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committees
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: none found (verified negative) — the 2026-05-14 date on the interim-committees table is an "Updated Date", not a meeting date; the linked Minutes page lists minutes only through 2020-09-23 and Agendas only through 2023-10-02 (cancelled); the all-interim-agendas 2026 listing and archivedmeetings 2026 have no DES Block Grants entry. open https://www.azleg.gov/interim-committees , click the Minutes link for ''Joint Legislative Committee on DES Block Grants'' (2026-05-14); check whether the minutes print a videoplayer eventID (pattern https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=...). If found, use as L with M=2026-05-14. Official name: Joint Legislative Committee on DES Block Grants (purpose: legislative hearings on Community Services Block Grants; federally required to meet at least every three years; members incl. Rep. Montenegro and Sen. Shope as co-chairs per azleg.gov icommittee sheet). Listed on azleg.gov/interim-committees with 2026-05-14 Agendas/Minutes, but no video found in azleg.gov/archivedmeetings listings and no eventID located via text. Arizona Capitol Television (ACTV) is the chamber''s video system. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Authorization
+    still_meets: 'yes'
+    url: https://aset.az.gov/governance/information-technology-authorization-committee-itac
+    schedule: https://aset.az.gov/itac-meetings
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Information Technology Authorization Committee (ITAC), established A.R.S. 18-121, chaired by the ADOA director; approves/rejects IT projects over $1M. Meets virtually at the Arizona Department of Administration (next session 10/21/2026 per aset.az.gov; tracked on azleg.gov interim-committees with 2026-06-29). Meeting notices/agendas only on aset.az.gov and publicmeetings.az.gov; no video archive found on either (checked 2026-10-17), no YouTube channel found. Arizona Capitol Television (ACTV) is the chamber's video system for legislative meetings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://aset.az.gov/governance/information-technology-authorization-committee-itac
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit
+    still_meets: 'yes'
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committee-minutes/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026091000
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). eventID 2026091000 printed in the official Joint Legislative Audit Committee minutes for 09/21/2026 (9:00 AM, HHR 1, Chair Rep. Matt Gress); meeting archived at azleg.gov/archivedmeetings (5h36m).
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026081000
+      captions: could not tell
+      access: open
+    note: 'Arizona Capitol Television (ACTV) system; azleg.gov/archivedmeetings/ lists ''08/18/2026 - Legislative Council'' (17 min). Videoplayer URL with eventID 2026081000 is verbatim from the official 8/18/2026 Legislative Council minutes PDF (azleg.gov/iminute/senate/57leg/2r/08182026LegislativeCouncil.pdf: ''Members of the public may access a livestream of the meeting here''). Also met 2026-07-08 (minutes posted on interim-committee-minutes page).'
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Income Tax Credit Review
+    still_meets: renamed (new name in Notes)
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committees
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: none found (verified negative) — the 2026-06-24 date is an "Updated Date"; linked Agendas/Minutes pages list documents only through 2019-12-19; the all-interim-agendas 2026 listing and archivedmeetings 2026 have no Income Tax Credit Review entry. open https://www.azleg.gov/interim-committees and click the ''Agendas'' link for ''Joint Legislative Income Tax Credit Review Committee'' (2026-06-24) to open its agenda PDF; extract the videoplayer eventID URL (pattern https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=NNNNNNNNNN). Official name per A.R.S. 43-221 is ''Joint Legislative Income Tax Credit Review Committee'' (task list omits ''Joint''). Statute requires the committee to meet at least annually; interim-committees page shows latest meeting 2026-06-24 with Agendas and Minutes. No 2026-06-24 video appears in the azleg.gov/archivedmeetings/ video archive (2026 list checked; no entry between 07/08 and 06/13 rows).'
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight Committee on the Department of Child Safety
+    still_meets: 'yes'
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026041003
+      captions: could not tell
+      access: open
+    note: 'Videoplayer URL with eventID 2026041003 is verbatim from the official 4/6/2026 interim meeting notice/agenda PDF (azleg.gov/iagenda/Senate/04062026jointlegislativeoversightcommitteedepartmentchildsafety.1.2r.pdf: ''Members of the public may access a livestream of the meeting here''); minutes for 04-06-2026 posted on the interim-committee-minutes page. Interim-committees page lists a later meeting 2026-09-03 (Agendas | Minutes), but no 09/03/2026 video for this committee appears in the azleg.gov/archivedmeetings/ video archive. Video produced by Arizona Capitol Television (ACTV), the state public-affairs TV channel linked from azleg.gov.'
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Water
+    still_meets: renamed (new name in Notes)
+    url: https://www.azleg.gov/interim-committees
+    schedule: https://www.azleg.gov/interim-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer?clientID=6361162879&eventID=2022121013
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: none found for any 2026 meeting (verified negative) — the 2026-09-02 date is an "Updated Date"; the View links point only to 2022-12-20 agenda/minutes PDFs; the all-interim-agendas 2026 listing and archivedmeetings 2026 have no Water Committee entry. Newest recording found is the 2022-12-20 meeting (eventID printed in its agenda PDF, used here) — stopped posting video after 2022-12-20. open https://www.azleg.gov/interim-committees and click the ''View'' (agenda) link for ''Joint Legislative Water Committee'' (2026-09-02) to open its agenda PDF; extract the videoplayer eventID URL (pattern https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=NNNNNNNNNN). Official name per A.R.S. 49-1215 is ''Joint Legislative Water Committee'' (task list shortens to ''Legislative Water''); established 2022 (SB 1740) to review Long-Term Water Augmentation Fund awards of $50,000,000+. Interim-committees page shows meeting 2026-09-02 with View (agenda) and View (minutes). No 2026-09-02 video appears in the azleg.gov/archivedmeetings/ video archive. Do not confuse with the 2023 ''Joint Legislative Ad Hoc Study Committee on Water Security''.'
+    source: https://www.azleg.gov/interim-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.azleg.gov/iminute/senate/57leg/2r/08182026LegislativeCouncil.pdf
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.azleg.gov/
+  schedule: https://www.azleg.gov/standing-committees
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.azleg.gov/archivedmeetings/
+    example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031038
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.azleg.gov/archivedmeetings/
+    example: https://www.azleg.gov/videoplayer/?eventID=2026061024
+    status: found
+  organized: one recording per hearing
+  find_one: 'On azleg.gov/archivedmeetings, meetings are listed by date (newest first), one row per meeting with Video and Download; filter by category/date range and click Video. Videoplayer URLs follow https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=<id>; eventIDs are printed in official committee minutes. Examples: eventID=2026031038 (Senate Appropriations, Transportation and Technology, 2026-03-10); eventID=2026081000 (Legislative Council, 2026-08-18).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2021-04-20'
+  live: https://www.azleg.gov/liveproceedings/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: videoplayer eventIDs pulled from azleg.gov/archivedmeetings Video buttons and title/date/duration confirmed on each videoplayer page. pull the videoplayer eventID for the 06/12/2026 Senate Floor Session (8h39m) from the Video button at https://www.azleg.gov/archivedmeetings/; R is the archive listing as placeholder. M eventID verified in the official committee minutes (see AC). K/P: Arizona Capitol Television (ACTV) - see row 8 notes. Z: 2021-04-20 oldest eventID seen; caveat as in row 8.'
+  committees:
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026051022
+      captions: could not tell
+      access: open
+    note: 'Video host: Arizona Capitol Television (ACTV). azleg.gov/archivedmeetings/ lists ''05/19/2026 - Senate Natural Resources'' with Video/Download buttons; the Video button resolves to this videoplayer URL. Official meeting notice (https://www.azleg.gov/agendas/0519012228130.pdf) titled ''COMMITTEE ON NATURAL RESOURCES'', Tuesday May 19, 2026, SHR 1, prints the same videoplayer link with eventID. Most recent 2026 meeting per agenda listing.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations, Transportation and Technology
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryATT.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026061026
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026061026 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/06122026%20ATT.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON APPROPRIATIONS, TRANSPORTATION AND TECHNOLOGY'', 06/12/2026 6:30 PM SHR 109, called to order 6:56 PM; recording also listed at azleg.gov/archivedmeetings (57m).'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryATT.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Director Nominations
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committees
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?eventID=2026061013
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026061013 taken from the Video button of the official archivedmeetings row ''06/11/2026 - Senate Director Nominations'' (3h 8m) at azleg.gov/archivedmeetings; the committee is a Senate standing committee per the official Senate Rules 2025-2026 (azsenate.gov/alispdfs/SenateRules2025-2026.pdf) and the 06/11/2026 10:00 AM SHR 109 meeting is on the official standing-committees agenda list. No per-committee summary page (session-summaries lists Director Nominations as Not Avail), so H is the official standing-committees agenda page.'
+    source: https://www.azleg.gov/standing-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryED.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026051023
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026051023 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/05202026%20ED.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON EDUCATION'', 05/20/2026 1:30 PM SHR 1, called to order 1:30 PM; recording also listed at azleg.gov/archivedmeetings (18m).'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryED.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.azleg.gov/icommittee/Senate%20Ethics%20Committee.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). The committee exists under this name: official azleg.gov committee page (icommittee/Senate Ethics Committee.pdf) lists it as a statutory committee per A.R.S. 38-519 (five senators, appointed by the President). It meets only as needed (complaints/advisory opinions). Checked: no Ethics meetings on the official standing-committees agenda list for the entire 57th Legislature 2nd Regular Session (01/12/2026-06/12/2026) and no Ethics recording in the archivedmeetings archive. No session summary page (not a standing committee). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.azleg.gov/icommittee/Senate%20Ethics%20Committee.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federalism and Family Law
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryFFL.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031108
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026031108 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/03232026%20FFL.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON FEDERALISM AND FAMILY LAW'', 03/23/2026 1:30 PM SHR 2, called to order 1:31 PM. Name history: the committee was ''Federalism'' until it was renamed ''Federalism and Family Law'' as of 03/10/2026 (per the official standing-committees agenda page); the row name matches the current official name.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryFFL.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryFIN.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031107
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026031107 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/03232026%20FIN.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON FINANCE'', 03/23/2026 1:30 PM SHR 1, called to order 1:34 PM.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryFIN.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryGOV.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031122
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026031122 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/03252026%20GOV.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON GOVERNMENT'', 03/25/2026 7:00 AM SHR 1, called to order 7:05 AM.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryGOV.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryHHS.pdf
+    schedule: https://www.azleg.gov/standing-committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026041044
+      captions: could not tell
+      access: open
+    note: 'TV channel: Arizona Capitol Television (ACTV) - legislature''s own gavel-to-gavel channel (azleg.gov/ACTV). eventID 2026041044 printed in the official minutes (https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/04272026%20HHS.pdf) headed ''ARIZONA STATE SENATE ... MINUTES OF COMMITTEE ON HEALTH AND HUMAN SERVICES'', 04/27/2026 11:00 AM SHR 2, called to order 11:01 AM.'
+    source: https://www.azleg.gov/alispdfs/57leg/2R/Senate/SummaryHHS.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary and Elections
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2229
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2229
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031139
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). eventID 2026031139 printed in the official Senate Judiciary and Elections committee minutes for 03/26/2026 (9:00 AM, SHR 2, Chair Sen. Wendy Rogers); meeting archived at azleg.gov/archivedmeetings.
+    source: https://www.azleg.gov/standing-committee/?committeeId=2229
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military Affairs and Border Security
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2231
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2231
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031105
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). eventID 2026031105 printed in the official Senate Military Affairs and Border Security committee minutes for 03/23/2026 (1:30 PM, SHR 109, Chair Sen. David Gowan); meeting archived at azleg.gov/archivedmeetings.
+    source: https://www.azleg.gov/standing-committee/?committeeId=2231
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2235
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2235
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026031121
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). eventID 2026031121 printed in the official Senate Public Safety committee minutes for 03/25/2026 (1:30 PM, SHR 109, Chair Sen. Kevin Payne); meeting archived at azleg.gov/archivedmeetings.
+    source: https://www.azleg.gov/standing-committee/?committeeId=2235
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Affairs and Government Efficiency
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2236
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2236
+    video:
+      platform: same as the chamber's archive
+      example: https://www.azleg.gov/videoplayer/?clientID=6361162879&eventID=2026061003
+      captions: could not tell
+      access: open
+    note: Arizona Capitol Television (ACTV). eventID 2026061003 printed in the official 06/09/2026 meeting agenda (11:00 AM, SHR 109, 'NOTE DATE AND TIME CHANGE'); meeting archived at azleg.gov/archivedmeetings (9 min).
+    source: https://www.azleg.gov/standing-committee/?committeeId=2236
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.azleg.gov/standing-committee/?committeeId=2221
+    schedule: https://www.azleg.gov/standing-committee/?committeeId=2221
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Arizona Capitol Television (ACTV) is the chamber''s video system. No Senate Rules video found: the committee is absent from azleg.gov/archivedmeetings 2026 newest-first listings (checked 2026-10-17), including the 06/12/2026 6:45 PM SHR 109 meeting which would otherwise top that list; the official 06/12/2026 agenda prints no livestream link (unlike other committees'' agendas which print the videoplayer eventID); no committee minutes with an eventID located. Committee is active (most recent meeting 06/12/2026, 6:45 PM, SHR 109; usually meets in Caucus Room 1). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.azleg.gov/standing-committee/?committeeId=2221
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.azleg.gov/legtext/57leg/2R/comm_min/Senate/03102026%20ATT.pdf
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Arizona Corporation Commission (ACC)
+  kind: utility commission
+  url: https://www.azcc.gov/
+  holds_meetings: 'yes'
+  calendar: https://edocket.azcc.gov/calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: the body's own website video player
+    url: http://azcc.gov/live/
+    example: http://azcc.gov/live/
+    status: found
+  hearings_video:
+    platform: the body's own website video player
+    url: http://azcc.gov/live/
+    example: http://azcc.gov/live/
+    status: found
+  organized: one recording per meeting or hearing
+  captions: written transcript posted on the site
+  download: 'no'
+  live: http://azcc.gov/live/
+  access: open
+  note: Live-streamed and archived on the ACC's own site (azcc.gov/live); recent open-meeting highlights pages (e.g., Oct 7, 2026) list docket numbers per agenda item and transcripts of open meetings are published online (confirmed by the Oct 2026 transcript/video redaction incident reported in the Arizona Mirror/Globe-Miami Times). Open-meeting agendas list docket numbers for each item.
+  source: https://www.azcc.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Arizona Legislature apps.azleg.gov API
+  kind: undocumented JSON on an official site
+  carries: JSON endpoints for Session, Bill, BillSponsor, Keyword, DocType (bill documents), Legislator (?sessionId=) and Committee (?includeOnlyCommitteesWithAgendas=true), used by the Bill Status app. Session 130 is the 2026 second regular session.
+  url: https://apps.azleg.gov/BillStatus/
+  example: https://apps.azleg.gov/api/Bill/?billNumber=HB2001&sessionId=130&legislativeBody=H
+  kept_up: Open States AZ scraper (pushed 2026-10-14) uses these calls; session list current to 2026.
+  note: 2026-10-14 GET /api/Session/ 200 JSON, /api/Bill/ 200 JSON (5 KB), /api/Legislator/?sessionId=130 200 JSON, /api/Committee/ 200 JSON (587 KB).
+  source: https://apps.azleg.gov/BillStatus/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Arizona Legislator API
+  kind: undocumented JSON on an official site
+  carries: Every legislator in a session with chamber, party, short name and full name (17 KB); Committee call lists committees and members.
+  url: https://apps.azleg.gov/BillStatus/
+  example: https://apps.azleg.gov/api/Legislator/?sessionId=130
+  kept_up: Same API as the AZ bills row.
+  note: 2026-10-14 GET /api/Legislator/?sessionId=130 200 JSON.
+  source: https://apps.azleg.gov/BillStatus/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Arizona Administrative Code PDFs (Secretary of State), one PDF per chapter
+  kind: official bulk download
+  carries: One digitally certified PDF per chapter, file names Title_NN/NN-CC.pdf (example is Title 14 chapter 2, 7.5 MB, dated 2026-07-10).
+  terms: 'robots.txt: Crawl-delay 5; Disallow /apps/ is for a different path than /public_services/.'
+  url: https://apps.azsos.gov/public_services/Title_00/Title_Index.htm
+  example: https://apps.azsos.gov/public_services/Title_14/14-02.pdf
+  kept_up: Chapter PDF Last-Modified 2026-07-10; the index link Title_00/Title_Index.htm found in earlier research returned 404.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 7497219 bytes, Last-Modified Fri, 10 Jul 2026 23:31:00 GMT)
+  source: https://apps.azsos.gov/public_services/Title_00/Title_Index.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Arizona Administrative Register (Secretary of State weekly PDF)
+  kind: official bulk download
+  carries: Each Friday's issue is one PDF with a table of contents giving the page of each notice. Includes the Corporation Commission's and ADEQ's rulemakings. The Secretary of State also runs a 'Code Update' email service (A.R.S. 41-1012(C)).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: apps.azsos.gov: robots.txt allows this path; asks for a 5 second pause between requests.'
+  url: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  example: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.azsos.gov/public_services/register/2026/contents.htm returned 200 (41816 bytes).
+  source: https://apps.azsos.gov/public_services/register/2026/contents.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Arizona Revised Statutes (azleg.gov), one HTML file per section
+  kind: none found (official web pages only)
+  carries: Every ARS section is a small static HTML file (example is A.R.S. 40-360); title pages list the sections only as links.
+  terms: 'robots.txt: Crawl-delay 120 for all crawlers (the Codex gaps sheet says one request every two minutes).'
+  url: https://www.azleg.gov/arstitle/
+  example: https://www.azleg.gov/ars/40/00360.htm
+  kept_up: Section file answered 200 with Last-Modified 2026-09-10, so it is kept current.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 1529 bytes, Last-Modified Thu, 10 Sep 2026 02:35:36 GMT)
+  source: https://www.azleg.gov/arstitle/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Arizona Corporation Commission eDocket data service
+  kind: undocumented JSON on an official site
+  carries: JSON for docket search and, with documentSearchRequest, document search; capped at 500 rows per search. Documents are PDFs at docket.images.azcc.gov. An eDocket reference guide PDF documents the screens, not the service.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: edocket.azcc.gov: no robots.txt (HTTP 200); efiling.azcc.gov: no robots.txt (HTTP 200).'
+  url: https://edocket.azcc.gov/
+  example: https://efiling.azcc.gov/api/edocket/searchByDocketDetailRequest
+  kept_up: Returned dockets filed 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://edocket.azcc.gov/ returned 200 (5891 bytes). POST above returned 200 JSON with dockets filed 14 Oct 2026.
+  source: https://edocket.azcc.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

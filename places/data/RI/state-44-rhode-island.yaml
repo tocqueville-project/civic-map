@@ -1,0 +1,637 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ri
+name: Rhode Island
+kind: state
+state: RI
+census:
+  geoid: '44'
+law:
+- what: statutes
+  name: General Laws of Rhode Island
+  publisher: Rhode Island General Assembly
+  url: https://webserver.rilegislature.gov/Statutes/
+  contents: https://webserver.rilegislature.gov/Statutes/
+  unit: section (one .htm page per section)
+  link_pattern: https://webserver.rilegislature.gov/Statutes/TITLE{TITLE}/{CHAPTER}/{CHAPTER}-{SECTION}.htm — TITLE = title number as shown on the TOC page (e.g. TITLE8, TITLE23; TOC lists Titles 1–47); CHAPTER = chapter number (e.g. 8-4.1, 23-1); chapter index pages at https://webserver.rilegislature.gov/Statutes/TITLE{TITLE}/{CHAPTER}/INDEX.htm
+  example: https://webserver.rilegislature.gov/Statutes/TITLE8/8-4.1/8-4.1-2.htm
+  pages: 47 titles (section count not stated on site)
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: http://webserver.rilegislature.gov/statutes/Statutes.html — 'This information is prepared as an informational service only and should not be relied upon as an official record of any action taken by the Rhode Island General Assembly.' No copying/scraping restriction stated.
+    url: http://webserver.rilegislature.gov/statutes/Statutes.html
+  crawl_delay: none (webserver.rilegislature.gov/robots.txt returns 404)
+  note: The given address works as-is and is the legislature's own site (official). Pattern verified by opening the TOC, a title index (Title 8, Title 23), a chapter index, and two section pages from different titles, all showing real statute text with history notes (including 2025 acts).
+  source: https://webserver.rilegislature.gov/Statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ri/gl
+    sections: 33967
+    current_to: Legislature's statute pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Rhode Island Code of Regulations
+  publisher: Rhode Island Department of State
+  url: https://rules.sos.ri.gov/
+  contents: https://rules.sos.ri.gov/organizations?AGENCY
+  unit: one page per rule part (the RICR 'part' page lists all sections; full official text is in the PDF linked from the page)
+  link_pattern: https://rules.sos.ri.gov/regulations/part/{TITLE}-{CHAPTER}-{SUBCHAPTER}-{PART} (case-insensitive 'part/Part' — e.g. .../regulations/part/815-30-00-1 is 815-RICR-30-00-1; .../regulations/Part/216-50-15-1 is 216-RICR-50-15-1)
+  example: https://rules.sos.ri.gov/regulations/part/815-30-00-1
+  pages: 78 titles (part count not stated on site)
+  format: HTML (part pages); PDF (official final regulation linked per page)
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: http://webserver.rilegislature.gov/statutes/Statutes.html — 'This information is prepared as an informational service only and should not be relied upon as an official record of any action taken by the Rhode Island General Assembly.' No copying/scraping restriction stated.
+    url: http://webserver.rilegislature.gov/statutes/Statutes.html
+  crawl_delay: none (rules.sos.ri.gov/robots.txt returns 404)
+  blocks: 'none found for public rule pages. Note: the site ROOT (https://rules.sos.ri.gov/) is a login page — the public code lives at /organizations?AGENCY and /regulations/part/..., which open fine without login.'
+  note: 'CORRECTION to the given address: rules.sos.ri.gov/ alone is the agency filing login; the public Rhode Island Code of Regulations (RICR) is browsed via /organizations?AGENCY (78 titles, verified). The RICR is the born-digital official code maintained in-house by the Dept of State''s Administrative Records Office (per SOS docs); rule pages link to official final-regulation PDFs hosted at risos-apa-production-public.s3.amazonaws.com. No commercial publisher involved.'
+  source: https://rules.sos.ri.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ri/ricr
+    sections: 11755
+    current_to: Secretary of State's Code of Regulations part pages as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Rhode Island
+  url: https://www.rilegislature.gov/RIConstitution/Pages/default.aspx
+  source: https://www.rilegislature.gov/RIConstitution/Pages/default.aspx
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ri/const
+    sections: 119
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Rhode Island Code of Regulations proposed rules index (Secretary of State)
+  url: https://rules.sos.ri.gov/regulations/Index/Proposed
+  source: https://rules.sos.ri.gov/regulations/Index/Proposed
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.rilegislature.gov/
+  schedule: https://www.rilegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://capitoltvri.cablecast.tv/
+    example: https://capitoltvri.cablecast.tv/show/12333
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://capitoltvri.cablecast.tv/
+    example: https://capitoltvri.cablecast.tv/show/12340
+    status: found
+  organized: one recording per hearing
+  find_one: On rilegislature.gov click Watch, then the on-demand links for past House/Senate sessions and committee/commission meetings (Capitol Television); or browse/search the archive at capitoltvri.cablecast.tv.
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-11-19'
+  live: https://capitoltvri.cablecast.tv/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent House committee hearing video is House Committee on Corporations 2026-06-10 (newest in its Capitol TV gallery; six House committees tied at 2026-06-10); most recent House session is 2026-06-11 (last session day). Both verified with video players + titles on capitoltvri.cablecast.tv. open https://capitoltvri.cablecast.tv/ in a live browser, find the most recent House committee hearing video and the most recent House session video, and record each show''s single URL + committee/date (M/N/O and R/S). Capitol Television is the TV production department of the RI General Assembly (the state public-affairs channel): live at capitoltvri.cablecast.tv (8 closed-captioned channels) with an on-demand archive; rilegislature.gov''s Watch page links to it. J: yes - press releases list bills per hearing (e.g., House HHS notice lists 2025-H 5199, 2025-H 5233). Z: a 2019-11-19 hearing video is on record (ritv.devosvideo.com); rilegislature.gov references pre-2024 on-demand videos. Text fetch cannot reach individual Cablecast show pages; search engines index only meeting-agenda PDFs, not show pages.'
+  committees:
+  - name: Corporations
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCORP&CommitteeName=Corporations
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Corporations%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/36
+      example: https://capitoltvri.cablecast.tv/show/12333
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Corporations: 6-10-2026''; meeting date and room verified from its agenda PDF (H Corp 6 10, posted on the show page).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCORP&CommitteeName=Corporations
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Natural Resources
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HENR&CommitteeName=Environment%20and%20Natural%20Resources
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Environment%20and%20Natural%20resources%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/12
+      example: https://capitoltvri.cablecast.tv/show/12331
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Environment and Natural Resources: 6-10-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H Nat Res 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HENR&CommitteeName=Environment%20and%20Natural%20Resources
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipal Government and Housing
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HMGH&CommitteeName=Municipal%20Government%20and%20Housing
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Municipal%20Government%20and%20Housing%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/18
+      example: https://capitoltvri.cablecast.tv/show/12329
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Municipal Government & Housing: 6-10-2026''; date and room verified from its agenda PDF (H Mun Gov 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HMGH&CommitteeName=Municipal%20Government%20and%20Housing
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conduct
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCDT&CommitteeName=Conduct
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Conduct%202026.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Standing disciplinary committee (House rules: peer disciplinary action on findings); still listed on rilegislature.gov as ''House Conduct Committee Members''. No Capitol TV gallery for Conduct and no archived Conduct hearing video found on capitoltvri.cablecast.tv or via web search — none found, not guessed. Its 2026 committee-documents page exists (House Conduct 2026 Testimony folder). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCDT&CommitteeName=Conduct
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HEDC&CommitteeName=Education
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Education%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/11
+      example: https://capitoltvri.cablecast.tv/show/12306
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Education: 6-8-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H Ed 6 8).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HEDC&CommitteeName=Education
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HFIN&CommitteeName=Finance
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Finance%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/5
+      example: https://capitoltvri.cablecast.tv/show/12328
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Finance: 6-10-2026''; date and room verified from its agenda PDF (H Fin 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HFIN&CommitteeName=Finance
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HHHS&CommitteeName=Health%20and%20Human%20Services
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Health%20and%20Human%20Services%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/15
+      example: https://capitoltvri.cablecast.tv/show/12330
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Health & Human Services: 6-10-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H HHS 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HHHS&CommitteeName=Health%20and%20Human%20Services
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Innovation, Internet and Technology
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HIIT&CommitteeName=Innovation%20and%20Technology
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Innovation%20and%20Technology%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/16
+      example: https://capitoltvri.cablecast.tv/show/12281
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery, titled ''House Committee on Innovation, Internet and Technology'' (the legislature''s committee-list menu shortens it to ''Innovation and Technology''; still meets under the full name — not a rename). Show page title ''House Committee on Innovation, Internet, & Technology: 6-4-2026''; date and room verified from its agenda PDF (H Tech 6 4).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HIIT&CommitteeName=Innovation%20and%20Technology
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HJUD&CommitteeName=Judiciary
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Judiciary%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/34
+      example: https://capitoltvri.cablecast.tv/show/12332
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Judiciary: 6-10-2026''; date and room verified from its agenda PDF (H Jud 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HJUD&CommitteeName=Judiciary
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HLAB&CommitteeName=Labor
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Labor%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/17
+      example: https://capitoltvri.cablecast.tv/show/12315
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Labor: 6-9-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H Labor 6 9).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HLAB&CommitteeName=Labor
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCOO&CommitteeName=Oversight
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Oversight%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/19
+      example: https://capitoltvri.cablecast.tv/show/11301
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Newest gallery item (show/11597, 2025-11-13) is a JOINT hearing of House Oversight with the Senate Committee on Rules, Government Ethics and Oversight — a different body, excluded; newest House-Oversight-only recording is show/11301, title ''House Committee on Oversight: 5-21-2025''. Date and room verified from its agenda PDF (H Oversight 5 21).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HCOO&CommitteeName=Oversight
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HRUL&CommitteeName=Rules
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Rules%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/20
+      example: https://capitoltvri.cablecast.tv/show/10732
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery but only 3 archived hearings (2025-01-23, 2025-01-15, 2023-11-20); newest is show/10732, title ''House Committee on Rules: 1-23-2025''. Date and room verified from its agenda PDF (rule 1 23). Meets infrequently on camera — no stale flag (newest is after 2025-01-01).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HRUL&CommitteeName=Rules
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HSMB&CommitteeName=Small%20Business
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Small%20Business%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/21
+      example: https://capitoltvri.cablecast.tv/show/12334
+      captions: could not tell
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Small Business: 6-10-2026''; date and room verified from its agenda PDF (H Small 6 10).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HSMB&CommitteeName=Small%20Business
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Legislation
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HLEG&CommitteeName=Special%20Legislation
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Special%20Legislation%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/22
+      example: https://capitoltvri.cablecast.tv/show/12303
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on Special Legislation: 6-8-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H Spec Leg 6 8).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HLEG&CommitteeName=Special%20Legislation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government and Elections
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HSGE&CommitteeName=State%20Government%20and%20Elections
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20State%20Government%20and%20Elections%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/23
+      example: https://capitoltvri.cablecast.tv/show/12308
+      captions: captions on the video
+      access: open
+    note: 'Capitol TV (Capitol Television) — the legislature''s state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery. Show page title ''House Committee on State Government & Elections: 6-8-2026'' (gallery card notes closed captions available); date and room verified from its agenda PDF (H st Elections 6 8).'
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HSGE&CommitteeName=State%20Government%20and%20Elections
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans' Affairs
+    still_meets: 'yes'
+    url: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HVET&CommitteeName=Veterans%20Affairs
+    schedule: https://rilegislature.gov/Special/comdoc/Pages/House%20Veterans%20Affairs%202026.aspx
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/24
+      example: https://capitoltvri.cablecast.tv/show/12316
+      captions: captions on the video
+      access: open
+    note: Capitol TV (Capitol Television) — the legislature's state public-affairs TV channel; rilegislature.gov Watch links to capitoltvri.cablecast.tv. Committee has its own Capitol TV gallery (the members page does not link committee documents, but the 'House Veterans Affairs 2026' documents page exists). Show title says '6-5-2026' but its agenda PDF (H Vets 6 9) is dated Tuesday, June 9, 2026 — meeting date taken from the agenda. Gallery card notes closed captions available.
+    source: https://rilegislature.gov/Pages/CommitteeMembers.aspx?ComChoiceR=HVET&CommitteeName=Veterans%20Affairs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.rilegislature.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.rilegislature.gov/
+  schedule: https://www.rilegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://capitoltvri.cablecast.tv/
+    example: https://capitoltvri.cablecast.tv/show/12417
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: On rilegislature.gov click Watch, then the on-demand links for past committee/commission meetings (Capitol Television); or browse/search the archive at capitoltvri.cablecast.tv.
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-11-19'
+  live: https://capitoltvri.cablecast.tv/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent joint commission meeting video is the Shared Services commission, 2026-10-15 per the show title (the Capitol TV homepage listing showed 10/14/2026, likely the upload date; meeting date 10-15-2026 used). Verified with video player + title. open https://capitoltvri.cablecast.tv/ in a live browser, find the most recent joint commission or interim committee meeting video, and record its single show URL + committee + date (M/N/O). Capitol Television is the TV production department of the RI General Assembly (the state public-affairs channel): live at capitoltvri.cablecast.tv (8 closed-captioned channels) with an on-demand archive; rilegislature.gov''s Watch page links to it. J: yes - press releases list bills per hearing (e.g., House HHS notice lists 2025-H 5199, 2025-H 5233). Z: a 2019-11-19 hearing video is on record (ritv.devosvideo.com); rilegislature.gov references pre-2024 on-demand videos. Text fetch cannot reach individual Cablecast show pages; search engines index only meeting-agenda PDFs, not show pages.'
+  committees:
+  - name: Legislative Services
+    still_meets: 'yes'
+    url: https://www.rilegislature.gov/pages/JCLS.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: '''Legislative Services'' = the Joint Committee on Legislative Services (JCLS): statutory administrative body (RIGL 22-11) that ''oversees all JCLS departments, and is responsible for the overall financial and administrative functions of the Rhode Island General Assembly'' (rilegislature.gov/pages/JCLS.aspx); the rilegislature.gov committees list marks it Joint/Yes (active). It is chaired by the House Speaker (vice-chair: Senate President) and does not hold public hearings — no hearing schedule page and no video archive found on rilegislature.gov or Capitol TV, so ''none found'' is a firm finding. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.rilegislature.gov/pages/JCLS.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Lottery Permanent
+    still_meets: 'yes'
+    url: https://www.rilegislature.gov/Special/comdoc/Joint%20Committee%20on%20State%20Lottery/
+    schedule: https://www.rilegislature.gov/Special/comdoc/Joint%20Committee%20on%20State%20Lottery/
+    video:
+      platform: state public affairs TV channel
+      example: https://capitoltvri.cablecast.tv/show/10998
+      captions: captions on the video
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Committee on State Lottery: 3-24-2025'' - found on the official Capitol TV on-demand archive (capitoltvri.cablecast.tv); the archive search (75 results, newest-first) shows the 3-24-2025 meeting (show/10998) as newest, followed by 2-24-2025 (10836), 1-27-2025 (10738), 11-18-24 (10665). Page title names this RI joint committee (impostor exclusion verified - not the 2026-10-15 Shared Services commission video at show/12417). Meeting date 2025-03-24 (Notice of Meeting PDF: Monday, March 24, 2025, 4:00 PM, Room 101 - State House). Closed captions verified playing in the video (player has a Captions control; caption text rendered on screen after Play); no transcript offered on the page. open the Capitol TV on-demand archive at https://capitoltvri.cablecast.tv/ and search/browse for ''Joint Committee on State Lottery''; open the newest meeting''s single-show page (capitoltvri.cablecast.tv/show/<id> — the page title must name THIS RI joint committee; do NOT use the different 2026-10-15 ''Special Legislative Commission to Study & Provide Recommendations Relating to Shared Services Between Rhode Island School Districts'' video at show/12417); extract the show/<id> URL, the meeting date shown on that page, room/channel if shown, and whether captions/transcript are posted. | Permanent Joint Committee on State Lottery (RIGL 22-14.2), active joint committee per the rilegislature.gov committees list (Joint/Yes); latest posted meeting 2026-07-20 per its comdoc library; every meeting notice states it ''will be televised by Capitol Television'' (Capitol TV / Capitol Television). The committee has no discoverable own show page via text (capitoltvri.cablecast.tv search/API/browse paths return 403 to text fetchers; its own site search is JS-only; committee homepage has no Lottery entry) — the video exists in the archive but the show page needs the live browser to find.'
+    source: https://www.rilegislature.gov/Special/comdoc/Joint%20Committee%20on%20State%20Lottery/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.rilegislature.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.rilegislature.gov/
+  schedule: https://www.rilegislature.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://capitoltvri.cablecast.tv/
+    example: https://capitoltvri.cablecast.tv/show/12343
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://capitoltvri.cablecast.tv/
+    example: https://capitoltvri.cablecast.tv/show/12341
+    status: found
+  organized: one recording per hearing
+  find_one: On rilegislature.gov click Watch, then the on-demand links for past House/Senate sessions and committee/commission meetings (Capitol Television); or browse/search the archive at capitoltvri.cablecast.tv.
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-11-19'
+  live: https://capitoltvri.cablecast.tv/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent Senate committee hearing video is Senate Committee on Finance 2026-06-11 (9:15 PM, Room 211; newest in its Capitol TV gallery — note the legislature''s comdoc agendas were incomplete for this committee, Capitol TV is authoritative for recency); most recent Senate session is 2026-06-11. Both verified with video players + titles. open https://capitoltvri.cablecast.tv/ in a live browser, find the most recent Senate committee hearing video and the most recent Senate session video, and record each show''s single URL + committee/date (M/N/O and R/S). Capitol Television is the TV production department of the RI General Assembly (the state public-affairs channel): live at capitoltvri.cablecast.tv (8 closed-captioned channels) with an on-demand archive; rilegislature.gov''s Watch page links to it. J: yes - press releases list bills per hearing (e.g., House HHS notice lists 2025-H 5199, 2025-H 5233). Z: a 2019-11-19 hearing video is on record (ritv.devosvideo.com); rilegislature.gov references pre-2024 on-demand videos. Text fetch cannot reach individual Cablecast show pages; search engines index only meeting-agenda PDFs, not show pages.'
+  committees:
+  - name: Commerce
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/25
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/25
+      example: https://capitoltvri.cablecast.tv/show/12322
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Commerce 6 9.pdf for the 2026-06-09 meeting in Room 212). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Commerce: 6-9-2026'' (showId 12322) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser. Chair Robert Britto per 2026 committee documents.'
+    source: https://capitoltvri.cablecast.tv/gallery/25
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Agriculture
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/27
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/27
+      example: https://capitoltvri.cablecast.tv/show/12326
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. SEn Environ 6 9.pdf for the 2026-06-09 meeting in the Senate Lounge). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Environment & Agriculture: 6-9-2026'' (showId 12326) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser. Joint hearings with Senate Commerce (e.g. 3-4-2025) are a different body and excluded.'
+    source: https://capitoltvri.cablecast.tv/gallery/27
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Municipal Government
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/29
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/29
+      example: https://capitoltvri.cablecast.tv/show/12342
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Housing 6 11.pdf for the 2026-06-11 meeting in Room 212). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Housing & Municipal Government: 6-11-2026'' (showId 12342) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Artificial Intelligence and Emerging Technologies
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/49
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/49
+      example: https://capitoltvri.cablecast.tv/show/12258
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen AI 6 2.pdf for the 2026-06-02 meeting in Room 211). Committee meets under this name: 2025-02-04 Senate Journal records appointments to the ''Senate Artificial Intelligence and Emerging Technologies'' committee (Capitol TV titles use ''Artificial Intelligence & Emerging Tech''). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Artificial Intelligence & Emerging Tech: 6-2-2026'' (showId 12258) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/49
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/26
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/26
+      example: https://capitoltvri.cablecast.tv/show/12325
+      captions: written transcript posted
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Ed 6 9.pdf for the 2026-06-09 meeting in the Senate Lounge). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Education: 6-9-2026'' (showId 12325) with playable VOD stream and English transcript in the site''s data feed (hasClosedCaptions=false); show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/26
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/35
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/35
+      example: https://capitoltvri.cablecast.tv/show/12343
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. S Fin 6 11.pdf for the 2026-06-11 meeting in Room 211). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Finance: 6-11-2026'' (showId 12343) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser. Chair Louis P. DiPalma per 2026 committee documents. NOTE: this same showId was recorded on the Chambers sheet (row 148) as the Senate''s most recent session video; the title names the Senate Finance committee hearing, not a floor session.'
+    source: https://capitoltvri.cablecast.tv/gallery/35
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/28
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/28
+      example: https://capitoltvri.cablecast.tv/show/12320
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen HHS 6 9.pdf for the 2026-06-09 meeting in the Senate Lounge). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Health & Human Services: 6-9-2026'' (showId 12320) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/28
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/33
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/33
+      example: https://capitoltvri.cablecast.tv/show/12319
+      captions: written transcript posted
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. SEn Jud 6 9.pdf for the 2026-06-09 5p meeting in Room 313). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Judiciary: 6-9-2026 5p'' (showId 12319) with playable VOD stream and English transcript in the site''s data feed (hasClosedCaptions=false); show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/33
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Gaming
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/30
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/30
+      example: https://capitoltvri.cablecast.tv/show/12285
+      captions: written transcript posted
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee meets under the name ''Labor and Gaming'': Capitol TV titles it ''Senate Committee on Labor & Gaming'' (2026 videos; gallery id 30 titled ''Senate Committee on Labor''). Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Labor 6 4.pdf for the 2026-06-04 meeting in Room 212). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Labor & Gaming: 6-4-2026'' (showId 12285) with playable VOD stream and English transcript in the site''s data feed (hasClosedCaptions=false); show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules, Government Ethics and Oversight
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/31
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/31
+      example: https://capitoltvri.cablecast.tv/show/10904
+      captions: written transcript posted
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Over 3 6.pdf for the 2025-03-06 meeting in Room 313). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Rules, Government Ethics and Oversight: 3-6-2025'' (showId 10904) with playable VOD stream and English transcript in the site''s data feed (hasClosedCaptions=false); show/gallery pages are JS-rendered and 202-block text fetches but load in a browser. No stale flag (newest is after 2025-01-01). Joint hearings with the House Oversight Committee (e.g. 2-13-2025, 11-13-2025) are a different body and excluded.'
+    source: https://capitoltvri.cablecast.tv/gallery/31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Legislation and Veterans' Affairs
+    still_meets: 'yes'
+    schedule: https://capitoltvri.cablecast.tv/gallery/32
+    video:
+      platform: state public affairs TV channel
+      url: https://capitoltvri.cablecast.tv/gallery/32
+      example: https://capitoltvri.cablecast.tv/show/12324
+      captions: both
+      access: open
+    note: 'Capitol TV (Capitol Television), the RI General Assembly''s state public-affairs TV channel. Committee has its own Capitol TV gallery page (archive of its hearing videos; each hearing''s show page carries its agenda PDF, e.g. Sen Vets spe 6 9.pdf for the 2026-06-09 meeting in Room 313). H: rilegislature.gov publishes no per-committee HTML page verifiable via text methods (SharePoint site is JS-rendered; committee docs live in per-committee /senators/SenateComDocs/ folders and meeting notices on status.rilegislature.gov). L: newest solo-committee show ''Senate Committee on Special Legislation and Veterans Affair: 6-9-2026'' (showId 12324) with playable VOD stream in the site''s data feed; show/gallery pages are JS-rendered and 202-block text fetches but load in a browser.'
+    source: https://capitoltvri.cablecast.tv/gallery/32
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.rilegislature.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Rhode Island Public Utilities Commission (PUC), with the Division of Public Utilities and Carriers
+  kind: utility commission
+  url: https://ripuc.ri.gov/
+  holds_meetings: 'yes'
+  calendar: https://ripuc.ri.gov/events-and-actions/public-hearings
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    url: https://video.ibm.com/channel/WqQyXw296dg
+    example: https://video.ibm.com/recorded/135037608
+    status: found
+  hearings_video:
+    platform: other
+    url: https://video.ibm.com/channel/WqQyXw296dg
+    example: https://video.ibm.com/recorded/135021193
+    status: found
+  organized: one recording per meeting or hearing
+  captions: could not tell
+  download: 'no'
+  archive_from: '2020-04-22'
+  live: https://video.ibm.com/channel/WqQyXw296dg
+  access: open
+  note: '''other'' = IBM Video (formerly Ustream) channel shared with the EFSB, not YouTube. Open meeting notices name the IBM channel as the live stream; minutes give the per-meeting recorded link (titles verified). No viewer download of the video file found; caption availability could not be verified.'
+  source: https://ripuc.ri.gov/events-and-actions/public-hearings
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Rhode Island General Assembly: no API, feed or download found'
+  carries: Bill text files at webserver.rilegislature.gov/BillText{yy}, status at status.rilegislature.gov and committee agenda PDFs; the Legislative Data Systems page lists web tools only.
+  url: https://www.rilegislature.gov/
+  kept_up: Site current.
+  note: '2026-10-14 GET home and LegislativeData.aspx 200; scanned for feed or API links: none; guessed /rss, /data, /api paths 404.'
+  source: https://www.rilegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Rhode Island Code of Regulations (Secretary of State, rules.sos.ri.gov)
+  kind: none found (official web pages only)
+  carries: Browse by agency and part; each part is a page; no bulk file found.
+  terms: No robots.txt (404).
+  url: https://rules.sos.ri.gov/
+  example: https://rules.sos.ri.gov/regulations/part/815-10-00-1
+  kept_up: Part page answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://rules.sos.ri.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Rhode Island Code of Regulations proposed rules index (Secretary of State)
+  carries: Lists every rule proposed and not yet adopted (title, citation, notice kind, agency, comment period, notice date) with a page each. The site offers email subscriptions to notifications.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.sos.ri.gov: no robots.txt (HTTP 404).'
+  url: https://rules.sos.ri.gov/regulations/Index/Proposed
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://rules.sos.ri.gov/regulations/Index/Proposed returned 200 (815891 bytes).
+  source: https://rules.sos.ri.gov/regulations/Index/Proposed
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Rhode Island General Laws static HTML tree (webserver.rilegislature.gov/Statutes)
+  kind: none found (official web pages only)
+  carries: Static files per title, chapter and section (Lexis mastering XML in the markup; Last-Modified 2025-11-06); easy to enumerate from index pages.
+  terms: No robots.txt (404).
+  url: https://webserver.rilegislature.gov/Statutes/
+  example: https://webserver.rilegislature.gov/Statutes/TITLE39/INDEX.HTM
+  kept_up: Title 39 index 200 Last-Modified 2025-11-06.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 9270 bytes, Last-Modified Thu, 06 Nov 2025 15:38:08 GMT)
+  source: https://webserver.rilegislature.gov/Statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Rhode Island PUC commission dockets
+  carries: The docket menu lists every docket by number, filer and description; each docket has a page of filings. No search, feed, API or subscription was found on the pages read.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: ripuc.ri.gov: robots.txt allows this path.'
+  url: https://ripuc.ri.gov/events-and-actions/commission-dockets
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://ripuc.ri.gov/events-and-actions/commission-dockets returned 200 (507888 bytes).
+  source: https://ripuc.ri.gov/events-and-actions/commission-dockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

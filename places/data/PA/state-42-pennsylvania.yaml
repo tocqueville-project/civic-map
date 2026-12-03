@@ -1,0 +1,1057 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-pa
+name: Pennsylvania
+kind: state
+state: PA
+census:
+  geoid: '42'
+law:
+- what: statutes
+  name: Pennsylvania Consolidated Statutes
+  publisher: Pennsylvania General Assembly
+  url: https://www.palegis.us/statutes/consolidated
+  contents: https://www.palegis.us/statutes/consolidated
+  unit: 'consolidated title as one PDF (also HTML and Word); unconsolidated: individual act'
+  link_pattern: 'consolidated: https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl={TITLE} — TITLE = 1 to 79. unconsolidated: https://www.palegis.us/statutes/unconsolidated browses by act year/name/number; amendatory acts prior to 1990 are not available'
+  example: https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=66
+  pages: ~79 consolidated titles plus unconsolidated session laws
+  format: PDF (+HTML, Word)
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML plus per-title PDF and Microsoft Word downloads; no date shown
+  terms:
+    text: 'https://www.palegis.us/legal — disclaimer only; no restriction on copying/scraping/redistribution found: ''information available on this site is presented AS IS without warranty, either expressed or implied, as to its accuracy, timeliness or completeness.'' For the PA Code site (https://www.pacodeandbulletin.gov/), each code section page carries the restriction: ''No part of the information on this site may be reproduced for profit or sold for profit.'''
+    url: https://www.palegis.us/legal
+  crawl_delay: none (no Crawl-delay; robots.txt disallows /cfdocs/ and /legislation/bills/*, which do not cover the statute pages)
+  note: First example = Title 66 (Public Utilities), 23,640-line PDF; second = Title 18 (Crimes Code), 55,876-line PDF — both opened with full statute text. palegis.us is the Pennsylvania General Assembly's official site.
+  source: https://www.palegis.us/statutes/consolidated
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-pa/pacs
+    sections: 14906
+    current_to: General Assembly's whole-title PDFs as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Pennsylvania Code (agency rules)
+  publisher: Pennsylvania Legislative Reference Bureau
+  url: https://www.pacodeandbulletin.gov/
+  contents: https://www.pacodeandbulletin.gov/
+  unit: chapter as one PDF (per-section HTML pages also available)
+  link_pattern: 'whole-chapter PDF: https://www.pacodeandbulletin.gov/secure/pacode/data/{TITLE}/chapter{CHAPTER}/{TITLE}_{CH}.pdf — TITLE = 3-digit title number (e.g. 052, 017); CHAPTER = chapter number as in folder (e.g. chapter57); CH = chapter number zero-padded to 4 digits in the filename (e.g. 052_0057.pdf). Per-section HTML: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/{TITLE}/chapter{CHAPTER}/s{SECTION}.html&d=reduce'
+  example: https://www.pacodeandbulletin.gov/secure/pacode/data/052/chapter57/052_0057.pdf
+  pages: ~75–80 titles, thousands of chapters (exact title count not stated on the pages opened)
+  format: PDF
+  current_through: not stated as a single date; site notes the latest published information posts every Friday at 9 a.m. EDT
+  bulk:
+    status: none found
+    format: HTML, one section per page; no date shown
+  terms:
+    text: 'https://www.palegis.us/legal — disclaimer only; no restriction on copying/scraping/redistribution found: ''information available on this site is presented AS IS without warranty, either expressed or implied, as to its accuracy, timeliness or completeness.'' For the PA Code site (https://www.pacodeandbulletin.gov/), each code section page carries the restriction: ''No part of the information on this site may be reproduced for profit or sold for profit.'''
+    url: https://www.palegis.us/legal
+  crawl_delay: 'DISALLOWS — robots.txt includes User-agent: * Disallow: /'
+  blocks: none found (PDFs and HTML fetched as text)
+  note: First example = Title 52 Ch. 57 (Electric Service, PUC rules — 10,059-line PDF); second = Title 17 Ch. 25 (State Forest Land). Site footer confirms this is the official Pennsylvania Code/Bulletin, 'published and distributed by Fry Communications, Inc. in cooperation with the Legislative Reference Bureau under the policy, supervision and direction of the Joint Committee on Documents'.
+  source: https://www.pacodeandbulletin.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-pa/pacode
+    sections: 49687
+    current_to: Legislative Reference Bureau's chapter PDFs as saved 15 Oct 2026 (each page dated in its foot)
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Pennsylvania
+  publisher: Pennsylvania General Assembly
+  url: https://www.palegis.us/statutes/consolidated
+  source: https://www.palegis.us/statutes/consolidated
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-pa/const
+    sections: 243
+    current_to: General Assembly's whole-title PDFs as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: rules register
+  name: Pennsylvania Bulletin (pacodeandbulletin.gov)
+  url: https://www.pacodeandbulletin.gov/
+  source: https://www.pacodeandbulletin.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.house.state.pa.us/
+  schedule: https://www.palegis.us/house/committees/committee-archives
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.palegis.us/house/committees/committee-archives
+    example: https://www.youtube.com/watch?v=-0WdZlhsORs
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.palegis.us/house/session
+    example: https://www.palegis.us/house/session/info?SessDate=10/15/2026
+    status: found
+  organized: one recording per hearing
+  find_one: 'On palegis.us/house/committees/committee-archives search by committee and date for hearing videos; full House sessions are listed by session date at palegis.us/house/session. Example: House Democratic Policy Committee hearing 2025-09-30 -> https://www.youtube.com/watch?v=-0WdZlhsORs.'
+  youtube: https://www.youtube.com/@PaHouseVideo
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2019-01-01'
+  live: https://www.house.state.pa.us/Video/HouseVideo.cfm
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: session-day video page captured via palegis.us date picker; embedded SLIQ player titled House Session (Oct 15 2026). open https://www.palegis.us/house/session and click the 2026-10-15 session date to capture the single session-day video URL (JS date picker; text fetch cannot extract it). @PaHouseVideo is the official channel but it is the House Democratic (majority) Caucus channel per its own description (''Follow the issues and ideas in Pennsylvania state politics with the Pa. House Democratic Caucus''); it posts full House sessions and committee hearings, and is linked from pahouse.com. No GOP-equivalent channel verified. More recent (Oct 2026) hearing videos exist on the channel (e.g. Appropriations Committee 2026-10-07) but single watch URLs are not extractable via text. Z uses 2019-01-01 as a placeholder; only the year 2019 was confirmed (palegis.us archive note: ''Only Public Hearings are available prior to 2019. Committee Meetings are available from 2019 on''); exact oldest date not captured.'
+  committees:
+  - name: Agriculture and Rural Affairs
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/2/agriculture-and-rural-affairs
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Fts8o0lga9o
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us. L verified via YouTube oEmbed: title ''Agriculture & Rural Affairs Committee -- October 6, 2026'' on channel ''Pa. House Video'' (the House-linked channel); video is listed in the official palegis.us committee-archives for this committee''s 2026-10-06 voting meeting on HB 2696, HB 2729 (archive API: resources/cfc/committees/archives.cfc). Impostor check passed: channel is the legislature-linked Pa. House Video and the title names Pa. (Pennsylvania) + the committee. Captions could not be verified via text methods.'
+    source: https://www.palegis.us/house/committees/2/agriculture-and-rural-affairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection, Technology and Utilities
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/63/consumer-protection-technology-and-utilities
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ArT7y4oytuA
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us. L verified via YouTube oEmbed: title ''Consumer Protection, Technology & Utilities Committee -- September 29, 2026'' on channel ''Pa. House Video'' (the House-linked channel); video is listed in the official palegis.us committee-archives for this committee''s 2026-09-29 voting meeting on HB 2480, HB 2584, HB 2590, HB 2596, HB 2674, HB 2648. Impostor check passed: legislature-linked channel, title names Pa. + the committee. Captions could not be verified via text methods.'
+    source: https://www.palegis.us/house/committees/63/consumer-protection-technology-and-utilities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/69/energy
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=WPgomyESx6g
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us. L verified via YouTube oEmbed: title ''Energy Committee -- March 24, 2026'' on channel ''Pa. House Video'' (the House-linked channel); video is listed in the official palegis.us committee-archives for this committee''s 2026-03-24 public hearing on HB 2076 (deep geothermal framework). Impostor check passed: the video is the legislature''s own archive listing for this exact committee meeting. Caveat: the committee page lists newer meetings (10/06/2026 informational on electric reliability, 09/30/2026 voting) with no video yet in the official archive as of 2026-10-17 — check back; pahousegop.com/Video/Energy (Republican caucus mirror) lists the meetings but is caucus-affiliated, not the neutral House archive. Captions could not be verified via text methods.'
+    source: https://www.palegis.us/house/committees/69/energy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental and Natural Resource Protection
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/70/environmental-and-natural-resource-protection
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=qbhHCVq3Djs
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Environmental & Natural Resource Protection Committee -- October 7, 2026'' by ''Pa. House Video''. Committee page''s Recent Meetings matches the archive API; newest meeting with video is 2026-10-07 (voting meeting on SB 980).'
+    source: https://www.palegis.us/house/committees/70/environmental-and-natural-resource-protection
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/30/local-government
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=qgKnbCr_AiM
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Local Government Committee -- September 28, 2026'' by ''Pa. House Video''. Committee page lists a 2026-10-19 meeting as upcoming (no details/video yet as of 2026-10-17); 2026-09-28 (voting meeting on HB 2721, SB 1269, SB 1287) is the newest playable video.'
+    source: https://www.palegis.us/house/committees/30/local-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging and Older Adult Services
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/32/aging-and-older-adult-services
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=_A73_fncYko
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Aging & Older Adult Services -- September 29, 2026'' by ''Pa. House Video''. Two meetings held 2026-09-29; the 9:30 AM meeting has no video posted, the 10:00 AM voting meeting (HB 1244, HB 1346, HB 1827, HB 2545, HR 623) is the newest playable.'
+    source: https://www.palegis.us/house/committees/32/aging-and-older-adult-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/62/appropriations
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ThwYXzWLYF8
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Appropriations Committee -- October 7, 2026'' by ''Pa. House Video''. Committee page lists upcoming meetings 2026-10-19 through 2026-11-10 (no video yet); 2026-10-07 (call of chair, voting meeting) is the newest playable video.'
+    source: https://www.palegis.us/house/committees/62/appropriations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Youth
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/48/children-and-youth
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wdU7zdgYocA
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Children & Youth Committee -- October 7, 2026'' by ''Pa. House Video''. Committee page''s Recent Meetings matches the archive API; newest meeting with video is 2026-10-07 (voting meeting on HB 2123, HB 2601, HB 2695, SB 1372).'
+    source: https://www.palegis.us/house/committees/48/children-and-youth
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/6/commerce
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=h-wqSM2svtI
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Commerce Committee - June 30, 2026'' by ''Pa. House Video''. The committee page''s newest meeting, 2026-10-05 (voting meeting on SB 1182), was CANCELLED per its details page, so 2026-06-30 (voting meeting on SB 225, SB 829, SB 1353) is the newest playable video.'
+    source: https://www.palegis.us/house/committees/6/commerce
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/50/committee-on-committees
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists on palegis.us committee list with officers listed (Chair Tina Pickett); its page states 'No meetings scheduled at this time' and 'No recent committee votes found.' Zero meetings in the House committee archives for 2024, 2025, and 2026 (verified via the archives API) — this committee convenes only to assign members at session start, so no hearings are recorded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.palegis.us/house/committees/50/committee-on-committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Communications and Technology
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/68/communications-and-technology
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=BjJ5Wtyj8O8
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Communications & Technology Committee -- October 7, 2026'' by ''Pa. House Video''. Committee page lists a 2026-10-19 meeting as upcoming (no video yet); 2026-10-07 (voting meeting on HB 2603, HB 2637, HB 2666, HR 637) is the newest playable video.'
+    source: https://www.palegis.us/house/committees/68/communications-and-technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/12/education
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Cxg5ZN3QDRg
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list. L verified via YouTube oEmbed: title ''Education Committee -- October 6, 2026'' by ''Pa. House Video''. Committee page lists a 2026-10-19 meeting as upcoming (no video yet); 2026-10-06 (voting meeting on HB 2785-HB 2788, HR 138) is the newest playable video.'
+    source: https://www.palegis.us/house/committees/12/education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/61/ethics-committee
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=JyT_c2Nssus
+      captions: could not tell
+      access: open
+    note: 'Name verified on palegis.us committee list (page title ''Ethics Committee''). L verified via YouTube oEmbed: title ''Ethics Committee -- January 29, 2025'' by ''Pa. House Video''. This is the committee''s only meeting in the 2025 and 2026 archives; ethics committees meet rarely, and the 2025-01-29 date is after 2025-01-01 so no stale flag applies.'
+    source: https://www.palegis.us/house/committees/61/ethics-committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/16/finance
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=OtU4XRJIaLA
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 2295, HB 2639, HB 2706, 2026-09-30 10:00 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Finance Committee -- September 30, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/16/finance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Game and Fisheries
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/18/game-and-fisheries
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=C3HfVY0o-vU
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 2782, HR 610, HR 624, 2026-09-28 10:00 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Game and Fisheries Committee -- September 28, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/18/game-and-fisheries
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming Oversight
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/54/gaming-oversight
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=TfqkRx7u8hk
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on SB 398, SB 416, 2026-09-29 10:00 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Gaming Oversight Committee -- September 29, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/54/gaming-oversight
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/66/government-oversight
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee still exists in 2025-2026 session with officers (Chair Rep. Morgan Cephas, HD 192; Republican Chair Rep. Craig Williams), but its committee page says 'No meetings scheduled at this time' and the official archive returns zero meetings for 2024, 2025, and 2026 (archive query 2026-H verified 350 rows). Firm none found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.palegis.us/house/committees/66/government-oversight
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/55/health
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=InFftckjwb0
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 2593, HR 534, HR 648, SB 730, SB 804, 2026-10-07 9:00 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Health Committee -- October 7, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/55/health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Community Development
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/64/housing-and-community-development
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=7dxaEmPvKCQ
+      captions: written transcript posted
+      access: open
+    note: 'Archive: informational meeting on Increasing Housing Supply, 2026-09-16 10:30 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Housing & Community Development Committee -- September 16, 2026''. Official archive lists transcript #801 for this meeting (summary: ''The Committee heard testimony on increasing housing supply.''). Committee page lists an upcoming 2026-10-19 11:00 AM meeting (live-streamed, Room 60 East Wing) -- no video for it yet.'
+    source: https://www.palegis.us/house/committees/64/housing-and-community-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/56/human-services
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=6W65uF2bFoE
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 1939, HR 627, 2026-10-06 9:30 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Human Services Committee -- October 6, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/56/human-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/22/insurance
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=mH92kNMRZxk
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 2226, HB 2652, HB 2653, SB 1210, 2026-06-24 (call of chair). Video verified via oEmbed on official Pa. House Video channel; title ''Insurance Committee -- June 24, 2026''. Newest archived meeting; committee page recent-meetings list checked -- no newer video than the archived one. Not stale per the 2025-01-01 rule.'
+    source: https://www.palegis.us/house/committees/22/insurance
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intergovernmental Affairs and Operations
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/71/intergovernmental-affairs-and-operations
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=9IRV5-5-Xsg
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HR 569, 2026-09-28 10:00 AM. Video verified via oEmbed on official Pa. House Video channel; title ''Intergovernmental Affairs & Operations Committee -- September 28, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one.'
+    source: https://www.palegis.us/house/committees/71/intergovernmental-affairs-and-operations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/60/judiciary
+    schedule: https://www.palegis.us/house/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=DdI4UeaZMuA
+      captions: could not tell
+      access: open
+    note: 'Archive: voting meeting on HB 2840, SB 1212, 2026-10-07 (call of chair). Video verified via oEmbed on official Pa. House Video channel; title ''Judiciary Committee -- October 7, 2026''. Committee page recent-meetings list checked -- no newer video than the archived one. Upcoming 2026-10-19 10:00 AM meeting (live-streamed, Room 140 Main Capitol) -- no video for it yet.'
+    source: https://www.palegis.us/house/committees/60/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Industry
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/26/labor-and-industry
+    schedule: https://www.palegis.us/house/committees/26/labor-and-industry
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=3SsvIY7Yv2g
+      captions: could not tell
+      access: open
+    note: 'Newest posted video: voting meeting on SB 908, SB 1260 (2026-10-05), verified via oEmbed on the official Pa. House Video channel with committee-named title. Chamber archive = palegis.us committee-archives (unauthenticated ColdFusion JSON API, current through Oct 2026) + YouTube @PaHouseVideo. Archive detail pages post a written summary and testimony docs per meeting, not a verbatim transcript; captions unverifiable via text methods (YouTube watch page rate-limited 429). Committee page also lists upcoming meetings with live-stream links (next 10/19/2026).'
+    source: https://www.palegis.us/house/committees/26/labor-and-industry
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Liquor Control
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/28/liquor-control
+    schedule: https://www.palegis.us/house/committees/28/liquor-control
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=6AyvWKaqfBQ
+      captions: could not tell
+      access: open
+    note: 'Newest posted video: informational meeting on NFL Draft / All-Star Game feedback (2026-10-05), verified via oEmbed on the official Pa. House Video channel with committee-named title. Archive posts a written summary per meeting (this one has a transcript-summary record), not a verbatim transcript. No upcoming meetings scheduled per committee page.'
+    source: https://www.palegis.us/house/committees/28/liquor-control
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government Commission
+    still_meets: renamed (new name in Notes)
+    url: https://www.palegis.us/house/committees/30/local-government
+    schedule: https://www.palegis.us/house/committees/30/local-government
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=qgKnbCr_AiM
+      captions: could not tell
+      access: open
+    note: 'Sheet name ''Local Government Commission'' — the PA House standing committee is ''Local Government'' (verified on the House committee list at palegis.us/house/committees/committee-list); the Local Government Commission is a separate bicameral legislative service agency, not a House committee. Newest posted video: voting meeting on HB 2721, SB 1269, SB 1287 (2026-09-28), verified via oEmbed on Pa. House Video. Committee page lists a live-streamed upcoming meeting 10/19/2026.'
+    source: https://www.palegis.us/house/committees/30/local-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Professional Licensure
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/34/professional-licensure
+    schedule: https://www.palegis.us/house/committees/34/professional-licensure
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=TrKu4izjLMk
+      captions: could not tell
+      access: open
+    note: 'Newest posted video: voting meeting on HB 2774, HR 631, SB 114, SB 1133 (2026-09-30), verified via oEmbed on Pa. House Video. No upcoming meetings scheduled per committee page.'
+    source: https://www.palegis.us/house/committees/34/professional-licensure
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/67/rules
+    schedule: https://www.palegis.us/house/committees/67/rules
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=uHX5yvy0EJM
+      captions: could not tell
+      access: open
+    note: 'Rules rarely posts video: 47 meetings in the 2025 chamber archive, only 1 with video (voting meeting 2025-08-13, ''Rules Committee -- August 13, 2025'', verified via oEmbed on Pa. House Video); the 2026 archive has zero Rules entries. Committee page (Chair Matthew D. Bradford, 2025-2026 session) ''Recent Meetings'' lists Sept 2025 meetings, but 2026-10-06 roll-call votes confirm it met recently with no video posted. The one posted video lives in the chamber''s archive, so J = same as the chamber''s archive.'
+    source: https://www.palegis.us/house/committees/67/rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/36/state-government
+    schedule: https://www.palegis.us/house/committees/36/state-government
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=iNB-shE-SYQ
+      captions: could not tell
+      access: open
+    note: 'Newest posted video: voting meeting on HB 1327, HR 599, HR 607, HR 632, HR 638 (2026-10-06), verified via oEmbed on Pa. House Video. Committee page lists a live-streamed upcoming meeting 10/19/2026.'
+    source: https://www.palegis.us/house/committees/36/state-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism, Recreation and Economic Development
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/65/tourism-recreation-and-economic-development
+    schedule: https://www.palegis.us/house/committees/65/tourism-recreation-and-economic-development
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Qlih97EaG4o
+      captions: could not tell
+      access: open
+    note: 'Newest playable video: voting meeting on HR 492, HR 497, HR 555, HR 596, HR 598 (2026-09-29), verified via oEmbed on Pa. House Video. Per the wave-15 caveat, the committee page''s newer 2026-10-07 ''Call of Chair'' meeting was checked on its meeting-archive detail page and has no posted video — the 2026-09-29 video stands. Committee page lists a live-streamed upcoming meeting 10/19/2026.'
+    source: https://www.palegis.us/house/committees/65/tourism-recreation-and-economic-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/38/transportation
+    schedule: https://www.palegis.us/house/committees/38/transportation
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=qDLdGN0f09I
+      captions: could not tell
+      access: open
+    note: 'Newest posted video: voting meeting on SB 1217, HB 297, HB 368, HB 1592, HB 1633 (2026-10-05), verified via oEmbed on Pa. House Video. Committee page lists a live-streamed upcoming meeting 10/19/2026.'
+    source: https://www.palegis.us/house/committees/38/transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs and Emergency Preparedness
+    still_meets: 'yes'
+    url: https://www.palegis.us/house/committees/42/veterans-affairs-and-emergency-preparedness
+    schedule: https://www.palegis.us/house/committees/42/veterans-affairs-and-emergency-preparedness
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RR-wX6qZ7Ac
+      captions: could not tell
+      access: open
+    note: 'Newest posted video in the entire 2026 chamber archive: informational meeting on firefighter training funding/access (2026-10-09), verified via oEmbed on Pa. House Video. No upcoming meetings scheduled per committee page.'
+    source: https://www.palegis.us/house/committees/42/veterans-affairs-and-emergency-preparedness
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.house.state.pa.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.rural.pa.gov/
+  schedule: https://www.rural.pa.gov/news-events
+  bills_listed: 'no'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: Facebook
+    url: https://www.rural.pa.gov/news-events
+    example: https://vimeo.com/pasenategop/041726centerforruralpa
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'The Center announces public hearings under News & Events at rural.pa.gov; each hearing page (pattern https://www.rural.pa.gov/news-events/public-hearing/<slug>) carries its full recording.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-04-17'
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: full hearing recording via the "View Video Recording" link on each rural.pa.gov hearing page; extract the single playable URL of the embedded or linked full hearing recording (page is JS-heavy; text fetch shows the recording link but not the underlying video URL). The Center for Rural Pennsylvania is a bipartisan, bicameral legislative agency of the PA General Assembly (verified on rural.pa.gov); it holds informational public hearings (no bills, so J=no). The April 17, 2026 hearing was livestreamed via senatorgeneyaw.com and Facebook.com/SenatorGeneYaw, and the full recording is posted on the Center''s hearing page. Another hearing (''rural-health-transformation'') is listed at /news-events/public-hearing/rural-health-transformation. No Center YouTube channel found. Z=2026-04-17 is the only recording confirmed; earlier hearings may exist but were not verified to have video.'
+  committees:
+  - name: Chesapeake Bay Commission, Pennsylvania Office
+    still_meets: 'yes'
+    url: https://www.chesbay.us/
+    schedule: https://www.chesbay.us/meetings1
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Commission is a tri-state (PA/MD/VA) legislative body; PA delegation chaired by PA Senator (Sen. Yaw per May 2026 agenda). Full Commission meetings are in-person attendance only with no livestreaming, per the May 7-8, 2026 public agenda: ''Full Commission meetings are in-person attendance only. No livestreaming is available.'' PA Delegation informational briefings post agendas/minutes only (e.g., the 2020-07-08 Phase III WIP Zoom briefing = agenda PDF). Meeting Info page posts agendas and minutes; no hearing/meeting video found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.chesbay.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget and Finance
+    still_meets: 'yes'
+    url: https://lbfc.legis.state.pa.us/
+    schedule: https://lbfc.legis.state.pa.us/news
+    video:
+      platform: Vimeo
+      example: https://player.vimeo.com/video/1200103653?h=ade13908e0
+      captions: could not tell
+      access: open
+    note: 6/10/26 LBFC Committee Meeting video embedded on the LBFC site's own news item; Vimeo player title confirms '6/10/26 Meeting to receive a report on HB 331/Act 1 of 2026.' No meeting room stated on the news item. An earlier 3/18/26 meeting (HR 481 of 2024 and Act 17 of 1995) was also video-recorded and posted via pasenategop.com. Captions not verified.
+    source: https://lbfc.legis.state.pa.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: renamed (new name in Notes)
+    url: http://www.lgc.state.pa.us/
+    schedule: http://www.lgc.state.pa.us/act38SpeedEnforcement.cfm
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@localgovernmentcommissionPA
+      example: https://www.youtube.com/watch?v=8usRwe_qYWA
+      captions: could not tell
+      access: open
+    note: 'Blue name ''Local Government'' is the Local Government Commission, a bicameral bipartisan legislative service agency (5 Senators + 5 Representatives), created 1935. Newest video verified via YouTube oEmbed: ''Automated Speed Enforcement Hearing May 12, 2025'' by channel ''Local Government Commission'' (@localgovernmentcommissionPA). Earlier hearing 3/26/25: https://www.youtube.com/watch?v=QaCgP1zFm58 (''Automated Speed Enforcement Public Hearing March 26, 2025''). Both are Act 38 of 2023 study hearings, linked from the Commission''s Public Hearings page. The 3/26/25 hearing was in Room 515, Irvis Office Building; no room stated for 5/12/25. Captions not verified.'
+    source: http://www.lgc.state.pa.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: renamed (new name in Notes)
+    url: http://www.jsg.legis.state.pa.us/
+    video:
+      captions: neither
+      access: no video found
+    note: Blue name 'State Government' is the Joint State Government Commission, the bipartisan and bicameral research agency of the General Assembly. Site publishes studies/reports and audio podcasts about reports; no hearing schedule/agendas page and no public hearing videos found. A Sept 2018 PPMAIRC hearing's minutes say it was livestreamed from the JSGC site with video 'subsequently available,' but no archive link exists now.
+    source: http://www.jsg.legis.state.pa.us/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.rural.pa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.pasen.gov/
+  schedule: https://www.pasenategop.com/watch/
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: Vimeo
+    url: https://www.pasenategop.com/watch/
+    example: https://player.vimeo.com/video/1236282158?h=8f563aba8a
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.palegis.us/senate/session
+    example: https://www.palegis.us/senate/session/info?SessDate=10/07/2026
+    status: found
+  organized: one recording per hearing
+  find_one: 'Committee videos are listed under ''Past Videos'' at pasenategop.com/watch (also on per-committee sites, e.g. judiciary.pasenategop.com); floor session videos are listed by session date at palegis.us/senate/session. Example hearing: Senate Majority Policy Committee, 2026-10-15 (''Public Hearing Looks to Protect Youth from Social Media Harm'') -> https://player.vimeo.com/video/1236282158?h=8f563aba8a.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2025-01-07'
+  live: https://www.pasen.gov/Video/SenateVideo.cfm
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: session-day video page opened at the URL the date button produces; page title confirms Senate Session Information for 10/07/2026 with embedded Senate session video. open https://www.palegis.us/senate/session and click the 2026-10-07 session date to capture the single session-day video URL (JS date picker; text fetch cannot extract it). The Senate does not post floor sessions to YouTube; sessions play in the legislature''s own video player via the palegis.us date list. The searchable session-video archive was added to the GA website around July 2025 (a 2024 article noted the Senate did not archive sessions before that). Committee hearings are embedded via Vimeo on pasenategop.com and committee sites.'
+  committees:
+  - name: Agriculture and Rural Affairs
+    still_meets: 'yes'
+    url: https://agriculture.pasenategop.com/
+    schedule: https://agriculture.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://agriculture.pasenategop.com/
+      example: https://player.vimeo.com/video/1217693933?h=9b347d9ee5
+      captions: could not tell
+      access: open
+    note: 'Newest recording is a JOINT public hearing with the House Agriculture & Rural Affairs Committee, ''Cultivating 250 Years: Pennsylvania Agriculture Past, Present and Future'' (8/12/26, Vimeo title verified), held off-site at Ag Progress Days Site, 2710 W. Pine Grove Rd, Pennsylvania Furnace, PA. Recent voting meetings (e.g. 9/30/26 on SB 1422/SB 1485) are announced with ''Watch Live'' links only; no recordings posted for them. Committee still meets under this name.'
+    source: https://agriculture.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection and Professional Licensure
+    still_meets: 'yes'
+    url: https://consumer.pasenategop.com/
+    schedule: https://consumer.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://consumer.pasenategop.com/
+      example: https://player.vimeo.com/video/1233435267?h=48bf3fa2c6
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider the nomination of Kathryn Zerfuss to the Pennsylvania Public Utility Commission'' (10/6/26, Vimeo title verified). The 10/20/26 public hearing on Verizon''s line discontinuance application was announced with ''Watch Live'' only; no recording posted yet. Committee still meets under this name.'
+    source: https://consumer.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Resources and Energy
+    still_meets: 'yes'
+    url: https://environmental.pasenategop.com/
+    schedule: https://environmental.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://environmental.pasenategop.com/
+      example: https://player.vimeo.com/video/1187412628?h=0a8017ec62
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Public hearing on resource adequacy, PJM market update, and barriers to entry for new power generation'' (4/28/26, Vimeo title verified), held off-site in Pittsburgh. Site masthead shortens the name to ''Environmental Resources Committee'' but its posts use the full official name ''Environmental Resources and Energy Committee''. No recording posted for the 6/1/26 voting meeting (SB 1236).'
+    source: https://environmental.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://local-government.pasenategop.com/
+    schedule: https://local-government.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://local-government.pasenategop.com/
+      example: https://player.vimeo.com/video/1205835947?h=9a3e3c0570
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider SB 1345 and HB 2496'' — Vimeo title dated 6/29/26; the committee''s post lists event date June 30 (likely rescheduled). No recordings posted for later meetings.'
+    source: https://local-government.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging and Youth
+    still_meets: 'yes'
+    url: https://aging.pasenategop.com/
+    schedule: https://aging.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://aging.pasenategop.com/
+      example: https://player.vimeo.com/video/1199816313?h=f9b3f9f84d
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider SB 482, SB 1369 and SB 1376; and HB 1600'' (6/9/26, Vimeo title verified). The 9/30/26 meeting (SB 807) was announced with ''Watch Live'' only; no recording posted. Committee still meets under this name.'
+    source: https://aging.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://appropriations.pasenategop.com/
+    schedule: https://appropriations.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://appropriations.pasenategop.com/
+      example: https://player.vimeo.com/video/1170764233?h=c0c61250aa
+      captions: could not tell
+      access: open
+    note: Newest recording is the March 5, 2026 Department of Education budget hearing (post ed-030526; Vimeo title '2026 - Dept. of Education'). The committee posts budget-hearing recordings but its recent voting meetings (Sept/Oct 2026, e.g. approps-101926) are announced with 'Watch Live' only — no recordings posted for them.
+    source: https://appropriations.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://banking.pasenategop.com/
+    schedule: https://banking.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://banking.pasenategop.com/
+      example: https://player.vimeo.com/video/1205831184?h=71a88f6221
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider SB 738 HB 1123'' (6/30/26, Vimeo title verified). The 10/6/26 meeting (SB 1315, SB 1439, HB 2391/2464/2473) was announced with ''Watch Live'' only; no recording posted.'
+    source: https://banking.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Communications and Technology
+    still_meets: 'yes'
+    url: https://communications.pasenategop.com/
+    schedule: https://communications.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://communications.pasenategop.com/
+      example: https://player.vimeo.com/video/1231300988?h=c96952474c
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider SB 1408'' (9/29/26, Vimeo title verified); the video is embedded both in the committee''s ''Past Meetings & Hearings'' section and on the meeting''s own post page (comms-092926).'
+    source: https://communications.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community, Economic and Recreational Development
+    still_meets: 'yes'
+    url: https://community.pasenategop.com/
+    schedule: https://community.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://community.pasenategop.com/
+      example: https://player.vimeo.com/video/1095991669?h=f14ae16115
+      captions: could not tell
+      access: open
+    note: Newest recording found is '6/24/25 - Consideration of Bills' (Vimeo title verified) — over a year old but after the 2025-01-01 cutoff, so no formal stale flag. The committee still meets (it announced a 9/29/26 voting meeting on SB 465/SB 995/SB 330/HB 1424 with 'Watch Live' only) but has posted no 2026 recordings.
+    source: https://community.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://education.pasenategop.com/
+    schedule: https://education.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://education.pasenategop.com/
+      example: https://player.vimeo.com/video/1199817943?h=38a4b9cc70
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider SB 366 and SB 720; and HB 1877'' (6/9/26, Vimeo title verified). The 9/9/26 public hearing on reduced-credit baccalaureate degrees and the 10/19/26 voting meeting were announced with ''Watch Live'' only; no recordings posted.'
+    source: https://education.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://finance.pasenategop.com/
+    schedule: https://finance.pasenategop.com/category/meeting_hearing/
+    video:
+      platform: Vimeo
+      url: https://finance.pasenategop.com/
+      example: https://player.vimeo.com/video/1203885105?h=5fefd699b5
+      captions: could not tell
+      access: open
+    note: 'Newest recording: ''Meeting to consider HB 1667'' (6/23/26, Vimeo title verified). No recordings posted for later meetings.'
+    source: https://finance.pasenategop.com/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Game and Fisheries
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/11/game-and-fisheries
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://game.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1231324332?h=b78d369dc9
+      captions: neither
+      access: open
+    note: Video is the official Senate archive entry (meeting-archive MeetingId=5809) for Game & Fisheries' 9/29/2026 meeting to consider SB 1213 and SB 1431; verified playable via Vimeo oEmbed (account 'PA Senate GOP', duration 414s); committee's own site (game.pasenategop.com) mirrors it. Committee page Recent Meetings list matches archive — no lag. Vimeo player config shows no caption/text tracks.
+    source: https://www.palegis.us/senate/committees/11/game-and-fisheries
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/33/health-and-human-services
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://health.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1233445124?h=ad48c5d58a
+      captions: neither
+      access: open
+    note: Official Senate archive entry (meeting-archive MeetingId=5846) for Health & Human Services' 10/6/2026 meeting (SB 865, SB 1145, SB 1147, SB 1196, SB 1424); verified playable via Vimeo oEmbed (PA Senate GOP, 1103s). No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/33/health-and-human-services
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Institutional Sustainability and Innovation
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/72/institutional-sustainability-and-innovation
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://player.vimeo.com/video/1231697618?h=15d9570243
+      captions: neither
+      access: open
+    note: Official Senate archive entry (meeting-archive MeetingId=5801) for Institutional Sustainability and Innovation's 9/30/2026 meeting to consider SB 1403; verified playable via Vimeo oEmbed (PA Senate GOP, 183s). No caption/text tracks in player config. No own pasenategop committee site found (tried several subdomains) — videos live only in the Senate archive.
+    source: https://www.palegis.us/senate/committees/72/institutional-sustainability-and-innovation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intergovernmental Operations
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/57/intergovernmental-operations
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://intergovernmental.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1144932118?h=28771931f9
+      captions: neither
+      access: open
+    note: Committee meets under this name (confirmed on Senate committee list; 5 meetings in 2025) but has posted ZERO 2026 meetings — 2026 Senate archive has no Intergovernmental Operations entries. Newest video is the 12/9/2025 motions-to-subpoena meeting (2025 archive MeetingId=5223); verified playable via Vimeo oEmbed (PA Senate GOP, 2417s). Date is after 2025-01-01 so no stale flag; noted that no 2026 video exists. No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/57/intergovernmental-operations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/39/judiciary
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://judiciary.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1209268883?h=8c58d3540b
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5717) for Judiciary's 7/12/2026 nominations hearing (Estrella, O'Brien); verified playable via Vimeo oEmbed (PA Senate GOP, 2274s). Committee's own site (judiciary.pasenategop.com) embeds this same video under Meetings & Hearings. Newer meetings (10/6, 9/29, 9/28, 7/10, 6/9) had no video posted (off-the-floor Rules Committee Conference Room / Rules Room), so 7/12/2026 is the newest playable. No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/39/judiciary
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Industry
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/13/labor-and-industry
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://laborindustry.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1233740144?h=405cf54f44
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5840) for Labor & Industry's 10/7/2026 nominations meeting (Mezzaroba, William); verified playable via Vimeo oEmbed (PA Senate GOP, 774s). A second 10/7/2026 meeting (MeetingId=5852, HB 1923, off the floor) had no video. No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/13/labor-and-industry
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law and Justice
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/29/law-and-justice
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: same as the chamber's archive
+      example: https://player.vimeo.com/video/1231311554?h=c3d4a9a12f
+      captions: neither
+      access: open
+    note: Official Senate archive entry (meeting-archive MeetingId=5788) for Law & Justice's 9/29/2026 meeting to consider SB 1035; the meeting-archive page embeds this exact Vimeo video, confirming committee attribution. Verified playable via Vimeo oEmbed (PA Senate GOP, 530s). No caption/text tracks in player config. Newer 2026 meetings (5/4, 4/21, 3/16) had no video posted (Rules Committee Conference Room). No own pasenategop committee site found.
+    source: https://www.palegis.us/senate/committees/29/law-and-justice
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Executive Nominations
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/17/rules-and-executive-nominations
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists and meets (13 meetings in the 2026 Senate archive, 23 in 2025), but NO video is posted for any meeting in either year — every entry has VIDEO=null; meetings are off the floor in the Rules Committee Conference Room. Next meeting scheduled 10/19/2026. rules.pasenategop.com returns 410 (gone); no committee-owned video page. Not a stale archive: committee simply does not record its meetings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.palegis.us/senate/committees/17/rules-and-executive-nominations
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/41/state-government
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://stategovernment.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1197794491?h=c429dae0ff
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5600) for State Government's 6/2/2026 meeting to consider SB 599, 857, 1088, 1150, 1183; verified playable via Vimeo oEmbed (PA Senate GOP, 2486s). Newest meeting (6/30/2026, Rules Committee Conference Room) and the joint 5/14/2026 surplus-property hearing had no video posted; 6/2/2026 is the newest playable. No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/41/state-government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/19/transportation
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://transportation.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1231688488?h=67a1d825f8
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5822) for Transportation's 9/30/2026 meeting to consider SB 1466, SB 1476 and House bills; verified playable via Vimeo oEmbed (PA Senate GOP, 714s). No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/19/transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Affairs and Housing
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/35/urban-affairs-and-housing
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://urbanaffairs.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1209272986?h=148e93abae
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5716) for Urban Affairs & Housing's 7/12/2026 meeting to consider SB 1346; verified playable via Vimeo oEmbed (PA Senate GOP, 486s). Newest meeting (10/7/2026, off the floor, Rules Committee Conference Room) had no video posted; 7/12/2026 is the newest playable. No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/35/urban-affairs-and-housing
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs and Emergency Preparedness
+    still_meets: 'yes'
+    url: https://www.palegis.us/senate/committees/21/veterans-affairs-and-emergency-preparedness
+    schedule: https://www.palegis.us/senate/committees/meeting-schedule
+    video:
+      platform: Vimeo
+      url: https://veterans.pasenategop.com/category/meeting_hearing/
+      example: https://player.vimeo.com/video/1233067026?h=a6b2923cf9
+      captions: neither
+      access: open
+    note: Official archive entry (MeetingId=5820) for Veterans Affairs & Emergency Preparedness' 10/5/2026 informational meeting (Civil Air Patrol briefing); verified playable via Vimeo oEmbed (PA Senate GOP, 1559s). No caption/text tracks in player config.
+    source: https://www.palegis.us/senate/committees/21/veterans-affairs-and-emergency-preparedness
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.pasenategop.com/watch/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Pennsylvania Public Utility Commission (PUC)
+  kind: utility commission
+  url: https://www.puc.pa.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/archived-public-meeting-videos/
+    example: https://youtu.be/f-BDaSFOWpw?si=jBrzPN4J5YHF1N_d
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/user/PennsylvaniaPUC
+    example: https://www.youtube.com/watch?v=Z83c3m_9A-M
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/user/PennsylvaniaPUC
+  captions: could not tell
+  download: 'no'
+  archive_from: 2015 (audio only 2015-2021; video from 2022)
+  access: open
+  note: All public meetings are recorded and archived by date; en banc hearings and technical conferences are also posted to YouTube. Regular ALJ hearings showed no public video; transcripts are available only via the court-reporting firms listed on the site.
+  source: https://www.puc.pa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Pennsylvania General Assembly data downloads (palegis.us/data)
+  kind: official bulk download
+  carries: Bill History XML in a zip for every session since 1969, with links to bill text for each printer's number, co-sponsorship memos and amendments, updated hourly Monday to Friday for the current session; Member Data spreadsheet; House and Senate RSS feeds.
+  url: https://www.palegis.us/data
+  example: https://www.palegis.us/data/file?documentType=BillHistoryData&session=2025_0
+  kept_up: 2025-26 session file updated 2026-10-14 4:32 PM.
+  note: 2026-10-14 GET /data 200 HTML; GET BillHistoryData session=2025_0 200 zip (PA-Bill-History-2025-RegularSession.xml); GET MemberData 200 xlsx.
+  source: https://www.palegis.us/data
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Pennsylvania Member Data download (palegis.us/data)
+  kind: official bulk download
+  carries: Spreadsheet of current House and Senate members with district, party and contact.
+  url: https://www.palegis.us/data
+  example: https://www.palegis.us/data/file?documentType=MemberData
+  kept_up: Linked from the current data page.
+  note: 2026-10-14 GET MemberData 200 vnd.openxmlformats spreadsheet.
+  source: https://www.palegis.us/data
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: Pennsylvania Department of State full campaign finance exports
+  kind: official bulk download
+  carries: A Full Export file for each year from 2000 to 2026 plus a read-me, covering reports filed by state candidates, committees and parties. The page lists the files; I could not extract their direct links.
+  terms: Terms not read. The state database excludes federal candidates and their committees.
+  url: https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/campaign-finance-data
+  example: https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/campaign-finance-data
+  kept_up: Page lists a 2026 export.
+  note: 2026-10-14 GET campaign finance data page 200 HTML listing Full Export 2000 to 2026; file URLs not captured. The old site's Full Campaign Finance Export link redirects here.
+  source: https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/campaign-finance-data
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Pennsylvania Code and Pennsylvania Bulletin (Legislative Reference Bureau)
+  kind: none found (official web pages only)
+  carries: Pa. Code by title and chapter with the Bulletin issues; no bulk file or feed found.
+  terms: 'robots.txt: "User-agent: * Disallow: /" (closed to crawlers).'
+  url: https://www.pacodeandbulletin.gov/
+  example: https://www.pacodeandbulletin.gov/
+  kept_up: Home page answered 200 on 2026-10-14 (one request).
+  note: 2026-10-14 GET example_call returned 200 (text/html, 49572 bytes)
+  source: https://www.pacodeandbulletin.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Pennsylvania Bulletin (pacodeandbulletin.gov)
+  carries: Published every Saturday; the contents page lists each document by agency and section, each as its own web page with a Pa.B. document number. An alerts account exists. The site's robots file asks programs to stay out. Every Pennsylvania proposal also passes the Independent Regulatory Review Commission (IRRC), whose site (irrc.state.pa.us) has a Regulations search and download page and an email Subscriber Service; the download was not tested.
+  terms: 'Public record; no license found. The site''s robots.txt asks programs to stay out; government affairs decided on 6 Oct 2026 that the team may read it politely (per the reader notes). Robots check 14 Oct 2026: www.pacodeandbulletin.gov: robots.txt disallows this path for all agents.'
+  url: https://www.pacodeandbulletin.gov/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.pacodeandbulletin.gov/ returned 200 (329972 bytes).
+  source: https://www.pacodeandbulletin.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Pennsylvania Consolidated Statutes, one PDF per title (palegis.us)
+  kind: official bulk download
+  carries: view-statute?txtType=PDF&ttl=NN returns a whole title (Title 66 Public Utilities, 291 pages); about 79 titles; unconsolidated statutes are also listed.
+  url: https://www.palegis.us/statutes/consolidated
+  example: https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=66
+  kept_up: Title 66 PDF answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf)
+  source: https://www.palegis.us/statutes/consolidated
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Pennsylvania PUC document search and eFiling subscriptions
+  carries: The document search lists every document in a date range (25 to a page) with docket, type, case type and utility; the docket search gives no case descriptions. eFiling accounts can create subscriptions that email when a document matching a docket or document type is added (2020 PUC guide). No RSS or API was found; the PUC's press release email subscription is separate.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.puc.pa.gov: robots.txt allows this path.'
+  url: https://www.puc.pa.gov/search/document-search/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.puc.pa.gov/search/document-search/ returned 200 (90152 bytes).
+  source: https://www.puc.pa.gov/search/document-search/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

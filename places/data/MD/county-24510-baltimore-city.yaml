@@ -1,0 +1,24 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-md/county-24510
+name: Baltimore city
+kind: county
+state: MD
+county_id:
+has_government: false
+governed_by: us-md/place-2404000
+census:
+  geoid: '24510'
+  cog_id:
+  gnis: 01702381
+  census_name: Baltimore city
+  population: 569997
+  population_year: 2025
+  lat: 39.300061
+  lon: -76.610518
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+notes:
+- This county has no separate county government; the government recorded in us-md/place-2404000 governs it. Fill in that file instead.
+updated: '2026-11-12'

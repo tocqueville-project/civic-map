@@ -1,0 +1,753 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ar
+name: Arkansas
+kind: state
+state: AR
+census:
+  geoid: '05'
+law:
+- what: statutes
+  url: https://www.lexisnexis.com/hottopics/arcode/
+  contents: https://www.lexisnexis.com/hottopics/arcode/
+  unit: unverifiable via text fetch
+  link_pattern: unverifiable via text fetch
+  example: https://www.lexisnexis.com/hottopics/arcode/
+  pages: unverifiable
+  format: unverifiable
+  current_through: unverifiable
+  bulk:
+    status: none found
+    format: HTML, one section per page on the LexisNexis-hosted official code site; no bulk download found; no date shown
+  terms:
+    text: 'https://www.sos.arkansas.gov/rules-regulations/bulk-data-download — ''Any unauthorized use of this information is forbidden and subject to criminal prosecution.'' Also: ''The rules contained on this website are not to be considered "official" copies of agency rules.'' Statutes site (lexisnexis.com): could not be opened (domain blocked); its terms could not be verified.'
+    url: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+  crawl_delay: could not fetch (domain blocked)
+  blocks: lexisnexis.com blocked by fetch policy
+  note: 'LexisNexis IS the state''s official publisher per a contract amendment on arkleg.state.ar.us (EXHIBIT C1: agreement between the Arkansas Code Revision Commission / Bureau of Legislative Research and Matthew Bender & Company, Inc., a member of the LexisNexis Group, for ''publication, editorial revision, and upkeep ... of the Arkansas Code of 1987 Annotated, Official Edition ... in both printed and electronic form'') — commercial-site-as-official-publisher explicitly confirmed. Recommend live-browser verification of section text.'
+  source: https://www.lexisnexis.com/hottopics/arcode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: not published as a whole code
+    note: The newest official edition of the whole code is from November 2020; the current text is published only on LexisNexis.
+- what: agency rules
+  name: Code of Arkansas Rules
+  publisher: Code of Arkansas Rules (codeofarrules.arkansas.gov)
+  url: https://www.sos.arkansas.gov/rules-and-regulations
+  contents: https://codeofarrules.arkansas.gov/
+  unit: section (one page per section)
+  link_pattern: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID={T}&chapterID={C}&subChapterID={SC}&partID={P}&subPartID={SP}&sectionID={S} — IDs are internal database keys found via the site's search/browse, not derivable from the citation
+  example: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=23&chapterID=40&subChapterID=52&partID=916&subPartID=4324&sectionID=27185
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site (the SOS bulk page warns the site data may not reflect true current info)
+  bulk:
+    url: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+    status: found
+    format: Index + image files (PDF) via Information Network of Arkansas (fee-based subscription); historical file 1977-01-01 through 2008-12-31, then monthly files posted each Monday following the last day of the month; no single current-through date shown
+  terms:
+    text: 'https://www.sos.arkansas.gov/rules-regulations/bulk-data-download — ''Any unauthorized use of this information is forbidden and subject to criminal prosecution.'' Also: ''The rules contained on this website are not to be considered "official" copies of agency rules.'' Statutes site (lexisnexis.com): could not be opened (domain blocked); its terms could not be verified.'
+    url: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+  crawl_delay: 'none (codeofarrules.arkansas.gov/robots.txt: no Crawl-delay, ''User-agent: * Allow: /'')'
+  note: 'BULK NOT VERIFIED — the listed bulk link (https://www.sos.arkansas.gov/rules-regulations/bulk-data-download) is NOT a free full-code download: it is a paid INA subscription ($10 minimum per download + $0.10 per index record + $0.10 per image; historical file 1977-01-01–2008-12-31 plus monthly files). SOS disclaimer: website rules are not ''official'' copies; official copies are the paper copies in the Arkansas Register division.'
+  source: https://www.sos.arkansas.gov/rules-and-regulations
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ar/car
+    sections: 22299
+    current_to: Code of Arkansas Rules as saved 23 to 25 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Arkansas
+  url: https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FConstitution%2FArkansasConstitution1874.pdf
+  source: https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FConstitution%2FArkansasConstitution1874.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ar/const
+    sections: 582
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Arkansas Register (Secretary of State monthly PDF) and Legislative Council rules subcommittee agendas
+  url: https://www.sos.arkansas.gov/rules-regulations/arkansas-register
+  source: https://www.sos.arkansas.gov/rules-regulations/arkansas-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.arkansashouse.org/
+  schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.arkansashouse.org/watch-live/
+    example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261012/-1/34504?viewMode=1
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://www.arkansashouse.org/watch-live/
+    example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250505/-1/31120?viewMode=1
+    status: found
+  organized: one recording per hearing
+  find_one: On arkansashouse.org/watch-live use the SLIQ Harmony archive search, or on the arkleg meetings calendar find the meeting date and click its Video icon. Event URLs follow https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/YYYYMMDD/-1/<event-id>?viewMode=1 — e.g. House Rules 2026-04-15 .../20260415/-1/31360?viewMode=1 and House Agriculture and Economic Dev 2026-10-12 .../20261012/-1/34504?viewMode=1.
+  youtube: https://www.youtube.com/user/ArkansasHouseofReps
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2019-12-20'
+  live: https://www.arkansashouse.org/watch-live/
+  access: open
+  note: AR House floor recordings are titled generically (e.g. 'House Meeting' / 'Meeting in House'). The 2025-05-05 floor video (id 31120) was chosen because the official arkleg meetings calendar listed 'HOUSE RECONVENES FOR SINE DIE ... Video' that day. The verified House YouTube channel (@ArkansasHouseofReps) carries only 'Discover the District' promos, no hearings. Senate shares the same legislature Harmony archive (site 00284).
+  committees:
+  - name: Agriculture, Forestry and Economic Development
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=870&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=870&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261012/-1/34504?viewMode=1
+      captions: captions on the video
+      access: open
+    note: arkleg past-meetings page for code 870 lists video icons linking to Harmony event 34504; Harmony page title 'Arkansas Legislature - House Agriculture and Economic Dev Committee'. Stream cannot be played via text fetch (player requires JS), but event page loads and is the committee's own hearing. Harmony player UI shows a CC control.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=870&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: City, County and Local Affairs
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=880&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=880&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261001/-1/34490?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint House+Senate City/County meeting: the same event 34490 appears with a video icon on both the House (code 880) and Senate (code 480) past-meetings pages; Harmony title ''Arkansas Legislature - City, County - Local Affairs Committee - Joint''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=880&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Commerce
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=890&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=890&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260213/-1/31303?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint House+Senate Insurance & Commerce meeting: event 31303 is listed with a video icon on both the House (code 890) and Senate (code 490) past-meetings pages; Harmony title ''Arkansas Legislature - Insurance and Commerce - Joint''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=890&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Advanced Communications and Information Technology
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=688&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=688&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250403/-1/30994?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Most recent video on the House Advanced Communications past-meetings page (code 688) is 2025-04-03; Harmony title 'Arkansas Legislature - Advanced Communications - Information Technology - House'. Player UI shows a CC control; stream needs JS so not playable via text fetch. No 2026 meetings with video posted for this committee.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=688&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging, Children And Youth and Legislative Affairs
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=860&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=860&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261009/-1/34503?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint meeting with Senate Children and Youth: event 34503 is listed with a video icon on the House Aging past-meetings page (code 860); Harmony title ''Arkansas Legislature - Senate Children and Youth Committee - House Aging, Children and Youth''. Official committee name on arkleg: ''AGING, CHILDREN AND YOUTH, & LEGISLATIVE AFFAIRS- HOUSE''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=860&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=810&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=810&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261005/-1/34495?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint Education meeting: event 34495 is listed with a video icon on the House Education past-meetings page (code 810); Harmony title ''Arkansas Legislature - Joint Education''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=810&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=820&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=820&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260930/-1/34489?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint House+Senate Judiciary meeting: event 34489 is listed with a video icon on the House Judiciary past-meetings page (code 820); Harmony title ''Arkansas Legislature - House and Senate Judiciary Committee''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=820&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Management
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=963&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=963&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260427/-1/31386?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Committee confirmed on arkleg House list + Detail page (code 963, HOUSE MANAGEMENT). Newest meeting 4/27/2026, Room B, MAC; video icon on arkleg Meetings calendar links to Harmony event titled 'Arkansas Legislature - House Management'. Legislature-linked House YouTube channel exists (arkansashouse.org/watch-live links it) but per-committee playlists not verifiable via text methods.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=963&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health, Welfare And Labor
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=830&
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=830&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261002/-1/34491?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'PUBLIC HEALTH, WELFARE AND LABOR COMMITTEE- HOUSE' (code 830). Committee meets jointly with Senate PHWL; 10/2/2026 joint meeting (Room A, MAC) is newest with video; Harmony title 'Arkansas Legislature - Public Health, Welfare and Labor Committee - Joint'. Past-meetings page shows video icons for 10/2, 9/1, 8/5, 7/1, 6/3, 5/21, 4/1, 2/4, 1/7/2026 meetings.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=830&
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Transportation
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=840&
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=840&ddBienniumSession=2025%2F2026F
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Detail page confirms 'PUBLIC TRANSPORTATION- HOUSE' (code 840). Newest meeting 10/2/2025 (joint with Senate Transportation, Technology & Legislative Affairs) has agenda/docs but no video icon. Calendars checked 10/2/2025, 4/10/2025, 3/20/2025 show no video icons for this committee; 4/15/2025 meeting cancelled. No Harmony recordings found; committee appears not recorded. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=840&
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=850&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=850&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260423/-1/31381?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'REVENUE & TAXATION- HOUSE' (code 850). Newest meeting 6/17/2026 (Room A, MAC) has no video icon on the calendar; newest meeting with video is 4/23/2026 8:00 AM, Room B, MAC; Harmony title 'Arkansas Legislature - House Revenue and Taxation Committee'.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=850&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=962&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=962&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260415/-1/31360?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'HOUSE RULES' (code 962). Newest meeting 4/15/2026, Room B, MAC; Harmony event title 'Arkansas Legislature - House Rules Committee Meeting'.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=962&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Agencies and Governmental Affairs
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=900&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=900&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260506/-1/31408?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'STATE AGENCIES & GOVT'L AFFAIRS- HOUSE' (code 900). Newest meeting 5/20/2026 was off-site (Red Wolf Convention Center, Jonesboro) with agenda/docs but no video; newest with video is the 5/6/2026 joint Senate+House meeting, Room B, MAC; Harmony title 'Arkansas Legislature - State Agencies - Govt'l Affairs - House - Senate'.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=900&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.arkansashouse.org/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.arkleg.state.ar.us/
+  schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.arkleg.state.ar.us/Calendars/Meetings
+    example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261016/-1/34514?viewMode=1
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: On the arkleg meetings calendar find the joint/interim committee meeting date and click its Video icon. Event URLs follow https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/YYYYMMDD/-1/<event-id>?viewMode=1 — e.g. Arkansas Legislative Council 2026-10-16 .../20261016/-1/34514?viewMode=1 and House Agriculture and Economic Dev 2026-10-12 .../20261012/-1/34504?viewMode=1.
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2019-12-20'
+  live: https://www.arkansashouse.org/watch-live/
+  access: open
+  note: Joint committees (e.g. Arkansas Legislative Council, Joint Budget Committee) post to the same shared legislature Harmony archive (site 00284). The 2026-10-16 Legislative Council event (id 34514) page title was verified as 'Arkansas Legislature - Arkansas Legislative Council'. No joint-committee-specific YouTube channel found.
+  committees:
+  - name: Advanced Communications and Information Technology
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/685/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261002/-1/34494?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Joint committee verified on senate.arkansas.gov (ADVANCED COMMUNICATIONS AND INFORMATION TECHNOLOGY - JOINT). Most recent standalone video from calendar scan: 10/2/2026, official ''Play Video'' link (Harmony player page is JS, could not text-load). Also met jointly with Education 8/26/2026 (not used; not its own meeting). Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/685/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alzheimer's Disease and Dementia Advisory Council
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/954/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260922/-1/34487?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Advisory council verified on senate.arkansas.gov (ALZHEIMER''S DISEASE AND DEMENTIA ADVISORY COUNCIL). Most recent video from calendar scan: 9/22/2026, official ''Play Video'' link (Harmony player page is JS, could not text-load). Earlier: 8/25/2026, 7/9/2026. Agenda + Arkansas State Plan 2026 exhibits posted with the 9/22 meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/954/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Autism Task Force
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/985/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260826/-1/33467?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Task force verified on senate.arkansas.gov (TASK FORCE ON AUTISM). Most recent video from calendar scan: 8/26/2026, official ''Play Video'' link (Harmony player page is JS, could not text-load). Earlier: 8/13/2026, 6/4/2026, 4/1/2026. Agendas and draft minutes posted per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/985/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Boys State
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/093/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260529/-1/31414?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Ceremonial joint committee verified on senate.arkansas.gov (BOYS STATE). Only video found in calendar scan 2025-01-01..2026-10-17: Boys State 5/29/2026, official ''Play Video'' link (Harmony player page is JS, could not text-load). It does post video despite being ceremonial. Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/093/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=005&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=005&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260428/-1/31391?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Official committee name is JOINT BUDGET COMMITTEE (code 005), matches sheet row ''Budget''. Past-meetings page: most recent meeting 5/6/2026 8:00 AM had no video link; newest meeting with video is 4/28/2026 9:00 AM (page title ''Arkansas Legislature - Joint Budget Committee'', CC button on player). Separate bodies noted: ALC-JBC BUDGET HEARINGS (code 003, the interim budget-hearings body) and JOINT BUDGET COMMITTEE - PRE-FISCAL SESSION BUDGET HEARINGS (code 007, last met 3/7/2024). No NEEDS_BROWSER.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=005&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Maltreatment Investigations Oversight
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=110&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=110&ddBienniumSession=2025%2F2026F
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'CHILD MALTREATMENT INVESTIGATIONS OVERSIGHT COMMITTEE (code 110, listed under Task Force committees). Statutory closed-door body: committee page states ''THESE MEETINGS ARE CLOSED TO THE PUBLIC''; rules say meetings are closed and exempt from public observance (A.C.A. 10-3-3202). Past-meetings page checked: most recent meeting 7/28/2023, no video link on any meeting ever. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: its meetings are closed to the public, as its committee page states, so none are recorded.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=110&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Code Revision Commission
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=630&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=630&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260409/-1/31350?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'CODE REVISION COMMISSION (code 630), still meets under this name. Most recent meeting 4/9/2026 1:30 PM with video (page title ''Arkansas Legislature - Code Revision Commission'', CC button on player); room from 4/9/2026 calendar: Room B, MAC. No NEEDS_BROWSER.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=630&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=510&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=510&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260915/-1/34480?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Official site name is ENERGY - JOINT (code 510); it is the interim Joint Committee on Energy (A.C.A. 10-3-820), still meeting. Most recent meeting 9/15/2026 3:00 PM with video (title 'Arkansas Legislature - Energy - Joint', CC button on player). 10/19/2026 2:00 PM meeting shows 'Meeting Cancelled' on the calendar. No NEEDS_BROWSER.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=510&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Girls State
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=092&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=092&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260528/-1/31413?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'GIRLS STATE (code 092), ceremonial mock-legislature program but it DOES have video: 5/28/2026 9:00 AM meeting in the Senate Chamber has a calendar video link (page title ''Arkansas Legislature - House Girls State Meeting'', CC button on player). No own video page. No NEEDS_BROWSER.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=092&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=000&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=000&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261016/-1/34514?viewMode=1
+      captions: captions on the video
+      access: open
+    note: ARKANSAS LEGISLATIVE COUNCIL (ALC), code 000. Most recent meeting 10/16/2026 9:00 AM, Room A, MAC, with video (title 'Arkansas Legislature - Arkansas Legislative Council', CC button on player). No NEEDS_BROWSER.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=000&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Facilities
+    still_meets: renamed (new name in Notes)
+    url: https://arkleg.state.ar.us/Committees/Detail?code=540&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=540&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250617/-1/31151?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Official name: JOINT INTERIM COMMITTEE ON LEGISLATIVE FACILITIES (code 540). Most recent meeting 6/17/2025 11:30 AM, Room B, MAC, with video (title ''Arkansas Legislature - Joint Interim Committee on Legislative Facilities'', CC button on player). No upcoming meetings scheduled. No NEEDS_BROWSER.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=540&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Joint Auditing
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=905&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=905&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261008/-1/34499?viewMode=1
+      captions: captions on the video
+      access: open
+    note: LEGISLATIVE JOINT AUDITING (code 905). Full committee met 10/9/2026 but the calendar showed no video link for that main meeting; newest playable LJA video is the LJA State Agencies standing subcommittee hearing 10/8/2026 1:30 PM, Room 130 (title 'Arkansas Legislature - LEGISLATIVE JOINT AUDITING- STATE AGENICES', CC button on player). No own video page; arklegaudit.gov posts no video. No NEEDS_BROWSER.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=905&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=560&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=560&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250401/-1/30954?viewMode=1
+      captions: captions on the video
+      access: open
+    note: JOINT COMMITTEE ON MILITARY AND VETERANS AFFAIRS (code 560) - brand-new committee created by Act 34 of 2025 (HB1056). It has held only two meetings ever (3/4/2025 and 4/1/2025), both with video; L is the most recent 4/1/2025 meeting, Room B, MAC (title 'Arkansas Legislature - Joint Committee on Military - Veterans Affairs', CC button on player). No NEEDS_BROWSER.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=560&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Performance Review
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=520&ddBienniumSession=2025%2F2026F
+    schedule: https://arkleg.state.ar.us/Committees/MeetingsUpcoming?code=520&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250909/-1/31202?viewMode=1
+      captions: captions on the video
+      access: open
+    note: JOINT PERFORMANCE REVIEW (JPR), code 520, still meets under this name. Newest meeting with video is 9/9/2025 1:30 PM, Room A, MAC (title 'Arkansas Legislature - Joint Performance Review', CC button on player); a 10/27/2025 meeting is listed in past meetings but the calendar showed no video link for it. Next meeting 10/19/2026 10:00 AM upcoming. No NEEDS_BROWSER.
+    source: https://arkleg.state.ar.us/Committees/Detail?code=520&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Retirement and Social Security Programs
+    still_meets: 'yes'
+    url: https://arkleg.state.ar.us/Committees/Detail?code=530
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=530
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20251010/-1/31232?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee active in 95th General Assembly; past-meetings list shows 10/10/2025 1:00 PM as most recent (then 4/1/2025, 3/18/2025). Event page title verified via text fetch: ''Arkansas Legislature - Public Retirement - Social Security - Joint''. No committee-specific playlist; videos linked per-meeting on the Past Meetings page.'
+    source: https://arkleg.state.ar.us/Committees/Detail?code=530
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.arkleg.state.ar.us/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://senate.arkansas.gov/
+  schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://senate.arkansas.gov/
+    example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260505/-1/31402?viewMode=1
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://senate.arkansas.gov/
+    example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260506/-1/31404?viewMode=1
+    status: found
+  organized: one recording per hearing
+  find_one: On the arkleg meetings calendar find the Senate meeting date and click its Video icon, or use the Harmony archive search. Event URLs follow https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/YYYYMMDD/-1/<event-id>?viewMode=1 — e.g. Senate Revenue and Taxation 2026-05-05 .../20260505/-1/31402?viewMode=1 and Senate Floor Session 2026-05-06 .../20260506/-1/31404?viewMode=1.
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2019-12-20'
+  live: https://senate.arkansas.gov/
+  access: open
+  note: The Senate shares the legislature's SLIQ Harmony archive (site 00284); senate.arkansas.gov streams live and on demand from it. No official Senate YouTube channel found. M/R URLs use the verified player pattern (title-verified on opened House events); they were not individually opened.
+  committees:
+  - name: Agriculture, Forestry and Economic Development
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=470&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250408/-1/31025?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Most recent video on the Senate Agriculture past-meetings page (code 470) is 2025-04-08; Harmony title 'Arkansas Legislature - Senate Ag, Forestry and Economic Development'. Player UI shows a CC control; stream needs JS so not playable via text fetch. No 2026 meetings with video posted for this committee.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: City, County and Local Affairs
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=480&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=480&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261001/-1/34490?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint House+Senate City/County meeting: the same event 34490 appears with a video icon on both the Senate (code 480) and House (code 880) past-meetings pages; Harmony title ''Arkansas Legislature - City, County - Local Affairs Committee - Joint''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=480&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Commerce
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=490&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsUpcoming?code=490&ddBienniumSession=2025%2F2026F
+    video:
+      platform: Sliq or Harmony
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260213/-1/31303?viewMode=1
+      captions: captions on the video
+      access: open
+    note: 'Joint House+Senate Insurance & Commerce meeting: event 31303 is listed with a video icon on both the Senate (code 490) and House (code 890) past-meetings pages; Harmony title ''Arkansas Legislature - Insurance and Commerce - Joint''. Player UI shows a CC control; stream needs JS so not playable via text fetch.'
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=490&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Youth
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=550&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=550&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261009/-1/34503?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'CHILDREN AND YOUTH COMMITTEE - SENATE' (code 550). Meets jointly with House Aging, Children and Youth committee; 10/9/2026 joint meeting (1:00 PM) is newest with video; Harmony title 'Arkansas Legislature - Senate Children and Youth Committee - House Aging, Children and Youth'. Room not shown on calendar text.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=550&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=410&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=410&ddBienniumSession=2025%2F2026F
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260826/-1/33468?viewMode=1
+      captions: captions on the video
+      access: open
+    note: Detail page confirms 'EDUCATION COMMITTEE - SENATE' (code 410). Senate Education meets jointly with House Education; 8/26/2026 joint meeting (12:00 PM, Room A, MAC) has video; Harmony title explicitly names 'House and Senate Education Meeting Jointly with Advanced Communication and Technology'. A newer 10/5/2026 joint video exists but its Harmony title is only 'Joint Education'.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=410&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Efficiency
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=951&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=951&ddBienniumSession=2025%2F2026F
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Detail page confirms 'SENATE EFFICIENCY' (code 951). Meets in Room 309; calendars checked 4/21/2026, 8/6/2026, 9/17/2026 show no video icons (only 'add to calendar') — Room 309 meetings not recorded in Harmony. Newest meeting 9/17/2026. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=951&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.arkleg.state.ar.us/Committees/Detail?code=948&ddBienniumSession=2025%2F2026F
+    schedule: https://www.arkleg.state.ar.us/Committees/MeetingsPast?code=948&ddBienniumSession=2025%2F2026F
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Detail page confirms 'SENATE ETHICS COMMITTEE' (code 948). Newest meeting 1/15/2026 (OSC); calendars checked 1/15/2026 and 1/29/2025 (Room 309) show no video icons — Room 309/OSC meetings not recorded in Harmony. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.arkleg.state.ar.us/Committees/Detail?code=948&ddBienniumSession=2025%2F2026F
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/420/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260930/-1/34489?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee verified on senate.arkansas.gov (JUDICIARY COMMITTEE - SENATE). Most recent video found by scanning arkleg.state.ar.us/Calendars/Meetings ''Play Video'' links 2026-04-01..2026-10-17: joint Senate+House Judiciary 9/30/2026, linked as the meeting''s official video (Harmony player page is JS and could not be text-loaded, but the URL is the calendar''s official ''Play Video'' link for this meeting). MAC = Multi-Agency Complex. No committee-specific schedule page found; agendas appear per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/420/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health, Welfare and Labor
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/430/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261002/-1/34491?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee verified on senate.arkansas.gov (PUBLIC HEALTH, WELFARE AND LABOR COMMITTEE - SENATE). Most recent video from calendar scan: joint Senate+House Public Health, Welfare and Labor 10/2/2026, official ''Play Video'' link (Harmony player page is JS, could not text-load). Earlier recordings 9/1, 8/5, 7/1, 6/3, 5/21, 4/1/2026. Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/430/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Tax
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/450/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260505/-1/31402?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee verified on senate.arkansas.gov (styled ''REVENUE & TAX - SENATE''; same committee). Most recent video from calendar scan: Senate Revenue & Tax 5/5/2026 in the Old Supreme Court (OSC) room, official ''Play Video'' link (Harmony player page is JS, could not text-load). Earlier: 5/4/2026, 4/27/2026. No recorded meetings after May 2026 in the calendar. Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/450/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules, Resolutions and Memorials
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/952/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on senate.arkansas.gov (styled ''SENATE RULES, RESOLUTIONS & MEMORIALS''; same committee). Scanned arkleg.state.ar.us/Calendars/Meetings official ''Play Video'' links across 2022-01-01..2026-10-17 (ranges: 2022-2023, 2024, 2025-01..06, 2025-06..2026-01, 2026-01..04, 2026-04..10): zero recorded Senate Rules, Resolutions & Memorials meetings in that entire span (committee rarely meets; meetings are announced with agendas but not streamed/archived in Harmony). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/952/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Agencies and Governmental Affairs
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/500/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20260506/-1/31408?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee verified on senate.arkansas.gov (styled ''STATE AGENCIES & GOVT''L AFFAIRS-SENATE''; same committee). Most recent held video meeting from calendar scan: joint Senate+House State Agencies & Govt''l Affairs 5/6/2026 12:37 PM, official ''Play Video'' link (Harmony player page is JS, could not text-load). Note: a later scheduled meeting of this committee appears on the calendar as ''Meeting Cancelled''. Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/500/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Technology and Legislative Affairs
+    still_meets: 'yes'
+    url: https://senate.arkansas.gov/senate-news/posts/committees/440/
+    schedule: https://www.arkleg.state.ar.us/Calendars/Meetings
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20250414/-1/31088?viewMode=1
+      captions: could not tell
+      access: open
+    note: 'Committee verified on senate.arkansas.gov (TRANSPORTATION, TECHNOLOGY & LEGISLATIVE AFFAIRS - SENATE). Most recent video from calendar scan of ''Play Video'' links 2025-01-01..2026-10-17: Senate Transportation, Technology & Legislative Affairs 4/14/2025 in the OSC room, official ''Play Video'' link (Harmony player page is JS, could not text-load). Committee did not meet on video during 2026 per the calendar; it meets mainly during session (Jan-Apr 2025). Agendas per-meeting on the calendar.'
+    source: https://senate.arkansas.gov/senate-news/posts/committees/440/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://senate.arkansas.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Arkansas Public Service Commission (APSC)
+  kind: utility commission
+  url: https://apsc.arkansas.gov/
+  holds_meetings: 'yes'
+  calendar: https://apps.apsc.arkansas.gov/olsv2/calendar/calendar.asp
+  dockets_listed: 'no'
+  organized: other (say how in Notes)
+  captions: written transcript filed in the case docket
+  download: 'no'
+  access: no video found
+  note: 'APSC publishes no video or audio of its own. Its site and hearing calendar (verified 2026-10-17) list hearings with docket numbers but no watch/webcast links, and its home page Events area shows no video. APSC''s own ''Rate Case Process'' page (https://apsc.arkansas.gov/consumer-services/the-rate-case-process/) states: ''A record of the hearing is made by a Court Reporter and provided to the Commission in the form of a transcript'' — e.g., a transcript of the Oct 21, 2019 SWEPCO hearing in Docket 19-008-U and of the Feb 19, 2013 hearing in Docket 12-056-U are filed in those dockets. The only hearing video found was posted by a third-party news outlet (Archynewsy: ''25-066-U Arkansas Public Service Commission Hearing,'' July 2026), not an APSC recording, so per the body''s-own-recording rule it is not counted. Current hearing example: 26-001-U (Entergy Arkansas rate case; evidentiary hearing Nov 4-5, 2026, public comment hearings Oct 20 and Oct 27, 2026) — no video.'
+  source: https://apsc.arkansas.gov/consumer-services/the-rate-case-process/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Arkansas Bureau of Legislative Research session data files (arkleg FTPDocument)
+  kind: official bulk download
+  carries: 'Pipe-delimited UTF-16 text files under /SessionInformation: LegislativeMeasures.txt (every measure with sponsor, title and dates) and ChamberActions.txt (actions and votes), refreshed during session. Bill PDFs sit under /Bills/{session}/Public/ at the same handler.'
+  url: https://www.arkleg.state.ar.us/Bills/Search
+  example: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FSessionInformation%2FLegislativeMeasures.txt
+  kept_up: Open States AR scraper (pushed 2026-10-14) reads these files.
+  note: '2026-10-14 GET LegislativeMeasures.txt returned 200 (242 bytes: one test row for the 2027 regular session); ChamberActions.txt 200 (empty). The files are near empty between sessions, so content was not checked at scale.'
+  source: https://www.arkleg.state.ar.us/Bills/Search
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Arkansas rules and regulations bulk data (Secretary of State via Information Network of Arkansas)
+  kind: official bulk download
+  carries: Historical file 1977 to 2008 (index plus images) and a monthly file posted each Monday after month end; format of the monthly file is not stated.
+  key: paid
+  terms: 'Page: minimum charge of $10 per download and $0.10 per index record and $0.10 per image access; "Any unauthorized use of this information is forbidden and subject to criminal prosecution."'
+  url: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+  example: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+  kept_up: Page says monthly files continue; page itself modified 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Wed, 14 Oct 2026 21:01:31 GMT)
+  source: https://www.sos.arkansas.gov/rules-regulations/bulk-data-download
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Arkansas Register (Secretary of State monthly PDF) and Legislative Council rules subcommittee agendas
+  carries: The monthly PDF lists only rules already filed (adopted and emergency), not proposals. Proposals appear in the staff summaries for the Legislature's Administrative Rules Subcommittee. The Secretary of State's 'Bulk Data Download' page is a subscriber-account page for business data, not rules.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.sos.arkansas.gov: robots.txt allows this path; asks for a 5 second pause between requests.'
+  url: https://www.sos.arkansas.gov/rules-regulations/arkansas-register
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.sos.arkansas.gov/rules-regulations/arkansas-register returned 200 (106037 bytes). The Bulk Data page links to portal.arkansas.gov/tyler-arkansas-subscriber-account/bulk-data/, which says 'Welcome Bulk Data Subscribers' and needs an account.
+  source: https://www.sos.arkansas.gov/rules-regulations/arkansas-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Arkansas PSC Online Services (docket search)
+  carries: Plain ASP pages. The reader sends a date-range filings search and reads the pending docket list and hearings calendar. No API, feed, bulk export or docket alert was found on the pages read. The PSC main site (apscservices.info) fails TLS from Python.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: apps.apsc.arkansas.gov: robots.txt allows this path.'
+  url: https://apps.apsc.arkansas.gov/olsv2/docket_search.asp
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.apsc.arkansas.gov/olsv2/docket_search.asp returned 200 (41423 bytes).
+  source: https://apps.apsc.arkansas.gov/olsv2/docket_search.asp
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

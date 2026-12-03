@@ -1,0 +1,52 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0917057600
+name: Town of Orange
+kind: town
+state: CT
+county_id: us-ct/county-09170
+census:
+  geoid: 0917057600
+  cog_id: '183947'
+  gnis: 00213485
+  census_name: Orange town
+  cog_name: TOWN OF ORANGE
+  funcstat: A
+  population: 14416
+  population_year: 2025
+  lat: 41.284951
+  lon: -73.024637
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.orange-ct.gov/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes:
+- what: code of ordinances
+  url: https://ecode360.com/OR1871
+  host: ecode360
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-10-20'
+  by: publisher client list (eCode360, saved 20 Oct 2026)
+  note: Taken from eCode360's public library list, which names this government and its county, and matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
+boards: []
+agendas:
+  url: https://www.orange-ct.gov/AgendaCenter
+  platform: CivicPlus Agenda Center
+  access: open
+  source: https://github.com/biglocalnews/civic-scraper/blob/master/docs/civicplus_sites.csv
+  checked: '2026-11-12'
+  by: Big Local News civic-scraper list of CivicPlus agenda sites (2020), address opened 12 Nov 2026
+  note: 'From Big Local News''s 2020 list of CivicPlus agenda sites, which named these boards: ''Annual Town Meeting'', ''Board of Finance'', ''Board of Health'', ''Board of Selectmen'', ''Bond Construction Oversight Committee'', ''Capital Planning'', ''Case Memorial Library Commission'', ''CERT'', ''Community Services'', ''Conservation Commission'', ''Emergency Management Advisory Council'', ''Hazard Mitigation Public Hearing'', ''Inland Wetlands Commission'', ''Orange Government Access Television Committee (OGAT)'', ''Park & Recreation'', ''Pension Board'', ''Police Commission'', ''Recycling Committee'', ''Safety & Health Committee'', ''Town Plan & Zoning Commission'', ''Traffic Authority'', ''WPCA'', ''Zoning Board of Appeals''. The address opened on the day it was added; confirm from the government''s own website.'
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

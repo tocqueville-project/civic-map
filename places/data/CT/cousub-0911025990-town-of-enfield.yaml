@@ -1,0 +1,66 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0911025990
+name: Town of Enfield
+kind: town
+state: CT
+county_id: us-ct/county-09110
+census:
+  geoid: 0911025990
+  cog_id: '124049'
+  gnis: '00212332'
+  census_name: Enfield town
+  cog_name: TOWN OF ENFIELD
+  funcstat: A
+  population: 41142
+  population_year: 2025
+  lat: 41.983993
+  lon: -72.555553
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.enfieldct.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards:
+- name: Town Council
+  kind: governing
+  url: https://enfieldct.civicclerk.com/
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 334 meetings of this body.
+- name: Planning & Zoning Commission
+  kind: planning
+  url: https://enfieldct.civicclerk.com/
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 179 meetings of this body.
+- name: Zoning Board of Appeals
+  kind: zoning
+  url: https://enfieldct.civicclerk.com/
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 83 meetings of this body.
+agendas:
+  url: https://enfieldct.civicclerk.com/
+  platform: CivicClerk
+  access: open
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown reads this government's meetings from this page (2,564 so far, the newest dated 2027-05-03). Confirm from the government's own website that it links here.
+video: {}
+saved:
+  code: false
+  meetings: 2564
+  transcripts: 0
+updated: '2026-11-12'

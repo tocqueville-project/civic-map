@@ -1,0 +1,53 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ga/place-1377652
+name: Tucker
+kind: city
+state: GA
+county_id: us-ga/county-13089
+census:
+  geoid: '1377652'
+  cog_id: '245195'
+  gnis: 02783946
+  census_name: Tucker city
+  cog_name: CITY OF TUCKER
+  lsad: '25'
+  funcstat: A
+  population: 37290
+  population_year: 2025
+  lat: 33.845169
+  lon: -84.202085
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://tuckerga.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://www.tuckerga.gov/your-government/agendas/
+  platform: own site
+  access: open
+  source: https://www.tuckerga.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current agendas page.
+video:
+  url: https://www.youtube.com/channel/UCRnPDKE0zppLoxJRnkUP3dQ
+  platform: YouTube
+  status: found
+  source: https://www.tuckerga.gov/
+  checked: '2026-11-14'
+  by: Tocqueville home page reader (a script), 2026-11-13
+  note: Linked from the government's own website (the page in `source`) on 13 Nov 2026. Confirm that it is this government's current meeting video page.
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-14'

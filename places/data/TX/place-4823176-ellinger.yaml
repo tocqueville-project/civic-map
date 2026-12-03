@@ -1,0 +1,39 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-tx/place-4823176
+name: Ellinger
+kind: city
+state: TX
+county_id: us-tx/county-48149
+census:
+  geoid: '4823176'
+  cog_id: '250244'
+  gnis: 02829833
+  census_name: Ellinger city
+  cog_name: CITY OF ELLINGER
+  lsad: '25'
+  funcstat: A
+  population: 299
+  population_year: 2025
+  lat: 29.837473
+  lon: -96.705022
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.ellingertexas.com/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

@@ -1,0 +1,911 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-vt
+name: Vermont
+kind: state
+state: VT
+census:
+  geoid: '50'
+law:
+- what: statutes
+  name: Vermont Statutes
+  publisher: Vermont General Assembly
+  url: https://legislature.vermont.gov/statutes/
+  contents: https://legislature.vermont.gov/statutes/
+  unit: chapter (full-chapter HTML page)
+  link_pattern: https://legislature.vermont.gov/statutes/fullchapter/{TITLE}/{CHAPTER-padded-3} — TITLE = 1–33; CHAPTER = 3-digit chapter number (e.g. 30/089, 13/011)
+  example: https://legislature.vermont.gov/statutes/fullchapter/30/089
+  pages: 33 titles (Titles 1–33); chapter count not verified
+  format: HTML
+  current_through: actions of the 2025 session of the General Assembly
+  bulk:
+    status: none found
+  terms:
+    text: https://legislature.vermont.gov/home/site-resources/disclaimers — 'The Vermont General Assembly website is operated and maintained by the Vermont Office of Legislative Council. The website is provided as a public service. Access is subject to the following terms and conditions, which you expressly accept by using this site.' No copying/scraping restriction found.
+    url: https://legislature.vermont.gov/home/site-resources/disclaimers
+  crawl_delay: 'Crawl-delay: 30'
+  note: 'Official Vermont Legislature site, but with a caveat stated on site: ''The Vermont Statutes Online is an unofficial copy of the Vermont Statutes Annotated that is provided as a convenience.'' Both examples opened with full chapter text.'
+  source: https://legislature.vermont.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-vt/vsa
+    sections: 23224
+    current_to: 'Vermont Statutes Online: includes the actions of the 2025 session'
+    built: '2026-10-22'
+- what: agency rules
+  url: https://secure.vermont.gov/SOS/rules/
+  contents: https://secure.vermont.gov/SOS/rules/
+  unit: individual rule filing (detail pages show filing summary, not full rule text)
+  link_pattern: https://secure.vermont.gov/SOS/rules/display.php?r={R} — R = internal record number of the rulemaking filing (e.g. r=982 is file 24P041, Notaries; r=984 is 24P043, Peer Support)
+  example: https://secure.vermont.gov/SOS/rules/display.php?r=982
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+  terms:
+    text: https://legislature.vermont.gov/home/site-resources/disclaimers — 'The Vermont General Assembly website is operated and maintained by the Vermont Office of Legislative Council. The website is provided as a public service. Access is subject to the following terms and conditions, which you expressly accept by using this site.' No copying/scraping restriction found.
+    url: https://legislature.vermont.gov/home/site-resources/disclaimers
+  crawl_delay: could not fetch robots.txt (robots.txt URL returned homepage content, not a robots file)
+  blocks: none found on the SOS site. Full-text Code of Vermont Rules lives on lexisnexis.com, which was blocked by the fetch policy and could not be opened.
+  note: 'The given address works but is a rulemaking-filings feed (SOS Rules Service), not the Code itself: detail pages are filing summaries, not full rule text. The SOS APA notices page (https://sos.vermont.gov/secretary-of-state-services/apa-rules/notices-of-rulemaking) states the full Code of Vermont Rules is published by LexisNexis (''Lexis Publishing also publishes The Code of Vermont Rules ... online at lexisnexis.com/hottopics/codeofvtrules/''). lexisnexis.com was blocked by the fetch tool, so the claim could not be verified by opening. Recommend verifying via a live browser.'
+  source: https://secure.vermont.gov/SOS/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: no free official copy
+    note: The only full copies online are on Westlaw or LexisNexis.
+- what: constitution
+  name: Constitution of the State of Vermont
+  publisher: Vermont General Assembly
+  url: https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont
+  source: https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-vt/const
+    sections: 98
+    current_to: Constitution of the State of Vermont, amended through 31 Mar 2021, as saved 14 Oct 2026
+    built: '2026-10-26'
+- what: rules register
+  name: Vermont Secretary of State Rules Service RSS
+  url: https://secure.vermont.gov/SOS/rules/
+  example: https://secure.vermont.gov/SOS/rules/rssFeed.php
+  source: https://secure.vermont.gov/SOS/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://legislature.vermont.gov/
+  schedule: https://legislature.vermont.gov/committee/meetings/2026
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://legislature.vermont.gov/committee/streaming/house-government-operations-and-military-affairs
+    example: https://www.youtube.com/watch?v=hxqvGhFg2O4
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://legislature.vermont.gov/house/streaming/full-house
+    example: https://www.youtube.com/watch?v=0TTVShO7ZK0
+    status: found
+  organized: one recording per hearing
+  find_one: 'Pick the committee at https://legislature.vermont.gov/committee/streaming; its streaming page lists that committee''s YouTube videos newest-first, titled ''Committee - YYYY-MM-DD - HH:MMAM/PM''. E.g. House Gov Ops 2026-05-28: https://www.youtube.com/watch?v=hxqvGhFg2O4; Senate Econ Dev 2026-05-28: https://www.youtube.com/watch?v=vMUBnLPx6r8.'
+  youtube: https://www.youtube.com/channel/UCC1w34Iyg1vB_HT6dt_4eMA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCC1w34Iyg1vB_HT6dt_4eMA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-05-22'
+  live: https://legislature.vermont.gov/house/streaming/full-house
+  access: open
+  note: 'Vermont''s 2025-2026 biennial session adjourned 2026-05-29, so recordings end in May 2026; interim committees meet in fall (e.g. Health Reform Oversight Committee announced 2026-10-22). Channel IDs verified: the legislature embeds these committee channels on its own streaming pages (Vermont House of Representatives channel ID appears verbatim on a legislature page; House Gov Ops ID from legislature-embedded player error text).'
+  committees:
+  - name: Agriculture, Food Resiliency and Forestry
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/8
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/8
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-agriculture-food-resiliency-and-forestry
+      example: https://www.youtube.com/watch?v=TmLs-ko5CSI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Agriculture - 2026-05-28 - 9:25AM'' - found and verified playing on the official legislature-linked committee YouTube channel (@VTHouseAgFoodForestry (VT House Comm. on Agriculture, Food Res., Forestry)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/house-agriculture-food-resiliency-and-forestry (official per-committee video listing on legislature.vermont.gov, titled ''VT House Comm. on Agriculture, Food Res., Forestry''), click the newest committee-titled video ''House Agriculture - 2026-05-28 - 9:25AM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-28). Skip the ''H.952 CoC'' conference-committee videos on the same listing. Text methods confirmed the listing exists and is current (May 2026) but the watch URL is not exposed in page text.'
+    source: https://legislature.vermont.gov/committee/search/2024/8
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Digital Infrastructure
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/streaming/house-energy-and-digital-infrastructure
+    schedule: https://legislature.vermont.gov/committee/agenda/2026/4694
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UClq5iwB1tbE-9u5TIJHtFEA/featured
+      example: https://www.youtube.com/watch?v=NpchXpi77Ew
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''HEDI - 2026-05-27 - 5:10PM'' - found and verified playing on the official legislature-linked committee YouTube channel (UClq5iwB1tbE-9u5TIJHtFEA; newer H.710 CoC conference videos skipped (different body)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://www.youtube.com/channel/UClq5iwB1tbE-9u5TIJHtFEA/featured (the committee''s own YouTube channel, linked directly from the legislature''s official streaming hub at legislature.vermont.gov/committee/streaming), open the newest video ''HEDI - 2026-05-27 - 5:10PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-27). Skip ''H.710 CoC'' conference-committee videos. Committee meets in Room 32 per its official agenda; agenda states meetings livestream via the legislature streaming page.'
+    source: https://legislature.vermont.gov/committee/streaming/house-energy-and-digital-infrastructure
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/12
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/12
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCmo8indFqIgdjTUjIGZSchw
+      example: https://www.youtube.com/watch?v=Q3KsaJaMTnI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Environment - 2026-05-27 - 3:30PM'' - found and verified playing on the official legislature-linked committee YouTube channel (UCmo8indFqIgdjTUjIGZSchw; S.325 CoC / S.228 CoC videos skipped (different body)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://www.youtube.com/channel/UCmo8indFqIgdjTUjIGZSchw (the committee''s own YouTube channel, linked directly from the legislature''s official streaming hub at legislature.vermont.gov/committee/streaming), open the newest video ''House Environment - 2026-05-27 - 3:30PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-27). Skip ''S.325 CoC''/''S.223 CoC'' conference-committee videos. Committee meets in Room EA per its official agenda.'
+    source: https://legislature.vermont.gov/committee/search/2024/12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/9
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/9
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-appropriations
+      example: https://www.youtube.com/watch?v=Eu92_Z-Oc3M
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Appropriations - 2026-05-27 - 2:30PM'' - found and verified playing on the official legislature-linked committee YouTube channel (); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/house-appropriations (official per-committee video listing, titled ''Vermont House Committee on Appropriations''), click the newest video ''House Appropriations - 2026-05-27 - 2:30PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-27). Meets in Room 9 per official meeting-history page.'
+    source: https://legislature.vermont.gov/committee/search/2024/9
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Economic Development
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/11
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/11
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-commerce-and-economic-development
+      example: https://www.youtube.com/watch?v=Lpis8n1vOAo
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Commerce - 2026-05-29 - 2:15PM'' - found and verified playing on the official legislature-linked committee YouTube channel (); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/house-commerce-and-economic-development (official per-committee video listing, titled ''Vermont House Committee on Commerce and Economic''), click the newest committee-titled video ''House Commerce - 2026-05-29 - 2:15PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-29). Prefer the pure ''House Commerce'' video over the joint ''HComm and HGen'' one. Meets in Room 35 per official meeting-history page.'
+    source: https://legislature.vermont.gov/committee/search/2024/11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Institutions
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/17
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/17
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-corrections-and-institutions
+      example: https://www.youtube.com/watch?v=BM87MqgThDA
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''HCI - 2026-05-27 - 4:00PM'' - found and verified playing on the official legislature-linked committee YouTube channel (H.952 CoC videos skipped (different body)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/house-corrections-and-institutions (official per-committee video listing, titled ''Vermont Committee on Corrections and Institutions''), click the newest committee-titled video ''HCI - 2026-05-27 - 4:00PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-27). Skip ''H.952 CoC'' conference-committee videos. Meets in Room 33 per official meeting-history page.'
+    source: https://legislature.vermont.gov/committee/search/2024/17
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Discrimination Prevention Panel
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/346
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/346
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Panel exists under current name (House Rule 90(a); listed on the legislature's 2026 committee meetings index). It receives/investigates discrimination complaints involving House members and staff; per its adopted Rules of Procedure Rule 15, hearings are closed to the public unless respondent and complainant both agree they be open. Official meeting-history page (2026/346) shows 'No meeting history found' and it has no entry on the legislature's streaming hub. Firm none-found for video. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/search/2024/346
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/10
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/10
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-education
+      example: https://www.youtube.com/watch?v=VJJO6vMq9Ps
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Education - 2026-05-28 - 1:00PM'' - found and verified playing on the official legislature-linked committee YouTube channel (H.955 CoC videos skipped (different body)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/house-education (official per-committee video listing, titled ''Vermont House Committee on Education''), click the newest committee-titled video ''House Education - 2026-05-28 - 1:00PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-28). Skip ''H.955 CoC'' conference-committee videos and joint ''HEd and HWM'' videos. Meets in Room 32 per official meeting-history page.'
+    source: https://legislature.vermont.gov/committee/search/2024/10
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics Panel
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/340
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: House Ethics Panel exists under this name on legislature site (detail 340) but has no streaming page and its meeting-history is empty; no recordings of the panel posted on the legislature's streaming index or any official channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/340
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General and Housing
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/13
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-general-and-housing
+      example: https://www.youtube.com/watch?v=OvimIEzVZdo
+      captions: could not tell
+      access: open
+    note: Newest listing is 'House General - 2026-05-27 - 2:30PM' on the committee's own official channel (Vermont House Committee on General & Housing).
+    source: https://legislature.vermont.gov/committee/detail/2026/13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations and Military Affairs
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/14
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-government-operations-and-military-affairs
+      example: https://www.youtube.com/watch?v=hxqvGhFg2O4
+      captions: could not tell
+      access: open
+    note: Newest listing is 'House Government Operations - 2026-05-28 - 9:10AM' on the committee's own official channel (Vermont House Committee on Gov. Ops and Military).
+    source: https://legislature.vermont.gov/committee/detail/2026/14
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/15
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-health-care
+      example: https://www.youtube.com/watch?v=GG70gFiIM4o
+      captions: could not tell
+      access: open
+    note: Newest listing is 'House Health Care - 2026-05-22 - 2:40PM' on the committee's own official channel (Vermont House Committee on Healthcare).
+    source: https://legislature.vermont.gov/committee/detail/2026/15
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/16
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-human-services
+      example: https://www.youtube.com/watch?v=pwNgk2q47zw
+      captions: could not tell
+      access: open
+    note: Newest listing is the joint HHS/SHW hearing 'HHS and SHW - 2026-10-09 - 12:30PM' (House Human Services + Senate Health & Welfare) on the committee's own official channel; newest House-only-title listings are the 2026-05 joint hearings too.
+    source: https://legislature.vermont.gov/committee/detail/2026/16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/18
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-judiciary
+      example: https://www.youtube.com/watch?v=8UeqxfxkMPs
+      captions: could not tell
+      access: open
+    note: Used newest own-committee hearing 'House Judiciary - 2026-05-28 - 3:30PM' on the committee's own official channel (Vermont House Committee on the Judiciary); the single newer listing is 'S.208 CoC - 2026-05-28 - 3:55PM', a committee-of-conference video, not a Judiciary committee hearing.
+    source: https://legislature.vermont.gov/committee/detail/2026/18
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/48
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-rules
+      example: https://www.youtube.com/watch?v=qouC0KapoR0
+      captions: could not tell
+      access: open
+    note: House Rules Committee is detail 2026/48 (2026/49 is Senate Rules). Newest listing is 'House Rules - 2026-05-27 - 12:30PM' on the committee's own official channel. No meeting room listed on the committee page.
+    source: https://legislature.vermont.gov/committee/detail/2026/48
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sexual Harassment Prevention Panel
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/335
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: House Sexual Harassment Prevention Panel exists under this name on legislature site (detail 335) but has no streaming page and its meeting-history is empty; no recordings of the panel posted on the legislature's streaming index or any official channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/335
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/20
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-transportation
+      example: https://www.youtube.com/watch?v=uaezXX1-CpE
+      captions: could not tell
+      access: open
+    note: Newest listing is 'House Transportation - 2026-05-26 - 9:45AM' on the committee's own official channel (Vermont House Committee on Transportation).
+    source: https://legislature.vermont.gov/committee/detail/2026/20
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/21
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/house-ways-and-means
+      example: https://www.youtube.com/watch?v=HxoZoYHdlLA
+      captions: could not tell
+      access: open
+    note: Newest listing is 'House Ways and Means - 2026-05-29 - 2:20PM' on the committee's own official channel (Vermont House Committee on Ways and Means).
+    source: https://legislature.vermont.gov/committee/detail/2026/21
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.vermont.gov/committee/streaming/house-government-operations-and-military-affairs
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legislature.vermont.gov/
+  schedule: https://legislature.vermont.gov/committee/meetings/2026
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://legislature.vermont.gov/committee/streaming
+    example: https://www.youtube.com/watch?v=ZEUfD-7d_2E
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint committees'' videos appear on the same master streaming index (https://legislature.vermont.gov/committee/streaming) with committee-of-conference recordings titled like ''H.639 CoC - 2026-05-27 - 5:16PM''. E.g. 2026-05-27 H.639 conference: https://www.youtube.com/watch?v=ZEUfD-7d_2E.'
+  youtube: https://www.youtube.com/channel/UCUQtWLIiQcA8Xh0xWMvRMmw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCUQtWLIiQcA8Xh0xWMvRMmw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2025-05-29'
+  live: https://legislature.vermont.gov/committee/streaming
+  access: open
+  note: A committee of conference is a joint House+Senate committee, used here as the joint-committee recording; the 2025-2026 session adjourned 2026-05-29 so recordings end May 2026. Interim committees meet in fall (e.g. Health Reform Oversight Committee announced 2026-10-22).
+  committees:
+  - name: Adverse Childhood Experiences Working Group
+    still_meets: merged or gone
+    url: https://legislature.vermont.gov/committee/detail/2026/331
+    schedule: https://legislature.vermont.gov/committee/detail/2026/331
+    video:
+      captions: could not tell
+      access: no video found
+    note: Temporary body created by Act 43 (2017) Sec. 3 to convene on/before 9/1/2017 and end 12/1/2017; issued its 'Report of Act 43 Legislative Working Group for Childhood Trauma/ACEs' in January 2018 and ceased to exist. The legislature's own 2026 committee list marks it Inactive=1; no videos on the official Legislative Study Committees YouTube channel.
+    source: https://legislature.vermont.gov/committee/detail/2026/331
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Canvassing
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/266
+    schedule: https://legislature.vermont.gov/committee/detail/2026/266
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Official 2026 name 'Canvassing Committee' (joint, meets to canvass election returns). Committee page shows no scheduled meeting; no videos on the legislature's shared joint committees channel or anywhere else in its streaming archive — no committee-named recording found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/266
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Complex Flood Recovery Special
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/401
+    schedule: https://legislature.vermont.gov/committee/detail/2026/401
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Official 2026 name 'Special Committee on Capitol Complex Flood Recovery' (active study committee). Page shows 'No meeting is currently scheduled'; no videos on the legislature's official Legislative Study Committees YouTube channel (its DB StreamingURL destination). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/401
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Complex Security Working Group
+    still_meets: merged or gone
+    url: https://legislature.vermont.gov/committee/detail/2026/297
+    schedule: https://legislature.vermont.gov/committee/detail/2026/297
+    video:
+      captions: could not tell
+      access: no video found
+    note: Official name 'Capitol Complex Security Advisory Committee' (2 V.S.A. ch. 30, Sec. 991; created by 2016 Act 88). Statute repealed eff. 6/30/2024 (2023 Act 69, Sec. 33); the legislature's own 2026 committee list marks it Inactive=1. No videos on the official Legislative Study Committees YouTube channel.
+    source: https://legislature.vermont.gov/committee/detail/2026/297
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Carbon Emissions Reduction
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/358
+    schedule: https://legislature.vermont.gov/committee/detail/2026/358
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Official 2026 name 'Joint Carbon Emissions Reduction Committee' (active). Page shows 'No meeting is currently scheduled'; no videos on the legislature's official Legislative Study Committees YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/358
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County and Regional Governance Study
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/391
+    schedule: https://legislature.vermont.gov/committee/detail/2026/391
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/legislative-study-committees
+      example: https://www.youtube.com/watch?v=KyIyRQytG_c
+      captions: captions on the video
+      access: open
+    note: Official 2026 name 'County and Regional Governance Study Committee'. Video titled 'County and Regional Governance - 2026-09-23 - 1:05PM' on the legislature's official 'Vermont Legislative Study Committees' YouTube channel (UCQXkUCDAVlCkzSdNeipFDkA), linked from the legislature's streaming index.
+    source: https://legislature.vermont.gov/committee/detail/2026/391
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/233
+    schedule: https://legislature.vermont.gov/committee/detail/2026/233
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/vermont-joint-fiscal
+      example: https://www.youtube.com/watch?v=6YTtpTEGMTI
+      captions: captions on the video
+      access: open
+    note: Official 2026 name 'Joint Fiscal Committee'. Video titled 'Joint Fiscal - 2026-09-16 - 1:00PM' on the legislature's official 'Vermont Joint Fiscal' YouTube channel, linked from the legislature's streaming index.
+    source: https://legislature.vermont.gov/committee/detail/2026/233
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Reform Oversight
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/295
+    schedule: https://legislature.vermont.gov/committee/detail/2026/295
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=qqjDHw9C414
+      captions: captions on the video
+      access: open
+    note: Official 2026 name 'Health Reform Oversight Committee'. Newest committee-named video 'Health Reform Oversight - 2025-12-04 - 11:37AM' lives on the legislature's official 'Vermont Joint Fiscal' YouTube channel (streaming page vermont-joint-fiscal); the committee has no dedicated streaming page of its own, so K=none found.
+    source: https://legislature.vermont.gov/committee/detail/2026/295
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Oversight
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/agenda/2026/2405
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=8xZbtQ1ZPak
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''JITOC - 2026-09-30 - 10:00AM'' (1:58:37) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees (official ''Vermont Legislature Joint Committees'' channel, linked from legislature.vermont.gov agendas) and extract the watch URL for newest video ''JITOC - 2026-09-30 - 10:00AM'' (posted 2026-09-30; also a 1:00PM session same day). Committee verified: Joint Information Technology Oversight Committee, 2 V.S.A. sec. 614. H is the official 2025-11-12 agenda page (Room M106 and Zoom); committee detail-page ID not verifiable via text methods. Videos are on the shared joint-committees archive, no own playlist (K=none found).'
+    source: https://legislature.vermont.gov/committee/agenda/2026/2405
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judicial Retention
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/agenda/2026/3351
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Cj32ZWF8Nhw
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Judicial Retention - 2026-03-19 - 1:40PM'' (1:13) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''Judicial Retention - 2026-03-19 - 1:40PM'' (posted 2026-03-19). Committee verified: Joint Committee on Judicial Retention, 4 V.S.A. sec. 607 (agendas style it ''Judicial Retention Committee''). H is the official 2026-02-10 agenda page (Room 10 and Zoom); committee detail-page ID not verifiable via text methods. No own playlist (K=none found).'
+    source: https://legislature.vermont.gov/committee/agenda/2026/3351
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judicial Rules
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/Documents/2026/Workgroups/Judicial%20Rules/Agendas/W~Erik%20FitzPatrick~Judicial%20Rules%20Agenda%206-22-2026~6-18-2026.pdf
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=bzJmAnx9-m8
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Judicial Rules - 2026-06-22 - 10:00AM'' (1:56:00) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''Judicial Rules - 2026-06-22 - 10:00AM'' (posted 2026-06-22). Committee verified: Legislative Committee on Judicial Rules, 12 V.S.A. sec. 3. H is the official 2026-06-22 agenda PDF (State House Room 10 and Zoom); committee detail-page ID not verifiable via text methods. No own playlist (K=none found).'
+    source: https://legislature.vermont.gov/Documents/2026/Workgroups/Judicial%20Rules/Agendas/W~Erik%20FitzPatrick~Judicial%20Rules%20Agenda%206-22-2026~6-18-2026.pdf
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Committee on Administrative Rules
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/39
+    schedule: https://legislature.vermont.gov/committee/detail/2026/39
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=NHUR6d3k5-s
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''LCAR - 2026-10-15 - 10:00AM'' (1:51:36) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''LCAR - 2026-10-15 - 10:00AM'' (posted 2026-10-15; thevpo.org confirms LCAR met 2026-10-15 on Act 143 emergency-housing rules). Committee verified: Legislative Committee on Administrative Rules (LCAR), detail page 2026/39. Room 11 per official LCAR agendas. No own playlist (K=none found).'
+    source: https://legislature.vermont.gov/committee/detail/2026/39
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Justice Oversight
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/40
+    schedule: https://legislature.vermont.gov/committee/detail/2026/40
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=cnd9fJg-g9g
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Justice Oversight - 2026-10-16 - 1:00PM'' (2:00:47) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''Justice Oversight - 2026-10-16 - 1:00PM'' (posted 2026-10-16). Committee verified: Joint Legislative Justice Oversight Committee, 2 V.S.A. ch. 23, detail page 2026/40 (detail page lists 2026-10-16 meeting). Room 10 per official agendas. No own playlist (K=none found).'
+    source: https://legislature.vermont.gov/committee/detail/2026/40
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Management
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/agenda/2026/2481
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=-DIPgwZw56c
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Legislative Management - 2026-04-29 - 4:15PM'' (2:57) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''Joint Legislative Management - 2026-04-29 - 4:15PM'' (posted 2026-04-29; not stale). Committee verified: Joint Legislative Management Committee, 2 V.S.A. sec. 41 (statute amended 2026 to reference Office of Legislative Operations). H is the official 2025-12-12 agenda page (Room 9 and Zoom); committee detail-page ID not verifiable via text methods. No own playlist (K=none found).'
+    source: https://legislature.vermont.gov/committee/agenda/2026/2481
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Pension Oversight
+    still_meets: 'yes'
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=-jXRv7teGu0
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Pension Oversight - 2024-11-06 - 2:00PM'' (1:00:03; verified newest (only 3 Pension Oversight videos on the channel) - STALE: stopped posting video after 2024-11-06) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTLegJointCommittees and extract the watch URL for newest video ''Joint Pension Oversight - 2024-11-06 - 2:00PM'' (posted 2024-11-06). STALE: stopped posting video after 2024-11-06 (no 2025-2026 videos found on the official channel). Committee verified: Joint Legislative Pension Oversight Committee, 2 V.S.A. sec. 1001. No committee page locatable via text methods (H=none found); no own playlist (K=none found); no room found on official agendas (N=none found).'
+    source: https://legislature.vermont.gov/committee/meetings/2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/streaming/joint-rules
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/joint-rules
+      example: https://www.youtube.com/watch?v=VZqrVcXOxrE
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Joint Rules - 2026-02-26 - 9:33AM'' (2:53; newest on @VTJointRules) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTJointRules (official ''Vermont Legislature Committee on Joint Rules'' channel) and extract the watch URL for newest video ''Joint Rules - 2026-02-26 - 9:33AM'' (posted 2026-02-26; goldendomevt.com transcript confirms same meeting, Speaker Krowinski chairing). Joint Rules has its OWN streaming page and channel (K set). H uses the same official streaming page as the committee page (detail-page ID not verifiable via text). Room not found on official agendas (N=none found).'
+    source: https://legislature.vermont.gov/committee/streaming/joint-rules
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Aid for School Construction Working Group
+    still_meets: merged or gone
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: Temporary working group created by 2024 Act 149 (H.871) to study and design a statewide school-construction aid program. Per the legislature's own Jan 2025 letter, it met monthly July-Dec 2024 and produced a draft bill; recommendations were enacted in 2025 Act 73. No 2025-2026 meetings and no videos on legislature channels (searched official YouTube channels 2026-10-18). G=merged or gone (charge completed, disbanded). No committee page, room, or video (H/N/L=none found, P=no video found).
+    source: https://legislature.vermont.gov/committee/meetings/2026
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Oversight
+    still_meets: 'yes'
+    url: https://ljfo.vermont.gov/committees-and-studies/joint-transportation-oversight-committee
+    schedule: https://legislature.vermont.gov/committee/meetings/2026
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=xIVMSMDqllk
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Transportation Oversight - 2025-09-17 - 3:00PM'' (1:59:23; on @VTJointFiscal (Vermont Joint Fiscal)) - found on the official VT joint-committee YouTube channel, opened via its single-video watch URL, confirmed to play with a title naming the VT committee. open https://www.youtube.com/@VTJointFiscal (official ''Vermont Joint Fiscal'' channel) and extract the watch URL for newest video ''Transportation Oversight - 2025-09-17 - 3:00PM'' (posted 2025-09-17; official JFO agenda for 2025-09-17 confirms Room 10 and Zoom). Committee verified: Joint Transportation Oversight Committee, 19 V.S.A. sec. 12b. JTOC videos post on the Joint Fiscal channel, NOT the Joint Committees channel. H is the official Joint Fiscal Office JTOC page (legislature.vermont.gov detail-page ID not verifiable via text). No own playlist (K=none found).'
+    source: https://ljfo.vermont.gov/committees-and-studies/joint-transportation-oversight-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.vermont.gov/committee/streaming
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legislature.vermont.gov/
+  schedule: https://legislature.vermont.gov/committee/meetings/2026
+  bills_listed: 'yes'
+  next_session: '2027-01-06'
+  hearings_video:
+    platform: YouTube
+    url: https://legislature.vermont.gov/committee/streaming/senate-economic-development-housing-and-general-affairs
+    example: https://www.youtube.com/watch?v=vMUBnLPx6r8
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://legislature.vermont.gov/senate/streaming/full-senate
+    example: https://www.youtube.com/watch?v=zZ5k4ef9U1A
+    status: found
+  organized: one recording per hearing
+  find_one: 'Pick the committee at https://legislature.vermont.gov/committee/streaming; its streaming page lists that committee''s YouTube videos newest-first, titled ''Committee - YYYY-MM-DD - HH:MMAM/PM''. E.g. House Gov Ops 2026-05-28: https://www.youtube.com/watch?v=hxqvGhFg2O4; Senate Econ Dev 2026-05-28: https://www.youtube.com/watch?v=vMUBnLPx6r8.'
+  youtube: https://www.youtube.com/channel/UCUQtWLIiQcA8Xh0xWMvRMmw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCUQtWLIiQcA8Xh0xWMvRMmw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2022-03-15'
+  live: https://legislature.vermont.gov/senate/streaming/full-senate
+  access: open
+  note: 2025-2026 biennial session adjourned 2026-05-29, so recordings end May 2026. The Senate Economic Development channel ID (UCUQtWLIiQcA8Xh0xWMvRMmw) appears verbatim on the legislature's own agenda page, confirming it is theirs; the M video is embedded on the legislature's streaming page.
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/22
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/22
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-agriculture
+      example: https://www.youtube.com/watch?v=Ey0NTUlm6mE
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Agriculture - 2026-05-21 - 9:05AM'' - found and verified playing on the official legislature-linked committee YouTube channel (no S.45 CoC videos newer than this committee-titled video); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/senate-agriculture (official per-committee video listing, titled ''Vermont Senate Committee on Agriculture''), click the newest committee-titled video ''Senate Agriculture - 2026-05-21 - 9:05AM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-21). Skip ''S.45 CoC'' conference-committee videos. Committee agenda states ''Unless otherwise noted, all meetings are livestreamed at'' this streaming URL; meets in Room 28.'
+    source: https://legislature.vermont.gov/committee/search/2024/22
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Energy
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/search/2024/30
+    schedule: https://legislature.vermont.gov/committee/meeting-history-full-report/2026/30
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-natural-resources-and-energy
+      example: https://www.youtube.com/watch?v=AiXmGh7x_Xc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''SNRE - 2026-05-26 - 12:30PM'' - found and verified playing on the official legislature-linked committee YouTube channel (H.710 CoC / H.740 CoC videos skipped (different body)); impostor check passed (committee-of-conference videos are a different body and were skipped). open https://legislature.vermont.gov/committee/streaming/senate-natural-resources-and-energy (official per-committee video listing, titled ''VT Senate Committee on Natural Resources and Energy''), click the newest committee-titled video ''SNRE - 2026-05-26 - 12:30PM'' and record the single playable youtube.com/watch URL and its meeting date (2026-05-26). Skip ''H.710 CoC''/''H.740 CoC''/''S.325 - CoC'' conference-committee videos. Meets in Room 8 per official meeting-history page.'
+    source: https://legislature.vermont.gov/committee/search/2024/30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/23
+    schedule: https://legislature.vermont.gov/committee/detail/2026/23
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-appropriations
+      example: https://www.youtube.com/watch?v=n6JtXB28yC8
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCtbvauqWuOFF5jD8fp8JG5w). Video titled 'Senate Appropriations - 2026-05-28 - 2:45PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/23
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Housing and General Affairs
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/32
+    schedule: https://legislature.vermont.gov/committee/detail/2026/32
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-economic-development-housing-and-general-affairs
+      example: https://www.youtube.com/watch?v=vMUBnLPx6r8
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the Senate's official channel (UCUQtWLIiQcA8Xh0xWMvRMmw). Video titled 'Senate Economic Development - 2026-05-28 - 9:00AM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/32
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/24
+    schedule: https://legislature.vermont.gov/committee/detail/2026/24
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-education
+      example: https://www.youtube.com/watch?v=gLPwUeZMEw8
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCCqbdxuI5VHDzweC_ilzxFw). Video titled 'Senate Education - 2026-05-28 - 1:30PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/24
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics Panel
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/326
+    schedule: https://legislature.vermont.gov/committee/detail/2026/326
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Senate Ethics Panel exists on legislature.vermont.gov but has 'No meeting is currently scheduled' and an EMPTY previous-meetings history in the 2025-2026 session; it does not appear in the chamber's streaming index and posts no video. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/326
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/25
+    schedule: https://legislature.vermont.gov/committee/detail/2026/25
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-finance
+      example: https://www.youtube.com/watch?v=mhXzZU453eU
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCMfpkQSJeJ6o1ZbJbZoR6eA). Video titled 'Senate Finance - 2026-05-29 - 12:40PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/25
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/26
+    schedule: https://legislature.vermont.gov/committee/detail/2026/26
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-government-operations
+      example: https://www.youtube.com/watch?v=_TaPiee668c
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UC1m7i4gqDGgM8PnVVjWc_jQ). Video titled 'Senate Government Operations - 2026-05-26 - 4:35PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/26
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/27
+    schedule: https://legislature.vermont.gov/committee/detail/2026/27
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-health-and-welfare
+      example: https://www.youtube.com/watch?v=2TBvpopJlFk
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCttFrXkkFl2e3d3DEVKZC0Q). Video titled 'Senate Health and Welfare - 2026-05-28 - 8:30AM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/27
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Institutions
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/28
+    schedule: https://legislature.vermont.gov/committee/detail/2026/28
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-institutions
+      example: https://www.youtube.com/watch?v=oLfmqkgcoVY
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCyGDJolbGbfj-SZKVrSjVTQ). Video titled 'Senate Institutions - 2026-05-28 - 4:00PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/28
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/29
+    schedule: https://legislature.vermont.gov/committee/detail/2026/29
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-judiciary
+      example: https://www.youtube.com/watch?v=jyRgTwanSMw
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCQQZ15_xDln-WhvZKnzMsPw). Video titled 'Senate Judiciary - 2026-05-27 - 1:30PM'; room per legislature's own committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/49
+    schedule: https://legislature.vermont.gov/committee/detail/2026/49
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-rules
+      example: https://www.youtube.com/watch?v=ttVDdGoa02Q
+      captions: captions on the video
+      access: open
+    note: Streaming page 301-redirects to the committee's own official YouTube channel (UCEldnoz7WzpTAoYXidzXLOA). Video titled 'Senate Rules - 2026-05-26 - 12:20PM'. No room listed on the legislature's own Rules committee page.
+    source: https://legislature.vermont.gov/committee/detail/2026/49
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sexual Harassment Panel
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/324
+    schedule: https://legislature.vermont.gov/committee/detail/2026/324
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Official 2026 name 'Sexual Harassment Prevention Panel' (Senate Rule 101(f)) — confidential complaint-investigation panel; committee page shows 'No meeting is currently scheduled' and posts no public hearing video; not on the chamber streaming index; the legislature's official Legislative Study Committees YouTube channel (its DB StreamingURL destination) carries no panel videos. Follows the VT Senate Ethics Panel (row 2393) precedent. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.vermont.gov/committee/detail/2026/324
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.vermont.gov/committee/detail/2026/31
+    schedule: https://legislature.vermont.gov/committee/detail/2026/31
+    video:
+      platform: same as the chamber's archive
+      url: https://legislature.vermont.gov/committee/streaming/senate-transportation
+      example: https://www.youtube.com/watch?v=fYlLE3jord0
+      captions: captions on the video
+      access: open
+    note: Video titled 'Senate Transportation - 2026-05-19 - 8:45AM' on the official 'Vermont Senate Committee on Transportation' YouTube channel, linked from the legislature's streaming index; room per committee page h1.
+    source: https://legislature.vermont.gov/committee/detail/2026/31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.vermont.gov/committee/streaming/senate-economic-development-housing-and-general-affairs
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Vermont Public Utility Commission (PUC)
+  kind: utility commission
+  url: https://puc.vermont.gov/
+  holds_meetings: 'yes'
+  calendar: https://epuc.vermont.gov/?q=node/129
+  dockets_listed: 'yes'
+  hearings_video:
+    platform: Zoom or Teams recording
+    url: https://epuc.vermont.gov/?q=node/129
+    status: found
+  organized: other (say how in Notes)
+  captions: captions and a written transcript
+  download: 'no'
+  archive_from: '2026-02-01'
+  access: no video found
+  note: 'VT PUC posts no public video archive. Since February 2026 all remote/hybrid proceedings are video-recorded via Microsoft Teams and released only on written request to the Clerk; in-person-only public hearings are audio-recorded only. Teams auto-transcription produces an unofficial transcript; official third-party transcripts available at the requester''s expense. The Commission is quasi-judicial: it holds no public voting/business meetings - decisions are issued by written order. Recent example: GMP rate-case joint evidentiary hearing 2026-06-23 via Teams videoconference (public join link posted on the event notice).'
+  source: https://puc.vermont.gov/news/guidance-participating-remote-workshops-and-hearings
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Vermont Legislature site JSON (legislature.vermont.gov/bill/load...)
+  kind: undocumented JSON on an official site
+  carries: 'JSON behind the bill search pages: loadBillsIntroduced, loadBillsReleased, loadAllResolutionsByChamber and loadBillDetailedStatus/{id} (status history). Bill text is a PDF per bill.'
+  url: https://legislature.vermont.gov/
+  example: http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/
+  kept_up: Open States VT scraper (pushed 2026-10-14) uses these calls.
+  note: 2026-10-14 GET /bill/loadBillsIntroduced/2026/ 200 JSON; /bill/loadBillsReleased/2026/ 200 JSON ({"data":""} with no parameters).
+  source: https://legislature.vermont.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of Vermont Rules (Secretary of State) search
+  kind: none found (official web pages only)
+  carries: Rule search and browse; no bulk file or feed found.
+  url: https://secure.vermont.gov/SOS/rules/
+  example: https://secure.vermont.gov/SOS/rules/index.php
+  kept_up: Index 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://secure.vermont.gov/SOS/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Vermont Secretary of State Rules Service RSS
+  kind: official feed
+  carries: RSS 2.0 of every current proposed or emergency rule posting (29 items, item per rule with posting date and link); each rule's page gives summary, economic impact, comment deadline and hearings. Email subscription also offered.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: secure.vermont.gov: robots.txt allows this path.'
+  url: https://secure.vermont.gov/SOS/rules/
+  example: https://secure.vermont.gov/SOS/rules/rssFeed.php
+  kept_up: Items from Jan 2026 to date
+  note: 2026-10-14 plain Python GET https://secure.vermont.gov/SOS/rules/ returned 200 (36605 bytes). GET of rssFeed.php returned 200 application/rss+xml, 29 items.
+  source: https://secure.vermont.gov/SOS/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Vermont Statutes Online (Legislature), HTML per chapter and section
+  kind: none found (official web pages only)
+  carries: Chapter pages with full text; the Vermont Legislature API (swagger at /swagger/api/v1/swagger.json) has only /bill/list and /bill/id.
+  terms: 'robots.txt: Crawl-delay 30.'
+  url: https://legislature.vermont.gov/statutes/
+  example: https://legislature.vermont.gov/statutes/chapter/30/005
+  kept_up: Chapter page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 11760 bytes)
+  source: https://legislature.vermont.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Vermont PUC ePUC case system
+  carries: 'Searches are forms sent back to the page: Pending Cases by filing date and industry, and Search Orders by date issued; there is no search across all filings. A logged-in user can choose ''Subscribe to this Case'' to get email when parties file and the Commission issues documents. An open source scraper downloads a case''s documents from pasted URLs (see the Vermont row in the open source list).'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: epuc.vermont.gov: robots.txt allows this path; asks for a 10 second pause between requests.'
+  url: https://epuc.vermont.gov/?q=node/83
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://epuc.vermont.gov/?q=node/83 returned 200 (16667 bytes).
+  source: https://epuc.vermont.gov/?q=node/83
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

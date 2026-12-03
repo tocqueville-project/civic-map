@@ -1,0 +1,34 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-sd/place-4607040
+name: Brant Lake
+kind: city
+state: SD
+county_id: us-sd/county-46079
+census:
+  geoid: '4607040'
+  cog_id: '245466'
+  gnis: 02785126
+  census_name: Brant Lake city
+  cog_name: TOWN OF BRANT LAKE
+  lsad: '25'
+  funcstat: A
+  population: 56
+  population_year: 2025
+  lat: 43.930827
+  lon: -96.943534
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

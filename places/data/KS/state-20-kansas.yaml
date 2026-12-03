@@ -1,0 +1,1262 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ks
+name: Kansas
+kind: state
+state: KS
+census:
+  geoid: '20'
+law:
+- what: statutes
+  name: Kansas Statutes Annotated
+  publisher: Kansas Office of Revisor of Statutes
+  url: https://www.ksrevisor.gov/ksa.html
+  contents: https://www.ksrevisor.gov/ksa.html
+  unit: section (one HTML page per statute section)
+  link_pattern: https://www.ksrevisor.gov/statutes/chapters/ch{CCC}/{CCC}_{AAA}_{SSSS}.html — CCC = chapter number zero-padded to 3 digits (001–084; letter chapters like 16a unconfirmed); AAA = 3-digit article; SSSS = 4-character section (letters possible, e.g. 0033g). Verified with ch84/084_003_0604.html (84-3-604) and ch58/058_008_0021.html (58-821).
+  example: http://ksrevisor.gov/statutes/chapters/ch84/084_003_0604.html
+  pages: ~91 chapters (section count not stated on site)
+  format: HTML
+  current_through: 2025 legislative session ('These statutes include amendments and new laws enacted during the 2025 legislative session')
+  bulk:
+    status: none found
+    format: HTML (one page per section); vintage '2025 legislative session' — no exact date shown
+  terms:
+    text: none found — no terms-of-use or copyright page located on ksrevisor.gov or sos.ks.gov; the K.A.R. volume PDFs carry the notice 'Copyright 2022 By the Secretary of State of Kansas For the use and benefit of the State of Kansas'
+  crawl_delay: none (no Crawl-delay)
+  note: Official Office of Revisor of Statutes site. Chapter listing pages (ksa_ch39.html) render oddly in text fetch (nav only), but section pages render full text fine.
+  source: https://www.ksrevisor.gov/ksa.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ks/ksa
+    sections: 47088
+    current_to: Revisor of Statutes' pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Kansas Administrative Regulations
+  publisher: Kansas Secretary of State
+  url: https://sos.ks.gov/publications/kansas-administrative-regulations.html
+  contents: https://sos.ks.gov/publications/kansas-administrative-regulations.html
+  unit: regulation (one HTML page per regulation, cited as K.A.R. {agency}-{article}-{reg}; pages marked 'Authenticated Kansas Administrative Regulation')
+  link_pattern: https://sos.ks.gov/publications/pubs_kar_Regs.aspx?KAR={AGENCY}-{ARTICLE}-{REG} — AGENCY = agency number, ARTICLE = article number, REG = regulation number (e.g. 28-4-591).
+  example: https://sos.ks.gov/publications/pubs_kar_Regs.aspx?KAR=28-4-591
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site for the online K.A.R. (site calls it 'the most current version of all adopted regulations'; the 2022 printed volumes cover permanent regs filed through 2021-12-31)
+  bulk:
+    url: https://sos.ks.gov/publications/kar-volumes.html
+    status: found
+    format: PDF set by volume (5 volumes + index); vintage 2021-12-31 (regulations filed through December 31, 2021)
+  terms:
+    text: none found — no terms-of-use or copyright page located on ksrevisor.gov or sos.ks.gov; the K.A.R. volume PDFs carry the notice 'Copyright 2022 By the Secretary of State of Kansas For the use and benefit of the State of Kansas'
+  crawl_delay: none (no Crawl-delay; disallows only business-entity search, /ent/, /api/ etc.)
+  note: Official Kansas Secretary of State site (filing agency for all permanent/temp regs). One hub-page link ('Online Administrative Regulations' pointing at rules.ks.gov) resolved to the SOS flag store in the text fetch — ignore; the pubs_kar_Regs.aspx pages are the working official per-regulation pages.
+  source: https://sos.ks.gov/publications/kansas-administrative-regulations.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ks/kar
+    sections: 9946
+    current_to: Kansas Administrative Regulations in effect, as the Secretary of State's site exported them 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Kansas
+  url: https://kssos.org/Pubs/Publications/Kansas-Constitution.pdf
+  source: https://kssos.org/Pubs/Publications/Kansas-Constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ks/const
+    sections: 122
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Kansas Register on rules.ks.gov (policy-library-public JSON API)
+  url: https://rules.ks.gov/
+  example: https://rules.ks.gov/api/policy-library-public/collections
+  source: https://rules.ks.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.kslegislature.gov
+  schedule: https://kslegislature.gov/b2025_26/hearings/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KSLegislatureLIVE
+    example: https://www.youtube.com/watch?v=Me2Oxj5tnKY
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KSLegislatureLIVE
+    example: https://www.youtube.com/watch?v=NDaL0NhuiTc
+    status: found
+  organized: one recording per hearing
+  find_one: 'The official channel (youtube.com/@KSLegislatureLIVE) posts one video per hearing titled ''<Committee> MM/DD/YYYY'' (chamber videos titled ''House/Senate Chamber Proceedings''); use the channel''s video list/search or its per-chamber and per-committee playlists. Examples: https://www.youtube.com/watch?v=Me2Oxj5tnKY (''House Committee on Federal and State Affairs 03/11/2026''); https://www.youtube.com/watch?v=s_zDV55uS0w (''Senate Committee on Judiciary 03/17/2026'').'
+  youtube: https://www.youtube.com/@KSLegislatureLIVE
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2021-10-30'
+  live: https://www.youtube.com/@KSLegislatureLIVE
+  access: open
+  note: 'YouTube channel ''KS Legislature'' (youtube.com/@KSLegislatureLIVE) verified official: page description ''The official account of the State of Kansas Legislature.'' The M video''s description (''This is the Official State of Kansas Legislature YouTube account ... Agenda: https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_fed_st_1/...'') was confirmed via a third-party summary page because YouTube watch pages returned HTTP 429 to text fetches. R videos are cited in a court filing as ''Kansas State Legislature, House/Senate Chamber Proceedings''. One recording per hearing. No recordings-specific RSS found (kslegislature.gov committee RSS feeds cover bills/documents; the YouTube channel RSS needs the channel ID, not resolvable via text).'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/committees/ctte_h_ag_nat_res_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ag_nat_res_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=To736AUiVL4
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". Extract the watch URL of ''House Committee on Agriculture and Natural Resources 03/11/2026'' from the official Kansas Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE — verified official: page description ''The official account of the State of Kansas Legislature'') for column L, and check captions/transcript for column O. The video was verified to exist on the channel via YouTube search (newest found), but text methods cannot extract YouTube watch URLs. Committee meets daily, 3:30 pm, Room 112-N. No per-committee playlist found.'
+    source: https://www.kslegislature.gov/committees/ctte_h_ag_nat_res_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Utilities and Telecommunications
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/committees/ctte_h_energy_utilities_and_telecommunications_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_energy_utilities_and_telecommunications_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=JPpBmtWOcSE
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". Extract the watch URL of ''House Committee on Energy, Utilities and Telecommunications 03/12/2026'' from the official Kansas Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE — verified official: page description ''The official account of the State of Kansas Legislature'') for column L, and check captions/transcript for column O. The video was verified to exist on the channel via YouTube search (newest found), but text methods cannot extract YouTube watch URLs. Committee meets Tue/Thu, 9:00 am, Room 582-N. No per-committee playlist found.'
+    source: https://www.kslegislature.gov/committees/ctte_h_energy_utilities_and_telecommunications_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/committees/ctte_h_loc_govt_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_loc_govt_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=MpgzI38pWR0
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". Extract the watch URL of ''House Committee on Local Government 03/11/2026'' from the official Kansas Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE — verified official: page description ''The official account of the State of Kansas Legislature'') for column L, and check captions/transcript for column O. The video was verified to exist on the channel via YouTube search (newest found), but text methods cannot extract YouTube watch URLs. Committee meets Mon/Wed, 9:00 am, Room 281-N. No per-committee playlist found.'
+    source: https://www.kslegislature.gov/committees/ctte_h_loc_govt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture and Natural Resources Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ag_nat_res_bdgt_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAhqBCWhFdjw_lMWzGjBM-kB
+      example: https://www.youtube.com/watch?v=fJBDhhWCYOg
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Agriculture and Natural Resources Budget 03/11/2026'. Newest standing-committee hearing per the channel's 'House Committee on Agriculture and Natural Resources Budget 2026' playlist (newest-first RSS). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ag_nat_res_bdgt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_apprprtns_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjX6I3bt7s-6Bte9Flqfy5i
+      example: https://www.youtube.com/watch?v=y8CG6dwOYZQ
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Appropriations 03/17/2026'. Newest standing-committee hearing per the channel's 'House Committee on Appropriations 2026' playlist (newest-first RSS; newer items are joint conference-committee videos, a different body). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_apprprtns_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Calendar and Printing
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_cal_print_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists on the official 2025-26 committee list (meets On Call, room On Call) but channel searches of the official @KSLegislatureLIVE account for ''Calendar and Printing'' / ''House Committee on Calendar and Printing'' returned zero videos and no committee playlist exists — its meetings are not posted. Pages checked: kslegislature.gov committee list, channel search. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_cal_print_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare and Foster Care
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_child_welfare_and_foster_care_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjIq8OZTPr5A1_YV6yfuLGj
+      example: https://www.youtube.com/watch?v=wucHvwEkWN0
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Child Welfare and Foster Care 03/16/2026'. Newest standing-committee hearing per the channel's 'House Committee on Child Welfare and Foster Care 2026' playlist (newest-first RSS). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_child_welfare_and_foster_care_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce, Labor and Economic Development
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_cmrce_lbr_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAj2m4F22ViUKbvehW-DvMyG
+      example: https://www.youtube.com/watch?v=olEptzx6nc8
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Commerce, Labor and Economic Development 03/12/2026'. Newest standing-committee hearing per the channel's 'House Committee on Commerce, Labor and Economic Development 2026' playlist (newest-first RSS; newer items are joint conference-committee videos, a different body). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_cmrce_lbr_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Juvenile Justice
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_corr_juv_jus_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAhRN9JxkRitR8JhazlgoFp7
+      example: https://www.youtube.com/watch?v=eH-DSDcNLSo
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Corrections and Juvenile Justice 03/16/2026'. Newest standing-committee hearing per the channel's 'House Committee on Corrections and Juvenile Justice 2026' playlist (newest-first RSS; newer items are joint conference-committee videos, a different body). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_corr_juv_jus_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ed_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAiEf2EypIwp-oMVIQcSQhp9
+      example: https://www.youtube.com/watch?v=Ig1FQ-EjLkk
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Education 03/17/2026'. Newest standing-committee hearing per the channel's 'House Committee on Education 2026' playlist (newest-first RSS; newer items are joint conference-committee videos, a different body). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ed_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_electns_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjm44GqP8pk4wz4lFjlvLL_
+      example: https://www.youtube.com/watch?v=Xr9T4r3aGyA
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Elections 03/17/2026'. Newest standing-committee hearing per the channel's 'House Committee on Elections 2026' playlist (newest-first RSS). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_electns_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal and State Affairs
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_fed_st_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjtRFsOyVJ-WeDqwGpD_E6w
+      example: https://www.youtube.com/watch?v=KrujCHvU5pY
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE) upload titled 'House Committee on Federal and State Affairs 03/17/2026'. Newest standing-committee hearing per the channel's 'House Committee on Federal and State Affairs 2026' playlist (newest-first RSS; newer items are joint conference-committee videos, a different body). Captions could not be verified via text methods.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_fed_st_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions and Pensions
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_financial_institutions_and_pensions_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_financial_institutions_and_pensions_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=3hWLCXgLAv0
+      captions: could not tell
+      access: open
+    note: 'Video title verified via oEmbed as ''House Committee on Financial Institutions and Pensions 03/09/2026'' on official channel KS Legislature (@KSLegislatureLIVE; description: ''The official account of the State of Kansas Legislature.''). Committee meets Mon/Wed 9:00 am in 346-S per legislature directory. Agendas/minutes/testimony on its Documents page. Channel has no committee-specific playlist for it (its 16 playlists are 2026 special committees, joint committees, and ''House Committee on Elections 2021'').'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_financial_institutions_and_pensions_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_gen_govt_bdgt_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_gen_govt_bdgt_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=78cNCM2Xvlw
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on General Government Budget 01/29/2026' on the official channel. Committee meets daily 9:00 am in 582-N per legislature directory. Agendas/minutes/testimony on its Documents page. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_gen_govt_bdgt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_hhs_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_hhs_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=gPu8Pngm_7Q
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Health and Human Services 02/13/2026' on the official channel. Committee meets daily 3:30 pm in 281-N per legislature directory. Agendas/minutes/testimony on its Documents page. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_hhs_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_higher_education_budget_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_higher_education_budget_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Qhj_WIIU6rQ
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Higher Education Budget 03/16/2026' on the official channel. Committee meets daily 1:30 pm in 112-N per legislature directory. Not the same body as the Senate Ways and Means Subcommittee on Higher Education or the Conference Committee on Senate Education and House Higher Education Budget (both also post videos; excluded by title). No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_higher_education_budget_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ins_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ins_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=YjtHt7_nP4E
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Insurance 03/11/2026' on the official channel. Committee meets Mon/Wed, room/time On Call per legislature directory. Distinct from the older 'House Committee on Insurance and Pensions' (2021-22 videos) and the joint Conference Committee on Senate and House Insurance; this video titles the standalone House Committee on Insurance. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_ins_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_int_coop_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_int_coop_1/documents/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists on the legislature site (meets On Call, 3:30 pm, room 218-N) but its Documents page shows 0 weekly agendas and 0 minutes for 2025-26, and a full channel search finds no videos under the committee's name. Only hit is 'Kansas Commission on Interstate Cooperation 06/29/2022' (m7cal9aaVpE), a different body — excluded as impostor. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_int_coop_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_jud_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_jud_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=rQi6_qXDwsw
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Judiciary 03/17/2026' on the official channel. Committee meets daily, room/time On Call per legislature directory. Agendas/minutes/testimony on its Documents page. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_jud_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: K-12 Education Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_k12_education_budget_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_k12_education_budget_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wDup_Xp46-0
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on K-12 Education Budget 03/17/2026' on the official channel. Committee meets daily 3:30 pm in 546-S per legislature directory. Agendas/minutes/testimony on its Documents page. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_k12_education_budget_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_leg_bdgt_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_leg_bdgt_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=g0XysB7vmX0
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Legislative Budget 01/29/2026' on the official channel. Legislature directory lists it as 'Legislative Budget (House)' — the House standing budget committee, meets On Call 3:30 pm in 546-S; distinct from the joint 'Legislative Budget Committee' (2020-2023 videos under that title, a different body — excluded as impostor). No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_leg_bdgt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Modernization
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_legislative_modernization_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_h_legislative_modernization_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wp2SRoLDevM
+      captions: could not tell
+      access: open
+    note: Video title verified via oEmbed as 'House Committee on Legislative Modernization 02/11/2026' on the official channel. Committee meets Mon/Wed, room/time On Call per legislature directory. Distinct from the 2023-2024 conference-committee videos on Legislative Modernization; this video titles the House committee itself. No committee-specific playlist.
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_legislative_modernization_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Journal
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_rulz_jrnl_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year1/house/committees/ctte_h_rulz_jrnl_1/agendas/published/ctte_h_rulz_jrnl_1_20250126_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=8AzxcKi1WOw
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Rules and Journal, House, On Call, code ctte_h_rulz_jrnl_1). Newest recording found: ''House Committee on Rules and Journal 01/23/2023'' on the official @KSLegislatureLIVE channel (KS Legislature, channel description: ''The official account of the State of Kansas Legislature''); title and ownership verified via YouTube search + oEmbed. No committee-specific playlist found on the channel. Agenda: newest weekly agenda indexed on kslegislature.gov (year1 2025-01-26 PDF). stopped posting video after 2023-01-23. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_rulz_jrnl_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Services Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_soc_srvcs_bdgt_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_soc_srvcs_bdgt_1/agendas/published/ctte_h_soc_srvcs_bdgt_1_20260308_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjMItAqGyl58NnGhaSFFRCK
+      example: https://www.youtube.com/watch?v=CYRZbtv1eh4
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Social Services Budget, House, Daily 3:30 pm, room 152-S, code ctte_h_soc_srvcs_bdgt_1). Newest recording: ''House Committee on Social Services Budget 03/10/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-03-08 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_soc_srvcs_bdgt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_tax_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_tax_1/agendas/published/ctte_h_tax_1_20260315_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAiv10ZZ1g9RZl4JEoZFbC6i
+      example: https://www.youtube.com/watch?v=SyhFuXsh1p0
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Taxation, House, Daily 3:30 pm, room 346-S, code ctte_h_tax_1). Newest recording: ''House Committee on Taxation 03/16/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-03-15 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_tax_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_trnsprt_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_trnsprt_1/agendas/published/ctte_h_trnsprt_1_20260222_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAg2FXZnsFU7YsUlQz15NWNK
+      example: https://www.youtube.com/watch?v=oRl9_EHC0bg
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Transportation, House, Daily 1:30 pm, room 582-N, code ctte_h_trnsprt_1). Newest recording: ''House Committee on Transportation 02/24/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-02-22 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_trnsprt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Public Safety Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_trnsprt_pub_safety_bdgt_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_trnsprt_pub_safety_bdgt_1/agendas/published/ctte_h_trnsprt_pub_safety_bdgt_1_20260208_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAhTWKgZPfmGJaGtoVeyM2lm
+      example: https://www.youtube.com/watch?v=RwQ_CdkGK14
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Transportation and Public Safety Budget, House, Daily 3:30 pm, room 118-N, code ctte_h_trnsprt_pub_safety_bdgt_1). Newest recording: ''House Committee on Transportation and Public Safety Budget 02/11/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-02-08 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_trnsprt_pub_safety_bdgt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_veterans_and_military_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_veterans_and_military_1/agendas/published/ctte_h_veterans_and_military_1_20260208_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjlOKSU_viFIpKbUq6J9v3X
+      example: https://www.youtube.com/watch?v=AJQRKpWU_Hw
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Veterans and Military, House, Tue/Thu 9:00 am, room 281-N, code ctte_h_veterans_and_military_1). Newest recording: ''House Committee on Veterans and Military 02/12/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-02-08 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_veterans_and_military_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_water_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_water_1/agendas/published/ctte_h_water_1_20260308_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjrT2b0Dn0ZGkVhcu92JA7n
+      example: https://www.youtube.com/watch?v=QNAm1GhiY0s
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Water, House, Tue/Thu 9:00 am, room 218-N, code ctte_h_water_1). Newest recording: ''House Committee on Water 03/10/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-03-08 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_water_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Welfare Reform
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_h_welfare_reform_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/house/committees/ctte_h_welfare_reform_1/agendas/published/ctte_h_welfare_reform_1_20260208_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAhrUI8qkqiKL3ZctQADidGL
+      example: https://www.youtube.com/watch?v=QI0C82jThuE
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Welfare Reform, House, Tue/Thu 1:30 pm, room 152-S, code ctte_h_welfare_reform_1). Newest recording: ''House Committee on Welfare Reform 03/12/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-02-08 weekly agenda PDF via the legislature''s search API (title ''Welfare Reform -- Weekly Agenda -- February 8, 2026''). Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_h_welfare_reform_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Government Oversight
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_house_select_committee_on_government_ov_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/lower-Select-Government-Oversight-79d88587-9dc4-4b70-a089-aedcae5d3f57.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Select Investigating
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_select_investigating_committee_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/lower-Select-Investigating-fafec3f9-6b72-4900-9b24-4968d300a1b8.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.kslegislature.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.kslegislature.gov
+  schedule: https://kslegislature.gov/b2025_26/committees/?chamber=Joint
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KSLegislatureLIVE
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'The official channel (youtube.com/@KSLegislatureLIVE) posts joint-committee hearings titled ''<Committee> MM/DD/YYYY''; use the channel''s video list/search. Example pattern: ''Joint Committee on Special Claims Against the State 12/02/2025''.'
+  youtube: https://www.youtube.com/@KSLegislatureLIVE
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2021-10-30'
+  live: https://www.youtube.com/@KSLegislatureLIVE
+  access: open
+  note: 'NEEDS_BROWSER: open the official KS Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE) and capture one joint-committee hearing''s watch URL for M (e.g. ''Joint Committee on Special Claims Against the State 12/02/2025'', ~6h48m, or ''Joint Committee on Administrative Rules and Regulations 05/04/2026''); YouTube watch pages returned HTTP 429 to text fetches so the URL could not be captured. The channel is verified official and posts joint-committee videos (e.g. ''Joint Committee on Kansas Security 10/08/2024''). N/O are best-effort for the 12/02/2025 Special Claims hearing. Floor columns are not applicable per instructions. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): 1 KS joint-committee video was compiled but its URL did not come back.'
+  committees:
+  - name: Administrative Rules and Regulations
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_jt_rules_regs_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_jt_rules_regs_1/documents/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAhbaq9eGAWLAPc4vLVrKKNv
+      example: https://www.youtube.com/watch?v=R-_JPmJqNiw
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE (https://www.youtube.com/@KSLegislatureLIVE), find the video titled ''Joint Committee on Administrative Rules and Regulations 08/19/2026'' (confirmed present on the channel via YouTube search, streamed ~Sep 2026; a 10/21/2026 entry is a scheduled upcoming stream, not yet posted) and get its watch?v= URL for column L (then set M=2026-08-19). K is the channel''s official ''Joint Committee on Administrative Rules and Regulations 2025'' playlist (2025 videos only; no 2026 playlist found).'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_jt_rules_regs_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alvin Sykes Cold Case DNA Task Force
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_tf_alvin_sykes_cold_case_dna_task_force_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_tf_alvin_sykes_cold_case_dna_task_force_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=OMktwL2fg7c
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE, find the video titled ''Legislative Task Force on Alvin Sykes Cold Case DNA 09/15/2021'' (confirmed present on the channel via YouTube search; other video is 08/19/2021) and get its watch?v= URL for column L (then set M=2021-09-15). Stopped posting video after 2021-09-15 — newest recording found is before 2025-01-01; task force dormant since (final report Dec 2021) though its committee page still exists and Sen. Warren is listed as chair.'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_tf_alvin_sykes_cold_case_dna_task_force_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Preservation
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_2011_capitol_preservation_committee_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_2011_capitol_preservation_committee_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=iEHnyHY6ORA
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE, find the video titled ''Capitol Preservation Committee 10/01/2026'' (confirmed present on the channel via YouTube search, streamed ~2 weeks ago; older videos: 12/18/2025, 12/19/2024, 04/04/2024) and get its watch?v= URL for column L (then set M=2026-10-01). Official name is ''Capitol Preservation Committee'' (row says ''Joint Capitol Preservation''); chamber listed as Both. No committee-specific playlist found.'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_2011_capitol_preservation_committee_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare System Oversight
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_jt_child_welfare_ovst_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_jt_child_welfare_ovst_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=yPVEnYDOcp0
+      captions: captions on the video
+      access: open
+    note: 'Video verified via noembed: title ''Joint Committee on Child Welfare System Oversight 06/30/2026'', author ''KS Legislature'' (@KSLegislatureLIVE). NEEDS_BROWSER: a newer video ''Joint Committee on Child Welfare System Oversight 09/24/2026'' exists on the channel (confirmed via YouTube search, streamed ~3 weeks ago) — get its watch?v= URL to update L/M. No committee-specific playlist found. Captions per the channel''s ''closed captions'' publishing standard.'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_jt_child_welfare_ovst_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare System Task Force
+    still_meets: merged or gone
+    url: https://kslegislature.gov/li_2018/b2017_18/committees/ctte_tf_child_welfare_system_1/
+    schedule: https://kslegislature.gov/li_2018/b2017_18/committees/ctte_tf_child_welfare_system_1/documents/
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'The Child Welfare System Task Force was a 2017-2019 body (b2017_18); it delivered its final report to the 2019 Legislature and has no b2025_26 committee page (not in the legislature''s current committee list). Successor: Joint Committee on Child Welfare System Oversight (K.S.A. 46-3901), which now monitors implementation of the task force''s 2019 recommendations. H/I link the archived official 2017-18 pages. No YouTube videos of this task force found on any channel.'
+    source: https://kslegislature.gov/li_2018/b2017_18/committees/ctte_tf_child_welfare_system_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice Reform Commission
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_ot_criminal_justice_reform_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_ot_criminal_justice_reform_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Cl4BvChUv-0
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE, find the video titled ''Kansas Criminal Justice Reform Commission 11/22/2021'' (confirmed present on the channel via YouTube search; other videos: 11/15/2021, 10/18/2021, 10/21/2021 subcommittee, 09/20/2021, 08/16/2021, 07/19/2021, 06/28/2021, 2020 videos) and get its watch?v= URL for column L (then set M=2021-11-22). Stopped posting video after 2021-11-22 — newest recording found is before 2025-01-01 (commission''s final report was due Dec 2021). Official name is ''Kansas Criminal Justice Reform Commission'' (row says ''Joint Criminal Justice Reform Commission''); chamber listed as Other. No committee-specific playlist found.'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_ot_criminal_justice_reform_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Funding Task Force
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_tf_edu_fund_task_force_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_tf_edu_fund_task_force_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=fTJ7Vl7Mo4M
+      captions: captions on the video
+      access: open
+    note: 'Video verified via noembed: title ''Education Funding Task Force 04/21/2026'', author ''KS Legislature'' (@KSLegislatureLIVE). NEEDS_BROWSER: a newer video ''Education Funding Task Force 05/28/2026'' exists on the channel (confirmed via YouTube search, streamed ~4 months ago; 05/27/2026 also exists) — get its watch?v= URL to update L/M. No committee-specific playlist found. Captions per the channel''s ''closed captions'' publishing standard.'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_tf_edu_fund_task_force_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiduciary Financial Institutions Oversight
+    still_meets: 'yes'
+    url: https://kslegislature.gov/b2025_26/committees/ctte_jt_fidfin_inst_ovst_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_jt_fidfin_inst_ovst_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ZDv5hs-hs7M
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE, find the video titled ''Joint Committee on Fiduciary Financial Institutions Oversight 09/24/2026'' (confirmed present on the channel via YouTube search, streamed ~3 weeks ago; older videos: 11/06/2025, 07/31/2025, 11/21/2024, 11/07/2023, 12/01/2022, 12/07/2021) and get its watch?v= URL for column L (then set M=2026-09-24). No current committee-specific playlist found (an outdated 2023 playlist exists).'
+    source: https://kslegislature.gov/b2025_26/committees/ctte_jt_fidfin_inst_ovst_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care Stabilization Fund Oversight
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_hcsf_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_hcsf_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=h4Em3iPJF20
+      captions: could not tell
+      access: open
+    note: 'Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''), which the legislature site links as its Statehouse Live & Archive video source. Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Health Care Stabilization Fund Oversight Committee 11/18/2025''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. Channel has a Playlists tab but no committee-specific playlist for this committee (only YouTube system playlists render). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_hcsf_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_it_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_it_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=lkV3ct24tY8
+      captions: could not tell
+      access: open
+    note: 'Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Joint Committee on Information Technology 08/25/2026''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_it_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: J. Russell (Russ) Jennings Corrections and Juvenile Justice Oversight
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_cjjo_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_cjjo_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0OWZQBL3NZ8
+      captions: could not tell
+      access: open
+    note: 'Legislature site lists it as ''J. Russell (Russ) Jennings Joint Committee on Corrections and Juvenile Justice Oversight'' (code ctte_jt_cjjo_1). Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''J. Russell (Russ) Jennings Joint Committee on Corrections and Juvenile Justice Oversight 03/25/2026''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_cjjo_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Kansas Security
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_ks_security_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_ks_security_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Z_KpcharOWo
+      captions: could not tell
+      access: open
+    note: 'Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Joint Committee on Kansas Security 10/24/2025''. Channel search for 2026 videos found none for this committee. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_ks_security_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_leg_budget_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_leg_budget_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=aXsfBFiVsWo
+      captions: could not tell
+      access: open
+    note: 'This is the statutory Legislative Budget Committee (KSA 46-1208, LCC-appointed), code ctte_leg_budget_1, found via the full paginated committee listing (it does not appear in the chamber-filtered Joint/Other lists). Distinct from the House Appropriations subcommittee ''Legislative Budget (House)'' (ctte_h_leg_bdgt_1); the YouTube video title names the statutory committee exactly. Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Legislative Budget Committee 09/04/2026''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_leg_budget_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Coordinating Council
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_lcc_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_lcc_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Yh9PIftc9M4
+      captions: could not tell
+      access: open
+    note: 'Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Legislative Coordinating Council 09/29/2026''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_lcc_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Post Audit
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_lpa_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_lpa_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=DxSuD-xbJqQ
+      captions: could not tell
+      access: open
+    note: 'Committee code ctte_jt_lpa_1 found via the full paginated committee listing (it does not appear in the chamber-filtered Joint/Other lists). Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Legislative Post Audit Committee 10/07/2026''. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_lpa_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Task Force on Dyslexia
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_dyslexia_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_dyslexia_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=m6TZLRHVZ0w
+      captions: could not tell
+      access: open
+    note: 'Stopped posting video after 2021-12-09. Committee page (ctte_tf_dyslexia_1) states ''This committee is inactive.'' Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Legislative Task Force on Dyslexia 12/09/2021''; channel searches for 2024/2025/2026 dyslexia videos found nothing else. Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found).'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_dyslexia_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions, Investments and Benefits
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_pensions_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_pensions_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=aQsTBOM47ug
+      captions: could not tell
+      access: open
+    note: 'Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Joint Committee on Pensions, Investments and Benefits 10/14/2025''. Channel search for 2026 videos found none for this committee (the 2026 ''Financial Institutions and Pensions'' videos are the separate House committee). Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_pensions_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Robert G. (Bob) Bethell Joint Committee on Home and Community Based Services and KanCare Oversight
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_robert_g_bob_bethell_joint_committee_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_robert_g_bob_bethell_joint_committee_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=EFH0IIbtpcs
+      captions: could not tell
+      access: open
+    note: 'Committee page found via the legislature site''s own search (it does not appear in the chamber-filtered Joint committee listing). Hearings stream on the official ''KS Legislature'' YouTube channel @KSLegislatureLIVE (channel ID UC_0NO-Pb96CFABvxDwXAq8A; page description ''The official account of the State of Kansas Legislature''). Newest video verified via YouTube oEmbed (author ''KS Legislature''): ''Robert G. Bethell Joint Committee on Home & Community Based Services & KanCare Oversight 10/07/2026'' (committee also met 10/06/2026). Watch pages return HTTP 429 to text fetches, so captions and video descriptions could not be checked. No committee-specific playlist (K none found). Committee meets On Call; archive is title-organized, not room-organized, so N is none found.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_robert_g_bob_bethell_joint_committee_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Claims Against the State
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_clms_agnst_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_clms_agnst_1/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjcSJU2TH-NKr32sDh1SKeS
+      example: https://www.youtube.com/watch?v=iG2lx78df6s
+      captions: neither
+      access: open
+    note: 'Newest video from the channel''s 2025 own playlist (no 2026 playlist exists; youtubei channel search found nothing newer). oEmbed: author ''KS Legislature'', exact title match ''Joint Committee on Special Claims Against the State 12/02/2025''. Stopped posting video after 2025-12-02. Captions: youtubei player API reports 0 caption tracks; committee posts agendas/minutes, not a verbatim transcript. Agendas live in the JS-loaded ''Agendas, Minutes & Testimony'' section of the committee page.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_clms_agnst_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Building Construction
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_bldg_constr_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_bldg_constr_1/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAig-BvnWYfXrzjG419V_ELt
+      example: https://www.youtube.com/watch?v=9oZkFcgqmlI
+      captions: neither
+      access: open
+    note: 'Newest from the 2026 own playlist (newest-first order). oEmbed: author ''KS Legislature'', exact title match ''Joint Committee on State Building Construction 09/22/2026''. Rejected playlist item ''Joint Committee on Joint State Building Construction, House CJJ and House TPSB 0'' (mixed-committee title, not an exact match for this committee). Captions: youtubei player API reports 0 caption tracks; committee posts agendas/minutes, not a verbatim transcript. Agendas live in the JS-loaded ''Agendas, Minutes & Testimony'' section of the committee page.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_bldg_constr_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Tribal Relations
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_st_tribal_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_st_tribal_1/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=5jf0rv1R_cw
+      captions: neither
+      access: open
+    note: 'No 2026 own playlist on the channel (the 2025 playlist ID returned invalid on fetch); newest found via youtubei channel search filtered to KS Legislature owner. oEmbed: author ''KS Legislature'', exact title match ''Joint Committee on State-Tribal Relations 02/25/2026''. Stopped posting video after 2026-02-25. Captions: youtubei player API reports 0 caption tracks; committee posts agendas/minutes, not a verbatim transcript. Note: committee page hero title renders as ''Joint Committee on State -Tribal Relations'' (spacing quirk); video titles use ''State-Tribal''.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_jt_st_tribal_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Unemployment Compensation Modernization and Improvement Council
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_ot_unemployment_compensation_modernization_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_ot_unemployment_compensation_modernization_1/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAgGOLkN7iNmsfnyic7KFfIi
+      example: https://www.youtube.com/watch?v=csDHY_UW9zQ
+      captions: neither
+      access: open
+    note: 'Only 1 video in the 2026 own playlist; youtubei channel search found nothing newer. oEmbed: author ''KS Legislature'', exact title match ''Unemployment Compensation Modernization & Improvement Council 01/06/2026''. Stopped posting video after 2026-01-06. Captions: youtubei player API reports 0 caption tracks; committee posts agendas/minutes, not a verbatim transcript.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_ot_unemployment_compensation_modernization_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Program Task Force
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_water_program_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_water_program_1/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAh9DfU0acmknG5L7xNdqLNc
+      example: https://www.youtube.com/watch?v=JUxwsTDqJrQ
+      captions: neither
+      access: open
+    note: 'No 2026 own playlist; newest found via youtubei channel search filtered to KS Legislature owner (2026 videos on channel but not in a playlist). oEmbed: author ''KS Legislature'', exact title match ''Water Program Task Force 10/06/2026'' (fresh, ~11 days old). K is the working 2025 own playlist (6 videos, newest 11/19/2025). Captions: youtubei player API reports 0 caption tracks; committee posts agendas/minutes, not a verbatim transcript.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_tf_water_program_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Campaign Contributions and Transparency Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_cmpgn_contrib_and_trnsprncy_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Campaign-Contributions-and-Transparency-Special-e1612af6-e39c-42f7-8c04-694e778c5c46.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Commerce Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_commerce_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Commerce-Special-1aab0a5e-1917-46c1-b50e-26866870fc37.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Federal and State Affairs Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_fed_and_st_aff_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Federal-and-State-Affairs-Special-5ae78219-fe9d-47e1-8cea-0958f84949f5.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Health and Social Services Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_hlth_and_scl_srvcs_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Health-and-Social-Services-Special-949776d0-0544-4cf6-ab81-e3e3167e8006.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Pharmaceutical Studies Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_phrmcy_bnft_mngrs_and_340b_prgrm_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Pharmaceutical-Studies-Special-bd6045ec-1d82-498a-95fc-473019365512.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Special Education and Related Services Funding Task Force
+    url: https://www.kslegislature.gov/li/b2025_26/committees/ctte_tf_special_education_and_related_services_f_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Special-Education-and-Related-Services-Funding-Task-Force-7cf31317-dc63-4dbc-a47b-70203073309e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: State Budget Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_st_bdgt_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-State-Budget-Special-abc815b2-72b0-413d-90d8-cef08144f1be.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Taxation Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_tax_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Taxation-Special-323eccca-f538-418c-93c5-3e6c77544c26.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Telecommunications Special
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_spc_2025_on_telecommunications_1
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ks/committees/legislature-Telecommunications-Special-e5d0a27e-9891-4440-81dd-2351b73501ce.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://kslegislature.gov/b2025_26/committees/?chamber=Joint
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.kslegislature.gov
+  schedule: https://kslegislature.gov/b2025_26/hearings/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KSLegislatureLIVE
+    example: https://www.youtube.com/watch?v=s_zDV55uS0w
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KSLegislatureLIVE
+    example: https://www.youtube.com/watch?v=CoUNhr81ez8
+    status: found
+  organized: one recording per hearing
+  find_one: 'The official channel (youtube.com/@KSLegislatureLIVE) posts one video per hearing titled ''<Committee> MM/DD/YYYY'' (chamber videos titled ''House/Senate Chamber Proceedings''); use the channel''s video list/search or its per-chamber and per-committee playlists. Examples: https://www.youtube.com/watch?v=s_zDV55uS0w (''Senate Committee on Judiciary 03/17/2026''); https://www.youtube.com/watch?v=CoUNhr81ez8 (''Senate Chamber Proceedings'', 2026-04-09).'
+  youtube: https://www.youtube.com/@KSLegislatureLIVE
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2021-10-30'
+  live: https://www.youtube.com/@KSLegislatureLIVE
+  access: open
+  note: 'YouTube channel ''KS Legislature'' (youtube.com/@KSLegislatureLIVE) verified official: page description ''The official account of the State of Kansas Legislature.'' The M video''s search listing carries the description ''This is the Official State of Kansas Legislature YouTube account ... Agenda: https://kslegislature.gov/li/b2025_26...''. R videos are cited in a court filing as ''Kansas State Legislature, Senate Chamber Proceedings''. One recording per hearing. No recordings-specific RSS found (see House row note).'
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://kslegislature.gov/committees/ctte_s_agriculture_and_natural_resources_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_s_agriculture_and_natural_resources_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=jaKTk7aUBIg
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". Extract the watch URL of ''Senate Committee on Agriculture and Natural Resources 03/12/2026'' from the official Kansas Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE — verified official: page description ''The official account of the State of Kansas Legislature'') for column L, and check captions/transcript for column O. The video was verified to exist on the channel via YouTube search (newest found), but text methods cannot extract YouTube watch URLs. Committee meets daily, 8:30 am, Room 144-S. No per-committee playlist found.'
+    source: https://kslegislature.gov/committees/ctte_s_agriculture_and_natural_resources_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government, Transparency and Ethics
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/committees/ctte_s_local_government_transparency_and_ethics_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_local_government_transparency_and_ethics_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=y4HnP9czZYU
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". Extract the watch URL of ''Senate Committee on Local Government, Transparency and Ethics 03/12/2026'' from the official Kansas Legislature YouTube channel (https://www.youtube.com/@KSLegislatureLIVE — verified official: page description ''The official account of the State of Kansas Legislature'') for column L, and check captions/transcript for column O. The video was verified to exist on the channel via YouTube search (newest found), but text methods cannot extract YouTube watch URLs. Committee meets daily, 9:30 am, Room 142-S. No per-committee playlist found.'
+    source: https://www.kslegislature.gov/committees/ctte_s_local_government_transparency_and_ethics_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_utils_1/
+    schedule: https://www.kslegislature.gov/b2025_26/hearings/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAj3AcR9SjPkWjZ9NU2rmdA_
+      example: https://www.youtube.com/watch?v=pQzWhJYrpsQ
+      captions: could not tell
+      access: open
+    note: Video verified via oEmbed as a KS Legislature (@KSLegislatureLIVE, the legislature's official YouTube account) upload titled 'Senate Committee on Utilities 03/11/2026'. Newest standing-committee hearing per the channel's 'Senate Committee on Utilities 2026' playlist (newest-first RSS; the only newer item is a joint conference committee video, a different body). Captions could not be verified via text methods (watch pages block text fetch).
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_utils_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Assessment and Taxation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_assess_tax_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/senate/committees/ctte_s_assess_tax_1/agendas/published/ctte_s_assess_tax_1_20260208_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAia6kVxgFl17tE70FVxyaVp
+      example: https://www.youtube.com/watch?v=iS9bLveq9Xg
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Assessment and Taxation, Senate, Daily 9:30 am, room 548-S, code ctte_s_assess_tax_1). Newest recording: ''Senate Committee on Assessment and Taxation 02/12/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Committee-specific 2026 playlist exists on the channel. Agenda: 2026-02-08 weekly agenda PDF, content verified as this committee''s. Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_assess_tax_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_cmrce_1/
+    schedule: https://www.kslegislature.gov/bills/download/?apn=b2025_26/year2/senate/committees/ctte_s_cmrce_1/agendas/published/ctte_s_cmrce_1_20260222_wkagenda.pdf
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAh2jpzZHUg2vhJpBHFvbd3G
+      example: https://www.youtube.com/watch?v=VWjxbAitsks
+      captions: captions on the video
+      access: open
+    note: 'Committee verified on the official kslegislature.gov committees list (Commerce, Senate, Daily 1:30 pm, room 159-S, code ctte_s_cmrce_1). Newest recording: ''Senate Committee on Commerce 02/25/2026'' on the official @KSLegislatureLIVE channel (KS Legislature); title and ownership verified via YouTube search + oEmbed. Note: strict quoted video search initially surfaced only pre-2024 videos, but the channel''s ''Senate Committee on Commerce 2026'' playlist (39 videos, updated Apr 2026) and an unquoted search confirmed 2026 recordings -- no stale flag. Committee-specific 2026 playlist linked. Agenda: 2026-02-22 weekly agenda PDF via the legislature''s search API (title ''Commerce -- Weekly Agenda -- February 22, 2026''). Captions: channel uploads carry ''closed captions''/yt:cc=on tags.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_cmrce_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Confirmation Oversight
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_cnfrm_ovst_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_cnfrm_ovst_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=WCE-VWhN3mo
+      captions: could not tell
+      access: open
+    note: 'Meets On Call (no fixed room), per its official committee page. Video verified via oEmbed: title ''Senate Committee on Confirmation Oversight 06/30/2026'' on official channel @KSLegislatureLIVE (description ''The official account of the State of Kansas Legislature''); newest of 19 dated channel videos (next newest 2025-11-05).'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_cnfrm_ovst_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_ed_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_ed_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=BHn1_TJL2og
+      captions: could not tell
+      access: open
+    note: 'Daily, 1:30 pm, Room 144-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Education 03/16/2026'' on official channel @KSLegislatureLIVE; newest of ~96 dated channel videos (2026 session ended March 2026).'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_ed_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal and State Affairs
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fed_st_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fed_st_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=rftgYXLE9ZE
+      captions: could not tell
+      access: open
+    note: 'Daily, 10:30 am, Room 144-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Federal and State Affairs 03/17/2026'' on official channel @KSLegislatureLIVE; newest of 116 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fed_st_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Financial Institutions and Insurance
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fin_inst_ins_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fin_inst_ins_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=7Z9mEBBVj78
+      captions: could not tell
+      access: open
+    note: 'Daily, 9:30 am, Room 546-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Financial Institutions and Insurance 03/17/2026'' on official channel @KSLegislatureLIVE; newest of 120 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_fin_inst_ins_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Efficiency
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_government_efficiency_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_government_efficiency_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ao_BRzmbGnk
+      captions: could not tell
+      access: open
+    note: 'Daily, 9:30 am, Room 144-S per its official committee page. Official name confirmed as ''Government Efficiency'' (no rename). Video verified via oEmbed: ''Senate Committee on Government Efficiency 03/16/2026'' on official channel @KSLegislatureLIVE; newest of 46 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_government_efficiency_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_intrst_coop_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_intrst_coop_1/documents/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Meets On Call (no fixed room), per its official committee page. No video of the Senate Committee on Interstate Cooperation found on the official channel: full channel search (all 1,367 uploads + YouTube search API, 2026-10-17) returned zero hits; only near-hit was ''Kansas Commission on Interstate Cooperation 06/29/2022'' (m7cal9aaVpE) — a different body, excluded as impostor. Agendas/minutes page checked (link in col I). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_intrst_coop_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_jud_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_jud_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=s_zDV55uS0w
+      captions: could not tell
+      access: open
+    note: 'Daily, 10:30 am, Room 346-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Judiciary 03/17/2026'' on official channel @KSLegislatureLIVE; newest of 103 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_jud_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Organization, Calendar and Rules
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_org_cal_rulz_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_org_cal_rulz_1/documents/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Meets On Call (no fixed room), per its official committee page. No video of the Committee on Organization, Calendar and Rules found on the official channel: full channel search (all 1,367 uploads + YouTube search API, 2026-10-17) returned zero hits. Agendas/minutes page checked (link in col I). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_org_cal_rulz_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health and Welfare
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_phw_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_phw_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=pXqu09Q3iFI
+      captions: could not tell
+      access: open
+    note: 'Daily, 8:30 am, Room 142-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Public Health and Welfare 03/17/2026'' on official channel @KSLegislatureLIVE; newest of 115 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_phw_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/b2025_26/committees/ctte_s_trnsprt_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_trnsprt_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=g-aT29FrvDs
+      captions: could not tell
+      access: open
+    note: 'Daily, 8:30 am, Room 546-S per its official committee page. Video verified via oEmbed: ''Senate Committee on Transportation 03/17/2026'' on official channel @KSLegislatureLIVE; newest of 99 dated channel videos.'
+    source: https://www.kslegislature.gov/b2025_26/committees/ctte_s_trnsprt_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs Select
+    still_meets: 'yes'
+    url: https://kslegislature.gov/li/b2025_26/committees/ctte_spc_senate_select_committee_on_veterans_aff_1/
+    schedule: https://kslegislature.gov/b2025_26/committees/ctte_spc_senate_select_committee_on_veterans_aff_1/documents/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=bS_7TTYdX4w
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: exact-title video found on the official @KSLegislatureLIVE YouTube channel (watch page opened, title verified); player shows "Subtitles/closed captions unavailable". On the official YouTube channel @KSLegislatureLIVE (https://www.youtube.com/@KSLegislatureLIVE), find the video titled ''Senate Select Committee on Veterans Affairs 03/05/2026'' (confirmed present on the channel via YouTube search, streamed ~Mar 2026; only other video is 03/25/2025) and get its watch?v= URL for column L (then set M=2026-03-05). No committee-specific playlist found on the channel. Committee meets On Call.'
+    source: https://kslegislature.gov/li/b2025_26/committees/ctte_spc_senate_select_committee_on_veterans_aff_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_wam_1/
+    schedule: https://www.kslegislature.gov/b2025_26/committees/ctte_s_wam_1/documents/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/playlist?list=PLGnUWv2THZAjO24A8kVxflR3d4SSWXSjz
+      example: https://www.youtube.com/watch?v=Vt9Bf8vEJ30
+      captions: captions on the video
+      access: open
+    note: 'Video verified via noembed: title ''Senate Committee on Ways and Means 03/18/2026'', author ''KS Legislature'' (@KSLegislatureLIVE). Playlist is the channel''s official ''Senate Committee on Ways and Means 2026'' playlist (its description links the committee page). Playlist also contains Conference Committee videos (different body); L uses the newest standing-committee video. Captions per the channel''s ''closed captions'' publishing standard.'
+    source: https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_wam_1/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.kslegislature.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Kansas Corporation Commission (KCC)
+  kind: utility commission
+  url: https://www.kcc.ks.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.kcc.ks.gov/commission-activity/meeting-minutes
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UC-uTcucl0oyHJr-_iOheuuw
+    example: https://www.youtube.com/watch?v=V-jKAe5bobU
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UC-uTcucl0oyHJr-_iOheuuw
+    example: https://www.youtube.com/watch?v=GIlg4kCfh4c
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/channel/UC-uTcucl0oyHJr-_iOheuuw
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC-uTcucl0oyHJr-_iOheuuw
+  captions: could not tell
+  download: 'no'
+  archive_from: 2025 (channel lists public hearings back to March 2025; business-meeting streams are ongoing)
+  access: open
+  note: The Oct 13, 2026 business meeting (Docket 25-EKNE-315-TAR, Evergy large-load rate plan) is at https://www.youtube.com/watch?v=XtLs-2MNLYk.
+  source: https://www.kcc.ks.gov/open-meeting-schedule
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Kansas Legislature REST API (kslegislature.gov/li/api)
+  kind: official API
+  carries: Read-only REST API, version 13, for bill status (history, sponsors, votes, document links), members and committees; documented on the legislature's site.
+  url: https://www.kslegislature.gov/klois/Pages/RESTianAPI.html
+  example: https://www.kslegislature.gov/li/api/v13/rev-1/bill_status/hb2010/
+  kept_up: Open States KS scraper (pushed 2026-10-14) uses it; the session archive path b2025_26 is current.
+  note: 2026-10-14 GET /li/api/v13/rev-1/bill_status/hb2010/ 200 JSON; GET /li/api/v13/rev-1/members/ 200 JSON; docs page 200 titled 'REST API Documentation, Read-only'.
+  source: https://www.kslegislature.gov/klois/Pages/RESTianAPI.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Kansas Legislature members call
+  kind: official API
+  carries: House and Senate member lists with KPID, short name and status; a detail call by KPID gives the rest.
+  url: https://www.kslegislature.gov/klois/Pages/RESTianAPI.html
+  example: https://www.kslegislature.gov/li/api/v13/rev-1/members/
+  kept_up: Same API as the KS bills row.
+  note: 2026-10-14 GET /li/api/v13/rev-1/members/ 200 JSON.
+  source: https://www.kslegislature.gov/klois/Pages/RESTianAPI.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Kansas Administrative Regulations bound volumes as PDF (Secretary of State, 2022 edition, five volumes and an index)
+  kind: official bulk download
+  carries: Five PDFs (Agencies 1 to 133) plus an index PDF; the file dates to September 2022, so it is stale. The current rules viewer rules.ks.gov is an Esper portal whose API returns AccessDenied.
+  url: https://sos.ks.gov/publications/kar-volumes.html
+  example: https://www.sos.ks.gov/publications/KAR/2022/2022_KAR_Volumes_Book_5.pdf
+  kept_up: Volume 5 PDF Last-Modified 2022-09-15; rules.ks.gov/api/context returned 403 AccessDenied.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, Last-Modified Thu, 15 Sep 2022 15:02:51 GMT)
+  source: https://sos.ks.gov/publications/kar-volumes.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Kansas Register on rules.ks.gov (policy-library-public JSON API)
+  kind: undocumented JSON on an official site
+  carries: 'The site is a single-page app over a JSON API: collections (Kansas Administrative Regulations, Kansas Register), volumes and issues as sections, documents, and a POST full-text search. Montana''s rules.mt.gov runs the same product.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.ks.gov: robots.txt allows this path.'
+  url: https://rules.ks.gov/
+  example: https://rules.ks.gov/api/policy-library-public/collections
+  kept_up: Register collection lists Volume 45 (2026)
+  note: 2026-10-14 plain Python GET https://rules.ks.gov/ returned 200 (749 bytes). GET of /collections returned 200 JSON; GET of the Register's sections returned 200 JSON.
+  source: https://rules.ks.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Kansas Statutes Annotated (Office of the Revisor of Statutes), one HTML page per section
+  kind: none found (official web pages only)
+  carries: Statutes by chapter with an A to Z index; no bulk file or data feed on the page.
+  terms: 'Site notice: authenticated K.S.A. is the printed bound volumes; robots.txt has no crawl delay.'
+  url: https://www.ksrevisor.gov/ksa.html
+  example: https://www.ksrevisor.gov/statutes/chapters/ch66/066_001_0001.html
+  kept_up: Section page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://www.ksrevisor.gov/ksa.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Kansas Corporation Commission KCC Connect (Salesforce)
+  kind: undocumented JSON on an official site
+  carries: 'A Salesforce Experience Cloud site. Its Aura service answers a guest''s POST for three public list views of about 30 days: new dockets, filings received and orders. The KCC main site advertises RSS and Atom feeds but they have no items today; it offers GovDelivery email.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: kcc-connect.kcc.ks.gov: robots.txt allows this path; www.kcc.ks.gov: no robots.txt (HTTP 404).'
+  url: https://kcc-connect.kcc.ks.gov/s/custom-search
+  example: https://www.kcc.ks.gov/?format=feed&type=rss
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://kcc-connect.kcc.ks.gov/s/custom-search returned 200 (60891 bytes). kcc.ks.gov RSS returned 200 with a channel and 0 items (633 bytes).
+  source: https://kcc-connect.kcc.ks.gov/s/custom-search
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

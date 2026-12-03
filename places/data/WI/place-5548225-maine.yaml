@@ -1,0 +1,37 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-wi/place-5548225
+name: Maine
+kind: village
+state: WI
+county_id: us-wi/county-55073
+census:
+  geoid: '5548225'
+  cog_id: '244878'
+  gnis: 01583630
+  census_name: Maine village
+  cog_name: VILLAGE OF MAINE
+  lsad: '47'
+  funcstat: A
+  population: 2621
+  population_year: 2025
+  lat: 45.05803
+  lon: -89.681321
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website: {}
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+notes:
+- On 13 Nov 2026 the website recorded here, http://www.townofmaine.com, showed gambling or domain sale content, not this government's site. The address has likely lapsed and been taken by someone else; find the government's current official website and record it.
+updated: '2026-11-15'

@@ -1,0 +1,663 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-tn
+name: Tennessee
+kind: state
+state: TN
+census:
+  geoid: '47'
+law:
+- what: statutes
+  url: https://www.lexisnexis.com/hottopics/tncode/
+  contents: https://www.lexisnexis.com/hottopics/tncode/
+  unit: unknown — site could not be opened
+  link_pattern: unknown — site could not be opened
+  example: https://www.lexisnexis.com/hottopics/tncode/
+  bulk:
+    status: none found
+    format: HTML browse on official publisher site; no date shown
+  terms:
+    text: could not open - the TN code is hosted on lexisnexis.com, which is blocked by policy tooling, so its terms could not be checked. None found on the SOS rules side.
+  crawl_delay: could not fetch robots.txt (domain blocked by policy)
+  blocks: lexisnexis.com blocked by policy in this environment; per the TN Administrative Office of the Courts' 'Tennessee Code - Lexis Law Link' page, the free Lexis version requires accepting Lexis terms and conditions before viewing content
+  note: 'OFFICIAL-PUBLISHER VERIFICATION: LexisNexis IS Tennessee''s official publisher. Tennessee Code Ann. § 1-1-107 directs the Tennessee Code Commission to contract for publication of the Code. The TN Court of Appeals in Public.Resource.Org v. Matthew Bender (LexisNexis), No. M2022-01260-COA-R3-CV (Nov. 9, 2023) confirms: ''The Commission contracts with Lexis to edit the TCA and support the distribution process... the Commission has the final say over the content of the TCA.'' The TN courts website links the free public version at the given address. A live-browser check is still needed to verify TOC, pattern, and example links.'
+  source: https://www.lexisnexis.com/hottopics/tncode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: not published as a whole code
+    note: The newest official edition of the whole code is from May 2021; the current text is published only on LexisNexis.
+- what: agency rules
+  name: Rules and Regulations of the State of Tennessee
+  publisher: Tennessee Secretary of State
+  url: https://publications.tnsosfiles.com/rules/
+  contents: https://sos.tn.gov/publications/services/effective-rules-and-regulations-of-the-state-of-tennessee
+  unit: rule chapter as one PDF
+  link_pattern: https://publications.tnsosfiles.com/rules/{AGENCY4}/{CHAPTER}/{CHAPTER}.{YYYYMMDD}.pdf — AGENCY4 = 4-digit agency code (e.g. 1200 = Health, 0080 = Agriculture); CHAPTER = agency-chapter code (e.g. 1200-08-29); YYYYMMDD = rule-file revision date (not derivable; taken from the agency's chapter listing)
+  example: https://publications.tnsosfiles.com/rules/1200/1200-08/1200-08-29.20161016.pdf
+  pages: thousands of rule-chapter PDFs across 100+ agencies; exact count not verified
+  format: PDF
+  current_through: not stated on site as a single date; each chapter PDF carries its own revision date (e.g. revised 2016-10-16, 2017-06-28)
+  bulk:
+    status: none found
+    format: chapter-by-chapter HTML; no date shown
+  terms:
+    text: could not open - the TN code is hosted on lexisnexis.com, which is blocked by policy tooling, so its terms could not be checked. None found on the SOS rules side.
+  crawl_delay: could not fetch robots.txt (HTTP 403 on publications.tnsosfiles.com/robots.txt)
+  blocks: sos.tn.gov pages block the text-fetch tool (HTTP 403, likely bot protection); rule PDFs on publications.tnsosfiles.com open fine. No CAPTCHA/fee seen.
+  note: 'CORRECTION: the given URL https://publications.tnsosfiles.com/rules/ is dead (fetch error, no HTTP status; per instructions not retried). Working official source is the same host''s per-chapter PDFs via the TN Secretary of State Division of Publications. Official TOC per SOS search index is the sos.tn.gov ''Effective Rules and Regulations'' page, but it 403s for automated fetching.'
+  source: https://publications.tnsosfiles.com/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-tn/rules
+    sections: 15834
+    current_to: Secretary of State's current rule chapter files as read 19 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Tennessee
+  url: https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf
+  source: https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-tn/const
+    sections: 141
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Tennessee Administrative Register (Secretary of State)
+  url: https://sos.tn.gov/publications/services/tennessee-administrative-register
+  source: https://sos.tn.gov/publications/services/tennessee-administrative-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://wapp.capitol.tn.gov
+  schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: Granicus
+    url: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=801000
+    example: https://tnga.granicus.com/MediaPlayer.php?view_id=860&clip_id=33446
+    status: found
+  floor_video:
+    platform: Granicus
+    url: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=801000
+    example: https://tnga.granicus.com/MediaPlayer.php?view_id=776&clip_id=33450
+    status: found
+  organized: one recording per hearing
+  find_one: 'On the legislature''s House Video page, open the 114th General Assembly tree and pick a committee (or House Floor Session); its Granicus publisher page lists meetings by date, each linking to its own player page. Single-hearing URL pattern: https://tnga.granicus.com/MediaPlayer.php?view_id=<id>&clip_id=<id> — e.g. view_id=860&clip_id=33446 (Finance Ways & Means, Extraordinary Session II, 2026-05-06) and view_id=776&clip_id=33450 (House floor, 2026-05-07).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2004-01-13'
+  live: https://wapp.capitol.tn.gov/apps/livevideo/index
+  access: open
+  note: Video is Granicus-hosted (tnga.granicus.com) behind the legislature's own VideoWrapper tree pages; the site's Videos menu links Senate Video (CommID=601000), House Video (CommID=801000), Joint Video (CommID=401000). Committee calendars list bills (e.g. official Senate committee-calendar PDFs on capitol.tn.gov, such as Bills/114/Calendars/2026-3-2_CommS.pdf). Newest 2026 meetings are from the 2nd Extraordinary Session (May 2026). Player page exposes an .m3u8 stream; captions could not be verified via text fetch. No official Tennessee General Assembly YouTube channel found (youtube.com/@TennesseeGeneralAssembly 404s); public TV (WKNO) airs session coverage but is not the legislature's channel.
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/house/committees/agriculture-natural-resources/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=788
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=788&clip_id=33351
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th General Assembly House video tree (wapp.capitol.tn.gov VideoWrapper, CommID=801000). Committee's own Granicus publisher page (view_id=788) lists meetings by date; newest posted hearing is the 2026-04-20 Agriculture & Natural Resources Committee meeting (12 min); MediaPlayer page title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/house/committees/agriculture-natural-resources/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/house/committees/commerce/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=790
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=790&clip_id=33219
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA House video tree. Own Granicus publisher page view_id=790; newest posted hearing 2026-04-08 Commerce Committee meeting (20 min); MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/house/committees/commerce/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/house/committees/state-and-local-government/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=813
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=813&clip_id=33389
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA House video tree. Own Granicus publisher page view_id=813; newest posted hearing 2026-04-22 State & Local Government Committee meeting (8 min); MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/house/committees/state-and-local-government/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Calendar and Rules
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/house/committees/calendar-and-rules/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=786
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=786&clip_id=33394
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA House video tree. Own Granicus publisher page view_id=786 (not the Extraordinary Session variants, views 849/861); newest posted hearing 2026-04-22 Calendar & Rules Committee meeting (9 min); MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/house/committees/calendar-and-rules/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/house/committees/education/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=799
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=799&clip_id=33391
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA House video tree. Own Granicus publisher page view_id=799; newest posted hearing 2026-04-22 Education Committee meeting (22 min); MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/house/committees/education/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance, Ways and Means
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=850000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=860
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=860&clip_id=33446
+      captions: captions on the video
+      access: open
+    note: 'Sept-2026 list name ''Finance, Ways and Means'' matches official ''Finance, Ways, and Means Committee'' (114th GA). Newest meeting is the committee''s own recording from the 2nd Extraordinary Session (player title: ''Finance, Ways, and Means Committee of Extraordinary Session II''); regular-session archive newest is 2026-04-22 (view_id=804). Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.'
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=850000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=865000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=812
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=812&clip_id=33306
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Government Operations' matches official 'Government Operations Committee' (114th GA, video-tree view_id=812). Player page titled 'Government Operations Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=865000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=860000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=809
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=809&clip_id=33165
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Health' matches official 'Health Committee' (114th GA, video-tree view_id=809). Player page titled 'Health Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=860000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=980000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=824
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=824&clip_id=33158
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Insurance' matches official 'Insurance Committee' (114th GA, video-tree view_id=824). Player page titled 'Insurance Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=980000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=830000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=794
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=794&clip_id=33289
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Judiciary' matches official 'Judiciary Committee' (114th GA, video-tree view_id=794). Player page titled 'Judiciary Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=830000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Naming and Designating
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=855000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=808
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=808&clip_id=33265
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Naming and Designating' matches official 'Naming & Designating Committee' (114th GA, video-tree view_id=808). Player page titled 'Naming & Designating Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=855000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Private Acts
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=833000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=798
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=798&clip_id=33387
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Private Acts' matches official 'Private Acts Committee' (114th GA, video-tree view_id=798). Player page titled 'Private Acts Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=833000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Ethics
+    still_meets: renamed (new name in Notes)
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=910000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=821
+      captions: could not tell
+      access: no video found
+    note: Sept-2026 list name 'Select Ethics'; official 114th GA name is 'Ethics Committee' (CommitteeInfo committeeKey=910000; legislature's 114th GA video-tree node 'Ethics Committee', view_id=821). The committee's own Granicus publisher page exists but lists zero archived meetings (archive table absent); 112th GA (view_id=665) and 113th GA (view_id=741) publisher pages are likewise empty. No playable Ethics Committee video found anywhere in the chamber archive.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=910000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Rules
+    still_meets: renamed (new name in Notes)
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=900000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=784
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=784&clip_id=33436
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Select Rules'; official 114th GA name is 'Select Committee on Rules' (CommitteeInfo committeeKey=900000). The legislature's video tree maps both 'Select Committee on Rules' and 'Adhoc Committee on Rules' to the same publisher page (view_id=784, titled '114-House Select Committee On Rules'); all 3 listed meetings are labeled 'Ad Hoc Committee on Rules' — the newest (2026-05-05, from the 2nd Extraordinary Session period) is used. Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=900000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=895000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=818
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=818&clip_id=33073
+      captions: captions on the video
+      access: open
+    note: Sept-2026 list name 'Transportation' matches official 'Transportation Committee' (114th GA, video-tree view_id=818). Player page titled 'Transportation Committee'. Committee meeting schedules live in the official House weekly schedule (I). Player HTML carries .vtt caption tracks. No room named on the player page.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/HouseComm?ga=114&committeeKey=895000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=801000
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://wapp.capitol.tn.gov
+  schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=joint
+  bills_listed: 'no'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: Granicus
+    url: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=401000
+    example: https://tnga.granicus.com/MediaPlayer.php?view_id=828&clip_id=33571
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'On the legislature''s Joint Video page, open the 114th General Assembly tree and pick a joint committee; its Granicus publisher page lists meetings by date, each linking to its own player page. Single-hearing URL pattern: https://tnga.granicus.com/MediaPlayer.php?view_id=<id>&clip_id=<id> — e.g. view_id=828&clip_id=33571 (Joint Government Operations - Rule Review, 2026-09-23).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2006-02-01'
+  live: https://wapp.capitol.tn.gov/apps/livevideo/index
+  access: open
+  note: 'Floor columns not applicable on the joint/interim row. Joint committees (Fiscal Review, Joint Government Operations, Pensions and Insurance, Ways and Means, TACIR) post to the same Granicus system under the Joint Video tree. M is an interim meeting: the Joint Government Operations - Rule Review committee meets year-round on rules; its notices list rules, not bills, hence J=no. Oldest joint recording seen: 2006-02-01 (104th GA SB1 Conference Committee). Captions could not be verified via text fetch.'
+  committees:
+  - name: Advisory Commission on Intergovernmental Relations
+    still_meets: 'yes'
+    url: https://www.tn.gov/tacir
+    schedule: https://www.tn.gov/content/tn/tacir/commission-meetings.html
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/@tennesseeadvisorycommissio1202
+      example: https://www.youtube.com/watch?v=ccaEAhpFQHY
+      captions: could not tell
+      access: open
+    note: Listed as 'TACIR' on the legislature's own joint-committees page; posts meeting video on its own official YouTube channel (title 'TACIR December 18, 2025 Commission Meeting', channel 'Tennessee Advisory Commission on Intergovernmental Relations (TACIR)', oEmbed-verified); the video is also embedded on the December 2025 meeting page at tn.gov/tacir. Not in the legislature's Granicus video tree. No 2026 meeting video found.
+    source: https://www.tn.gov/tacir
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Review
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointFiscalReview
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=joint
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=781
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=781&clip_id=33580
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Joint Video tree (view_id 781); publisher page lists meetings by date; newest meeting 2026-09-24.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointFiscalReview
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: renamed (new name in Notes)
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointGovOps
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=joint
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=828
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=828&clip_id=33571
+      captions: captions on the video
+      access: open
+    note: Official name is 'Government Operations - Rule Review' (Sept 2026 list shortens to 'Government Operations'); meets year-round on rules, and its notices list rules, not bills. In the 114th GA Joint Video tree (view_id 828); publisher page lists meetings by date; newest meeting 2026-09-23.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointGovOps
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions
+    still_meets: renamed (new name in Notes)
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointPensions
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=joint
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=855
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=855&clip_id=32764
+      captions: captions on the video
+      access: open
+    note: Official name is 'Council on Pensions' (Sept 2026 list shortens to 'Pensions'); linked as such on the legislature's joint-committees page. In the 114th GA Joint Video tree (view_id 855); publisher page lists meetings by date; newest meeting 2026-03-02.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointPensions
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointWaysAndMeans
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=joint
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=857
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=857&clip_id=32840
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Joint Video tree (view_id 857, 'Joint Ways and Means Committee'); publisher page lists meetings by date; newest meeting 2026-03-05.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/JointWaysAndMeans
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=401000
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://wapp.capitol.tn.gov
+  schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+  bills_listed: 'yes'
+  next_session: '2027-01-12'
+  hearings_video:
+    platform: Granicus
+    url: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=601000
+    example: https://tnga.granicus.com/MediaPlayer.php?view_id=834&clip_id=33459
+    status: found
+  floor_video:
+    platform: Granicus
+    url: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=601000
+    example: https://tnga.granicus.com/MediaPlayer.php?view_id=777&clip_id=33451
+    status: found
+  organized: one recording per hearing
+  find_one: 'On the legislature''s Senate Video page, open the 114th General Assembly tree and pick a committee (or Senate Floor Session); its Granicus publisher page lists meetings by date, each linking to its own player page. Single-hearing URL pattern: https://tnga.granicus.com/MediaPlayer.php?view_id=<id>&clip_id=<id> — e.g. view_id=834&clip_id=33459 (Senate Finance Ways & Means, 2026-05-06) and view_id=777&clip_id=33451 (Senate floor, 2026-05-07).'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2006-01-10'
+  live: https://wapp.capitol.tn.gov/apps/livevideo/index
+  access: open
+  note: 'Same Granicus system as the House (tnga.granicus.com) behind the Senate Video tree page. Committee calendars list bills — official example: https://capitol.tn.gov/Bills/114/Calendars/2026-3-2_CommS.pdf (Senate weekly calendar, bills per committee). Newest 2026 meetings are from the 2nd Extraordinary Session (May 2026); committee archive otherwise ends Mar/Apr 2026 (regular session). Oldest Senate recording seen: 2006-01-10 (104th GA Senate Extraordinary Session, audio only). Player page exposes an .m3u8 stream; captions could not be verified via text fetch. No official TN General Assembly YouTube channel.'
+  committees:
+  - name: Commerce and Labor
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/senate/committees/commerce-and-labor/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=793
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=793&clip_id=33212
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA Senate video tree (CommID=601000). Own Granicus publisher page view_id=793; newest posted hearing 2026-04-07 Senate Commerce and Labor Committee meeting (5h 06m); MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/senate/committees/commerce-and-labor/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/senate/committees/energy-agriculture-and-natural-resources/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=830
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=830&clip_id=32901
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA Senate video tree. Own Granicus publisher page view_id=830 (titled '114-Senate Energy Ag. and Nat. Resources Committee'); newest posted hearing 2026-03-11 Senate Energy, Ag., and Nat. Resources Committee meeting (2h 07m); MediaPlayer title names the committee, captions.vtt 200. Committee's newest video is March 2026, but still 2026 — not stale per rule.
+    source: https://www.capitol.tn.gov/senate/committees/energy-agriculture-and-natural-resources/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://www.capitol.tn.gov/senate/committees/state-and-local-government/
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=844
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=844&clip_id=33461
+      captions: captions on the video
+      access: open
+    note: Name confirmed in 114th GA Senate video tree. Own Granicus publisher page view_id=844; newest posted hearing is the 2nd Extraordinary Session 2026-05-06 Senate State and Local Government Committee meeting, posted as Part 1 (1h 30m, clip 33461) + Part 2 (17 min, clip 33463); L is Part 1 (the substantive hearing). MediaPlayer title names the committee, captions.vtt 200.
+    source: https://www.capitol.tn.gov/senate/committees/state-and-local-government/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=630000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=819
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=819&clip_id=32996
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 819); publisher page lists meetings by date; newest meeting 2026-03-18.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=630000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance, Ways and Means
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=650000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=834
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=834&clip_id=33459
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 834); publisher page lists meetings by date; newest meeting 2026-05-06 (2nd Extraordinary Session).
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=650000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=665000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=840
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=840&clip_id=33085
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 840); publisher page lists meetings by date; newest meeting 2026-03-25.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=665000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=660000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=838
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=838&clip_id=33175
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 838); publisher page lists meetings by date; newest meeting 2026-04-01.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=660000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=670000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=841
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=841&clip_id=33608
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 841); newest meeting 2026-10-01 is a committee summer study on SB 459, still the committee's own recording.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=670000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Calendar
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=600000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Calendar Senate Select Committee verified on the 114th GA committee list, but it has no Granicus publisher page in the Senate Video tree and no video links on its committee page; no recordings found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=600000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Ethics
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=701000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Ethics Senate Select Committee verified on the 114th GA committee list, but it has no Granicus publisher page in the Senate Video tree and no video links on its committee page; no recordings found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=701000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Rules
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=700000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Rules Senate Select Committee verified on the 114th GA committee list, but it has no Granicus publisher page in the Senate Video tree and no video links on its committee page; no recordings found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=700000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Safety
+    still_meets: 'yes'
+    url: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=695000
+    schedule: https://wapp.capitol.tn.gov/apps/Schedule/Default?type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://tnga.granicus.com/ViewPublisher.php?view_id=847
+      example: https://tnga.granicus.com/MediaPlayer.php?view_id=847&clip_id=33088
+      captions: captions on the video
+      access: open
+    note: In the 114th GA Senate Video tree (view_id 847); publisher page lists meetings by date; newest meeting 2026-03-25.
+    source: https://wapp.capitol.tn.gov/apps/CommitteeInfo/SenateComm?ga=114&committeeKey=695000
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://wapp.capitol.tn.gov/apps/videowrapper/?CommID=601000
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Tennessee Public Utility Commission (TPUC)
+  kind: utility commission
+  url: https://www.tn.gov/tpuc.html
+  holds_meetings: 'yes'
+  calendar: https://www.tn.gov/tpuc/agency/calendar-of-upcoming-events.html
+  meetings_video:
+    platform: audio only
+    status: none found
+  hearings_video:
+    platform: audio only
+    status: none found
+  captions: written transcript filed in the case docket
+  access: open
+  note: 'Public access to TPUC Commission Conferences is a LIVE PHONE DIAL-IN audio broadcast -- no video stream found anywhere and no public archive of conference recordings found. Notices give a dial-in number and per-conference access code (e.g. Hearings scheduled during a conference (e.g. Docket 26-00009, June 1, 2026; Dockets 25-00066/25-00083, Dec 8, 2025) share that same audio broadcast. Standalone status conferences are held via WebEx or Teams with phone listen-only (e.g. Docket 26-00059, Sept 10, 2026). Written transcripts ARE filed in case dockets: ''Transcript of Proceedings, In the Matter of Tennessee Public Utility Commission Conference, TPUC Docket No. 13-00130 (April 14, 2014)'' and the Feb 19, 2025 hearing transcript (Vol. II referenced in Docket 24-00044, https://tpucdockets.tn.gov/archive/filings/2024/2400044nv.pdf). Conferences appear monthly in Hearing Room G.201, Andrew Jackson State Office Building, Nashville. The calendar page fetched 2026-10-17 displayed a June 2026 calendar with no visible upcoming events, so no conference date more recent than 2026-04-28 (confirmed via notice of electronic participation for that conference) was verified. Whether agenda PDFs list docket numbers was not verified.'
+  source: https://www.tn.gov/tpuc.html
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Tennessee General Assembly: no API, feed or download found'
+  carries: Bill pages on wapp.capitol.tn.gov (an app) and weekly committee calendars as PDFs.
+  url: https://www.capitol.tn.gov/
+  kept_up: Site current.
+  note: '2026-10-14 GET home and /legislation/ 200; scanned for feed links: none; wapp.capitol.tn.gov paths /rss, /data, /api return the app shell (200 HTML); web search of the domain found only PDFs and calendar pages.'
+  source: https://www.capitol.tn.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Official Compilation Rules and Regulations of the State of Tennessee (Secretary of State publications)
+  kind: none found (official web pages only)
+  carries: PDF per chapter under /rules/<dept>/; no bulk file known.
+  url: https://publications.tnsosfiles.com/rules/
+  example: https://publications.tnsosfiles.com/rules/
+  kept_up: Blocked 2026-10-14.
+  note: 2026-10-14 plain Python GET returned 403; WebFetch also returned 403
+  source: https://publications.tnsosfiles.com/rules/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Tennessee Administrative Register (Secretary of State)
+  carries: sos.tn.gov returns 403 (CloudFront) to Python and to WebFetch. Only the Department of Environment and Conservation's own rulemaking hearing notice pages are open.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: sos.tn.gov: no robots.txt (HTTP 403).'
+  url: https://sos.tn.gov/publications/services/tennessee-administrative-register
+  kept_up: Not reachable by script on 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://sos.tn.gov/publications/services/tennessee-administrative-register returned 403 (919 bytes). WebFetch also returned 403.
+  source: https://sos.tn.gov/publications/services/tennessee-administrative-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Tennessee Public Utility Commission dockets (static indexes)
+  carries: 'Static HTML hosted on Amazon S3: an active docket index, a two-week filings index and one page per docket. The bucket root returns 403. No feed, API or subscription was found.'
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: tpucdockets.tn.gov: no robots.txt (HTTP 403).'
+  url: https://tpucdockets.tn.gov/indexes/TPUCActiveDocketIndex.htm
+  example: https://tpucdockets.tn.gov/indexes/TPUCActiveDocketIndex.htm
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://tpucdockets.tn.gov/indexes/TPUCActiveDocketIndex.htm returned 200 (53390 bytes).
+  source: https://tpucdockets.tn.gov/indexes/TPUCActiveDocketIndex.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

@@ -1,0 +1,33 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-nd/cousub-3808374600
+name: Sperry/Goodrich Township
+kind: township
+state: ND
+county_id: us-nd/county-38083
+census:
+  geoid: '3808374600'
+  cog_id: '251603'
+  gnis: 02787774
+  census_name: Sperry/Goodrich township
+  cog_name: TOWNSHIP OF SPERRY-GOODRICH
+  funcstat: A
+  population: 35
+  population_year: 2025
+  lat: 47.371694
+  lon: -100.22881
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

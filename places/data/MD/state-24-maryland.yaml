@@ -1,0 +1,809 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-md
+name: Maryland
+kind: state
+state: MD
+census:
+  geoid: '24'
+law:
+- what: statutes
+  name: Annotated Code of Maryland (statute text)
+  publisher: Maryland General Assembly
+  url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gsg/gsg.pdf
+  contents: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText
+  unit: article as one PDF (largest unit with full text; individual section HTML/PDFs also exist)
+  link_pattern: https://mgaleg.maryland.gov/2026RS/Statute_Web/{CODE}/{CODE}.pdf — SESSION=2026RS; CODE = 3-letter article code (e.g. gsg, gca, gcp, ggp, ghg, gho); section HTML at https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article={code}&section={section}&enactments=false; section PDF at /2026RS/Statute_Web/{code}/{section}.pdf
+  example: https://mgaleg.maryland.gov/2026RS/Statute_Web/gsg/gsg.pdf
+  pages: 36 articles
+  format: PDF, HTML
+  current_through: not stated on site (article PDFs are the 2026RS session versions)
+  bulk:
+    status: none found
+    format: per-article PDF / per-section PDF+HTML; no date shown
+  terms:
+    text: https://stg-dsd.maryland.gov/PublicationstoOrder/MDROrderForm.pdf (DSD) - purchased products for individual use only; 'Resale or other compensated transfer of the information in printed or electronic form is a prohibited commercial purpose.' No restriction found on the free regs.maryland.gov site itself.
+    url: https://stg-dsd.maryland.gov/PublicationstoOrder/MDROrderForm.pdf
+  crawl_delay: none (no robots.txt — 404)
+  note: 'CORRECTION: the given /2026RS/Statute_Web/gsg/gsg.pdf address IS the real official pattern — one full-article PDF per article, session-dated (2026RS). The current session''s article list follows the same pattern with SESSION=2025RS etc. Article codes seen in official URLs: gsg (State Government), gca (Corporations and Associations), gcp (Criminal Provisions), ggp (General Provisions), ghg (Health General), gho (Health Occupations).'
+  source: https://mgaleg.maryland.gov/2026RS/Statute_Web/gsg/gsg.pdf
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-md/code
+    sections: 37211
+    current_to: Statute text through the 2026 regular session, as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Code of Maryland Regulations
+  publisher: Maryland Division of State Documents
+  url: http://www.dsd.state.md.us/COMAR/ComarHome.aspx
+  contents: https://dsd.maryland.gov/pages/COMARHome.aspx
+  unit: individual regulation
+  link_pattern: https://dsd.maryland.gov/regulations/Pages/{TITLE}.{SUBTITLE}.{CHAPTER}.{REG}.aspx — e.g. 26.13.10.03, 14.17.06.11
+  example: https://dsd.maryland.gov/regulations/Pages/26.13.10.03.aspx
+  pages: 36 titles (per DSD)
+  format: HTML
+  current_through: COMAR effective to date; updated biweekly per the Maryland Register
+  bulk:
+    status: none found
+    format: HTML browse; current as of 2026-10-05
+  terms:
+    text: https://stg-dsd.maryland.gov/PublicationstoOrder/MDROrderForm.pdf (DSD) - purchased products for individual use only; 'Resale or other compensated transfer of the information in printed or electronic form is a prohibited commercial purpose.' No restriction found on the free regs.maryland.gov site itself.
+    url: https://stg-dsd.maryland.gov/PublicationstoOrder/MDROrderForm.pdf
+  crawl_delay: none (no Crawl-delay; disallows only _vti_bin/, _layouts/, _catalogs/)
+  note: 'CORRECTION: the given address http://www.dsd.state.md.us/COMAR/ComarHome.aspx is DEAD (404). COMAR has a new home as of March 2026 at regs.maryland.gov; the DSD page https://dsd.maryland.gov/pages/COMARHome.aspx links there and states ''COMAR Online continues to be searchable and available at no charge''. Both example regulation pages opened with full regulation text. Note: under State Government Article §7-217, the printed COMAR is the official enforceable text.'
+  source: http://www.dsd.state.md.us/COMAR/ComarHome.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-md/comar
+    sections: 33103
+    current_to: Library of Maryland Regulations pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Maryland
+  url: https://msa.maryland.gov/msa/mdmanual/43const/html/00dec.html
+  source: https://msa.maryland.gov/msa/mdmanual/43const/html/00dec.html
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-md/const
+    sections: 261
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Maryland Register (Division of State Documents)
+  url: https://dsd.maryland.gov/Pages/MDRegister.aspx
+  source: https://dsd.maryland.gov/Pages/MDRegister.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Delegates
+  website: https://mgaleg.maryland.gov/
+  schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud
+    example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jud&ys=2026RS&clip=JUD_3_5_2026_meeting_1
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://mgaleg.maryland.gov/mgawebsite/FloorActions/About
+    example: https://www.youtube.com/watch?v=v0CH86uQ5uE
+    status: found
+  organized: one recording per hearing
+  find_one: 'On mgaleg.maryland.gov open a committee''s page, then its Media/meetings; each meeting has its own Media page at mgawebsite/Committees/Media/false?cmte={code}&ys=2026RS&clip={CODE}_{M}_{D}_{YYYY}_meeting_{N} with the embedded recording. Examples: (1) House Judiciary bill hearing 3/5/2026 - https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jud&ys=2026RS&clip=JUD_3_5_2026_meeting_1; (2) Senate Judicial Proceedings bill hearing 2/4/2026 - https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jpr&clip=JPR_2_4_2026_meeting_1&ys=2026rs.'
+  youtube: https://www.youtube.com/@mga-jud9614
+  captions: could not tell
+  download: 'no'
+  archive_from: '2025-02-20'
+  live: https://mgaleg.maryland.gov/
+  access: open
+  note: 'Committee hearings stream live on YouTube via one official MGA channel per committee and are embedded per-meeting on mgaleg.maryland.gov (verified: ''JUD Committee Session, 3/5/2026 #1'' on MGA - JUD @mga-jud9614; MGA media page renders ''Judiciary Committee (3/5/2026) - Bill Hearing''). Voting sessions are not video-recorded (fiscal note for 2017 HB 933; ''Downloading is not enabled''). Floor sessions (House+Senate) got gavel-to-gavel video livestreams 2024-2026 via MPT production at mgaleg.maryland.gov; archived floor videos live on per-chamber MGA YouTube channels. 2026 session ended 4/13/2026 (sine die); special session 8/3-8/4/2026. MGA YouTube channels have no public descriptions, so verification rests on: (a) the mdlegislative.com testimony guide (''Hearings will be streamed via YouTube'' with per-committee MGA links), (b) an Anne Arundel Circuit Court filing citing ''MGA - Session - House (@mga-session-house9230), House Floor Session, 8/3/2026 #2 ... https://www.youtube.com/watch?v=v0CH86uQ5uE''. No impostor channels encountered. Longer meetings are split into numbered parts (#1, #2). Newest JUD bill-hearing video text-verified is 3/5/2026; April 2026 hearings are on the schedule but their clip pages were not text-extractable, so no stale claim is made. No RSS/podcast/calendar feed found.'
+  committees:
+  - name: Economic Matters
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ecm
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=ecm&ys=2026RS&clip=ECM_4_2_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Committee page opened and verified (Chair Delegate Kriselda Valderrama, 2026RS). Newest 2026RS hearing 2026-04-02: media page resolves as ''Economic Matters Committee (4/2/2026)'' Bill Hearing (ECM_4_2_2026_meeting_1; meeting_2 does not exist). Media page embeds the chamber-archive (YouTube) recording. Usual room per official MGA meeting bulletin: House Office Building, Room 230, Annapolis, MD. No own YouTube channel (no subscribe embed on committee page). No impostor committee. Captions not verifiable from media page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ecm
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Transportation
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ent
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-ent2368
+      example: https://www.youtube.com/watch?v=4UfUrbFesqQ
+      captions: could not tell
+      access: open
+    note: 'J normalized: video comes from the legislature''s own Nomad player (chamber''s archive); original host pick was ''YouTube''. Committee has its own official YouTube channel ''MGA - ENT'' (@mga-ent2368, channel ID UCpsNhxGJ7NFdwRjSZFyg94Q), linked via subscribe embed on the official mgaleg committee page - hence J=YouTube with own channel in K. Newest video found: ''ENT Committee Session, 9/15/2026 #1'' (Environment and Transportation Committee Briefing for Tuesday, September 15, 2026 @ 1:30 PM), verified via YouTube oEmbed as published by MGA - ENT (author_name ''MGA - ENT'', public). Impostor check: channel is the one the legislature''s own committee page links to; no third-party channel used. Note: the mgawebsite clip code for this committee is ENV_ (not ENT_) - ENV_2_19_2026_meeting_1 verified as ''Environment and Transportation Committee (2/19/2026)''; the 9/15/2026 briefing is newer than any 2026RS session clip. Usual room per official MGA meeting bulletin: House Office Building, Room 250, Annapolis, MD. Captions not verifiable via text (youtubei player API is bot-gated).'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ent
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=app
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=app&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-app8026
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=app&ys=2026RS&clip=APP_9_16_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Appropriations Committee' (cmte=app), verified on the 2026RS House committee index. Newest clip in the official MGA Search/Media listing is APP_9_16_2026_meeting_1; the Media page renders 'Appropriations Committee (9/16/2026) Briefing' with an embedded player (mgahouse.maryland.gov). Official YouTube channel 'MGA - APP' @mga-app8026 (linked from mgaleg.maryland.gov/Information/YouTubeChannelInfo?id=h). Schedule shows meetings through 10/27/2026 (future, no clip yet). No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=app
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government, Labor and Elections
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=gvc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=gvc&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-gvc2536
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=gvc&ys=2026RS&clip=GVC_9_1_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Government, Labor, and Elections Committee' (cmte=gvc), verified on the 2026RS House committee index. Newest official clip GVC_9_1_2026_meeting_1; the Media page renders 'Government, Labor, and Elections Committee (9/1/2026) Briefing' with an embedded player. Official YouTube channel 'MGA - GVC' @mga-gvc2536. The 9/1/2026 briefing was virtual (Zoom/YouTube). No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=gvc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hlt
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=hlt&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-hlt2698
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=hlt&ys=2026RS&clip=HLT_10_13_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Health Committee'' (cmte=hlt), verified on the 2026RS House committee index. Newest official clip HLT_10_13_2026_meeting_1; the Media page renders ''Health Committee (10/13/2026) Briefing'' with an embedded player. Official YouTube channel ''MGA - HLT'' @mga-hlt2698; the matching upload ''HLT Committee Session, 10/13/2026 #1'' is oEmbed-verified public. The 10/13/2026 briefing was virtual (Zoom/YouTube). No impostors found.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hlt
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=jud&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-jud9614
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jud&ys=2026RS&clip=JUD_4_11_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Judiciary Committee' (cmte=jud). Newest official clip JUD_4_11_2026_meeting_1 (chamber row 105 used the 3/5/2026 bill hearing as its example); the Media page renders 'Judiciary Committee (4/11/2026) Voting Session' with an embedded player. Official YouTube channel 'MGA - JUD' @mga-jud9614. No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Executive Nominations
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hru
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=hru&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-hru3883
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=hru&ys=2026RS&clip=HRU_4_6_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Rules and Executive Nominations Committee' (cmte=hru), verified on the 2026RS House committee index. Only 4 clips in the official MGA media listing, all from the 2026 session; newest is HRU_4_6_2026_meeting_1. The Media page renders 'Rules and Executive Nominations Committee (4/6/2026) Bill Hearing' with an embedded player. Official YouTube channel 'MGA - HRU' @mga-hru3883. No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hru
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Caucus
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=rcc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=rcc&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-othercommittees6625
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=rcc&ys=2026RS&clip=RCC_3_27_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Rural Caucus' (cmte=rcc), listed under Other committees on the 2026RS House index. Newest of 12 official clips is RCC_3_27_2026_meeting_1; the Media page renders 'Rural Caucus (3/27/2026) Other' with an embedded player. Its videos post on the shared 'MGA - Other Committees' channel @mga-othercommittees6625 (no dedicated channel). Meets virtually (Zoom/YouTube). No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=rcc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Study Group on Economic Stability
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ESW
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=ESW&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-othercommittees6625
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=ESW&ys=2021RS&clip=ESW_12_14_2021_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Economic Stability, House Study Group on'' (cmte=ESW), verified on the 2026RS House committee index. STALE: newest playable recording is 2021-12-14 - stopped posting video after 2021-12-14. ESW has no clips in the MGA Search/Media listing; the 2021 clip page (ys=2021RS) renders ''Economic Stability, House Study Group on (12/14/2021) Other'' with an embedded player. The study group was reactivated: the schedule shows a meeting 10/21/2026 (Zoom/YouTube) and three ''ESW Committee Session, 10/21/2026'' videos are scheduled on the official ''MGA - Other Committees'' channel (not yet aired as of 2026-10-18). Videos post on the shared ''MGA - Other Committees'' channel (no dedicated channel). No impostors found.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ESW
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=w%26m
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=w%26m&type=house
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-wm8116
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=w%26m&ys=2026RS&clip=WAM_4_10_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Ways and Means Committee'' (cmte=w&m; clip code WAM), verified on the 2026RS House committee index. Newest official clip WAM_4_10_2026_meeting_1; the Media page renders ''Ways and Means Committee (4/10/2026) Voting Session'' with an embedded player. Official YouTube channel ''MGA - W&M'' @mga-wm8116. Note: a newer 9/28/2026 briefing (''W&M Committee Session, 9/28/2026 #1'') is on that channel (oEmbed-verified public) but has no MGA clip page (clip URL returns HTTP 500) and YouTube playback is bot-gated from text, so the clip page is used here. The 10/15/2026 meeting was a site visit (not recorded). No impostors found.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=w%26m
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://mgaleg.maryland.gov/
+  schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Index
+    example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?clip=FPS_10_7_2026_meeting_1&cmte=fps&ys=2026rs
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'On mgaleg.maryland.gov open a joint committee''s page, then its Media/meetings; each meeting has its own Media page at mgawebsite/Committees/Media/false?cmte={code}&ys=2026RS&clip={CODE}_{M}_{D}_{YYYY}_meeting_{N} with the embedded recording. Example: Joint Committee on Fair Practices and State Personnel Oversight briefing 10/7/2026 - https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?clip=FPS_10_7_2026_meeting_1&cmte=fps&ys=2026rs.'
+  youtube: https://www.youtube.com/@mga-othercommittees6625
+  captions: could not tell
+  download: 'no'
+  archive_from: '2021-06-23'
+  live: https://mgaleg.maryland.gov/
+  access: open
+  note: 'Joint/interim row uses an interim joint-committee hearing: Joint Committee on Fair Practices and State Personnel Oversight briefing 10/7/2026 (Davis Martinez Act implementation), verified on MGA''s own Media page; its 3-letter codes (FPS, JHR, MMS, AIN, etc.) appear on the official ''MGA - Other Committees'' YouTube channel (@mga-othercommittees6625) but those titles do not name the committee, so the MGA Media page is the recording of record. Floor = not applicable. Other joint hearings use the same cmte+clip URL pattern. No RSS/podcast/calendar feed found.'
+  committees:
+  - name: 9-1-1 Specialist Recruitment and Retention Workgroup
+    still_meets: could not tell
+    url: https://mdem.maryland.gov/Pages/911-board.aspx
+    schedule: https://dls.maryland.gov/pubs/prod/NoPblTabMtg/911SpecRecRetWrkg/November12_2025Agenda.pdf
+    video:
+      captions: could not tell
+      access: no video found
+    note: '9-1-1 Specialist Recruitment and Retention Workgroup, established by Ch. 911/912 of 2024 (SB 1034/HB 1162); staffed by DLS + MDEM. It has no mgaleg.maryland.gov committee page (absent from the Committees/Index/other list) and zero clips in the MGA media archive 2022-2026, so J=''none found'' rather than ''same as the chamber''s archive'' — the body is not in the chamber archive system. Meetings were virtual; agendas/minutes posted on MDEM (e.g., 5/19/2025 agenda) and DLS. Meetings cross-checked: 12/19/2024, 1/27/2025, 5/19/2025, 11/12/2025 (final meeting — voted to approve the final report); final report published December 2025 (mdstatedocs.slrc.info). No official video recordings found (MDEM 911 Board materials, DLS publications, web search). G=''could not tell'': no official statement found on whether the workgroup still meets or dissolved after delivering the final report.'
+    source: https://mdem.maryland.gov/Pages/911-board.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Apprenticeship 2030 Commission
+    still_meets: merged or gone
+    url: https://2025mdmanual.msa.maryland.gov/msa/mdmanual/26excom/html/01appren2030.html
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Apprenticeship 2030 Commission: per the Maryland Manual (MD State Archives, official), initiated April 2023 by Ch. 168 of 2023, authorization ended December 31, 2024, and it is filed under ''Defunct Maryland Executive Commissions, Committees, Task Forces, & Advisory Boards'' — hence G=''merged or gone''. Met 4x in 2023, 10x in 2024, once in 2025; interim report January 2024, final report March 2025 (per 2026RS fiscal notes SB 143/HB 194). Not on the mgaleg committee index; zero clips in the MGA media archive; no official meeting videos found (web search). J=''none found'' rather than ''same as the chamber''s archive'' — the body is not in the chamber archive system at all.'
+    source: https://2025mdmanual.msa.maryland.gov/msa/mdmanual/26excom/html/01appren2030.html
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Audit and Evaluation
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=acj
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=acj&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=acj&ys=2026RS&clip=ACJ_9_9_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Audit and Evaluation Committee (page title verified 2026-10-18); code acj. 2026RS schedule: 3/2/2026 and 9/9/2026 held (both with Media clips), plus 10/27/2026 scheduled — future as of 2026-10-18, no clip yet. Newest held + verified: 9/9/2026 ''Meeting on the Status of Audit Findings and Recommendations''; Media page header names the committee and date; embedded Mediasite player returns HTTP 200. Room from the schedule.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=acj
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Administrative, Executive and Legislative Review
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=aex
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=aex&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=aex&ys=2024RS&clip=AEX_9_9_2024_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Administrative, Executive, and Legislative Review (AELR) (page title verified 2026-10-18); code aex. STALE: zero recordings in 2025 or 2026 (checked the yearly media API and the 2026 Search/Media selects); the 2026RS hearing schedule is empty. Newest recording kept per rule — stopped posting video after 2024-09-09. The 9/9/2024 meeting (emergency regulations review) Media page header names the committee and date; embedded Mediasite player returns HTTP 200. No room listed in the current schedule.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=aex
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Children, Youth and Families
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=cyf
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=cyf&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=cyf&ys=2025RS&clip=CYF_12_3_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Children, Youth, and Families (page title verified 2026-10-18); code cyf. Zero 2026 recordings and an empty 2026RS hearing schedule; newest is 12/3/2025 (''Local Management Boards and Cradle to Career Support for Students''). Media page header names the committee and date; embedded Mediasite player returns HTTP 200. No stale flag (2025-12-03 >= 2025-01-01). Impostor check: the media code ''jcc'' is the Judicial Compensation Commission — a different body, excluded. No room listed in the current schedule.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=cyf
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Cybersecurity, Information Technology and Biotechnology
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=mjm
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=mjm&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=mjm&ys=2025rs&clip=MJM_12_9_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Cybersecurity, Information Technology and Biotechnology (MD Manual cmte=mjm, verified 2026-10-18). Media page header names committee + 12/9/2025. MGA media API (2018-2026) lists 2 meetings in 2025 (12/9, 10/1); none in 2026 as of 2026-10-18. Hearing-schedule partial is archive-only (no upcoming meetings); room for archived video not stated in page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=mjm
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Ending Homelessness
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=CEH
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=CEH&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=CEH&ys=2024rs&clip=CEH_10_30_2024_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Ending Homelessness (MD Manual cmte=CEH, verified 2026-10-18). Media page header names committee + 10/30/2024. MGA media API (2018-2026) shows its last meeting 10/30/2024; nothing in 2025 or 2026. Hearing-schedule partial is archive-only; room for archived video not stated in page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=CEH
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Fair Practices and State Personnel Oversight
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fps
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=fps&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=fps&ys=2026rs&clip=FPS_10_7_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Fair Practices and State Personnel Oversight (cmte=fps, verified 2026-10-18). Media page header names committee + 10/7/2026 briefing (MD Dept. of Labor on Davis Martinez Public Employee Safety and Health Act implementation). 2026RS schedule also lists two 1/13/2026 meetings with agendas. Schedule partial gives room via maps link.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fps
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Federal Relations
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=frc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=frc&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=frc&ys=2026rs&clip=FRC_9_9_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Federal Relations (cmte=frc, verified 2026-10-18). Media page header names committee + 9/9/2026. Room per hearing-schedule partial (only 2026RS meeting).'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=frc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Gaming Oversight
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jgo
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=jgo&type=other
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Joint Committee on Gaming Oversight (cmte=jgo, verified 2026-10-18; statutory under SG 9-1A-38). Zero media entries in the MGA Media API for every year 2018-2026; hearing-schedule partial is empty (no meetings scheduled); committee Details page has no body content or video links. No committee-specific YouTube channel found. Web search confirms it meets but no official video postings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jgo
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Legislative Ethics
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=lec
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=lec&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=lec&ys=2026rs&clip=LEC_3_27_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Legislative Ethics (cmte=lec, verified 2026-10-18). Media page header names committee + 3/27/2026. Room per hearing-schedule partial.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=lec
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Legislative Information Technology and Open Government
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=rjr
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=rjr&type=other
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Joint Committee on Legislative Information Technology and Open Government (MGA code ''rjr'', verified 2026-10-18). Zero media entries in the MGA Media API for every year 2018-2026; hearing-schedule partial is empty; committee Details page has no body content or video links. No committee-specific YouTube channel found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=rjr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on the Chesapeake and Atlantic Coastal Bays Critical Area
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=cbc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=cbc&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=cbc&ys=2020rs&clip=CBC_11_19_2020_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on the Chesapeake and Atlantic Coastal Bays Critical Area (cmte=cbc, verified 2026-10-18). Media page header names committee + 11/19/2020. MGA media API (2018-2026): only meetings in 2019 (9/24/2019) and 2020 (11/19/2020) — stopped posting video after 2020-11-19. Room for archived video not stated in page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=cbc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on the Management of Public Funds
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=mpf
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=mpf&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=mpf&ys=2025rs&clip=MPF_10_28_2025_meeting_2
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on the Management of Public Funds (cmte=mpf, verified 2026-10-18). Media page header names committee + 10/28/2025; committee held two meetings that day (meeting #1 and #2); #2 is the later recording. Current schedule lists upcoming meetings 10/21/2026 and 11/10/2026 as Zoom / YouTube.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=mpf
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Electric Universal Service Program Work Group
+    still_meets: renamed (new name in Notes)
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=USP
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=USP&type=other
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Joint Electric Universal Service Program (EUSP) Workgroup (MGA code ''USP'', verified 2026-10-18). Zero media entries in the MGA Media API for every year 2018-2026; hearing-schedule partial is empty; committee Details page has no body content or video links. No committee-specific YouTube channel found.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=USP
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Federal Action Oversight
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fao
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=fao&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=fao&ys=2025rs&clip=FAO_9_30_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Joint Federal Action Oversight Committee'' (cmte=fao), verified on the joint (''other'') committee index 2026-10-18. Newest official clip FAO_9_30_2025_meeting_1 (of 3 in 2025: 6/25, 8/11, 9/30); zero 2026 recordings (checked the yearly media API 2020-2026). Media page renders ''Joint Federal Action Oversight Committee (9/30/2025)''.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fao
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governor's Redistricting Advisory Commission
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=grc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=grc&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=grc&ys=2025rs&clip=GRC_11_11_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official title "Governor''s Redistricting Advisory Commission" (cmte=grc); Details page verified 2026-10-18 (present though not listed on the joint committee index). Sole recording in the MGA media archive: GRC_11_11_2025_meeting_1 (11/11/2025); no 2026 recordings (checked the yearly media API 2024-2026). Media page renders the commission name + date.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=grc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Policy
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=lpc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=lpc&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=lpc&ys=2024rs&clip=LPC_10_22_2024_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Legislative Policy Committee'' (cmte=lpc), verified on the joint committee index 2026-10-18. STALE: newest recording 10/22/2024 (LPC_10_22_2024_meeting_1); zero recordings in 2025 or 2026 (checked the yearly media API 2020-2026). Stopped posting video after 2024-10-22.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=lpc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Protocol
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpo
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=jpo&type=other
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Official name 'Joint Committee on Protocol' (cmte=jpo); committee page verified 2026-10-18. The MGA media archive holds zero jpo recordings for 2020, 2021, 2022, 2023, 2024, 2025, and 2026 (checked the yearly media API each year); no own YouTube channel found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpo
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Joint Committee on Pensions
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=pjc
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=pjc&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=pjc&ys=2025rs&clip=PJC_12_10_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Joint Committee on Pensions'' (cmte=pjc), verified on the joint committee index 2026-10-18 (the Sept 2026 listing''s ''Special'' prefix is not in the official mgaleg title). Newest official clip PJC_12_10_2025_meeting_1 (of 3 in 2025: 10/22, 11/20, 12/10); zero 2026 Mediasite recordings (checked the yearly media API). The MGA''s ''MGA - Other Committees'' YouTube channel holds only future scheduled placeholders for PJC (e.g. ''PJC Committee Session, 12/9/2026'', status LIVE_STREAM_OFFLINE) — no playable 2026 recording. Media page renders ''Joint Committee on Pensions (12/10/2025)''.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=pjc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Spending Affordability
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=spa
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=spa&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=spa&ys=2025rs&clip=SPA_12_18_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Spending Affordability Committee'' (cmte=spa), verified on the joint committee index 2026-10-18. Newest official clip SPA_12_18_2025_meeting_1 (of 2 in 2025: 11/12, 12/18); zero 2026 recordings (checked the yearly media API). Media page renders ''Spending Affordability Committee (12/18/2025)''.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=spa
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Task Force to Study Fiduciary Adjudication in Maryland
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=FID
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=FID&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=FID&ys=2026rs&clip=FID_6_29_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official title ''Fiduciary Adjudication in Maryland, Task Force to Study'' (cmte=FID); Details page verified 2026-10-18 (works even though it is not listed on the joint committee index). Newest official clip FID_6_29_2026_meeting_1 (of 2 in 2026: 5/13, 6/29; plus 8 in late 2025, newest 12/8/2025). Media page renders the task force name + date.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=FID
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Task Force to Study Transparency Standards for State's Attorneys
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=tss&ys=2023rs&clip=TSS_11_28_2023_meeting_1
+      captions: could not tell
+      access: open
+    note: 'STALE: newest recording 11/28/2023 — stopped posting video after 2023-11-28. The original task force (Ch. 141 of 2022) held 4 recorded meetings (10/18, 11/1, 11/14, 11/28/2023) and published its final report Dec 2023 (mgaleg Pubs/CommTFWorkgrp/2023-TSS_Final_Report.pdf); its mgaleg committee page (cmte=tss) now returns NotFound. It was reconstituted by SB 343 (2025RS, passed both chambers; active 7/1/2025-6/30/2028, DLS-staffed, first report due 12/31/2025), but the reconstituted body has no mgaleg committee page and zero 2024-2026 recordings (checked the yearly media API 2020-2026).'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=tss&ys=2023rs&clip=TSS_11_28_2023_meeting_1
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Revenue and Infrastructure Needs Commission
+    still_meets: merged or gone
+    url: https://www.mdot.maryland.gov/commission/
+    schedule: https://www.mdot.maryland.gov/commission/
+    video:
+      platform: same as the chamber's archive
+      url: https://www.mdot.maryland.gov/commission/
+      example: https://www.youtube.com/watch?v=6qzTx_D5Fm0
+      captions: could not tell
+      access: open
+    note: 'STALE: newest recording 12/13/2023 — stopped posting video after 2023-12-13. The Commission on Transportation Revenue and Infrastructure Needs (TRAIN) held 5 meetings in 2023 (8/24, 9/13, 10/18, 11/6, 12/13) per the official MDOT commission page; videos: meetings #1/#3/#4 on MGA Mediasite (cmte=tri; page headers read ''Transportation Revenue and Infrastructure Needs, Maryland Commission on (date)''), meetings #2/#5 on the MGA''s official ''MGA - Other Committees'' YouTube channel (@mga-othercommittees6625; oEmbed-verified title ''TRI Committee Session, 12/13/2023 #1'', linked as Meeting #5''s video on the MDOT page). MDOT''s page is titled ''Archived: Maryland Commission on Transportation Revenue and Infrastructure Needs''; its final report (due 1/1/2025) was never issued and the commission was disbanded (The Banner, 7/2025) — treated as merged or gone.'
+    source: https://www.mdot.maryland.gov/commission/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Unemployment Insurance Oversight
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=uio
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=uio&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=uio&ys=2025rs&clip=UIO_9_10_2025_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name ''Joint Committee on Unemployment Insurance Oversight'' (cmte=uio), verified on the joint committee index 2026-10-18. Newest official clip UIO_9_10_2025_meeting_1 (of 2 in 2025: 7/8, 9/10); zero 2026 recordings (checked the yearly media API). Media page renders ''Joint Committee on Unemployment Insurance Oversight (9/10/2025)''.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=uio
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workers' Compensation Benefit and Insurance Oversight
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=wcb
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=wcb&type=other
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=wcb&ys=2022rs&clip=WCB_3_7_2022_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name "Joint Committee on Workers'' Compensation Benefit and Insurance Oversight" (cmte=wcb), verified on the joint committee index 2026-10-18. STALE: newest recording 3/7/2022 (WCB_3_7_2022_meeting_1; also 12/8/2021); zero recordings 2023-2026 (checked the yearly media API 2020-2026). Stopped posting video after 2022-03-07.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=wcb
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Centralization Commission
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=cen
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/md/committees/legislature-Health-Centralization-Commission-3b6cec9a-2380-4962-8f9e-43d272327e06.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Maryland Health Insurance Coverage Protection Commission
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=HIP
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/md/committees/legislature-Maryland-Health-Insurance-Coverage-Protection-Commission-dccfec83-f516-48ea-a846-fa47d1d418b7.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Task Force to Study Modernize County and Municipal Revenue Structures
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=mms
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/md/committees/legislature-Task-Force-to-Study-Modernize-County-and-Municipal-Revenue-Structures-d7652f09-33f0-4787-8240-e8a53b858109.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://mgaleg.maryland.gov/mgawebsite/Committees/Index
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://mgaleg.maryland.gov/
+  schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr
+    example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jpr&clip=JPR_2_4_2026_meeting_1&ys=2026rs
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://mgaleg.maryland.gov/mgawebsite/FloorActions/About
+    example: https://www.youtube.com/watch?v=VSLfY1Br4bU
+    status: found
+  organized: one recording per hearing
+  find_one: 'On mgaleg.maryland.gov open a committee''s page, then its Media/meetings; each meeting has its own Media page at mgawebsite/Committees/Media/false?cmte={code}&ys=2026RS&clip={CODE}_{M}_{D}_{YYYY}_meeting_{N} with the embedded recording. Examples: (1) Senate Judicial Proceedings bill hearing 2/4/2026 - https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jpr&clip=JPR_2_4_2026_meeting_1&ys=2026rs; (2) Joint Committee on Fair Practices and State Personnel Oversight briefing 10/7/2026 - https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?clip=FPS_10_7_2026_meeting_1&cmte=fps&ys=2026rs.'
+  youtube: https://www.youtube.com/@mga-jpr6516
+  captions: could not tell
+  download: 'no'
+  archive_from: '2025-03-14'
+  live: https://mgaleg.maryland.gov/
+  access: open
+  note: 'Same systems as MD House row: official MGA YouTube channel per committee (MGA - JPR @mga-jpr6516 for Senate Judicial Proceedings), per-meeting Media pages on mgaleg.maryland.gov (verified: ''Judicial Proceedings Committee (2/4/2026) - Bill Hearing''). Senate committee YouTube titles show sessions through ''JPR Committee Session, 4/13/2026 #1'' (sine die day), but the MGA per-meeting clip page is only text-exposed for 2/4/2026, so that is the video recorded here; the 4/13 clip URL was not text-verifiable. Senate floor video via MGA - Session - Senate (@mga-session-senate445), verified by the Anne Arundel Circuit Court filing citing ''Senate Floor Session, 8/4/2026 #2 ... https://www.youtube.com/watch?v=VSLfY1Br4bU''. Voting sessions not video-recorded; downloading not enabled. No impostors. No RSS/podcast/calendar feed found.'
+  committees:
+  - name: Education, Energy and the Environment
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=eee
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=eee&clip=EEE_4_7_2026_meeting_1&ys=2026rs
+      captions: could not tell
+      access: open
+    note: 'Committee page opened and verified (Chair Senator Brian J. Feldman, 2026RS). Newest 2026RS hearing 2026-04-07: media page resolves as ''Education, Energy, and the Environment Committee (4/7/2026)'' Bill Hearing (EEE_4_7_2026_meeting_1). Media page embeds the chamber-archive (YouTube) recording. No own YouTube channel (no subscribe embed on committee page). Usual hearing room not verified from an official source. No impostor committee. Captions not verifiable from media page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=eee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fin
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Meetings/UpdateReport/reports
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=fin&clip=FIN_4_1_2026_meeting_1&ys=2026rs
+      captions: could not tell
+      access: open
+    note: 'Committee page opened and verified (Chair Senator Pamela Beidle, 2026RS). Newest 2026RS hearing 2026-04-01: media page resolves as Finance Committee Bill Hearing (FIN_4_1_2026_meeting_1), covering HB bills heard 4/01/2026. Media page embeds the chamber-archive (YouTube) recording. No own YouTube channel (no subscribe embed on committee page). Usual room per official MGA meeting bulletin: East Miller Senate Building, Room 3, Annapolis, MD. No impostor committee. Captions not verifiable from media page text.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fin
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget and Taxation
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=b%26t
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=b%26t&type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-bt5827
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=b%26t&ys=2026RS&clip=BAT_4_13_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Budget and Taxation Committee' (cmte=b&t; clip code BAT), verified on the 2026RS Senate committee index. Newest official clip BAT_4_13_2026_meeting_1 (of 53); the Media page renders 'Budget and Taxation Committee (4/13/2026) Voting Session' with an embedded player. Official YouTube channel 'MGA - B&T' @mga-bt5827. Interim 2026 meetings (6/4, 9/8) have no clips and no 2026 B&T uploads were found on YouTube beyond 2021 plus a scheduled 11/18/2026 stream (future). No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=b%26t
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Nominations
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=exn
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=exn&type=senate
+    video:
+      platform: same as the chamber's archive
+      url: https://www.youtube.com/@mga-exn82
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=exn&ys=2026RS&clip=EXN_3_30_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: Official name 'Executive Nominations Committee' (cmte=exn), verified on the 2026RS Senate committee index. Newest official clip EXN_3_30_2026_meeting_1 (7 total); the Media page renders 'Executive Nominations Committee (3/30/2026) Executive Nominations Appearing' with an embedded player. Official YouTube channel 'MGA - EXN' @mga-exn82. No impostors found.
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=exn
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judicial Proceedings
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=jpr&type=senate
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=jpr&ys=2026RS&clip=JPR_4_13_2026_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Judicial Proceedings Committee (page title ''Committees - Judicial Proceedings Committee'', verified 2026-10-18); code jpr. 2026RS hearing schedule lists 58 meetings (1/15 through 4/13/2026, sine die); 57 of 58 carry Media clips, extracted from the schedule partial. Newest verified playable: 4/13/2026 Voting Session — Media page header names the committee and date; embedded Mediasite player (mgahouse.maryland.gov) returns HTTP 200. Room from the 2026 schedule. Impostor check: House Judiciary (cmte=jud) is a different committee — excluded; only jpr clips used. Captions on the Mediasite embed could not be determined via text methods (PlayerService probe timed out).'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=sru
+    schedule: https://mgaleg.maryland.gov/mgawebsite/Committees/GetHearingsSchedule?cmte=sru&type=senate
+    video:
+      platform: same as the chamber's archive
+      example: https://mgaleg.maryland.gov/mgawebsite/Committees/Media/false?cmte=sru&ys=2022RS&clip=SRU_1_12_2022_meeting_1
+      captions: could not tell
+      access: open
+    note: 'Official name: Rules Committee (page title ''Committees - Rules Committee'', verified 2026-10-18); code sru. STALE: the MGA media archive holds zero sru recordings for 2023, 2024, 2025, or 2026 (checked /mgawebsite/api/Searches/GetMediaResult year by year and the 2026 Search/Media selects) — newest kept per rule; stopped posting video after 2022-01-12. The 2026RS schedule lists one meeting (3/4/2026, ''Sponsor hearings of bills for referrals'') with no Media clip. The 1/12/2022 Media page header names ''Rules Committee (1/12/2022)''; embedded Mediasite player returns HTTP 200. Room from the 3/4/2026 schedule notice.'
+    source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=sru
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Maryland Public Service Commission (PSC)
+  kind: utility commission
+  url: https://psc.maryland.gov/
+  holds_meetings: 'yes'
+  calendar: https://webpscxb.pscmaryland.com/DMS/agendas
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://psc.maryland.gov/news-events/watch-psc-proceedings/
+    example: https://www.youtube.com/watch?v=K6-mMt1L3uE
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://psc.maryland.gov/news-events/watch-psc-proceedings/
+    example: https://www.youtube.com/watch?v=Cu1d2A7Lwlg
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@MarylandPSC
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCMeaC-x27Ioq71Bqwr858Hw
+  captions: could not tell
+  download: 'no'
+  archive_from: '2018-03-08'
+  live: https://www.youtube.com/@MarylandPSC
+  access: open
+  note: Both video titles and the 'Maryland PSC' channel authorship were verified via YouTube oEmbed. PSC Case No. Per Md. GPU section 17-106 (quoted on the media-relations page), the Commission must live-stream open meetings and keep a complete unedited archived recording on its website; the Watch PSC Proceedings page says YouTube streaming began 2018-03-08 (earliest actual upload not verified). Transcript requests go to the commission's court reporter, CRC Salomon (fee charged; transcripts can be read free in the commission docket room); whether transcripts are filed in case dockets was not verified. Recent administrative meetings ran 09/23, 09/30, 10/07; hearings are frequent (Case 9707 had sessions on most weekdays in early-mid October 2026).
+  source: https://psc.maryland.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Maryland General Assembly bill master list (CSV and JSON)
+  kind: official bulk download
+  carries: 'One file per session (2020 regular session and later linked from the home page): BillMasterList.csv (2.3 MB) and legislation.json (8.2 MB) with bill number, sponsors, synopsis, status, primary committee and hearing date and time, cross-file, chapter number. Rebuilt every few hours.'
+  url: https://mgaleg.maryland.gov/mgawebsite/
+  example: https://mgaleg.maryland.gov/2026rs/misc/billsmasterlist/legislation.json
+  kept_up: Files dated 2026-10-14 20:50.
+  note: 2026-10-14 GET 2026rs/misc/billsmasterlist/legislation.json 200 application/json 8,202,805 bytes; BillMasterList.csv 200 2,257,529 bytes.
+  source: https://mgaleg.maryland.gov/mgawebsite/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of Maryland Regulations on the Open Law Library platform (regs.maryland.gov, Division of State Documents)
+  kind: undocumented JSON on an official site
+  carries: index.json holds the whole COMAR hierarchy (about 575 KB, 1,372 chapter nodes); each chapter has index.json and index.full.html with the full rendered text.
+  terms: 'robots.txt content signals: search=yes, ai-train=no, with an express reservation under EU copyright directive; Cloudflare managed block for named AI crawlers.'
+  url: https://regs.maryland.gov/us/md/exec/comar/
+  example: https://regs.maryland.gov/us/md/exec/comar/index.json
+  kept_up: Chapter page 200 on 2026-10-14; dsd.state.md.us redirects to the new host.
+  note: 2026-10-14 GET example_call returned 200 (application/json); chapter 20.50.01 index.full.html returned 200
+  source: https://regs.maryland.gov/us/md/exec/comar/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Maryland Register (Division of State Documents)
+  carries: Issues every other week as assembled web pages exported from Word, with hidden table of contents fields that mark each agency and notice. The page offers only a paid print subscription form.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: dsd.maryland.gov: robots.txt allows this path.'
+  url: https://dsd.maryland.gov/Pages/MDRegister.aspx
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://dsd.maryland.gov/Pages/MDRegister.aspx returned 200 (53370 bytes).
+  source: https://dsd.maryland.gov/Pages/MDRegister.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Maryland Code, one PDF per article (Department of Legislative Services)
+  kind: official bulk download
+  carries: One PDF per article under /2026RS/Statute_Web/<article>/<article>.pdf (Public Utilities is 3.9 MB, 847 pages); the open data page also offers bill JSON and CSV lists.
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes
+  example: https://mgaleg.maryland.gov/2026RS/Statute_Web/gpu/gpu.pdf
+  kept_up: Public Utilities PDF Last-Modified 2025-12-19; earlier research found the code current as of 2026-10-05 online.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 3912202 bytes, Last-Modified Fri, 19 Dec 2025 23:27:22 GMT)
+  source: https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

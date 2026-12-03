@@ -1,0 +1,50 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0913015350
+name: Town of Clinton
+kind: town
+state: CT
+county_id: us-ct/county-09130
+census:
+  geoid: 0913015350
+  cog_id: '161486'
+  gnis: 00213408
+  census_name: Clinton town
+  cog_name: TOWN OF CLINTON
+  funcstat: A
+  population: 13439
+  population_year: 2025
+  lat: 41.29513
+  lon: -72.530039
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website: {}
+zoning:
+  answer: unknown
+codes:
+- what: code of ordinances
+  url: https://ecode360.com/CL2816
+  host: ecode360
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-10-20'
+  by: publisher client list (eCode360, saved 20 Oct 2026)
+  note: Taken from eCode360's public library list, which names this government and its county, and matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
+boards: []
+agendas:
+  url: https://clintonct.org/AgendaCenter
+  platform: CivicPlus Agenda Center
+  access: open
+  source: https://github.com/biglocalnews/civic-scraper/blob/master/docs/civicplus_sites.csv
+  checked: '2026-11-12'
+  by: Big Local News civic-scraper list of CivicPlus agenda sites (2020), address opened 12 Nov 2026
+  note: 'From Big Local News''s 2020 list of CivicPlus agenda sites, which named these boards: ''Aquifer Protection Agency'', ''Bike & Pedestrian Alliance Committee'', ''Board of Assessment Appeals'', ''Board of Connecticut River Area Health District'', ''Board of Education'', ''Board of Ethics'', ''Board of Finance'', ''Board of Henry Carter Hull Library'', ''Board of Police Commissioners'', ''Board of Selectmen'', ''Bonding Committee'', ''Cable TV Advisory Board'', ''Capital Expenditure Committee'', ''Charter Revision Commission'', ''Clinton Human Services Advisory Board'', ''Clinton Volunteer Fire Department'', ''Clinton Volunteer Fire Department Feasibility Study Committee'', ''Clinton Volunteer Fire Department LOSAP Committee'', ''Clinton Volunteer Fire Department Truck Committee'', ''Conservation Commission'', ''Design Review Board'', ''Economic Development Commission'', ''Elderly Housing Committee'', ''Energy Committee'', ''Fair Rent Commission'', ''Fiscal Analysis Task Force Committee'', ''GIS Committee'', ''Harbor Management Commission'', ''Historic District Commission'', ''Housing Authority'', ''Inland Wetlands Commission'', ''Labor Management Committee'', ''Morgan Bridge Study Committee'', ''Morgan Building Committee'', ''Municipal Building Committee'', ''OPEB Board of Trustees'', ''Ordinances, New'', ''Park & Recreations Commission'', ''Pierson Study for Future Use Committee'', ''Planning & Zoning Commission'', ''Planning Steering Committee'', ''Police Command Staff Committee'', ''Police Pension Committee'', ''Public Works Commission'', ''Safety Committee'', ''School Roofing Project Committee'', ''Senior Resources Advisory Committee'', ''Shellfish Commission'', ''Special Town Meeting Legal Notices / Budget Referendum Legal Notices'', ''Sustainability Committee'', ''Tax Relief Programs Committee'', ''Town Council'', ''Town Dock Concession Stand Committee'', ''Town Manager Search Committee'', ''Town Tree Committee'', ''Water Pollution Board of Appeals'', ''Water Pollution Control Commission'', ''Website Committee'', ''William Andrew Stanton Memorial Committee'', ''William Stanton Andrew Memorial Town Hall Committee'', ''Zoning Board of Appeals''. The address opened on the day it was added; confirm from the government''s own website.'
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+notes:
+- On 13 Nov 2026 the website recorded here, http://clintonct.com/, sent readers to https://id-pgdemoslot.com/, which shows gambling or domain sale content, not this government's site. The address has likely lapsed and been taken by someone else; find the government's current official website and record it.
+updated: '2026-11-15'

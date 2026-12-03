@@ -1,0 +1,832 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-nm
+name: New Mexico
+kind: state
+state: NM
+census:
+  geoid: '35'
+law:
+- what: statutes
+  name: New Mexico Statutes Annotated 1978 (unannotated)
+  publisher: New Mexico Compilation Commission
+  url: https://nmonesource.com/
+  contents: https://nmonesource.com/
+  unit: chapter/article (one HTML document page per chapter/article — e.g. the Chapter 42 page holds multiple articles in one long page)
+  link_pattern: https://nmonesource.com/nmos/nmsa/en/{DOCID}/1/document.do — DOCID = opaque per-chapter/article document ID assigned by the platform (e.g. 4386 = Chapter 42); NOT derivable from the citation — must be found via the platform's search/browse. Historical versions use /nmos/nmsa-historical/en/{DOCID}/1/document.do.
+  example: https://nmonesource.com/nmos/nmsa/en/4386/1/document.do
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: none found — no bulk download offered; statutes published as HTML, one page per section, searchable/browsable on nmonesource.com
+  terms:
+    text: 'Statutes (NMOneSource, Lexum/Norma): https://lexum.com/en/norma-terms-of-use — ''The following uses of Norma are prohibited unless Lexum has provided prior written consent'' including ''Use of Norma resources and services via automated mechanisms, in particular for bulk downloading of documents.'' Rules (srca.nm.gov): none found — no site-wide terms of use / copyright page located.'
+    url: https://lexum.com/en/norma-terms-of-use
+  crawl_delay: none (no Crawl-delay; robots.txt disallows only two specific paths)
+  blocks: Homepage (https://nmonesource.com/ and www variant) returns HTTP 403 to automated text fetch; chapter document pages fetch fine. Site is a JS app (Lexum Norma).
+  note: 'CORRECTION TO TASK PREMISE: nmonesource.com is NOT a UNM mirror — it is the official legal research platform of the State of New Mexico, built for the New Mexico Compilation Commission (the state agency that publishes official compilations) by vendor Lexum; the NMCC executive director is quoted confirming it provides free access to official content. nmlegis.gov does NOT host a browsable NMSA — its statutes content is limited to committee handout PDFs. No commercial-publisher concern: NMCC is the state''s official publisher here.'
+  source: https://nmonesource.com/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nm/nmsa
+    sections: 29925
+    current_to: Compilation Commission's unannotated chapter PDFs as saved 16 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: New Mexico Administrative Code
+  publisher: New Mexico State Records Center and Archives
+  url: https://www.srca.nm.gov/nmac-home/
+  contents: https://www.srca.nm.gov/nmac-home/nmac-titles/
+  unit: part (one HTML page per part; the part IS the rule)
+  link_pattern: https://www.srca.nm.gov/parts/title{TITLE2}/{TITLE2}.{CHAPTER3}.{PART4}.html — TITLE2 = title zero-padded to 2 digits (01–22), CHAPTER3 = chapter zero-padded to 3 digits, PART4 = part zero-padded to 4 digits. Verified with title01/01.024.0010.html (1.24.10 NMAC).
+  example: https://www.srca.nm.gov/parts/title01/01.024.0010.html
+  pages: 22 titles (part count not stated on site)
+  format: HTML
+  current_through: 2026-09-10 ('September 18, 2026 including all new rules, amendments, and repeals with effective date on or before September 10, 2026')
+  bulk:
+    status: none found
+    format: none found — no bulk download offered; NMAC published as HTML pages (one per part) and per-part PDFs on srca.nm.gov, plus searchable on nmonesource.com; SRCA site states current through 2026-09-18 (rules effective on or before 2026-09-10)
+  terms:
+    text: 'Statutes (NMOneSource, Lexum/Norma): https://lexum.com/en/norma-terms-of-use — ''The following uses of Norma are prohibited unless Lexum has provided prior written consent'' including ''Use of Norma resources and services via automated mechanisms, in particular for bulk downloading of documents.'' Rules (srca.nm.gov): none found — no site-wide terms of use / copyright page located.'
+    url: https://lexum.com/en/norma-terms-of-use
+  crawl_delay: none (no Crawl-delay)
+  blocks: none found (some mojibake characters in text fetch but fully readable)
+  note: Official State Records Center & Archives site ('The Official site of the NMAC'). A second part-level example from a different title could not be opened via text fetch navigation (only one part URL surfaced in search), so the second example is the verified titles TOC + structure page; the URL pattern is confirmed by the working part page.
+  source: https://www.srca.nm.gov/nmac-home/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-nm/nmac
+    sections: 45194
+    current_to: New Mexico Administrative Code part files as the State Records Center served them on 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of New Mexico
+  url: https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf
+  source: https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-nm/const
+    sections: 261
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: New Mexico Register (State Records Center and Archives)
+  url: https://www.srca.nm.gov/nmac-home/new-mexico-register/
+  source: https://www.srca.nm.gov/nmac-home/new-mexico-register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.nmlegis.gov/
+  schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.nmlegis.gov/webcast/
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.nmlegis.gov/webcast/
+    status: found
+  organized: one recording per hearing
+  find_one: 'On nmlegis.gov open the Webcast tab (nmlegis.gov/webcast/). Click ''New Recordings'' for recent hearings or ''Recordings''/a calendar day for older ones; recordings are one per hearing (committee or floor), back to 2017, but there is no title index — you must know the date and committee/chamber. Example targets: a Sept/Oct 2025 interim committee webcast, or a 2026 regular-session House floor webcast (uploaded shortly after airing).'
+  captions: captions on the video
+  download: 'no'
+  archive_from: back to 2017 (exact oldest date not verified via text)
+  live: https://www.nmlegis.gov/webcast/
+  access: open
+  note: 'NEEDS_BROWSER: the nmlegis.gov/webcast/ archive is JS-rendered (''New Recordings''/''Recordings'' tabs + calendar; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, click New Recordings or a calendar day, open one House committee hearing and one House floor session, and copy the single-event player URLs into M/R (with committee name/date into N/O/S). Suggested hearing: Indian Affairs Committee, Sept 25-26, 2025 (Alamo) — its minutes state the webcast is under the Webcast tab. J=yes: session committee agendas list bill numbers (e.g., Senate schedules list SB numbers); interim agendas list topics. X=captions: Senate committee schedule notices reference a closed-captioning button on the webcast. Older Senate rules barred archiving the Senate floor live stream, but 2023-2024 reporting and the AAUW legislature guide confirm floor-session and committee recordings are now archived back to 2017. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): House committee + floor videos were compiled but URLs did not come back.'
+  committees:
+  - name: Agriculture, Acequias and Water Resources
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAAWC
+    schedule: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAAWC
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20260212/-1/79564
+      captions: captions on the video
+      access: open
+    note: Archive = the legislature's own webcast system (nmlegis.gov/webcast/ redirects to the legislature's Sliq/Harmony server). Player page titled 'New Mexico Legislature - House - Agriculture, Acequias And Water Resources'; committee name matches the Sept 2026 list. Per-hearing URL, not a channel/playlist. VOD stream verified live (m3u8 HEAD 200). Session schedules note a Closed Captioning button on the player. Committee meets Tue/Thu 9:00 a.m. Room 315; agendas appear in the committee page's Agenda section during session.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAAWC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Environment and Natural Resources
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HENRC
+    schedule: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HENRC
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20260212/-1/79559
+      captions: captions on the video
+      access: open
+    note: Archive = the legislature's own webcast system (nmlegis.gov/webcast/ redirects to the legislature's Sliq/Harmony server). Player page titled 'New Mexico Legislature - House - Energy, Environment and Natural Resources'; committee name matches the Sept 2026 list. Per-hearing URL, not a channel/playlist. VOD stream verified live (m3u8 HEAD 200). Session schedules note a Closed Captioning button on the player. Committee meets Tue/Thu 8:30 a.m. Room 317; agendas appear in the committee page's Agenda section during session.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HENRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Development, Land Grants And Cultural Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HRDLC
+    schedule: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HRDLC
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20260212/-1/79562
+      captions: captions on the video
+      access: open
+    note: Archive = the legislature's own webcast system (nmlegis.gov/webcast/ redirects to the legislature's Sliq/Harmony server). Player page titled 'New Mexico Legislature - House - Rural Development, Land Grants And Cultural Affairs'; committee name matches the Sept 2026 list. Per-hearing URL, not a channel/playlist. VOD stream verified live (m3u8 HEAD 200). Session schedules note a Closed Captioning button on the player. Committee meets Tue/Thu 9:00 a.m. Room 305; agendas appear in the committee page's Agenda section during session.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HRDLC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Finance
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAFC
+    schedule: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAFC
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20260218/-1/79756
+      captions: captions on the video
+      access: open
+    note: Archive = the legislature's own webcast system (nmlegis.gov/webcast/ redirects to the legislature's Sliq/Harmony server). Player page titled 'New Mexico Legislature - House - Appropriations and Finance'; committee name matches the Sept 2026 list. Per-hearing URL, not a channel/playlist. VOD stream verified live (m3u8 HEAD 200). Session schedules note a Closed Captioning button on the player. Committee meets Mon-Fri 1:30 p.m. Room 307; agendas appear in the committee page's Agenda section during session.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HAFC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce and Economic Development
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HCEDC
+    schedule: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HCEDC
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20260213/-1/79625
+      captions: captions on the video
+      access: open
+    note: Archive = the legislature's own webcast system (nmlegis.gov/webcast/ redirects to the legislature's Sliq/Harmony server). Player page titled 'New Mexico Legislature - House - Commerce and Economic Development'; committee name matches the Sept 2026 list. Per-hearing URL, not a channel/playlist. VOD stream verified live (m3u8 HEAD 200). Session schedules note a Closed Captioning button on the player. Committee meets Mon/Wed/Fri 1:30 p.m. Room 317; agendas appear in the committee page's Agenda section during session.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HCEDC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer and Public Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HCPAC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260212/-1/79578
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF (Tue/Thu 1:30pm, Room 317). Recording page title: ''New Mexico Legislature - House - Consumer and Public Affairs''; playable HLS stream confirmed on page; Captions (C) button in player. Matches 2/12/2026 session schedule (SB 38, SB 101, HB 199 heard). Archive is nmlegis.gov Webcast tab (Sliq Harmony backend); no per-committee page, no title index - events found via Harmony API by committee category.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HCPAC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HEC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260216/-1/79670
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF (Mon/Wed/Fri 8:30am, Room 309). Recording page title: ''New Mexico Legislature - House - Education''; playable HLS stream confirmed; Captions (C) button in player.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HEC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government, Elections and Indian Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HGEIC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260211/-1/78533
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF as ''GOVERNMENT, ELECTIONS & INDIAN AFFAIRS'' (Mon/Wed/Fri 8:30am, Room 305 - room matches recording). Archive titles it with older name ''House - State Gov Elections and Indian Affairs''. Only one recording for this committee exists in the archive (2024-2026 range checked). Recording page verified: playable HLS stream, Captions (C) button.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HGEIC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HHHC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/-1/81118
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF (Mon/Wed/Fri 8:30am, Room 307). Newest recording is an interim roadshow meeting 2026-09-28 (two sessions that day: 81117 morning, 81118 afternoon - 81118 is the later). Recording page title: ''New Mexico Legislature - House - Health and Human Services''; playable HLS stream confirmed; Captions (C) button. Not confused with the interim ''Legislative Health and Human Services Committee'' (titled ''IC - Legislative Health and Human Services'' in archive). Last session hearing archived: 2026-02-18 (Room 307).'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HHHC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HJC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260216/-1/79697
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF (Mon/Wed/Fri 1:30pm, Room 309). Recording page title: ''New Mexico Legislature - House - Judiciary''; playable HLS stream confirmed; Captions (C) button. Newer archive entries under this category are the House Investigatory Subcommittee (2026-02-17, 06-01, 06-18, 08-05) - excluded per no-subcommittees rule; 79697 is the newest full-committee hearing.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HJC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HLVMC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260212/-1/79586
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF as ''LABOR, VETERANS'' AND MILITARY AFFAIRS'' (Tue/Thu 1:30pm, Room 315 - room matches recording). Recording page title: ''New Mexico Legislature - House - Labor, Veterans and Military Affairs''; playable HLS stream confirmed; Captions (C) button. Two recordings 2026-02-12 (79577, 79586); 79586 is the later.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HLVMC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Order of Business
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HXRC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20250121/-1/75895
+      captions: captions on the video
+      access: open
+    note: 'Name verified in 2026 House Standing Committees PDF as ''RULES & ORDER OF BUSINESS'' (''At the Call of the Chair''). Only one recording for this committee exists in the archive (2024-2026 range checked); 2025-01-21 is after 2025-01-01 so no stale flag. Recording page title: ''New Mexico Legislature - House - Rules and Order of Business''; playable HLS stream confirmed; Captions (C) button.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HXRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation and Revenue
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HTRC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2049/79744
+      captions: could not tell
+      access: open
+    note: 'Name current (code HTRC; official ''Taxation & Revenue'' = blue ''Taxation and Revenue''). Video archive is the Harmony webcast system: nmlegis.gov/webcast/ 302-redirects to sg001-harmony.sliq.net/00293/harmony. Committee category ''Taxation and Revenue'' (id 2049) under ''55th Legislature, First Session'' > House in the archive taxonomy. Event page title ''New Mexico Legislature - House - Taxation and Revenue'' verified; archived stream URL embedded on page (sg002-live.sliq.net/00293-vod-2/...House - Taxation and Revenue_2026-02-18-14.07.56_79744_38.mp4/playlist.m3u8); meeting actual start 2026-02-18T14:07:56. List-API HasArchiveStream=false for all events but archive confirmed on event page. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HTRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Public Works and Capital Improvements
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HTPWC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2050/79710
+      captions: could not tell
+      access: open
+    note: Name current (code HTPWC; official 'Transportation, Public Works & Capital Improvements' = blue 'Transportation, Public Works and Capital Improvements'). Archive category 'Transportation, Public Works and Capital Improvements' (id 2050) under 55th Legislature, First Session > House. Event page title 'New Mexico Legislature - House - Transportation and Public Works' verified; archived stream URL embedded on page (2026-02-17-09.06.52_79710_26.mp4/playlist.m3u8); meeting actual start 2026-02-17T09:06:52. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HTPWC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.nmlegis.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.nmlegis.gov/
+  schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.nmlegis.gov/webcast/
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim/joint committee webcasts live under the same Webcast tab (nmlegis.gov/webcast/) as standing committees: click ''New Recordings'' or a calendar day; one recording per meeting, back to 2017, no title index — you need the meeting date and committee name. Example target: Revenue Stabilization and Tax Policy Committee, Sept 30, 2025 (Room 322, Santa Fe) — its minutes reference the webcast. Interim meeting schedules are on the What''s Happening page.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: back to 2017 (exact oldest date not verified via text)
+  live: https://www.nmlegis.gov/webcast/
+  access: open
+  note: 'NEEDS_BROWSER: the nmlegis.gov/webcast/ archive is JS-rendered (''New Recordings''/''Recordings'' tabs + calendar; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, click New Recordings or a calendar day, open one interim/joint committee hearing (e.g., Legislative Finance Committee or Revenue Stabilization and Tax Policy Committee, fall 2025), and copy the single-event player URL into M (committee name/date into N/O). Floor columns are not applicable on this row. Interim agendas list topics/presentations rather than bill numbers, but session-originated items carry bill numbers, so J=yes. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): interim/joint committee video was compiled but its URL did not come back.'
+  committees:
+  - name: Capitol Buildings Planning Commission
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Capitol_Buildings_Planning_Commission
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20250527/-1/77241
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find the CAPITOL BUILDINGS PLANNING COMMISSION meeting of 2025-05-27 (most recent in the committee page''s Past Meetings table; no 2026 CBPC meeting posted as of 2026-10-17) and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, date 2025-05-27 into M, room into N. Page title verified: ''Capitol Buildings Planning Commission - New Mexico Legislature''. No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes/agendas cross-reference the webcast (archive back to 2017 confirmed in chamber rows).'
+    source: https://www.nmlegis.gov/Committee/Capitol_Buildings_Planning_Commission
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Courts, Corrections and Justice
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=CCJ
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260521/-1/79797
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find the COURTS, CORRECTIONS AND JUSTICE COMMITTEE meeting of 2026-05-21 (most recent in the committee page''s Past Meetings table) and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, date 2026-05-21 into M, room into N. Page name verified: ''Courts, Corrections & Justice Committee'' (official 2026-08-05 interim list: ''Courts, Corrections and Justice Committee''). No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=CCJ
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic and Rural Development and Policy
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ERDPC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260514/-1/79776
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find an ECONOMIC AND RURAL DEVELOPMENT AND POLICY COMMITTEE meeting — most recent in the committee page''s Past Meetings table was 2026-05-14; an Oct 20-21, 2026 meeting (State Capitol) was upcoming per What''s Happening — and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, its date into M, room into N. Page name verified: ''Economic & Rural Development & Policy Committee'' (official 2026-08-05 interim list: ''Economic and Rural Development and Policy Committee''). No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ERDPC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance Authority Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=NMFA
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: 'New name: New Mexico Finance Authority Oversight Committee — official name on the committee page (''New Mexico Finance Authority Oversight Committee'') and the 2026-08-05 official interim committees list (Fifty-Seventh Legislature). NEEDS_BROWSER: the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find the NEW MEXICO FINANCE AUTHORITY OVERSIGHT COMMITTEE meeting of 2026-05-26 (most recent in the committee page''s Past Meetings table) and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, date 2026-05-26 into M, room into N. No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=NMFA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Indian Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=IAC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260526/-1/79806
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find an INDIAN AFFAIRS COMMITTEE meeting — most recent in the committee page''s Past Meetings table was 2026-05-26; earlier 2025 meetings with webcast-referencing minutes: Oct 22-24, 2025 (IACminOct22.25.pdf), Nov 13, 2025 (IACageNov13.25.pdf) — and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, its date into M, room into N. Page name verified: ''Indian Affairs Committee'' (matches official 2026-08-05 interim list). No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=IAC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Investments and Pensions Oversight
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=IPOC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261013/-1/81166
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find the INVESTMENTS AND PENSIONS OVERSIGHT COMMITTEE meeting of 2026-10-13 (most recent in the committee page''s Past Meetings table; earlier 2026 meetings Sep 25, Aug 05, Jun 05) and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, date 2026-10-13 into M, room into N. Page name verified: ''Investments & Pensions Oversight Committee'' (matches official 2026-08-05 interim list). No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=IPOC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Land Grant
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LGC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261014/-1/81172
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. the webcast archive https://www.nmlegis.gov/webcast/ is Sliq Harmony, JS-rendered (''New Recordings''/''Recordings''/calendar-day views; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, find the LAND GRANT COMMITTEE meeting of 2026-10-14 (most recent in the committee page''s Past Meetings table; earlier 2026 meeting May 18) and copy the single-event player URL (pattern /00293/Harmony/en/PowerBrowser/PowerBrowserV3/{date}/-1/{id}) into L, date 2026-10-14 into M, room into N. Page name verified: ''Land Grant Committee'' (matches official 2026-08-05 interim list). No committee-specific video page; the committee page''s only video link is the shared /Webcast/ archive. Committee minutes cross-reference the webcast; archive back to 2017 confirmed in chamber rows.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LGC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council Interim
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ALC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260814/-1/81001
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC - Legislative Council' names state + committee (verified 2026-10-17). nmlegis.gov/webcast/ 302-redirects to this legislature-contracted Harmony (Sliq) player. Archive holds one or more recordings per meeting; L is the afternoon segment (13:17) of the Aug 14, 2026 meeting, which the committee page lists as its newest meeting. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ALC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Education Study
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Entity/LESC/Default
+    schedule: https://www.nmlegis.gov/Entity/LESC/Committee_Information
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261016/-1/81184
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC - Legislative Education Study' names state + committee (verified 2026-10-17). LESC meeting schedule page lists agenda ALESCageOct14.26.pdf (Oct 14-16, 2026 meeting); L is the Oct 16 segment. Archive lists location 'Roadshow4' (off-site roadshow rig, not a Capitol room), so N = none found. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Entity/LESC/Default
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics Interim
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LEC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20250725/-1/77411
+      captions: captions on the video
+      access: open
+    note: Committee page lists no 2026 meetings ('No past meetings found' on the current-year page; prior years via Archive dropdown). Full category search of the Harmony archive (category 13, 2017-2026) shows the newest 'IC - Interim Legislative Ethics' recording is 2025-07-25 (after 2025-01-01, so no stale flag). Event page title 'New Mexico Legislature - IC - Interim Legislative Ethics' names state + committee (verified 2026-10-17). Download (.mp4) available.
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LEC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Finance
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Entity/LFC/Default
+    schedule: https://www.nmlegis.gov/Entity/LFC/Committee_Information
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260924/-1/81105
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC - Legislative Finance' names state + committee (verified 2026-10-17). LFC meetings page lists agenda ALFCageSep22.26.pdf for the Sep 22-24, 2026 meeting (Oct 20-22, 2026 upcoming); L is the Sep 24 segment, the newest archived recording. Archive lists location 'Roadshow4' (off-site roadshow rig, not a Capitol room), so N = none found. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Entity/LFC/Default
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Health and Human Services
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LHHS
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261001/-1/81139
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC - Legislative Health and Human Services' names state + committee (verified 2026-10-17). Committee page lists Oct 19-21, 2026 (Rio Rancho) as an upcoming meeting, so Oct 1, 2026 is the newest completed/archived meeting; L is the Oct 1 segment. Archive lists location 'Roadshow3' (off-site roadshow rig, not a Capitol room), so N = none found. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=LHHS
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Interim Committee Working Group
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ZLICW
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260828/-1/81041
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC -  Interim Committee Working Group' names state + committee (verified 2026-10-17). Committee page lists an Oct 01, 2026 meeting, but the webcast archive contains no recording for it (all Oct 1-17, 2026 archive events scanned); newest archived recording is Aug 28, 2026. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=ZLICW
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans' Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=MVAC
+    schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261016/-1/81186
+      captions: captions on the video
+      access: open
+    note: Event page title 'New Mexico Legislature - IC - Military and Veterans Affairs' names state + committee (verified 2026-10-17). Committee page lists Oct 16, 2026 as its newest meeting; L is the afternoon segment (13:04). Archive lists location 'Roadshow2' (off-site roadshow rig, not a Capitol room), so N = none found. Download (.mp4) available.
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=MVAC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mortgage Finance Authority Act Oversight
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=MFA
+    schedule: https://www.nmlegis.gov/agendas/MFAageAug24.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260824/-1/81011
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Mortgage Finance Authority Act Oversight Committee meeting of August 24, 2026 (third 2026 interim meeting; venue Housing New Mexico/MFA office, 7425 Jefferson Street NE, Albuquerque; no room number on agenda). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Mortgage Finance Authority Act Oversight Committee. Also check whether the player offers captions (for O). Note: Oct 19, 2026 meeting is upcoming (future), so Aug 24 is the newest completed meeting; minutes not yet posted. Committee name verified on official page; agenda is the schedule link in I.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=MFA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public School Capital Outlay Oversight Task Force
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=PSCO
+    schedule: https://www.nmlegis.gov/agendas/PSCOageOct09.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261009/-1/81162
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Public School Capital Outlay Oversight Task Force meeting of October 9, 2026 (104th meeting; State Capitol, Room 322, Santa Fe). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Public School Capital Outlay Oversight Task Force. Also check whether the player offers captions (for O). Committee code PSCO confirmed via official minutes/handouts URLs; name verified on official page and agenda.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=PSCO
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Radioactive and Hazardous Materials
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=RHMC
+    schedule: https://www.nmlegis.gov/agendas/RHMCageSep11.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260911/-1/81072
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Radioactive and Hazardous Materials Committee meeting of September 11, 2026 (third 2026 interim meeting; venue Paguate Community Center, 60 Paguate Day School Road, Paguate; no room number on agenda). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Radioactive and Hazardous Materials Committee. Also check whether the player offers captions (for O). Name note: committee page header renders ''Radioactive & Hazardous Materials Committee'' but the official agenda header reads ''RADIOACTIVE AND HAZARDOUS MATERIALS COMMITTEE'' -- typographic &/and only, same statutory committee, not a rename. Off-site meetings are webcast per committee page note.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=RHMC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue Stabilization and Tax Policy
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=RSTP
+    schedule: https://www.nmlegis.gov/agendas/RSTPageOct14.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261014/-1/81171
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Revenue Stabilization and Tax Policy Committee meeting of October 14-15, 2026 (third 2026 interim meeting; State Capitol, Room 307, Santa Fe; one recording per meeting day expected). Extract the single-meeting playable recording URL for L (use the Oct 14 session if separate day-recordings exist) and verify its title/page names New Mexico and the Revenue Stabilization and Tax Policy Committee. Also check whether the player offers captions (for O). Name note: committee page/archive line renders ''REVENUE STABILIZATION & TAX POLICY COMMITTEE'' but the official agenda reads ''REVENUE STABILIZATION AND TAX POLICY COMMITTEE'' -- typographic &/and only, not a rename.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=RSTP
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science, Technology and Telecommunications
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=STTC
+    schedule: https://www.nmlegis.gov/agendas/STTCageOct07.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261007/-1/81151
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Science, Technology and Telecommunications Committee meeting of October 7-8, 2026 (fifth 2026 interim meeting; UNM-Los Alamos, Wallace Hall Room 505, 4000 University Drive, Los Alamos; one recording per meeting day expected). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Science, Technology and Telecommunications Committee. Also check whether the player offers captions (for O). Name note: committee page header renders ''Science, Technology & Telecommunications Committee'' but the official agenda reads ''SCIENCE, TECHNOLOGY AND TELECOMMUNICATIONS COMMITTEE'' -- typographic &/and only, not a rename.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=STTC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tobacco Settlement Revenue Oversight
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=TSROC
+    schedule: https://www.nmlegis.gov/agendas/TSROCageOct13.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20261013/-1/81165
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Tobacco Settlement Revenue Oversight Committee meeting of October 13, 2026 (second 2026 interim meeting; UNM Comprehensive Cancer Center, 1201 Camino de Salud NE, Albuquerque; no room number on agenda). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Tobacco Settlement Revenue Oversight Committee. Also check whether the player offers captions (for O). Committee name verified on official page and agenda; 2025 final report confirms this committee''s meetings are webcast under the Webcast tab.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=TSROC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water and Natural Resources
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=WNR
+    schedule: https://www.nmlegis.gov/agendas/WNRageSep28.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260928/-1/81116
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: single-event playable PowerBrowserV3 page from the official nmlegis.gov webcast archive; page title names the committee. On https://www.nmlegis.gov/webcast/ (NM Legislature webcast archive; JS page -- click ''New Recordings'' or the calendar day), find the recording of the Water and Natural Resources Committee meeting of September 28-30, 2026 (fourth 2026 interim meeting; Don Fernando Hall, Taos Civic Center, 120 Civic Plaza Drive, Taos; no room number on agenda; one recording per meeting day expected). Extract the single-meeting playable recording URL for L and verify its title/page names New Mexico and the Water and Natural Resources Committee. Also check whether the player offers captions (for O). Code note: the committee code is WNR, not WNRC (verified via official minutes WNRminAug31.26.pdf and handouts CommitteeCode=WNR). Page header renders ''Water & Natural Resources Committee'' but the official agenda reads ''WATER AND NATURAL RESOURCES COMMITTEE'' -- typographic &/and only, not a rename. 2026 work plan: committee created by the Legislative Council on April 17, 2026.'
+    source: https://www.nmlegis.gov/Committee/Interim_Committee?CommitteeCode=WNR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.nmlegis.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.nmlegis.gov/
+  schedule: https://www.nmlegis.gov/Calendar/Whats_Happening
+  bills_listed: 'yes'
+  next_session: '2027-01-19'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.nmlegis.gov/webcast/
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.nmlegis.gov/webcast/
+    status: found
+  organized: one recording per hearing
+  find_one: 'On nmlegis.gov open the Webcast tab (nmlegis.gov/webcast/). Click ''New Recordings'' for recent hearings or ''Recordings''/a calendar day for older ones; recordings are one per hearing (committee or floor), back to 2017, but there is no title index — you must know the date and committee/chamber. Example targets: a Senate standing-committee webcast (Senate Rules Committee agendas note ''view via Webcast at www.nmlegis.gov, click Webcast tab and select SENATE RULES COMMITTEE'') or a Senate floor webcast.'
+  captions: captions on the video
+  download: 'no'
+  archive_from: back to 2017 (exact oldest date not verified via text)
+  live: https://www.nmlegis.gov/webcast/
+  access: open
+  note: 'NEEDS_BROWSER: the nmlegis.gov/webcast/ archive is JS-rendered (''New Recordings''/''Recordings'' tabs + calendar; text fetch shows only ''Now Playing''). In a browser: open the Webcast tab, click New Recordings or a calendar day, open one Senate committee hearing and one Senate floor session, and copy the single-event player URLs into M/R (with committee name/date into N/O/S). J=yes: Senate committee schedules list bill numbers per agenda (e.g., Judiciary/Tax-Business-Transportation schedules). X=captions: Senate schedule notices reference a closed-captioning button on the webcast. Note: older Senate rules barred archiving the Senate floor live stream; 2023-2024 reporting indicates floor webcasts are now uploaded to the archive. BROWSER ATTEMPT 2026-10-17 (task ended before URLs delivered): Senate committee + floor videos were compiled but URLs did not come back.'
+  committees:
+  - name: Conservation
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SCONC
+    schedule: https://www.nmlegis.gov/Agendas/StateLegislativeCalendar.pdf
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260218/-1/79739
+      captions: captions on the video
+      access: open
+    note: 'Player title verified via text fetch: ''New Mexico Legislature - Senate - Conservation'' (impostor check: name + state + committee all match). Event page embeds an archive VOD m3u8 for this exact hearing (Senate - Conservation_2026-02-18-10.07.50_79739_30.mp4/playlist.m3u8). Player carries English closed-caption option; Senate schedule notes ''Closed Captioning button is next to the volume control icon''. 2026-02-18 is the newest Conservation event in the chamber archive (Harmony category 2054, ''Senate - Conservation''). Newest-date check: 2026-02-18 (within six months of research date; regular-session committee that also webcasts interim).'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SCONC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tax, Business and Transportation
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=STBTC
+    schedule: https://www.nmlegis.gov/Agendas/StateLegislativeCalendar.pdf
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260217/-1/79724
+      captions: captions on the video
+      access: open
+    note: 'Player title verified via text fetch: ''New Mexico Legislature - Senate - Tax, Business and Transportation'' (impostor check: name + state + committee all match). Event page embeds an archive VOD m3u8 for this exact hearing (Senate - Tax, Business and Transportation_2026-02-17-17.06.13_79724_46.mp4/playlist.m3u8). Player carries English closed-caption option. 2026-02-17 is the newest STBTC event in the chamber archive (Harmony category 2064, ''Senate - Tax, Business and Transportation''). Note: two 2024/2025 events filed under this category were actually other committees'' meetings (one House Taxation and Revenue, one Senate Health and Public Affairs) - excluded; all 2026 events verified as STBTC.'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=STBTC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committees'
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SXCC
+    schedule: https://www.nmlegis.gov/Agendas/StateLegislativeCalendar.pdf
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/Harmony/en/PowerBrowser/PowerBrowserV3/20260216/-1/79682
+      captions: captions on the video
+      access: open
+    note: 'Exact official name verified on nmlegis.gov Standing Committees page: ''Committees'' Committee'' (committee code SXCC) - it is a current Senate standing committee, so G=yes (not a rename/merge). Player title verified via text fetch: ''New Mexico Legislature - Senate - Committees'' Committee'' (impostor check: name + state + committee all match). Event page embeds an archive VOD m3u8 for this exact hearing (Senate - Committees'' Committee_2026-02-16-10.19.07_79682_54.mp4/playlist.m3u8, duration 49 min). Player carries English closed-caption option. 2026-02-16 is the newest Committees'' Committee event in the chamber archive (Harmony category 2053).'
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SXCC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SEC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2056/79676
+      captions: could not tell
+      access: open
+    note: Name current (code SEC). Archive category 'Education' (id 2056) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Education' verified; archived stream URL embedded on page (2026-02-16-09.05.35_79676_30.mp4/playlist.m3u8); meeting actual start 2026-02-16T09:05:35. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SEC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SFC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2057/79748
+      captions: could not tell
+      access: open
+    note: Name current (code SFC). Archive category 'Finance' (id 2057) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Finance' verified; archived stream URL embedded on page (2026-02-18-16.51.21_79748_50.mp4/playlist.m3u8); meeting actual start 2026-02-18T16:51:21. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SFC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Public Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SHPAC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2058/79720
+      captions: could not tell
+      access: open
+    note: Name current (code SHPAC). Archive category 'Health and Public Affairs' (id 2058) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Health and Public Affairs' verified; archived stream URL embedded on page (2026-02-17-10.37.54_79720_54.mp4/playlist.m3u8); meeting actual start 2026-02-17T10:37:54. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SHPAC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Indian, Rural and Cultural Affairs
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SIRC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2059/79569
+      captions: could not tell
+      access: open
+    note: Name current (code SIRC). Archive category 'Indian, Rural and Cultural Affairs' (id 2059) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Indian, Rural and Cultural Affairs' verified; archived stream URL embedded on page (2026-02-12-10.36.36_79569_18.mp4/playlist.m3u8); meeting actual start 2026-02-12T10:36:36. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SIRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SJC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2061/79752
+      captions: could not tell
+      access: open
+    note: Name current (code SJC). Archive category 'Judiciary' (id 2061) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Judiciary' verified; archived stream URL embedded on page (2026-02-18-17.22.36_79752_46.mp4/playlist.m3u8); meeting actual start 2026-02-18T17:22:36. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SJC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SRC
+    schedule: https://www.nmlegis.gov/Calendar/Session
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00293/harmony/en/PowerBrowser/PowerBrowserV3/20261017/2063/79750
+      captions: could not tell
+      access: open
+    note: Name current (code SRC). Archive category 'Rules' (id 2063) under 55th Legislature, First Session > Senate. Event page title 'New Mexico Legislature - Senate - Rules' verified; archived stream URL embedded on page (2026-02-18-16.55.12_79750_46.mp4/playlist.m3u8); meeting actual start 2026-02-18T16:55:12. Player UI has a Captions tab but no caption track verified via text; no written transcript posted.
+    source: https://www.nmlegis.gov/Committee/Standing_Committee?CommitteeCode=SRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.nmlegis.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: New Mexico Public Regulation Commission
+  kind: utility commission
+  url: https://www.prc.nm.gov
+  holds_meetings: 'yes'
+  calendar: https://prc.nm.gov/nmprc-open-meeting-agenda/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@NMPRC_Open_Meetings
+    example: https://www.youtube.com/watch?v=rHOIj5tpp4k
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://prc.nm.gov/public-hearings/
+    example: https://www.youtube.com/watch?v=zwt55C3z2wo
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@NMPRC_Open_Meetings
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCqgmgXVL6jQ1yoH7d4_RZgg
+  captions: could not tell
+  download: 'no'
+  archive_from: 2026-08-28 (RSS shows 15 latest uploads; the channel carries earlier 2026 meetings as well)
+  access: open
+  note: Regular open meetings every other Thursday at 10 a.m. (Bokum Building, Santa Fe), hybrid via Zoom. e.g., the Sept 28, 2026 hearing on Docket 26-0000111 (Dahlia Wind location approval) is the same video format. The EPE rate-case public comment hearing in Las Cruces (Docket 25-00082-UT, June 22, 2026) was also streamed on the channel.
+  source: https://prc.nm.gov/nmprc-open-meeting-agenda/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: New Mexico Legislature file server (nmlegis.gov/Sessions) and Downloads page
+  kind: official bulk download
+  carries: 'Directory-style listings per session: bills (House and Senate PDFs), Committee_Subs_And_Amendments, Floor_Amendments, final, firs (fiscal impact reports), LESCAnalysis, AgencyAnalysis, ExecMessages and Legislator Information (Legislators.xls and comma-delimited text). No status feed.'
+  url: https://www.nmlegis.gov/Downloads
+  example: https://www.nmlegis.gov/Sessions/26%20Regular/Legislator%20Information/
+  kept_up: Folder modified 2026-09-15; legislator files 2026-08-21.
+  note: 2026-10-14 GET /Sessions/26%20Regular/ 200 directory listing; /Legislator%20Information/ 200 listing; /Downloads 200 HTML.
+  source: https://www.nmlegis.gov/Downloads
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: New Mexico legislator files (nmlegis.gov/Sessions/26 Regular/Legislator Information)
+  kind: official bulk download
+  carries: Legislators.xls and comma-delimited merge files, plus House and Senate mailing-list PDFs.
+  url: https://www.nmlegis.gov/Downloads
+  example: https://www.nmlegis.gov/Sessions/26%20Regular/Legislator%20Information/
+  kept_up: Files dated 2026-08-21.
+  note: 2026-10-14 GET folder listing 200 (Legislators.xls 83 KB).
+  source: https://www.nmlegis.gov/Downloads
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: New Mexico Administrative Code, one PDF per Part (State Records Center and Archives)
+  kind: official bulk download
+  carries: Deterministic file names title{TT}/{TT}.{CCC}.{PPPP}.pdf; the annual cumulative index PDFs list every Part, so no page crawl is needed.
+  url: https://www.srca.nm.gov/nmac-home/
+  example: https://www.srca.nm.gov/parts/title17/17.009.0572.pdf
+  kept_up: Example PDF Last-Modified 2025-04-21.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, Last-Modified Mon, 21 Apr 2025 19:42:23 GMT)
+  source: https://www.srca.nm.gov/nmac-home/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: New Mexico Register (State Records Center and Archives)
+  carries: Each issue has a web page of notices of rulemaking, with HTML and PDF copies; the Spanish duplicates are skipped. The site's WordPress feed has one item and its REST API answers.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.srca.nm.gov: robots.txt allows this path.'
+  url: https://www.srca.nm.gov/nmac-home/new-mexico-register/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.srca.nm.gov/nmac-home/new-mexico-register/ returned 200 (224206 bytes).
+  source: https://www.srca.nm.gov/nmac-home/new-mexico-register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: New Mexico Statutes Annotated on NMOneSource (Compilation Commission)
+  kind: none found (official web pages only)
+  carries: Searchable NMOS database run by the Compilation Commission; no bulk file found.
+  terms: robots.txt blocks only a few item paths for general crawlers.
+  url: https://nmonesource.com/
+  example: https://nmonesource.com/
+  kept_up: Redirected to /nmos/en/nav.do and answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, redirected to https://nmonesource.com/nmos/en/nav.do)
+  source: https://nmonesource.com/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: New Mexico PRC website (WordPress REST media list) and PRCe360
+  kind: undocumented JSON on an official site
+  carries: The WordPress REST API lists every file uploaded to the site with a date (the reader finds open meeting agendas and case notices this way). The news feed (prc.nm.gov/feed/, 10 items) carries press releases. The e-docket PRCe360 answers 403 without a login.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.prc.nm.gov: robots.txt allows this path.'
+  url: https://www.prc.nm.gov/nmprc-open-meeting-agenda/
+  example: https://www.prc.nm.gov/wp-json/wp/v2/media?per_page=1&_fields=id
+  kept_up: Media list returned a file uploaded 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.prc.nm.gov/nmprc-open-meeting-agenda/ returned 200 (223186 bytes). GET of the media list returned 200 JSON.
+  source: https://www.prc.nm.gov/nmprc-open-meeting-agenda/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

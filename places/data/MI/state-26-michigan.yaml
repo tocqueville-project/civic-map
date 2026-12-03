@@ -1,0 +1,916 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-mi
+name: Michigan
+kind: state
+state: MI
+census:
+  geoid: '26'
+law:
+- what: statutes
+  name: Michigan Compiled Laws
+  publisher: Michigan Legislature
+  url: https://www.legislature.mi.gov/Laws/MCL
+  contents: https://www.legislature.mi.gov/Laws/MCLSearch
+  unit: section (chapter index pages also exist)
+  link_pattern: 'Chapter index: https://LEGISLATURE.MI.GOV/Laws/Index?ObjectName=mcl-chap{CHAPTER} (CHAPTER = chapter number, e.g., 791). Act/section page: https://www.legislature.mi.gov/Laws/MCL?objectName={OBJECTNAME} (e.g., MCL-ACT-3-OF-1895; constitution docs e.g., mcl-Constitution-I)'
+  example: https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-ACT-3-OF-1895
+  pages: ~800 chapters (chapter 791 verified on official site)
+  format: HTML
+  current_through: PA 38 of 2025 ('Michigan Compiled Laws Complete Through PA 38 of 2025')
+  bulk:
+    url: https://legislature.mi.gov/documents/mcl/archive/xml/2024-01-01/mcl-xml-2024-01-01.zip
+    status: found
+    format: ZIP of XML, 2024-01-01 (latest snapshot in archive; 32,583,977 bytes)
+  terms:
+    text: 'https://www.michigan.gov/som/footer/policies — quote: ''You specifically agree not to access, or attempt to access, or allow any employee, agent, or contractor to access or attempt to access any of the website through any automated means (including, but not limited to, use of scripts, web crawlers or screen scrapers)''; also ''You agree not to use for commercial purposes, or resell, or allow your employees, agents, or contractors to use for commercial purposes or resell any of the data derived from this website unless you have been specifically allowed to do so in a separate, written agreement with the State of Michigan.'' Applies to Michigan.gov / State of Michigan sites (covers ARS/LARA). No separate terms page found on legislature.mi.gov (MCL archive host).'
+    url: https://www.michigan.gov/som/footer/policies
+  crawl_delay: none (no Crawl-delay; robots.txt only disallows GPTBot and ClaudeBot from /)
+  blocks: none found (the given /Laws/MCL address itself would not fetch via text tool, but all linked code pages do)
+  note: The given address https://www.legislature.mi.gov/Laws/MCL failed to fetch (fetch error, not retried per instructions); the official MCL search page https://www.legislature.mi.gov/Laws/MCLSearch serves as the TOC instead. The listed bulk zip is dated 2024-01-01 and returns 403 access denied — stale, so bulk_verified=false.
+  source: https://www.legislature.mi.gov/Laws/MCL
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mi/mcl
+    sections: 40853
+    current_to: Legislature's MCL chapter files as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Michigan Administrative Code
+  publisher: Michigan Office of Administrative Hearings and Rules
+  url: https://ars.apps.lara.state.mi.us/
+  contents: https://ars.apps.lara.state.mi.us/AdminCode/AdminCode
+  unit: rule set (one PDF/HTML per rule set)
+  link_pattern: https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName={FILE} — FILE = rule-set filename from the Department/Bureau listing pages https://ars.apps.lara.state.mi.us/AdminCode/DeptBureauAdminCode?Department={DEPT}&Bureau={BUREAU} (e.g., Department=Licensing and Regulatory Affairs)
+  example: https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R
+  pages: hundreds of rule sets (not enumerated on site)
+  format: PDF/HTML (Word for drafts)
+  current_through: not stated as one date (per-rule-set filing/effective dates; filings effective into 2026)
+  bulk:
+    status: none found
+  terms:
+    text: 'https://www.michigan.gov/som/footer/policies — quote: ''You specifically agree not to access, or attempt to access, or allow any employee, agent, or contractor to access or attempt to access any of the website through any automated means (including, but not limited to, use of scripts, web crawlers or screen scrapers)''; also ''You agree not to use for commercial purposes, or resell, or allow your employees, agents, or contractors to use for commercial purposes or resell any of the data derived from this website unless you have been specifically allowed to do so in a separate, written agreement with the State of Michigan.'' Applies to Michigan.gov / State of Michigan sites (covers ARS/LARA). No separate terms page found on legislature.mi.gov (MCL archive host).'
+    url: https://www.michigan.gov/som/footer/policies
+  crawl_delay: none (robots.txt 404s — no file)
+  blocks: browse search is JavaScript-driven; direct file URLs fetch fine
+  note: ARS = LARA (Michigan Department of Licensing and Regulatory Affairs) Administrative Rules Service.
+  source: https://ars.apps.lara.state.mi.us/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mi/mac
+    sections: 22929
+    current_to: Administrative Rules System's current rule sets as read 19 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Michigan
+  url: https://www.legislature.mi.gov/Publications/MIConstitution.pdf
+  source: https://www.legislature.mi.gov/Publications/MIConstitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-mi/const
+    sections: 273
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Michigan Register (LARA, a PDF twice a month)
+  url: https://www.michigan.gov/lara/bureau-list/moahr/admin-rules/publications/michigan-register
+  source: https://www.michigan.gov/lara/bureau-list/moahr/admin-rules/publications/michigan-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://house.mi.gov/
+  schedule: https://house.mi.gov/committees
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://house.mi.gov/VideoArchive
+    example: https://www.youtube.com/watch?v=dq4q5aU8D-g
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://house.mi.gov/VideoArchive
+    example: https://www.youtube.com/watch?v=pUvHqibK15Y
+    status: found
+  organized: one recording per hearing
+  find_one: On house.mi.gov/VideoArchive pick the committee (or Session) and date; each entry links to that hearing's YouTube video. Videos live on the official channel @MichiganHouseofRepresentatives — e.g. youtube.com/watch?v=dq4q5aU8D-g (Select Committee on the State Board of Canvassers and the Bureau of Elections, 10/14/2026) and youtube.com/watch?v=pUvHqibK15Y (House Session, 10/14/2026).
+  youtube: https://www.youtube.com/@MichiganHouseofRepresentatives
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCVum0HokJ_mBA7Wdl4bggIg
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2026-01-14'
+  live: https://www.youtube.com/@MichiganHouseofRepresentatives
+  access: open
+  note: 'IMPOSTOR EXCLUDED: youtube.com/watch?v=qojYnb2IlZA (''10.13.26 Full Legislature Meeting'') is the Monroe County NY Legislature (oEmbed author ''Monroe County Legislature'', @monroecountygovny), not Michigan. The official channel (''Michigan House of Representatives'', @MichiganHouseofRepresentatives, ID UCVum0HokJ_mBA7Wdl4bggIg) was verified via oEmbed and RSS. VideoArchive lists 2026 videos only (oldest Session date 2026-01-14); older archives may exist on the channel. M and R titles/date verified via oEmbed.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HAGRI
+    schedule: https://www.house.mi.gov/Committee/HAGRI
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=HAGRI-061126.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Agriculture'' section - 7 videos, latest Thursday 2026-06-11. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Agriculture (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: committee page https://www.house.mi.gov/Committee/HAGRI confirms ''Agriculture'' (Chair Jerry Neyer, 2025-2026); Previous Meeting Details latest 2026-06-11 matches the archive; Default Meeting Thursday 10:30 AM, Room 308 House Office Building. Chamber archive = official YouTube channel @MichiganHouseofRepresentatives (channel ID UCVum0HokJ_mBA7Wdl4bggIg); VideoArchive entry hrefs are not text-extractable, hence browser needed for the single-video URL. Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Agriculture" with 7 recordings; the newest is Thursday, June 11, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/HAGRI-061126.mp4.'
+    source: https://www.house.mi.gov/Committee/HAGRI
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HENER
+    schedule: https://www.house.mi.gov/Committee/HENER
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=HENER-092226.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Energy'' section - 3 videos, latest Tuesday 2026-09-22. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Energy (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: committee page https://www.house.mi.gov/Committee/HENER confirms ''Energy'' (Chair Pauline Wendzel, 2025-2026); Default Meeting Tuesday 9:00 AM, Room 519 House Office Building. NOTE: the committee page''s Previous Meeting Details lists 2026-04-28 as latest, but the official VideoArchive lists an Energy video for 2026-09-22 - using the archive date for the browser target. Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Energy" with 3 recordings; the newest is Tuesday, September 22, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/HENER-092226.mp4.'
+    source: https://www.house.mi.gov/Committee/HENER
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Tourism
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HNATU
+    schedule: https://www.house.mi.gov/Committee/HNATU
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=HNATU-092326.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Natural Resources and Tourism'' section - 14 videos, latest Wednesday 2026-09-23. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Natural Resources and Tourism (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: committee page https://www.house.mi.gov/Committee/HNATU confirms ''Natural Resources and Tourism'' (Chair David Martin, 2025-2026); Default Meeting Wednesday 12:00 PM, Room 519 House Office Building (also confirmed in official meeting minutes PDF on house.mi.gov). NOTE: the committee page''s Previous Meeting Details lists 2026-06-24 as latest, but the official VideoArchive lists videos through 2026-09-23 - using the archive date for the browser target. Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Natural Resources and Tourism" with 14 recordings; the newest is Wednesday, September 23, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/HNATU-092326.mp4.'
+    source: https://www.house.mi.gov/Committee/HNATU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Rules
+    still_meets: renamed (new name in Notes)
+    url: https://council.legislature.mi.gov/JCAR
+    schedule: https://council.legislature.mi.gov/JCAR
+    video:
+      platform: other
+      example: https://cloud.castus.tv/vod/misenate/video/628ce129b31dda0009f6766c?page=HOME
+      captions: could not tell
+      access: could not open
+    note: 'New name: Joint Committee on Administrative Rules (JCAR). No MI House standing committee named ''Administrative Rules'' exists in the 2025-2026 session - https://house.mi.gov/committees lists 18 standing committees (Agriculture through Transportation and Infrastructure), none by this name. The matching body is JCAR, a statutorily created bipartisan joint committee (5 House + 5 Senate members) chaired by Rep. Douglas C. Wozniak; verified at https://council.legislature.mi.gov/JCAR (''Next JCAR Meeting: To Be Announced''; meeting minutes posted for 2025, 2024, 2023, 2022...). J=''other'': CASTUS (via Senate TV) - JCAR recordings live in the Senate CASTUS archive (per MI Chambers row 28). Newest JCAR recording found: 2022-05-24 (Chambers row 28, verified in wave 1) - stopped posting video after 2022-05-24. JCAR page points viewers to ''Recordings of recent past committee meetings'' for streams; a browser re-check could confirm whether any newer JCAR recordings exist. I = JCAR page (shows next-meeting notice and minutes archive).'
+    source: https://council.legislature.mi.gov/JCAR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HAPPR
+    schedule: https://www.house.mi.gov/Committee/HAPPR
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=HAPPR-100526.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Appropriations'' section - 20 videos, latest Monday 2026-10-05. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Appropriations (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: committee page https://www.house.mi.gov/Committee/HAPPR confirms ''Appropriations'' (Chair Ann Bollin, 2025-2026); Default Meeting Wednesday 9:00 AM, Room 352 State Capitol Building (also confirmed in official meeting-minutes PDFs on house.mi.gov, e.g. 2026-03-18 and 2026-02-11). NOTE: the page''s Previous Meeting Details section is empty; using VideoArchive dates (20 videos, latest 2026-10-05). Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Appropriations" with 20 recordings; the newest is Monday, October 5, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/HAPPR-100526.mp4.'
+    source: https://www.house.mi.gov/Committee/HAPPR
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Welfare System
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HOVER
+    schedule: https://www.house.mi.gov/Committee/HOVER
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=CHIL-091726.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Oversight - Child Welfare System'' section - 9 videos, latest Thursday 2026-09-17. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Child Welfare System (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: ''Child Welfare System'' meets as a subcommittee of the House Oversight Committee - listed under Oversight subcommittees on https://house.mi.gov/committees and archived as ''Oversight - Child Welfare System'' in the VideoArchive (9 videos, latest 2026-09-17). H = parent Oversight committee page https://www.house.mi.gov/Committee/HOVER (Chair Jay DeBoyer; no separate subcommittee page found). Usual meeting room not published for the subcommittee (parent Oversight''s next scheduled meeting 2026-09-22 9:00 AM is in Room 352, State Capitol Building, but that is the full committee) - N = none found. Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Oversight - Child Welfare System" with 9 recordings; the newest is Thursday, September 17, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/CHIL-091726.mp4.'
+    source: https://www.house.mi.gov/Committee/HOVER
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Communications and Technology
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/HCOMT
+    schedule: https://house.mi.gov/Committee/HCOMT
+    video:
+      platform: legislature website video player
+      url: https://house.mi.gov/VideoArchive
+      example: https://house.mi.gov/VideoArchivePlayer?video=HCOMT-092226.mp4
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://house.mi.gov/VideoArchive (official House video archive, organized per committee; each entry links to its YouTube video). Find the ''Communications and Technology'' section - 4 videos, latest Tuesday 2026-09-22. Open that date''s entry and capture the single youtube.com/watch?v= URL. Verify the video''s title/channel names Michigan House + Communications and Technology (impostor check) and that it plays. Also check for a committee-owned playlist on https://www.youtube.com/@MichiganHouseofRepresentatives - if one exists, J should become ''YouTube'' and K the playlist URL. VERIFIED VIA TEXT: committee page https://house.mi.gov/Committee/HCOMT confirms ''Communications and Technology'' (Chair Jaime Greene, 2025-2026); Previous Meeting Details latest 2026-09-22 matches the archive; Default Meeting Tuesday 10:30 AM, Room 327 House Office Building. Captions not verifiable via text. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the House video archive lists this committee as "Communications and Technology" with 4 recordings; the newest is Tuesday, September 22, 2026, a plain video file at https://www.house.mi.gov/ArchiveVideoFiles/HCOMT-092226.mp4.'
+    source: https://house.mi.gov/Committee/HCOMT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corporate Subsidies and State Investments
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/CORP
+    schedule: https://house.mi.gov/Committee/CORP
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Qvn2JEPnpIw
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (Oversight subcommittee, 2025-2026 session) and on its committee page (Chair Steve Carra). VideoArchive lists 10 hearings for ''Oversight - Corporate Subsidies and State Investments'', newest 2026-08-26. Video ''Oversight - Corporate Subsidies and State Investments - 8/26/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Wednesdays 10:30 AM, Room 326, House Office Building per subcommittee organizational record (Feb 2025, summarized by citizenportal.ai from House minutes). No own playlist — videos sit on the chamber''s channel. Impostor check: title names committee + official channel names state.'
+    source: https://house.mi.gov/Committee/CORP
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Competitiveness
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/committee/HECON
+    schedule: https://www.house.mi.gov/committee/HECON
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RUrMlytRKa8
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Mike Hoadley). VideoArchive lists 11 hearings, newest 2026-07-02. Video ''Economic Competitiveness - 7/2/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Thursdays 10:30 AM, Room 521 per House meeting minutes (e.g. 2026-01-22). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state. Excluded lookalikes: House Session videos and a Michigan House Democrats caucus video from search results.'
+    source: https://www.house.mi.gov/committee/HECON
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Workforce
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=WPXoHeDa6lk
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Nancy DeBoer). Individual committee page URL not indexed by search and house.mi.gov blocks non-browser fetches, so H/I = could not open. VideoArchive lists 16 hearings, newest 2026-09-23. Video ''Education and Workforce - 9/23/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Wednesdays, Room 327 per House meeting minutes (e.g. 2026-08-26, 2026-03-26). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state. Excluded a federal (U.S. House) Education and Workforce hearing video from search results.'
+    source: https://www.youtube.com/watch?v=WPXoHeDa6lk
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Election Integrity
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HELEC
+    schedule: https://www.house.mi.gov/Committee/HELEC
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=oPS9DiukGIE
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Rachelle Smit) and on its committee page. VideoArchive lists 9 hearings, newest 2026-09-22. Video ''Election Integrity - 9/22/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Tuesdays 9:00 AM, Room 307 per organizational record (Feb 2025) and meeting minutes (e.g. 2025-10-28). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state.'
+    source: https://www.house.mi.gov/Committee/HELEC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Families and Veterans
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=zuuVnu0JVMw
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Kathy Schmaltz). Individual committee page URL not indexed by search and house.mi.gov blocks non-browser fetches, so H/I = could not open. VideoArchive lists 12 hearings, newest 2026-09-22. Video ''Families and Veterans - 9/22/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Tuesdays at noon, Room 307 per organizational record (Feb 2025, citizenportal.ai summary of House minutes). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state.'
+    source: https://www.youtube.com/watch?v=zuuVnu0JVMw
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=nbniLx4RUWU
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Mark Tisdel). Individual committee page URL not indexed by search and house.mi.gov blocks non-browser fetches, so H/I = could not open. VideoArchive lists 9 hearings, newest 2026-08-25. Video ''Finance - 8/25/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Tuesdays 10:30 AM, Room 521 per House meeting minutes (e.g. 2025-12-09). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state.'
+    source: https://www.youtube.com/watch?v=nbniLx4RUWU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RRENhGUBcGA
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Brian BeGole). Individual committee page URL not indexed by search (only an old 2023-2024 archive page surfaced) and house.mi.gov blocks non-browser fetches, so H/I = could not open. VideoArchive lists 17 hearings, newest 2026-09-24. Video ''Government Operations - 9/24/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel confirmed via the channel''s own YouTube RSS feed and oEmbed (title + author match). Room: Thursdays 9:00 AM, Room 307 per House meeting minutes (e.g. 2025-12-11). No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state.'
+    source: https://www.youtube.com/watch?v=RRENhGUBcGA
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Policy
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HHEAL
+    schedule: https://www.house.mi.gov/Committee/HHEAL
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=kGX_Peei-ko
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (standing committee, 2025-2026 session; Chair Curtis VanderWall) and on its committee page. VideoArchive lists 18 hearings, newest 2026-09-23. Video ''Health Policy - 9/23/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel verified via YouTube oEmbed (title + author match). Room: Wednesdays 9:00 AM, Room 519 per committee page and meeting minutes. No own playlist — same as chamber archive. Impostor check: title names committee; official channel names state.'
+    source: https://www.house.mi.gov/Committee/HHEAL
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland Security and Foreign Influence
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=d_OCIBHdHBE
+      captions: could not tell
+      access: open
+    note: 'Name verified on house.mi.gov/committees (Oversight subcommittee, 2025-2026 session; Chair William Bruck) and in House meeting minutes (2026-08-26). Individual committee page URL not indexed by search and house.mi.gov blocks non-browser fetches, so H/I = could not open. VideoArchive lists 7 hearings, newest 2026-09-23. Video ''Oversight Subcommittee on Homeland Security and Foreign Influence - 9/23/2026'' on the OFFICIAL @MichiganHouseofRepresentatives channel confirmed via the channel''s own YouTube RSS feed and oEmbed. Room: Noon, Room 308 per meeting minutes (2026-08-26). No own playlist — same as chamber archive. Impostor check: title names subcommittee; official channel names state.'
+    source: https://www.youtube.com/watch?v=d_OCIBHdHBE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://house.mi.gov/committees
+    schedule: https://house.mi.gov/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=zEoF3uexrcg
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://house.mi.gov/committees — open the Insurance committee''s page from this official index and record its exact house.mi.gov/Committee/ URL for cols H/I (individual page code not locatable via text methods). Video: house.mi.gov/VideoArchive lists ''Insurance | 8 Videos'', newest Wednesday, September 23, 2026; YouTube video zEoF3uexrcg titled ''Insurance - 9/23/2026'', oEmbed author ''Michigan House of Representatives'' (official channel @MichiganHouseofRepresentatives, UCVum0HokJ_mBA7Wdl4bggIg). Title names the committee; Michigan established via official channel author + chamber archive listing (titles on this official channel never repeat ''Michigan''). Room per official House Insurance Committee minutes (Feb 2026): Wednesdays at noon, Room 521, House Office Building.'
+    source: https://house.mi.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HJUDI
+    schedule: https://www.house.mi.gov/Committee/HJUDI
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=i94xTUJ9uT4
+      captions: could not tell
+      access: open
+    note: 'Committee active in 2025-2026 session (official page ''Michigan House - Judiciary''). house.mi.gov/VideoArchive lists ''Judiciary | 15 Videos'', newest Wednesday, September 23, 2026; YouTube video i94xTUJ9uT4 titled ''Judiciary - 9/23/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). No own playlist found — videos sit in chamber VideoArchive + channel. Room per official House Judiciary minutes (Oct 2025): Wednesdays 10:30 AM, Room 521, House Office Building.'
+    source: https://www.house.mi.gov/Committee/HJUDI
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Revision Commission
+    still_meets: 'yes'
+    url: https://council.legislature.mi.gov/Content/Files/mlrc/1.2021-2022%20MLRC%20Annual%20Report.FINAL.pdf
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Law Revision Commission is NOT a House committee — it is a Legislative Council agency (per Michigan Manual, legislature.mi.gov) that examines statutes/case law and issues annual reports. H = its 52nd Annual Report (2021-2022) on the official Legislative Council site; a dedicated commission page URL was not locatable via text methods. No public hearing schedule and no video archive found on legislature.mi.gov / council.legislature.mi.gov / house.mi.gov — the commission publishes reports, not recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://council.legislature.mi.gov/Content/Files/mlrc/1.2021-2022%20MLRC%20Annual%20Report.FINAL.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/HOVER
+    schedule: https://house.mi.gov/Committee/HOVER
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=izsTs1yUTJM
+      captions: could not tell
+      access: open
+    note: 'Committee active in 2025-2026 session (official page ''Michigan House - Oversight'', chair Rep. Jay DeBoyer). house.mi.gov/VideoArchive lists ''Oversight | 12 Videos'', newest Tuesday, August 25, 2026; YouTube video izsTs1yUTJM titled ''Oversight - 8/25/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Room per committee page Scheduled Meetings: Tuesdays 9:00 AM, Room 352, State Capitol Building.'
+    source: https://house.mi.gov/Committee/HOVER
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Protecting Michigan Employees and Small Businesses
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/HSELE
+    schedule: https://house.mi.gov/Committee/HSELE
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=xkDTmOkl8J8
+      captions: could not tell
+      access: open
+    note: 'Select Committee on Protecting Michigan Employees and Small Businesses still listed on house.mi.gov for the 2025-2026 session (chair Rep. Bill Schuette); committee page ''Previous Meeting Details'' shows only Jan 14 & 16, 2025 meetings; default meeting ''Call of the Chair'' (no regular room). Not given a section in the VideoArchive, but its hearings are on the official channel: video xkDTmOkl8J8 titled ''Select Committee on Protecting Michigan Employees and Small Businesses - 1/16/2025'', oEmbed author ''Michigan House of Representatives''. Newest recording 2025-01-16 (within the >=2025-01-01 window, no stale flag).'
+    source: https://house.mi.gov/Committee/HSELE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health and Food Security
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/PUBF
+    schedule: https://house.mi.gov/Committee/PUBF
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RMLQV8mZBJc
+      captions: could not tell
+      access: open
+    note: 'Oversight subcommittee, official page ''Michigan House - Public Health and Food Security''. house.mi.gov/VideoArchive lists ''Oversight - Public Health and Food Security | 7 Videos'', newest Tuesday, June 9, 2026; YouTube video RMLQV8mZBJc titled ''Oversight: Subcommittee on Public Health and Food Security - 6/9/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Committee page also lists a ''June 24, 2026 - Proposed'' meeting not yet in the VideoArchive. Room per committee page: Tuesdays 12:00 PM, Room 326, House Office Building.'
+    source: https://house.mi.gov/Committee/PUBF
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Reform
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/HREGU
+    schedule: https://house.mi.gov/Committee/HREGU
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=pKu-NlLR_UA
+      captions: could not tell
+      access: open
+    note: 'Standing committee, official page ''Michigan House - Regulatory Reform'' (chair Rep. Joseph Aragona). house.mi.gov/VideoArchive lists ''Regulatory Reform | 13 Videos'', newest Thursday, June 25, 2026; YouTube video pKu-NlLR_UA titled ''Regulatory Reform - 6/25/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Room per committee page: Thursdays 9:00 AM, Room 519, House Office Building.'
+    source: https://house.mi.gov/Committee/HREGU
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.house.mi.gov/Committee/HRULE
+    schedule: https://www.house.mi.gov/Committee/HRULE
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ul_h7V6GZ10
+      captions: could not tell
+      access: open
+    note: 'Standing committee, official page ''Michigan House - Rules'' (chair Rep. Bill Schuette). house.mi.gov/VideoArchive lists ''Rules | 16 Videos'', newest Thursday, July 2, 2026 — but that 7/2 video''s direct URL was not recoverable via text methods (YouTube search did not surface it); best-effort L = verified playable ''Rules - 6/25/2026'' (video ul_h7V6GZ10, oEmbed author ''Michigan House of Representatives''). Live-browser pass could click through the VideoArchive''s 7/2/2026 link to capture the exact newest URL. Room per committee page: Thursdays 10:30 AM, Room 428, State Capitol Building.'
+    source: https://www.house.mi.gov/Committee/HRULE
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Public Assistance Programs
+    still_meets: 'yes'
+    url: https://house.mi.gov/Committee/STAT
+    schedule: https://house.mi.gov/Committee/STAT
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=H_Ubkx5Id_Q
+      captions: could not tell
+      access: open
+    note: 'Oversight subcommittee, official page ''Michigan House - State and Local Public Assistance Programs'' (chair Rep. Jason Woolford). house.mi.gov/VideoArchive lists ''Oversight - State and Local Public Assistance Programs | 5 Videos'', newest Thursday, September 24, 2026; YouTube video H_Ubkx5Id_Q titled ''Oversight: Subcommittee on State and Local Public Assistance Programs - 9/24/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Room per committee page: Thursdays 9:00 AM, Room 326, House Office Building.'
+    source: https://house.mi.gov/Committee/STAT
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Infrastructure
+    still_meets: 'yes'
+    url: https://house.mi.gov/committees
+    schedule: https://house.mi.gov/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=WVINYdKaW1Q
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://house.mi.gov/committees — open the Transportation and Infrastructure committee''s page from this official index and record its exact house.mi.gov/Committee/ URL for cols H/I (individual page code not locatable via text methods). Video: house.mi.gov/VideoArchive lists ''Transportation and Infrastructure | 11 Videos'', newest Tuesday, September 22, 2026; YouTube video WVINYdKaW1Q titled ''Transportation and Infrastructure - 9/22/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Room per official committee minutes (Jan 2026): Tuesdays at noon, Room 519, House Office Building.'
+    source: https://house.mi.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Weaponization of State Government
+    still_meets: 'yes'
+    url: https://house.mi.gov/committees
+    schedule: https://house.mi.gov/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Vh91bpfkl5o
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: https://house.mi.gov/committees — open the Oversight Subcommittee on Weaponization of State Government''s page from this official index and record its exact house.mi.gov/Committee/ URL for cols H/I (individual page code not locatable via text methods). Video: house.mi.gov/VideoArchive lists ''Oversight - Weaponization of State Government | 2 Videos'', newest Wednesday, March 4, 2026; YouTube video Vh91bpfkl5o titled ''Oversight: Subcommittee on Weaponization of State Government - 3/4/2026'', oEmbed author ''Michigan House of Representatives'' (official channel). Newest recording 2026-03-04 is within the >=2025-01-01 window (no stale flag).'
+    source: https://house.mi.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Agency Governing
+    url: https://www.house.mi.gov/Committee/HHFAC
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mi/committees/lower-Fiscal-Agency-Governing-b12f7c27-0ed4-42ad-8f64-e43726655303.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rules and Procedures of the State Board of Canvassers and the Bureau of Elections Select
+    url: https://www.house.mi.gov/Committee/HSELT
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mi/committees/lower-Rules-and-Procedures-of-the-State-Board-of-Canvassers-and-the-Bureau-of-Elections-Select-b1a7b4c0-84b2-40dd-98a7-345ab3756685.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://house.mi.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legislature.mi.gov/
+  schedule: https://senate.michigan.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: other
+    url: https://tv.senate.michigan.gov/
+    example: https://cloud.castus.tv/vod/misenate/video/628ce129b31dda0009f6766c?page=HOME
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'MI''s standing joint committee is JCAR (5 senators + 5 representatives; may meet during session and interim, MCL 24.235). JCAR recordings are reportedly on the Senate committee website (Senate TV/CASTUS) but the archive would not load via text — NEEDS_BROWSER to establish the per-hearing URL pattern. Verified joint-body fallback: MI State Capitol Commission meetings are posted at capitol.michigan.gov/about/capitol-commission and meeting videos go on the House''s official YouTube channel, e.g. youtube.com/watch?v=lNgDuN096PU (10/5/2026).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-04-17'
+  live: https://tv.senate.michigan.gov/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: JCAR archive is inside the Michigan Senate CASTUS collection; most recent JCAR hearing is 2022-05-24 (verified by on-screen graphics). No JCAR recordings newer than 2022-05-24 in the archive - stopped posting video after 2022-05-24. Other JCAR videos seen: 22-03-22, 22-02-23, 20-12-01, 20-07-22, 20-06-10. find the JCAR video archive (likely Senate TV/CASTUS via tv.senate.michigan.gov); record one recent JCAR hearing video URL + date. MI''s standing joint committee is the Joint Committee on Administrative Rules (5 senators + 5 representatives; may meet during session and interim, MCL 24.235). Levin Center notes recordings and livestream on the Senate committee website, but the archive would not load via text. Verified joint-body fallback: the MI State Capitol Commission (joint legislative body) 10/5/2026 meeting video on the official House YouTube channel: https://www.youtube.com/watch?v=lNgDuN096PU.'
+  committees:
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: http://council.legislature.mi.gov/CouncilAdministrator/Index
+    schedule: http://council.legislature.mi.gov/CouncilAdministrator/Index
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Checked 2026-10-17: the Legislative Council is an active joint body (bipartisan, bicameral, created by MI Constitution Art IV Sec 15); its official site shows current Senate/House membership and ''Next Legislative Council Meeting: To Be Announced'' plus a meeting-notification signup. Its Documents section posts only ''Minutes of Legislative Council Meetings'' by year (2014-2025) - no video or recordings page found. No legislature-linked video archive for this body found; CASTUS archive (Senate TV) is chamber/committee-level and could not be browsed via text methods, but the council''s own official site offers no recordings, so recorded honestly as none found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: http://council.legislature.mi.gov/CouncilAdministrator/Index
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Uniform State Laws Commission
+    still_meets: 'yes'
+    url: http://council.legislature.mi.gov/CouncilAdministrator/Index
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Checked 2026-10-17: the Michigan Commission on Uniform State Laws (MCUSL) exists (created by MCL 4.1301, listed as a Legislative Council agency on the council''s official site) - it is Michigan''s delegation to the national Uniform Law Commission, which meets at the ULC annual meeting. No separate MCUSL page on legislature sites: the council site''s MCUSL link (council.legislature.mi.gov/CouncilAdministrator/mcusl) returns 404 and site search found no MCUSL meeting/schedule/recordings page. No Michigan-legislature-posted recordings found. Recorded honestly as none found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: http://council.legislature.mi.gov/CouncilAdministrator/Index
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legislature.mi.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://senate.michigan.gov/
+  schedule: https://senate.michigan.gov/
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: other
+    url: https://tv.senate.michigan.gov/
+    example: https://cloud.castus.tv/vod/misenate/video/6acfb6b87dfb1779f6fd654f?page=ALL
+    status: found
+  floor_video:
+    platform: other
+    url: https://tv.senate.michigan.gov/
+    example: https://cloud.castus.tv/vod/misenate/video/6acfa5e6c4e1eb3853d10faf?page=HOME
+    status: found
+  organized: one recording per hearing
+  find_one: 'Senate TV (tv.senate.michigan.gov) links the CASTUS archive at cloud.castus.tv/vod/misenate; committee meeting schedules are on senate.michigan.gov committee pages. NEEDS_BROWSER: archive pages would not load via text, so the per-hearing URL pattern could not be established.'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-04-17'
+  live: https://tv.senate.michigan.gov/
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: Senate committee hearing is Finance, Insurance, and Consumer Protection 2026-10-14 and floor session is Senate Session 2026-10-14, both verified by on-screen Senate TV graphics in the CASTUS archive. No download option in the player. Archive holds ~2,710 videos; oldest seen is Senate Session 19-04-17 (exact oldest day unverified). verify the Senate TV archive loads at https://cloud.castus.tv/vod/misenate (linked from the tv.senate.michigan.gov Senate TV image); find one recent Senate committee hearing video URL + committee + date and one recent Senate floor session video URL + date; confirm download availability and archive depth. Both castus URLs 404''d via text fetcher (do not re-fetch via text). K/P host is CASTUS per the Senate TV link. No official Senate YouTube channel found (only caucus/party channels). J=yes: session agendas list bill numbers (2026-10-14 ''2026 Senate Agenda No 73'' PDF verified); committee hearing notices not directly viewable via text. tv.senate.michigan.gov itself opens; the video platform is unverified.'
+  committees:
+  - name: Energy and Environment
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/energy-and-environment/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a3435ffcfbc7700021e4527
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://tv.senate.michigan.gov/ -> ''watch Senate Sessions'' / ''Committee Video Files'' (CASTUS archive https://cloud.castus.tv/vod/misenate/). Browse/filter to the ''Energy and Environment'' committee''s recordings; capture the newest single video URL (format https://cloud.castus.tv/vod/misenate/video/<id>?page=ALL) + its date. Verify the video page names Michigan Senate + Energy and Environment and that it plays; note captions and meeting room if shown. VERIFIED VIA TEXT: 2025-2026 standing committee ''Energy and Environment'' (Chair Sean McCann, meets Thursdays 1:30 PM) on the official Senate TV committees list and committee page. J=''other'': CASTUS (via Senate TV), per the MI Senate chamber finding. The CASTUS archive and its video pages do not render via text fetch (HTTP 404 to the text fetcher; reachable in a real browser per wave-1 chamber work), so no video URL/date could be verified - hence browser needed. I = all-committees list page (shows each committee''s meeting day/time); per-committee schedules live on the committee pages. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Energy and Environment 26-06-18".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/energy-and-environment/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/local-government/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a31912459171700024116e0
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://tv.senate.michigan.gov/ -> ''watch Senate Sessions'' / ''Committee Video Files'' (CASTUS archive https://cloud.castus.tv/vod/misenate/). Browse/filter to the ''Local Government'' committee''s recordings; capture the newest single video URL (format https://cloud.castus.tv/vod/misenate/video/<id>?page=ALL) + its date. Verify the video page names Michigan Senate + Local Government and that it plays; note captions and meeting room if shown. VERIFIED VIA TEXT: 2025-2026 standing committee ''Local Government'' (Chair Veronica Klinefelt, meets Tuesdays 1:30 PM) on the official Senate TV committees list and committee page. J=''other'': CASTUS (via Senate TV), per the MI Senate chamber finding. The CASTUS archive and its video pages do not render via text fetch (HTTP 404 to the text fetcher; reachable in a real browser per wave-1 chamber work), so no video URL/date could be verified - hence browser needed. I = all-committees list page (shows each committee''s meeting day/time); per-committee schedules live on the committee pages. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Local Government 26-06-16".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/local-government/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Agriculture
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/natural-resources-and-agriculture/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a1f08bb8f574500021ae19d
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://tv.senate.michigan.gov/ -> ''watch Senate Sessions'' / ''Committee Video Files'' (CASTUS archive https://cloud.castus.tv/vod/misenate/). Browse/filter to the ''Natural Resources and Agriculture'' committee''s recordings; capture the newest single video URL (format https://cloud.castus.tv/vod/misenate/video/<id>?page=ALL) + its date. Verify the video page names Michigan Senate + Natural Resources and Agriculture and that it plays; note captions and meeting room if shown. VERIFIED VIA TEXT: 2025-2026 standing committee ''Natural Resources and Agriculture'' (Chair Shink, meets Tuesdays 3:00 PM) on the official Senate TV committees list and committee page. J=''other'': CASTUS (via Senate TV), per the MI Senate chamber finding. The CASTUS archive and its video pages do not render via text fetch (HTTP 404 to the text fetcher; reachable in a real browser per wave-1 chamber work), so no video URL/date could be verified - hence browser needed. I = all-committees list page (shows each committee''s meeting day/time); per-committee schedules live on the committee pages. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Natural Resources and Agriculture 26-06-02".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/natural-resources-and-agriculture/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/appropriations/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/appropriations/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a4518e4103ae600027093c8
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Appropriations committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the Appropriations committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing (tv.senate.michigan.gov/information/committees/all-committees/2025-2026) shows ''Appropriations MEETINGS: Wednesdays, 2:00 PM | CHAIR: Anthony''; committee page is the official schedule/agendas page. Room from Senate Fiscal Agency appropriation status doc (sfa.senate.michigan.gov, July 24 2026): ''Boji-Senate Hearing Room, Ground Floor''. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Appropriations 26-07-01".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/appropriations/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Rights, Judiciary and Public Safety
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/civil-rights-judiciary-and-public-safety/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/civil-rights-judiciary-and-public-safety/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6acf8aaef2264f46668e9bcc
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Civil Rights, Judiciary, and Public Safety committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Civil Rights, Judiciary, and Public Safety MEETINGS: Thursdays, 12:00 PM | CHAIR: Chang''; site uses a serial comma vs the blue column''s ''Civil Rights, Judiciary and Public Safety'' - same committee, no rename. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Civil Right, Judiciary, and Public Safety 26-10-14".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/civil-rights-judiciary-and-public-safety/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic and Community Development
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/economic-and-community-development/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/economic-and-community-development/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a32c5fbc861dd00028676c6
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Economic and Community Development committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Economic and Community Development MEETINGS: Thursdays, 12:00 PM | CHAIR: McMorrow''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Economic and Community Development 26-06-17".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/economic-and-community-development/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://senate.michigan.gov/information/committees/all-committees/2025-2026/education/
+    schedule: https://senate.michigan.gov/information/committees/all-committees/2025-2026/education/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a1f17b41c4436000294aaf0
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Education committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the Education committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Education MEETINGS: Tuesdays, 1:30 PM | CHAIR: Polehanki''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Education 26-06-02".'
+    source: https://senate.michigan.gov/information/committees/all-committees/2025-2026/education/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections and Ethics
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/elections-and-ethics/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/elections-and-ethics/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6abeb1d8e978bfe1901ac9e0
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Elections and Ethics committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the Elections and Ethics committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Elections and Ethics MEETINGS: Wednesdays, 3:00 PM | CHAIR: Moss''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Elections and Ethics 26-10-01".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/elections-and-ethics/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance, Insurance and Consumer Protection
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/finance-insurance-and-consumer-protection/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/finance-insurance-and-consumer-protection/
+    video:
+      platform: other
+      example: https://cloud.castus.tv/vod/misenate/video/6acfb6b87dfb1779f6fd654f?page=ALL
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: re-verify that https://cloud.castus.tv/vod/misenate/video/6acfb6b87dfb1779f6fd654f?page=ALL still plays, that the player-page title names Michigan and the Finance, Insurance, and Consumer Protection committee (impostor check), confirm the posted meeting date, and note captions/transcript availability and room/channel. This URL was captured by the wave-1 browser pass for the MI Senate chamber row (row 27) as this committee''s hearing video dated 2026-10-14. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Finance, Insurance, and Consumer Protection MEETINGS: Wednesdays, 12:30 PM | CHAIR: Cavanagh''; site uses a serial comma vs the blue column''s ''Finance, Insurance and Consumer Protection'' - same committee, no rename. Committee page is the official schedule/agendas page.'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/finance-insurance-and-consumer-protection/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal Agency Governing Board
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/senate-fiscal-agency-governing-board/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/senate-fiscal-agency-governing-board/
+    video:
+      platform: other
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video) and check whether ANY recording of the Senate Fiscal Agency Governing Board exists; if one does, capture the single video URL, the title (must name Michigan and the board - impostor check), the posted date, captions/transcript availability, and room/channel. This is a statutory committee (not a standing committee) and the official all-committees listing shows no regular meeting cadence for it, so video may not exist at all. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. Official site name is ''Senate Fiscal Agency Governing Board'' vs the blue column''s ''Fiscal Agency Governing Board'' - same body, no rename. Committee page is the official schedule/agendas page. Checked 2026-11-12 by Tocqueville Project hearing tools: Senate TV''s Castus archive, read in a browser, has no playlist or recording for this board.'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/senate-fiscal-agency-governing-board/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Operations
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/government-operations/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/government-operations/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6463b0ecbcec1e0008f65aeb
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Government Operations committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Government Operations MEETINGS: Tuesdays, 12:30 PM | CHAIR: Brinks''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Government Operations 23-05-16".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/government-operations/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Policy
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/health-policy/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/health-policy/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a32d95afb8b3700026229a7
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Health Policy committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the Health Policy committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Health Policy MEETINGS: Wednesdays, 12:30 PM | CHAIR: Hertel''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Health Policy 26-06-17".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/health-policy/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Human Services
+    still_meets: 'yes'
+    url: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/housing-and-human-services/
+    schedule: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/housing-and-human-services/
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6ab2bf7c50a226000258e789
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open the official Senate TV CASTUS archive https://cloud.castus.tv/vod/misenate?page=HOME (text fetch returns 404 - the player is JS-only, so text methods cannot reach any video), find the Housing and Human Services committee listing, open its newest hearing video and capture: (1) the single video URL (cloud.castus.tv/vod/misenate/video/<id>), (2) the player-page title must name Michigan and the committee (impostor check), (3) the posted meeting date, (4) captions/transcript availability, (5) room/channel shown. Host = CASTUS (via Senate TV) per the chamber finding; no legislature-linked Senate YouTube channel exists. No per-committee CASTUS playlist page could be confirmed via text fetch, so K = none found. Verified: official all-committees listing shows ''Housing and Human Services MEETINGS: Tuesdays, 12:00 PM | CHAIR: Irwin''. Committee page is the official schedule/agendas page. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Housing and Human Services 26-09-22".'
+    source: https://tv.senate.michigan.gov/information/committees/all-committees/2025-2026/housing-and-human-services/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/labor/
+    schedule: https://Legislature.MI.gov/Committees/Meetings
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a342b6dcfbc7700021e3a51
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://cloud.castus.tv/vod/misenate?page=HOME in a live browser; browse/filter to the Senate Labor committee; open the newest Labor committee hearing video, confirm the video page/title names Michigan Senate + Labor (impostor check); copy the single-hearing playable URL (page=MEDIA&id=...) into L and its date (YYYY-MM-DD) into M. | Text-verified 2026-10-17: committee page live (2025-2026 standing committee; meets Thursdays 8:30 AM per Senate committee index); schedule/agendas at Legislature.MI.gov/Committees/Meetings. Video host = CASTUS (via Senate TV): the Senate committee site''s ''Committee Video Files'' link points to the chamber-level CASTUS archive; the committee has no own video page (K none found). No legislature-linked Senate YouTube channel exists. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Labor 26-06-18".'
+    source: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/labor/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oversight
+    still_meets: 'yes'
+    url: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/oversight/
+    schedule: https://Legislature.MI.gov/Committees/Meetings
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/69f20f52ab94fd0002b7811e
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://cloud.castus.tv/vod/misenate?page=HOME in a live browser; browse/filter to the Senate Oversight committee; open the newest Oversight committee hearing video, confirm the video page/title names Michigan Senate + Oversight (impostor check); copy the single-hearing playable URL (page=MEDIA&id=...) into L and its date (YYYY-MM-DD) into M. | Text-verified 2026-10-17: committee page live (2025-2026 standing committee; meets Wednesdays 8:30 AM per Senate committee index); schedule/agendas at Legislature.MI.gov/Committees/Meetings. Video host = CASTUS (via Senate TV): the Senate committee site''s ''Committee Video Files'' link points to the chamber-level CASTUS archive; the committee has no own video page (K none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Oversight 26-04-29".'
+    source: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/oversight/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulatory Affairs
+    still_meets: 'yes'
+    url: https://www.senate.michigan.gov/information/committees/all-committees/2025-2026/regulatory-affairs/
+    schedule: https://Legislature.MI.gov/Committees/Meetings
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6acf89b85d8ca60002870eb7
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://cloud.castus.tv/vod/misenate?page=HOME in a live browser; browse/filter to the Senate Regulatory Affairs committee; open the newest Regulatory Affairs committee hearing video, confirm the video page/title names Michigan Senate + Regulatory Affairs (impostor check); copy the single-hearing playable URL (page=MEDIA&id=...) into L and its date (YYYY-MM-DD) into M. | Text-verified 2026-10-17: committee page live (2025-2026 standing committee; meets Thursdays 8:30 AM per Senate committee index); schedule/agendas at Legislature.MI.gov/Committees/Meetings. Video host = CASTUS (via Senate TV): the Senate committee site''s ''Committee Video Files'' link points to the chamber-level CASTUS archive; the committee has no own video page (K none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Regulatory Affairs 26-10-14".'
+    source: https://www.senate.michigan.gov/information/committees/all-committees/2025-2026/regulatory-affairs/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Infrastructure
+    still_meets: 'yes'
+    url: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/transportation-and-infrastructure/
+    schedule: https://Legislature.MI.gov/Committees/Meetings
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6a3bdfe9deaba50002f94d84
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://cloud.castus.tv/vod/misenate?page=HOME in a live browser; browse/filter to the Senate Transportation and Infrastructure committee; open the newest Transportation and Infrastructure committee hearing video, confirm the video page/title names Michigan Senate + Transportation and Infrastructure (impostor check); copy the single-hearing playable URL (page=MEDIA&id=...) into L and its date (YYYY-MM-DD) into M. | Text-verified 2026-10-17: committee page live (2025-2026 standing committee; meets Tuesdays 3:30 PM per Senate committee index); schedule/agendas at Legislature.MI.gov/Committees/Meetings. Video host = CASTUS (via Senate TV): the Senate committee site''s ''Committee Video Files'' link points to the chamber-level CASTUS archive; the committee has no own video page (K none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Transportation and Infrastructure 26-06-24".'
+    source: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/transportation-and-infrastructure/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Emergency Services
+    still_meets: 'yes'
+    url: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/veterans-and-emergency-services/
+    schedule: https://Legislature.MI.gov/Committees/Meetings
+    video:
+      platform: other
+      url: https://cloud.castus.tv/vod/misenate?page=HOME
+      example: https://cloud.castus.tv/vod/misenate/video/6ab293b69b49a63ac703f06b
+      captions: could not tell
+      access: open
+    note: 'NEEDS_BROWSER: open https://cloud.castus.tv/vod/misenate?page=HOME in a live browser; browse/filter to the Senate Veterans and Emergency Services committee; open the newest Veterans and Emergency Services committee hearing video, confirm the video page/title names Michigan Senate + Veterans and Emergency Services (impostor check); copy the single-hearing playable URL (page=MEDIA&id=...) into L and its date (YYYY-MM-DD) into M. | Text-verified 2026-10-17: committee page live (2025-2026 standing committee; meets Wednesdays 8:30 AM per Senate committee index); schedule/agendas at Legislature.MI.gov/Committees/Meetings. Video host = CASTUS (via Senate TV): the Senate committee site''s ''Committee Video Files'' link points to the chamber-level CASTUS archive; the committee has no own video page (K none found). Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: Senate TV''s Castus archive has a playlist for this committee, and its newest recording is "Veterans and Emergency Services 26-09-22".'
+    source: https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/veterans-and-emergency-services/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://senate.michigan.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Michigan Public Service Commission (MPSC)
+  kind: utility commission
+  url: https://www.michigan.gov/mpsc
+  holds_meetings: 'yes'
+  calendar: https://www.michigan.gov/mpsc/commission/events
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/MichiganPublicServiceCommission
+    example: https://www.youtube.com/watch?v=Nz2q6w7WqFo
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/MichiganPublicServiceCommission
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/MichiganPublicServiceCommission
+  captions: written transcript filed in the case docket
+  download: 'yes'
+  archive_from: '2022-07-27'
+  access: open
+  note: 'Every MPSC news release ends with ''Watch recordings of the MPSC''s meetings on the MPSC''s YouTube channel.'' The channel (verified: ''Official account of the Michigan Public Service Commission (MPSC)'') is current through the 2026-10-15 meeting. Official MPSC hearing notices state that public hearings ''may also be recorded, and the recording may be posted at www.youtube.com/MichiganPublicServiceCommission'' and that transcripts of public hearings are filed in the case docket. Older confirmed example of a hearing recording on the channel: Indiana Michigan Power IRP public forum of April 6, 2022, Case No. U-21189 (per the MPSC''s April 2022 Spotlight newsletter); the exact video URL for it was not located. A court-reporter transcript of the May 21, 2025 Gaylord ice-storm-response public hearing is posted as a PDF on michigan.gov/mpsc. Video captions on YouTube not verified.'
+  source: https://www.michigan.gov/mpsc
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Michigan Legislature RSS feeds (bill updates, committee schedule, Compiled Laws)
+  kind: official feed
+  carries: billupdate.xml lists bill status changes, rebuilt every 5 minutes during session; comschedule.xml lists committee meetings (rebuilt every 5 minutes); MCLupdate.xml lists changes to the Michigan Compiled Laws. No bill text or full status.
+  url: https://www.legislature.mi.gov/
+  example: https://www.legislature.mi.gov/documents/publications/RssFeeds/billupdate.xml
+  kept_up: Feeds rebuilt 2026-10-14 17:17 local.
+  note: 2026-10-14 GET billupdate.xml 200 text/xml (21 KB); comschedule.xml 200 text/xml.
+  source: https://www.legislature.mi.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Michigan committee schedule RSS (comschedule.xml)
+  kind: official feed
+  carries: Upcoming committee meetings, rebuilt every 5 minutes (feed said 'updated every 5 minutes').
+  url: https://www.legislature.mi.gov/
+  example: https://www.legislature.mi.gov/documents/publications/RssFeeds/comschedule.xml
+  kept_up: Rebuilt 2026-10-14 17:17 local.
+  note: 2026-10-14 GET comschedule.xml 200 text/xml (2.3 KB).
+  source: https://www.legislature.mi.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Michigan Administrative Rules System (LARA, Office of Administrative Hearings and Rules)
+  kind: none found (official web pages only)
+  carries: Searchable list of rule sets with effective dates; no bulk file or feed found.
+  url: https://ars.apps.lara.state.mi.us/
+  example: https://ars.apps.lara.state.mi.us/
+  kept_up: Page answered 200 on 2026-10-14; robots.txt 404.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://ars.apps.lara.state.mi.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Michigan Register (LARA, a PDF twice a month)
+  carries: Each issue is one PDF listed on a page per year (460 KB page); a contents page names each item's department, bureau and rule set number. One year-page link is misnamed. No feed was found; the MPSC and LARA use GovDelivery for email. A separate public site, the Administrative Rules System (ars.apps.lara.state.mi.us), shows a Pending/Recent Rulemaking Transactions table (rule set number, department and bureau, title, filing date, effective date, rule numbers); the rows read were 2025 adoptions, and whether it lists proposals before a hearing was not tested.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.michigan.gov: robots.txt allows this path.'
+  url: https://www.michigan.gov/lara/bureau-list/moahr/admin-rules/publications/michigan-register
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.michigan.gov/lara/bureau-list/moahr/admin-rules/publications/michigan-register returned 200 (460101 bytes).
+  source: https://www.michigan.gov/lara/bureau-list/moahr/admin-rules/publications/michigan-register
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Michigan Compiled Laws XML snapshot zips (archive/xml/<date>)
+  kind: official bulk download
+  carries: Dated whole-code zips back to 2007 (earlier research found the 2024-01-01 file, 32 MB, application/x-zip-compressed).
+  url: https://legislature.mi.gov/documents/mcl/archive/xml/
+  example: https://legislature.mi.gov/documents/mcl/archive/xml/2024-01-01/mcl-xml-2024-01-01.zip
+  kept_up: 2024-01-01 file Last-Modified 2024-01-01.
+  note: 2026-10-14 GET example_call returned 200 (application/x-zip-compressed, 32583977 bytes, Last-Modified Mon, 01 Jan 2024 08:01:03 GMT)
+  source: https://legislature.mi.gov/documents/mcl/archive/xml/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Michigan Compiled Laws update feed (RSS, MCLupdate.xml)
+  kind: official feed
+  carries: A 5 MB RSS file of changes to MCL sections, one of three feeds linked from the Laws page.
+  url: https://legislature.mi.gov/Laws/MCL
+  example: https://legislature.mi.gov/documents/publications/RssFeeds/MCLupdate.xml
+  kept_up: Linked from the live Laws page 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/xml, Last-Modified Fri, 25 Sep 2026 03:59:07 GMT)
+  source: https://legislature.mi.gov/Laws/MCL
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Michigan Compiled Laws, one XML file per chapter (legislature.mi.gov/documents/mcl)
+  kind: official bulk download
+  carries: IIS directory of about 240 'Chapter N.xml' files (UTF-16, example chapter 460 Public Utilities) plus a pdf/ folder and monthly snapshots in archive/2026/<Month>; folder changed 2026-09-25.
+  url: https://legislature.mi.gov/documents/mcl/
+  example: https://legislature.mi.gov/documents/mcl/Chapter%20460.xml
+  kept_up: Chapter 830 modified 2026-09-23 and pdf folder 2026-09-25; archive/2026 holds monthly folders through August.
+  note: 2026-10-14 GET example_call returned 200 (text/xml, Last-Modified Tue, 01 Apr 2025 23:14:02 GMT)
+  source: https://legislature.mi.gov/documents/mcl/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Michigan PSC E-Dockets (Salesforce)
+  kind: undocumented JSON on an official site
+  carries: A Salesforce Experience Cloud site. Its Aura service answers a guest's POST for public list views (all cases newest first, open electric cases, filings newest first); the framework id changes with each Salesforce release and is read from the home page. Each case page has a 'Notify Me of New Approved Filings' button that needs only an email address.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: mi-psc.my.site.com: robots.txt allows this path.'
+  url: https://mi-psc.my.site.com/s/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://mi-psc.my.site.com/s/ returned 200 (14423 bytes).
+  source: https://mi-psc.my.site.com/s/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

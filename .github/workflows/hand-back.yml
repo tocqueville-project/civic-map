@@ -1,0 +1,96 @@
+# A hand-back issue (the "Hand back what you mapped" form) becomes a reviewed pull request.
+#
+# The job reads the YAML the helper pasted, adds it to the place files with places/apply_submission.py (which credits
+# the issue's author and never overwrites a fact already held), reviews every fact with places/review.py, and opens
+# or updates a pull request on the branch hand-back/issue-<number>, with the review as its description and a label
+# for the verdict. A person merges. The issue's text is read as data only; nothing in it runs.
+#
+# GitHub lets this job open pull requests only when both the organization's and the repository's settings allow it:
+# Settings, Actions, General, Workflow permissions, "Allow GitHub Actions to create and approve pull requests". When
+# they do not, the job still saves the branch and posts the review on the issue with a link a maintainer can use to
+# open the pull request.
+name: Hand-back to pull request
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: hand-back-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    if: contains(github.event.issue.labels.*.name, 'hand-back') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the one library the scripts need
+        run: pip install pyyaml==6.0.2
+      - name: Add the hand-back to the files and review it
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue.md"
+          python -I places/apply_submission.py --body-file "$RUNNER_TEMP/issue.md" --author "$AUTHOR" \
+            --issue "$NUMBER" --report "$RUNNER_TEMP/report.md" --json "$RUNNER_TEMP/result.json"
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if git diff --quiet -- places/data; then
+            gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/report.md"
+            exit 0
+          fi
+          BRANCH="hand-back/issue-$NUMBER"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add places/data
+          git commit -q -m "Hand-back from @$AUTHOR (issue #$NUMBER)"
+          git push -q -f origin "$BRANCH"
+          VERDICT=$(python -I -c "import json,os; print(json.load(open(os.path.join(os.environ['RUNNER_TEMP'],'result.json')))['verdict'])")
+          case "$VERDICT" in
+            passed) LABEL="review passed" ;;
+            "needs a person") LABEL="needs a person" ;;
+            *) LABEL="changes needed" ;;
+          esac
+          gh label create "review passed" --color 1baf7a --description "Every fact confirmed against its source" --force
+          gh label create "needs a person" --color 2a78d6 --description "Some facts could not be confirmed by script" --force
+          gh label create "changes needed" --color eb6834 --description "Some facts did not hold up" --force
+          PR=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
+          if [ -z "$PR" ]; then
+            if ! gh pr create --base main --head "$BRANCH" --title "Hand-back from @$AUTHOR (issue #$NUMBER)" \
+              --body-file "$RUNNER_TEMP/report.md"; then
+              COMPARE="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+              { printf 'Thank you. Your hand-back is saved on the branch `%s` at commit %s. The automated review of that commit says: **%s**.\n\n' "$BRANCH" "$(git rev-parse HEAD)" "$VERDICT"
+                printf 'This project does not yet let its automated job open pull requests, so a maintainer opens it here: %s\n\n' "$COMPARE"
+                cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/comment.md"
+              gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+              gh issue edit "$NUMBER" --remove-label "review passed" --remove-label "needs a person" --remove-label "changes needed" || true
+              gh issue edit "$NUMBER" --add-label "$LABEL"
+              exit 0
+            fi
+            PR=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
+          else
+            gh pr edit "$PR" --body-file "$RUNNER_TEMP/report.md"
+          fi
+          gh pr edit "$PR" --remove-label "review passed" --remove-label "needs a person" --remove-label "changes needed" || true
+          gh pr edit "$PR" --add-label "$LABEL"
+          gh issue comment "$NUMBER" --body "Thank you. Your hand-back is in pull request #$PR. The automated review says: **$VERDICT**. The full review is in the pull request; a person merges it."

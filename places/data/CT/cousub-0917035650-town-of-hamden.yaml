@@ -1,0 +1,43 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0917035650
+name: Town of Hamden
+kind: town
+state: CT
+county_id: us-ct/county-09170
+census:
+  geoid: 0917035650
+  cog_id: '161496'
+  gnis: '00213440'
+  census_name: Hamden town
+  cog_name: TOWN OF HAMDEN
+  funcstat: A
+  population: 61824
+  population_year: 2025
+  lat: 41.397329
+  lon: -72.922226
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.hamden.com/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas:
+  url: https://hamdenct.portal.civicclerk.com/
+  source: https://hamdenct.portal.civicclerk.com/
+  checked: '2026-10-14'
+  by: 'earlier research: town agenda pages noted during county research (Oct 2026)'
+  note: Recorded during county research as this government's agenda page, matched by the name in the address. Confirm it from the government's own site.
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

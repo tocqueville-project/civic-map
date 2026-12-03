@@ -1,0 +1,953 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-wa
+name: Washington
+kind: state
+state: WA
+census:
+  geoid: '53'
+law:
+- what: statutes
+  name: Revised Code of Washington
+  publisher: Washington Code Reviser
+  url: https://app.leg.wa.gov/rcw/
+  contents: https://app.leg.wa.gov/rcw/
+  unit: n/a — bulk download covers full code
+  link_pattern: n/a — bulk download covers full code
+  pages: n/a — bulk download covers full code
+  format: PDF
+  current_through: 2026 archive (directories dated 2026-07-20); the Statute Law Committee declares the certified archive PDFs the official publication; live RCW updated twice yearly
+  bulk:
+    url: https://lawfilesext.leg.wa.gov/law/RCWArchive/2025/pdf/
+    status: found
+    format: Complete set of PDFs (one combined-title PDF per RCW title, plus RCWIndex.pdf and Dispositions.pdf), 2025 archive; files dated 2025-09-25/26
+  terms:
+    text: 'https://leg.wa.gov/privacy-notice/ — quote: ''This site contains text, artwork, photos or other content that is copyrighted by others and is being used with permission of the copyright holder.'
+    url: https://leg.wa.gov/privacy-notice/
+  crawl_delay: none (robots.txt 404s on both app.leg.wa.gov and lawfilesext.leg.wa.gov)
+  note: The listed bulk link points to the 2025 archive (complete, all 103 title dirs + index, dated 2025-09), but a newer complete 2026 archive exists at https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/ (directories dated 2026-07-20, all 103 titles verified) — use the 2026 archive for the current code.
+  source: https://app.leg.wa.gov/rcw/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wa/rcw
+    sections: 44347
+    current_to: RCW archive for 2025, as saved 14 and 15 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Washington Administrative Code
+  publisher: Washington Code Reviser
+  url: https://app.leg.wa.gov/wac/
+  contents: https://app.leg.wa.gov/wac/
+  unit: n/a — bulk download covers full code
+  link_pattern: n/a — bulk download covers full code
+  pages: n/a — bulk download covers full code
+  format: PDF
+  current_through: 2025 archive (finalized 2026-01-23; 2025 is the latest WAC archive — no 2026 folder); live WAC updated twice monthly
+  bulk:
+    url: https://lawfilesext.leg.wa.gov/law/WACArchive/2025/pdf/
+    status: found
+    format: Complete set of PDFs (one combined PDF per WAC title and chapter, plus 2025WACIndex.pdf), 2025 archive; files dated 2026-01-22 / index 2026-04-16
+  terms:
+    text: 'https://leg.wa.gov/privacy-notice/ — quote: ''This site contains text, artwork, photos or other content that is copyrighted by others and is being used with permission of the copyright holder.'
+    url: https://leg.wa.gov/privacy-notice/
+  crawl_delay: none (robots.txt 404s on both app.leg.wa.gov and lawfilesext.leg.wa.gov)
+  note: The listed bulk link https://lawfilesext.leg.wa.gov/law/WACArchive/2025/pdf/ was verified complete (per-title and per-chapter PDF directories, finalized 2026-01-23).
+  source: https://app.leg.wa.gov/wac/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wa/wac
+    sections: 77919
+    current_to: WAC archive for 2025, as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Washington
+  url: https://leg.wa.gov/CodeReviser/Pages/WAConstitution.aspx
+  source: https://leg.wa.gov/CodeReviser/Pages/WAConstitution.aspx
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-wa/const
+    sections: 377
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Washington State Register files (Code Reviser file server)
+  url: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  example: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  source: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://leg.wa.gov/
+  schedule: https://app.leg.wa.gov/committeeschedules/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.tvw.org/video/
+    example: https://tvw.org/video/house-early-learning-human-services-2026101117/
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.tvw.org/watch/
+    example: https://tvw.org/video/house-floor-session-2026031164/
+    status: found
+  organized: one recording per hearing
+  find_one: On leg.wa.gov, open the House committee page or the Floor and meeting calendars; each hearing lists its bills and links to the agenda and a TVW video page. TVW event URLs follow the pattern tvw.org/video/<slug>-<eventID>/ — e.g. https://tvw.org/video/house-early-learning-human-services-2026101117/ and https://tvw.org/video/senate-transportation-2026101118/.
+  youtube: https://www.youtube.com/channel/UCJfdBErVr7q8xoeYanwdniA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCJfdBErVr7q8xoeYanwdniA
+  captions: captions on the video
+  download: 'no'
+  archive_from: '1996-02-05'
+  live: https://www.tvw.org/watch/
+  access: open
+  note: TVW is Washington's public-affairs TV network; leg.wa.gov states 'Meeting videos are provided by TVW.' Floor session 2026-03-12 is the sine-die adjournment date per leg.wa.gov. YouTube RSS (col W) carries TVW's YouTube uploads/programs, not the full hearing archive. TVW channel verified (channel page names TVW as Washington state's public affairs network); no impostor channels found.
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/agnr/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31649
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-agriculture-natural-resources/
+      example: https://tvw.org/video/house-agriculture-natural-resources-2026091164/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Agriculture & Natural Resources Committee'' (blue-name ''and'' vs official ''&'' only). TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-09-22 (work session: The Future of Natural Resources in Washington; Innovations in State Land Management; Innovations in Wildfire Mitigation and Response); TVW event page titles it ''House Agriculture & Natural Resources''. K = TVW''s own per-committee video archive page (403 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/agnr/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Energy
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/envi/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31642
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-environment-energy/
+      example: https://tvw.org/video/house-environment-energy-2026051107/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Environment & Energy Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-05-18 (work session: Overview of Carbon Capture and Sequestration; Hazardous Waste Extended Producer Responsibility, including existing program updates); TVW event page titles it ''House Environment & Energy''. K = TVW''s own per-committee video archive page (190 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/envi/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/lg/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31646
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-local-government/
+      example: https://tvw.org/video/house-local-government-2026061109/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Local Government Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-06-11 (work session: State Building Code Council Update; Local Government Annexations; Subdivisions; County Development Regulations); TVW event page titles it ''House Local Government''. Excluded TVW hit ''House Floor Session'' 2026-03-11 (floor session, not this committee). K = TVW''s own per-committee video archive page (541 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/lg/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/app/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31634
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-appropriations/
+      example: https://tvw.org/video/house-appropriations-2026031184/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Appropriations Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-03-09 (executive session: 2SSB 6182, ESSB 6260, SSB 6355); TVW event page titles it ''House Appropriations''. 2026 regular session adjourned sine die 2026-03-12, so this is the last session meeting. K = TVW''s own per-committee video archive page (867 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/app/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Budget
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cb/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31635
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-capital-budget/
+      example: https://tvw.org/video/house-capital-budget-2026031094/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Capital Budget Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-03-02 (executive session: E2SSB 5061, SB 5188, SSB 6076, SB 6313 et al.); TVW event page titles it ''House Capital Budget''. Excluded two TVW hits ''House Floor Session'' 2026-03-12 (floor sessions, not this committee). 2026 regular session adjourned sine die 2026-03-12, so this is the last session meeting. K = TVW''s own per-committee video archive page (560 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cb/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Rights and Judiciary
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/crj/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31636
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-civil-rights-judiciary/
+      example: https://tvw.org/video/house-civil-rights-judiciary-2026021388/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Civil Rights & Judiciary Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-02-25 (public hearing HB 2735; executive session ESSB 5865, SSB 5169, ESSB 5906, SSB 5520, ESSB 5912, SSB 6009, ESSB 6086, SB 5868, SJM 8006); TVW event page titles it ''House Civil Rights & Judiciary''. Excluded TVW ''Legislative Review'' news-show episodes (news program, not this committee''s hearing). K = TVW''s own per-committee video archive page (178 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/crj/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Safety
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cs/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31647
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/house-community-safety-committee/
+      example: https://tvw.org/video/house-community-safety-2026091169/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov standing-committees list 2026-10-17: ''House Community Safety Committee'' (the ''Community Safety, Justice, & Reentry'' name on some secondary sites is outdated). TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-09-24 (work session: Comprehensive Report from the Department of Corrections; Crime Victims Services and Resources: Addressing Current Challenges); TVW event page titles it ''House Community Safety''. Excluded older-name TVW category ''House Community Safety, Justice, & Reentry''; current archive is house-community-safety-committee (44 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cs/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Consumer Protection and Business
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cpb/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31640
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-consumer-protection-business-2026031093/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Consumer Protection & Business Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Consumer Protection & Business'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-03-03 public hearing (HB 2721 registered commercial interior designers; HB 2616 agriculture). Event page loads HTTP 200 with Invintus player embed, no sign-in. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/cpb/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Learning and Human Services
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/elhs/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31631
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-early-learning-human-services-2026101117/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Early Learning & Human Services Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Early Learning & Human Services'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-10-14 work session (updates on services for individuals with developmental disabilities). Event page loads HTTP 200 with Invintus player embed, no sign-in. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/elhs/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/ed/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31641
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-education-2026021374/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Education Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Education'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-02-24 executive session (SSB 5956, 2SSB 5969, SSB 6222, ESSB 6247). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Washington State Board of Education'' and ''Workforce Training and Education Coordinating Board'' videos are different bodies, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/ed/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/fin/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31643
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-finance-2026031141/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Finance Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Finance'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-03-07 executive session (ESSB 6129; ESB 6228 removing tax exemption for warehousing/reselling prescription drugs). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''State Finance Committee'' / ''State Finance Committee / Public Deposit Protection Commission'' videos are a different body, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/fin/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care and Wellness
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/hcw/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31644
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-health-care-wellness-2026101063/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Health Care & Wellness Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Health Care & Wellness'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-10-05 work session (HR 1 implementation / Rural Health Transformation Program update; Ruckelshaus Center dental insurance report; Health Care Cost Transparency Board; Prescription Drug Affordability Board). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Washington State Board of Health'' and ''Universal Health Care Commission'' videos are different bodies, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/hcw/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/hous/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31633
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-housing-2026021381/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Housing Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Housing'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-02-24 executive session (E2SSB 5496, ESSB 6200). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Senate Housing'' and ''Department of Housing Task Force'' videos are different bodies, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/hous/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Workplace Standards
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/laws/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31645
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-labor-workplace-standards-2026101076/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Labor & Workplace Standards Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Labor & Workplace Standards'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-10-06 work session (agricultural labor policies; Employment Security Dept report on Paid Family and Medical Leave program). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Washington State Labor Council 2026 Convention'' videos are not the committee, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/laws/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Postsecondary Education and Workforce
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/pew/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31638
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-postsecondary-education-workforce-2026021358/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Postsecondary Education & Workforce Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Postsecondary Education & Workforce'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-02-25 public hearing (HB 2070 WWU funding parity; HB 2671 state financial aid; HB 2617 higher education procedures) plus executive session (SB 6258). Event page loads HTTP 200 with Invintus player embed, no sign-in. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/pew/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/rul/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31652
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-rules-2025021442/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Rules Committee'' verified on leg.wa.gov House standing-committee list (Standing); committee page loaded and states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest ''House Rules'' recording in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2025-02-18 (leadership pull-list motions; a second ''House Rules Committee'' video exists the same date); nothing newer found in the archive. Date is after 2025-01-01 so no stale flag per rule, but it is the oldest newest-recording in this batch. Event page loads HTTP 200 with Invintus player embed, no sign-in. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/rul/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government and Tribal Relations
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/sgov/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31650
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-state-government-tribal-relations-2026061155/
+      captions: could not tell
+      access: open
+    note: 'Name ''House State Government & Tribal Relations Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House State Government & Tribal Relations'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-06-22 work session (federal actions in elections; state role responding to federal actions). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Senate State Government, Tribal Affairs & Elections'' and ''Washington State Productivity Board'' videos are different bodies, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/sgov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology, Economic Development and Veterans
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/tedv/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31632
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-technology-economic-development-veterans-2026091178/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Technology, Economic Development, & Veterans Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Technology, Economic Development, & Veterans'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-09-28 work session (911/988 emergency management overview; Dept of Commerce updates). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Technology Services Board'' videos are a different body, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/tedv/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/tr/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//31651
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/house-transportation-2026061085/
+      captions: could not tell
+      access: open
+    note: 'Name ''House Transportation Committee'' verified on leg.wa.gov House standing-committee list (Standing). Committee page states ''Meeting videos are provided by TVW''. J=TVW, Washington''s state public-affairs TV channel (tvw.org footer: ''TVW, Washington''s Public Affairs Network''). Newest exact-title ''House Transportation'' event in TVW archive via tvw.org WP API (wp/v2/invintus_video, date desc): 2026-06-08 work session (Climate Commitment Act-funded transportation electrification projects overview). Event page loads HTTP 200 with Invintus player embed, no sign-in. Impostor exclusion: ''Washington State Transportation Commission'' and ''Joint Transportation Committee'' videos are different bodies, excluded. No per-committee TVW playlist (K none found); TVW event pages list no hearing room (N none found); captions not verifiable via text (O could not tell).'
+    source: https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/tr/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://leg.wa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://leg.wa.gov/
+  schedule: https://app.leg.wa.gov/committeeschedules/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.tvw.org/video/
+    example: https://tvw.org/video/joint-transportation-committee-2026101115/
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: On leg.wa.gov, open the joint/interim committee's page or the meeting calendars; each hearing links to its TVW video page. TVW event URLs follow the pattern tvw.org/video/<slug>-<eventID>/ — e.g. https://tvw.org/video/joint-transportation-committee-2026101115/.
+  youtube: https://www.youtube.com/channel/UCJfdBErVr7q8xoeYanwdniA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCJfdBErVr7q8xoeYanwdniA
+  captions: captions on the video
+  download: 'no'
+  archive_from: '1996-02-05'
+  live: https://www.tvw.org/watch/
+  access: open
+  note: 'Joint/interim row: floor columns P/Q/R/S are not applicable. Interim hearing used: Joint Transportation Committee, 2026-10-14. TVW is Washington''s public-affairs TV network (leg.wa.gov links to TVW for meeting videos).'
+  committees:
+  - name: Administrative Rules Review
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/JARRC
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-administrative-rules-review-committee-2026071152/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Joint Administrative Rules Review Committee'' verified on leg.wa.gov joint-committees listing and committee page. Newest recording: 2026-07-31 11:00 am work session (JARRC jurisdiction overview, charter-school policy review).'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/JARRC
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and International Relations Legislative
+    still_meets: renamed (new name in Notes)
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/lcedir/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/legislative-committee-on-economic-development-international-relations-2026091212/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name per leg.wa.gov: ''Legislative Committee on Economic Development & International Relations'' (task list wording differs). Newest recording: 2026-09-24 11:00 am.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/lcedir/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Employment Relations
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/jcer/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-committee-on-employment-relations-2026051100/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Joint Committee on Employment Relations'' verified on leg.wa.gov. Newest recording: 2026-05-08 10:00 am. Excluded ''House State Government & Tribal Relations'' hits that only mentioned the committee in descriptions.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/jcer/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy Supply, Energy Conservation and Energy Resilience Select
+    still_meets: renamed (new name in Notes)
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/esec/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-committee-on-energy-supply-energy-conservation-and-energy-resilience-2026101077/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name per leg.wa.gov: ''Joint Committee on Energy Supply, Energy Conservation, and Energy Resilience'' (task list adds ''Select'', which is not in the official name). Event page opened and verified: work session on WA hydropower, reconductoring, generation projects. Newest recording: 2026-10-06 1:00 pm.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/esec/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Care and Behavioral Health Oversight Select
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/hcojsc
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-select-committee-on-health-care-and-behavioral-health-oversight-2025121062/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Joint Select Committee on Health Care and Behavioral Health Oversight'' verified on leg.wa.gov. Newest recording: 2025-12-03 3:00 pm.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/hcojsc
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: renamed (new name in Notes)
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/hiejc/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-higher-education-committee-2025121042/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name per leg.wa.gov: ''Joint Higher Education Committee'' (task list omits ''Joint ... Committee''). Newest recording: 2025-12-03 10:30 am.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/hiejc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit and Review
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/jlarc/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/jlarc-joint-legislative-audit-review-committee-2026091146/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Joint Legislative Audit & Review Committee (JLARC)'' verified on leg.wa.gov; committee page shows next meeting 2026-12-02 (SHR 4 and Virtual). Newest recording: ''JLARC - Joint Legislative Audit & Review Committee'' 2026-09-16 10:00 am. Excluded description-only matches (DCYF Oversight Board, Senate Ways & Means).'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/jlarc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Committee on Water Supply During Drought
+    still_meets: renamed (new name in Notes)
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/wsdd/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-legislative-committee-on-water-supply-during-drought-2026041201/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name per leg.wa.gov: ''Joint Legislative Committee on Water Supply During Drought'' (task list omits ''Joint''). Newest recording: 2026-04-30 8:30 am.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/wsdd/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics Board
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/legislative-agencies/leb/
+    schedule: https://leg.wa.gov/about-the-legislature/legislative-agencies/leb/ethics-board-meetings/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/legislative-ethics-board-2026091020/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official ''Legislative Ethics Board'' verified on leg.wa.gov (legislative agency page + meetings page). Event page opened and verified: ''Legislative Ethics Board'' meeting, agenda approves 2026-07-27 minutes. Newest recording: 2026-09-08 10:00 am (35:00; found via TVW video archive page 25). Next meeting 2026-10-19 is upcoming, not yet recorded; skipped per single-recording rule.'
+    source: https://leg.wa.gov/about-the-legislature/legislative-agencies/leb/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oral History
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/lohac/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/legislative-oral-history-committee-2026021232/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Legislative Oral History Committee'' verified on leg.wa.gov. Meets rarely; newest recording: 2026-02-23 8:00 am.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/lohac/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Oregon-Washington Legislative Action
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/owlac/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/joint-oregon-washington-legislative-action-committee-2026091156/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Joint Oregon-Washington Legislative Action Committee'' verified on leg.wa.gov. Newest recording: 2026-09-17 1:00 pm.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/owlac/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pension Funding Council
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/pfc/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/pension-funding-council-2026061182/
+      captions: could not tell
+      access: open
+    note: 'Newest TVW recording found via TVW''s official WP API (tvw.org/wp-json/wp/v2/invintus_video, ordered by event date desc); event-page title names the committee. J=TVW, Washington''s state public-affairs TV channel, linked as the video provider from the leg.wa.gov committee page. No per-committee TVW playlist exists (K=none found); TVW event pages list no room (N=none found). Official name ''Pension Funding Council'' verified on leg.wa.gov. Newest recording: 2026-06-23 2:00 pm. Impostor exclusion: ''Select Committee on Pension Policy'' videos are a different body and were not used.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/pfc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pension Policy Select
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/SCPP
+    schedule: https://leg.wa.gov/about-the-legislature/committees/joint/SCPP
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/select-committee-on-pension-policy/
+      example: https://tvw.org/video/select-committee-on-pension-policy-2026091141/
+      captions: could not tell
+      access: open
+    note: 'Videos via TVW, Washington''s state public-affairs TV channel (leg.wa.gov committee page: ''Meeting videos are provided by TVW''). Most recent SCPP hearing 2026-09-15 (two sessions that day; linked the 12:15 PM session). Committee active — next meetings 2026-10-20 (SHR 2). Schedule/agendas appear in ''Upcoming committee activity'' on the committee page. TVW per-committee category page given in K.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/SCPP
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/legislative-agencies/jtc/
+    schedule: https://leg.wa.gov/about-the-legislature/legislative-agencies/jtc/
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/joint-transportation-committee/
+      example: https://tvw.org/video/joint-transportation-committee-2026101115/
+      captions: could not tell
+      access: open
+    note: 'Videos via TVW, Washington''s state public-affairs TV channel (leg.wa.gov committee page: ''Meeting videos are provided by TVW''). Most recent JTC meeting 2026-10-14. Committee active — next meetings 2026-11-19 (Tacoma) and 2026-12-09 (SHR 1, cancelled). Schedule/agendas appear in ''Upcoming agency activity'' on the committee page. TVW per-committee category page given in K.'
+    source: https://leg.wa.gov/about-the-legislature/legislative-agencies/jtc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/vma/
+    schedule: https://leg.wa.gov/about-the-legislature/committees/joint/vma/
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/joint-committee-on-veterans-military-affairs/
+      example: https://tvw.org/video/joint-committee-on-veterans-military-affairs-2025101124/
+      captions: could not tell
+      access: open
+    note: 'Videos via TVW, Washington''s state public-affairs TV channel (leg.wa.gov committee page: ''Meeting videos are provided by TVW''). Most recent JCVMA meeting 2025-10-30. Official name ''Joint Committee on Veterans'' & Military Affairs'' (JCVMA), an active 16-member joint committee meeting in the interim (RCW 73.04.150). Schedule/agendas appear in ''Upcoming committee activity'' on the committee page. TVW per-committee category page given in K.'
+    source: https://leg.wa.gov/about-the-legislature/committees/joint/vma/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative-Executive Committee on Budget Transparency and Fiscal Sustainability
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/jbtfs
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wa/committees/legislature-Legislative-Executive-Committee-on-Budget-Transparency-and-Fiscal-Sustainability-0ba4efd3-bfab-45f8-bfb3-f5d45568d203.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: State Actuary Appointment
+    url: https://leg.wa.gov/about-the-legislature/committees/joint/saac
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/wa/committees/legislature-State-Actuary-Appointment-df51d6c4-5911-49c0-ba64-21d894c86e02.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://leg.wa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://leg.wa.gov/
+  schedule: https://app.leg.wa.gov/committeeschedules/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.tvw.org/video/
+    example: https://tvw.org/video/senate-transportation-2026101118/
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.tvw.org/watch/
+    example: https://tvw.org/video/senate-floor-session-2026031163/
+    status: found
+  organized: one recording per hearing
+  find_one: On leg.wa.gov, open the Senate committee page or the Floor and meeting calendars; each hearing lists its bills and links to the agenda and a TVW video page. TVW event URLs follow the pattern tvw.org/video/<slug>-<eventID>/ — e.g. https://tvw.org/video/senate-transportation-2026101118/ and https://tvw.org/video/house-early-learning-human-services-2026101117/.
+  youtube: https://www.youtube.com/channel/UCJfdBErVr7q8xoeYanwdniA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCJfdBErVr7q8xoeYanwdniA
+  captions: captions on the video
+  download: 'no'
+  archive_from: '1996-02-05'
+  live: https://www.tvw.org/watch/
+  access: open
+  note: TVW is Washington's public-affairs TV network; leg.wa.gov states 'Meeting videos are provided by TVW.' Floor session 2026-03-12 is the sine-die adjournment date per leg.wa.gov. YouTube RSS (col W) carries TVW's YouTube uploads/programs, not the full hearing archive. TVW channel verified; no impostor channels found.
+  committees:
+  - name: Agriculture and Natural Resources
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/anr/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//28239
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/senate-agriculture-natural-resources-committee/
+      example: https://tvw.org/video/senate-agriculture-natural-resources-2026021417/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees list 2026-10-17: ''Senate Agriculture & Natural Resources Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-02-23 (work session: WSDA local farms, workers & food grant proviso overview; executive session HB 2104, SHB 2199, HB 2223, ESHB 2238, SHB 2343, HB 2348); TVW event page titles it ''Senate Agriculture & Natural Resources''. Excluded older-name TVW category ''Senate Agriculture, Water, Natural Resources & Parks'' (former committee name era). K = TVW''s own per-committee video archive page (28 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/anr/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment, Energy and Technology
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/enet/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//28240
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/senate-environment-energy-technology/
+      example: https://tvw.org/video/senate-environment-energy-technology-2026021419/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees list 2026-10-17: ''Senate Environment, Energy & Technology Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-02-24 (public hearing 2SHB 1906; executive session SHB 2296, E2SHB 2515, E2SHB 1170, E2SHB 2416, 2SHB 1906, E2SHB 1903, E2SHB 1742, 2SHB 1833); TVW event page titles it ''Senate Environment, Energy & Technology''. Excluded older-name TVW categories ''Senate Energy, Environment & Telecommunications'' and ''Senate Energy, Environment & Technology'' (former committee name eras). K = TVW''s own per-committee video archive page (168 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/enet/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/lgv/
+    schedule: https://app.leg.wa.gov/committeeschedules/#//34080
+    video:
+      platform: state public affairs TV channel
+      url: https://tvw.org/invintus_category/senate-local-government/
+      example: https://tvw.org/video/senate-local-government-2026021412/
+      captions: could not tell
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees list 2026-10-17: ''Senate Local Government Committee''. TVW = TVW, Washington''s state public-affairs TV channel (Olympia); leg.wa.gov committee pages state ''Meeting videos are provided by TVW''. Most recent TVW hearing 2026-02-23 (executive session HB 2272, E2SHB 2418, E2SHB 2451, SHB 2140); TVW event page titles it ''Senate Local Government''. Excluded TVW hits ''Senate Floor Session'' 2026-03-05 and ''Legislative Review'' news-show episodes (not this committee''s hearing); excluded older-name categories ''Senate Housing & Local Government'' and ''Senate State & Local Government''. K = TVW''s own per-committee video archive page (82 events, category tag verified on the event''s JSON). No room listed on the TVW event page. No transcript/captions indicator in the event page HTML.'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/lgv/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business, Trade and Economic Development
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/bte/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-business-trade-economic-development-2026021442/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (bte), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest standalone BTE hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: executive session Feb 25, 2026 (SHB 1078, HB 1269, EHB 2294, HB 2624). Two 2026 joint ''JT Business, Trade & Economic Development w/State Government & Tribal Relations'' hearings (Oct 1, Jul 22) excluded — joint, not this committee alone. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/bte/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Learning and K-12 Education
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/edu/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-early-learning-k-12-education-2026021415/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (edu), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: executive session Feb 25, 2026 (ESHB 1795, ESHB 2219, ESHB 1295, E3SHB 1634, ESHB 2557, E2SHB 2636); older Feb 24, 2026 hearing also on TVW. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/edu/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Long-Term Care
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/hltc/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-health-long-term-care-2026071139/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (hltc), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Jul 30, 2026 (federal Medicaid rules update, rural health transformation funds, maternal health in Washington). Older Feb 24, 2026 hearing also on TVW. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/hltc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education and Workforce Development
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/hewd/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-higher-education-workforce-development-2026021416/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (hewd), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest (Oct 2026 back to Feb 23, 2026, no interim HEWD event): public hearing + executive session Feb 23, 2026 (SB 6321, SHB 2525, gubernatorial appointments SGA 9245-9262). No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/hewd/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/hsg/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-housing-2026091165/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (hsg), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Sep 17, 2026 (affordable homeownership production and financing). Older Feb 25, 2026 hearing also on TVW. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/hsg/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/hs/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-human-services-2026101116/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (hs), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Oct 14, 2026 (Department of Corrections). No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/hs/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Commerce
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/lc/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-labor-commerce-2026021407/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (lc), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: executive session Feb 24, 2026 (ESHB 1155, SHB 1570, ESHB 2303, SHB 2405, 2SHB 2479, EHB 1941, HB 1526, ESHB 2476); older Feb 23, 2026 hearing also on TVW. Pre-2025 events under the old ''Labor, Commerce & Tribal Affairs'' name not used. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/lc/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law and Justice
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/law/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-law-justice-2026091163/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (law), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Sep 15, 2026 (gift card fraud, postconviction DNA testing, law enforcement training update). Older Feb 24 and Feb 23, 2026 hearings also on TVW. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/law/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/rule/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-rules-committee-2026031133/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (rule), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest meeting on TVW, found by scanning the TVW legislative video archive newest-to-oldest: Senate Rules Committee meeting Mar 3, 2026 at the state Capitol; older Feb 27, 2026 meeting also on TVW. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/rule/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government, Tribal Affairs and Elections
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/sgte/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-state-government-tribal-affairs-elections-2026091158/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (sgte), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Sep 23, 2026 (personal safety and elections, primary-election update, Election Assistance Commission/election security, UW election database). Older Feb 24, 2026 hearing also on TVW. Two 2026 joint ''JT Business, Trade & Economic Development w/State Government & Tribal Relations'' hearings (Oct 1, Jul 22) excluded — joint, not this committee alone. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/sgte/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/tran/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-transportation-2026101118/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (tran), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Oct 14, 2026 (traffic safety updates, commercial driver''s license program) — same event recorded in wave 1 chambers row 30. No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/tran/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://leg.wa.gov/about-the-legislature/committees/senate/wm/
+    schedule: https://app.leg.wa.gov/committeeschedules/
+    video:
+      platform: state public affairs TV channel
+      example: https://tvw.org/video/senate-ways-means-2026101119/
+      captions: captions on the video
+      access: open
+    note: 'Name verified on leg.wa.gov Senate standing-committees roster and the committee''s own page (wm), which states ''Meeting videos are provided by TVW.'' TVW is Washington''s public-affairs TV network, linked from leg.wa.gov. Newest hearing on TVW, found by scanning the TVW legislative video archive newest-to-oldest: interim work session Oct 14, 2026 (school district binding conditions/financial oversight, 2026 fire season update, state hospital and behavioral health facility capacity, advanced computing surcharge). No per-committee TVW playlist found. TVW event page names no room; captions standard on TVW player (verified wave 1, chambers row 30).'
+    source: https://leg.wa.gov/about-the-legislature/committees/senate/wm/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://leg.wa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Washington Utilities and Transportation Commission (UTC)
+  kind: utility commission
+  url: https://www.utc.wa.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.utc.wa.gov/documents-and-proceedings/events
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    url: https://www.utc.wa.gov/documents-and-proceedings/open-meetings
+    example: https://wutc.app.box.com/v/OpenMeetings/file/1962848180668
+    status: found
+  hearings_video:
+    platform: state public affairs TV channel
+    url: https://www.utc.wa.gov/documents-and-proceedings/events/video-archive
+    example: https://tvw.org/video/washington-utilities-and-transportation-commission-2026091225/
+    status: found
+  organized: one recording per meeting or hearing
+  captions: written transcript filed in the case docket
+  download: 'yes'
+  archive_from: '2024-02-22'
+  access: open
+  note: 'TVW = Washington''s state public affairs TV network (tvw.org). The verified recent UTC hearing video on TVW is described as ''a hearing to receive public comment on Puget Sound Energy''s (PSE) proposed electric and natural gas rate increases''; the TVW video ID encodes 2026-09-12, so that date is reported — it may correspond to the Sept 29, 2026 in-person Lacey hearing or a separate session (UTC also held a virtual Oct 7, 2026 hearing). Hearing recordings are also filed in case dockets: the official final order in Docket UE-240729 cites ''Virtual Public Comment Hearing Recording (Aug. 29, 2025)'' as a docket record. Court-reporter transcripts are filed in dockets: example, the Buell Realtime Reporting transcript of the Feb 8, 2024 public comment hearing filed in Dockets UE-220066, UG-220067, UG-210918. The Box folder likely holds recordings newer than the verified 2025-08-07 file (pattern ''OM - Standard - YYYYMMDD.mp4''), but a newer file URL was not verified without guessing. The UTC has no YouTube channel. Open meetings: 2nd and 4th Thursday, 9:30 a.m., Lacey HQ hearing room + virtual.'
+  source: https://www.utc.wa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Washington Legislature web services (wslwebservices.leg.wa.gov)
+  kind: official API
+  carries: 'SOAP services that also answer plain HTTP GET with XML: LegislationService (bills, status, histories), CommitteeMeetingService, SponsorService (members), LegislativeDocumentService and others, documented page by page. Bill text is at lawfilesext.leg.wa.gov by biennium.'
+  url: https://wslwebservices.leg.wa.gov/LegislationService.asmx
+  example: https://wslwebservices.leg.wa.gov/LegislationService.asmx/GetLegislationIntroducedSince?sinceDate=2026-01-01
+  kept_up: Open States WA scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET LegislationService.asmx 200 HTML; GetLegislationIntroducedSince 200 XML (3.6 MB); CommitteeMeetingService GetCommitteeMeetings 200 XML; SponsorService GetSponsors 200 XML.
+  source: https://wslwebservices.leg.wa.gov/LegislationService.asmx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lawmakers
+  name: Washington SponsorService (members)
+  kind: official API
+  carries: Members of each chamber for a biennium with party, district, phone and email as XML (59 KB).
+  url: https://wslwebservices.leg.wa.gov/SponsorService.asmx
+  example: https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26
+  kept_up: Same services as the WA bills row.
+  note: 2026-10-14 GET GetSponsors?biennium=2025-26 200 XML.
+  source: https://wslwebservices.leg.wa.gov/SponsorService.asmx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Washington CommitteeMeetingService
+  kind: official API
+  carries: Committee meetings between two dates with agenda, committee and room as XML; companion calls list agenda items.
+  url: https://wslwebservices.leg.wa.gov/CommitteeMeetingService.asmx
+  example: https://wslwebservices.leg.wa.gov/CommitteeMeetingService.asmx/GetCommitteeMeetings?beginDate=2026-10-14&endDate=2026-12-31
+  kept_up: Service answering.
+  note: 2026-10-14 GET GetCommitteeMeetings 200 text/xml (18 KB).
+  source: https://wslwebservices.leg.wa.gov/CommitteeMeetingService.asmx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: 'Washington Public Disclosure Commission open data (Socrata): contributions, lobbyist compensation and expenses'
+  kind: official API
+  carries: Contributions to candidates and political committees (kv7h-kjye), lobbyist compensation and expenses by source (9nnw-c693), lobbyist reporting history (nuwx-ay5h); updated daily.
+  terms: Washington open data portal terms; Socrata app token optional for higher limits.
+  url: https://data.wa.gov/
+  example: https://data.wa.gov/resource/kv7h-kjye.json?$limit=5
+  kept_up: Updated 2026-10-14.
+  note: 2026-10-14 GET kv7h-kjye.json 200 JSON; 9nnw-c693.json 200 JSON.
+  source: https://data.wa.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Washington Administrative Code static file server (lawfilesext.leg.wa.gov/law/WAC) and WSR register files
+  kind: official bulk download
+  carries: 228 title folders of chapter and section .htm files; Images and Title folders show edits as recent as 2026-10-14; WACPDF, WACArchive/2025/pdf (3,000+ chapter folders, index dated 2026-04-16) and /law/WSR/ (register files 1978 to date) sit beside it.
+  url: https://leg.wa.gov/code-reviser/bulk-download-and-web-services
+  example: https://lawfilesext.leg.wa.gov/law/WAC/
+  kept_up: WAC root folder Images modified 2026-10-14 09:33.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 23533 bytes); WACArchive/2025/pdf, WSR and WAC/WAC 16 TITLE listings also seen
+  source: https://leg.wa.gov/code-reviser/bulk-download-and-web-services
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Washington State Register files (Code Reviser file server)
+  kind: official bulk download
+  carries: Two issues a month; each issue folder holds one PDF per filing type (CR-101 preproposals, CR-102 proposals, CR-105 expedited, CR-103E emergency, miscellaneous) plus a closing date calendar. Includes Ecology and the Energy Facility Site Evaluation Council's rulemakings. The Legislature's own page puts up a bot check; the file server does not.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: lawfilesext.leg.wa.gov: no robots.txt (HTTP 404).'
+  url: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  example: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm returned 200 (97700 bytes).
+  source: https://lawfilesext.leg.wa.gov/law/wsr/WsrByIssue.htm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Revised Code of Washington static file server (Code Reviser, lawfilesext.leg.wa.gov/law/RCW)
+  kind: official bulk download
+  carries: IIS directory tree of Title, Chapter and Section .htm files (updated through 2026-07-16), RCWPDF folders of combined PDFs per title and chapter, and RCWArchive/2025/pdf with Dispositions.pdf and RCWIndex.pdf.
+  url: https://leg.wa.gov/code-reviser/bulk-download-and-web-services
+  example: https://lawfilesext.leg.wa.gov/law/RCW/
+  kept_up: RCW root updated 2026-07-16; archive folder 2026-07-20.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 10773 bytes); RCWArchive/2025/pdf and RCWPDF also 200
+  source: https://leg.wa.gov/code-reviser/bulk-download-and-web-services
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Washington UTC docket list (Drupal) and UTC Alerts
+  carries: A Drupal view filters dockets by industry and lists company, type, status and description but not the date filed (that is on each docket page). GovDelivery 'UTC Alerts' email sign-up (account WAUTC) exists; whether it can be limited to a docket was not found. No RSS or API was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.utc.wa.gov: robots.txt allows this path.'
+  url: https://www.utc.wa.gov/documents-and-proceedings/dockets
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.utc.wa.gov/documents-and-proceedings/dockets returned 200 (288389 bytes).
+  source: https://www.utc.wa.gov/documents-and-proceedings/dockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

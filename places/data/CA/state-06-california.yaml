@@ -1,0 +1,1753 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ca
+name: California
+kind: state
+state: CA
+census:
+  geoid: '06'
+law:
+- what: statutes
+  name: 29 codes
+  publisher: California Legislative Counsel (leginfo.legislature.ca.gov)
+  url: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  bulk:
+    url: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+    status: found
+    format: ZIP of tab-delimited .dat files + SQL schema and load scripts; no date shown (current-session file; current session is 2025-2026)
+  terms:
+    text: https://leginfo.legislature.ca.gov/faces/privacy.xhtml - 'Some of the information presented on this web site may be protected by copyright. Permission to use that material must be obtained in advance from the California State Assembly, the California State Senate, or the Legislative Counsel Bureau, as applicable.' / 'Anyone using this web site expressly consents to such monitoring. Unauthorized attempts to upload or change any information in this web site, to defeat or circumvent security features, or to utilize this site for other than its intended purposes are prohibited and may result in criminal prosecution.'
+    url: https://leginfo.legislature.ca.gov/faces/privacy.xhtml
+  source: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ca/bpc
+    - us-ca/ccp
+    - us-ca/civ
+    - us-ca/com
+    - us-ca/corp
+    - us-ca/edc
+    - us-ca/elec
+    - us-ca/evid
+    - us-ca/fam
+    - us-ca/fin
+    - us-ca/fgc
+    - us-ca/fac
+    - us-ca/gov
+    - us-ca/hnc
+    - us-ca/hsc
+    - us-ca/ins
+    - us-ca/lab
+    - us-ca/mvc
+    - us-ca/pen
+    - us-ca/prob
+    - us-ca/pcc
+    - us-ca/prc
+    - us-ca/puc
+    - us-ca/rtc
+    - us-ca/shc
+    - us-ca/uic
+    - us-ca/veh
+    - us-ca/wat
+    - us-ca/wic
+    sections: 161432
+    current_to: Legislative Counsel's database as last updated 2026-10-03 (bulk file dated 2026-10-11)
+    built: '2026-10-22'
+- what: agency rules
+  url: https://oal.ca.gov/publications/ccr/
+  contents: https://oal.ca.gov/publications/ccr/
+  unit: section
+  link_pattern: https://govt.westlaw.com/calregs/Document/{GUID}?viewType=FullText&... — GUID is per-section and not enumerable from the TOC
+  example: https://govt.westlaw.com/calregs/Document/IA8B6FA635A2011EC8227000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=Default&contextData=(sc.Default
+  pages: 28 titles (27 online; Title 24 excluded per OAL)
+  format: HTML
+  current_through: updated weekly per OAL
+  bulk:
+    status: none found
+  terms:
+    text: https://leginfo.legislature.ca.gov/faces/privacy.xhtml - 'Some of the information presented on this web site may be protected by copyright. Permission to use that material must be obtained in advance from the California State Assembly, the California State Senate, or the Legislative Counsel Bureau, as applicable.' / 'Anyone using this web site expressly consents to such monitoring. Unauthorized attempts to upload or change any information in this web site, to defeat or circumvent security features, or to utilize this site for other than its intended purposes are prohibited and may result in criminal prosecution.'
+    url: https://leginfo.legislature.ca.gov/faces/privacy.xhtml
+  crawl_delay: could not fetch robots.txt (HTTP 403 on govt.westlaw.com/robots.txt)
+  blocks: 403 bot protection on govt.westlaw.com; interactive Westlaw navigation
+  note: OAL explicitly states it contracts with Barclays (Thomson Reuters) to provide the free online Official CCR — commercial site AS official publisher confirmed by an official agency page. Title 24 (building standards) is excluded, maintained separately by the Building Standards Commission.
+  source: https://oal.ca.gov/publications/ccr/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: no free official copy
+    note: The only full copies online are on Westlaw or LexisNexis.
+- what: constitution
+  name: California Constitution
+  publisher: California Legislative Counsel (leginfo.legislature.ca.gov)
+  url: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  source: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ca/const
+    sections: 373
+    current_to: Legislative Counsel's database as last updated 2026-10-03 (bulk file dated 2026-10-11)
+    built: '2026-10-22'
+- what: rules register
+  name: California Regulatory Notice Register (Office of Administrative Law)
+  url: https://oal.ca.gov/publications/notice_register/
+  source: https://oal.ca.gov/publications/notice_register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: Assembly
+  website: https://www.assembly.ca.gov/
+  schedule: https://www.assembly.ca.gov/schedules-publications/todays-events
+  bills_listed: 'yes'
+  next_session: '2026-12-07'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.assembly.ca.gov/media-archive
+    example: https://www.assembly.ca.gov/media/assembly-education-committee-20261013
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.assembly.ca.gov/media-archive
+    example: https://www.assembly.ca.gov/media/assembly-floor-session-part-1-20260831
+    status: found
+  organized: one recording per hearing
+  find_one: 'On assembly.ca.gov/media-archive, filter/search by title keyword or date; each result''s ''watch now'' opens a single-hearing page at assembly.ca.gov/media/<slug>. Examples: https://www.assembly.ca.gov/media/assembly-education-committee-20261013 (Education, 2026-10-13); https://www.assembly.ca.gov/media/assembly-floor-session-part-1-20260831 (Floor Part 1, 2026-08-31).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '2018-01-01'
+  live: https://www.assembly.ca.gov/schedules-publications/todays-events
+  access: open
+  note: 'The /media/ pages embed a JS video player (title and date render in text view). No official Assembly YouTube channel found; the ''California Assembly Democrats'' channel is the Democratic Caucus''s, not the house''s - excluded. Z: 2018-01-01 approximate per a UCLA Law Library guide dating the Assembly media archive to 2018-; exact oldest recording not confirmed in text view. Y: no download button or file link visible in text view. J: the Daily File and committee hearing pages list bills/agendas (e.g., Budget Committee pages list AB/SB bill analyses).'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://agri.assembly.ca.gov/
+    schedule: https://agri.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-joint-hearing-assembly-agriculture-and-senate-agriculture-committee-20260804
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=agriculture. Most recent: joint hearing of Assembly Agriculture Committee and Senate Agriculture Committee (page title names both, site is California State Assembly); most recent own-committee-only hearing 2026-06-17. Committee verified as standing committee in 2025-26 Assembly Daily File. Captions confirmed: page embeds .vtt caption track (vod.assembly.ca.gov); streams openly with no sign-in.'
+    source: https://agri.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://alcl.assembly.ca.gov/
+    schedule: https://alcl.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-local-government-committee-20260827
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=local government. Most recent hearing 2026-08-27 (page title: ''Assembly Local Government Committee, Thursday, August 27, 2026''). Committee site verified: ''Welcome to the Committee on Local Government''. Captions confirmed via .vtt track; streams openly.'
+    source: https://alcl.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://antr.assembly.ca.gov/
+    schedule: https://antr.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-natural-resources-committee-20260827
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=natural resources. Most recent hearing 2026-08-27 (page title: ''Assembly Natural Resources Committee, Thursday, August 27, 2026''). Committee site antr.assembly.ca.gov verified (''Welcome to the Committee on Natural Resources''); 2025-26 Daily File lists NATURAL RESOURCES (14) chaired by Bryan. Captions confirmed via .vtt track; streams openly.'
+    source: https://antr.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities and Energy
+    still_meets: 'yes'
+    url: https://autl.assembly.ca.gov/
+    schedule: https://autl.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-utilities-and-energy-committee-20260831
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=utilities and energy. Most recent hearing 2026-08-31 (page title: ''Assembly Utilities and Energy Committee, Monday, August 31, 2026''). Committee site autl.assembly.ca.gov verified (''Welcome to the Committee on Utilities and Energy''). Upcoming interim informational hearings Oct 20 and Oct 28, 2026 (1021 O Street Rm 1100) listed on assembly.ca.gov/events/upcoming but not yet recorded. Captions confirmed via .vtt track; streams openly.'
+    source: https://autl.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 2028 Olympic and Paralympic Games Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/past?title=olympic
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-hearing-select-committee-2028-olympic-and-paralympic-games-and-arts-entertainment-sports-and-tourism-20260406
+      captions: captions on the video
+      access: open
+    note: 'Select committee of the Assembly (subcommittee of the General Research Committee); listed in 2025-26 Daily File select committees under official name ''Select Committee on the 2028 Olympic and Paralympic Games'' (Chair McKinnor). No standalone committee website found on assembly.ca.gov — hearings/agendas only via the Assembly events archive, so I points to the official filtered archive listing. Most recent: joint hearing of the select committee with Arts, Entertainment, Sports, and Tourism (2026-04-06, page title names the select committee); most recent select-only hearing 2026-03-06. The 2026-10-14 Olympics joint hearing is a Senate special committee, not this body, and was excluded. Captions confirmed via .vtt track; streams openly.'
+    source: https://www.assembly.ca.gov/events/past?title=olympic
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Aging and Long-Term Care
+    still_meets: 'yes'
+    url: https://altc.assembly.ca.gov/
+    schedule: https://altc.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-aging-and-long-term-care-committee-20260623
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=aging and long-term care. Most recent hearing 2026-06-23 (page title: ''Assembly Aging and Long-Term Care Committee, Tuesday, June 23, 2026''). Committee site altc.assembly.ca.gov verified (''Welcome to the Committee on Aging and Long-Term Care''); standing committee in 2025-26 Daily File. Captions confirmed via .vtt track; streams openly.'
+    source: https://altc.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Alternative Protein Innovation Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/past?title=alternative%20protein
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-alternative-protein-innovation-20260226
+      captions: captions on the video
+      access: open
+    note: 'Select committee (subcommittee of the General Research Committee); listed in 2025-26 Daily File under official name ''Select Committee on Alternative Protein Innovation'' (Chair Kalra). No standalone committee website found on assembly.ca.gov — hearings/agendas only via the Assembly events archive, so I points to the official filtered archive listing. Recorded hearings: 2025-06-25, 2025-10-23, 2026-02-26 (most recent; page title names the select committee). Captions confirmed via .vtt track; streams openly.'
+    source: https://www.assembly.ca.gov/events/past?title=alternative%20protein
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://apro.assembly.ca.gov/
+    schedule: https://apro.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-appropriations-committee-20260830
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=appropriations. Most recent hearing 2026-08-30 (page title: ''Assembly Appropriations Committee, Sunday, August 30, 2026''). Committee site apro.assembly.ca.gov verified (''Welcome to Committee on Appropriations''). Captions confirmed via .vtt track; streams openly.'
+    source: https://apro.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Arts, Entertainment, Sports and Tourism
+    still_meets: 'yes'
+    url: https://aart.assembly.ca.gov/
+    schedule: https://aart.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-arts-entertainment-sports-and-tourism-committee-20260828
+      captions: captions on the video
+      access: open
+    note: 'Archive queried via assembly.ca.gov/events/past?title=arts, entertainment, sports. Most recent own-committee hearing 2026-08-28 (page title: ''Assembly Arts, Entertainment, Sports, and Tourism Committee, Friday, August 28, 2026''); also joint hearing with the 2028 Olympic select committee 2026-04-06. Committee site aart.assembly.ca.gov verified (''Welcome to the Committee on Arts, Entertainment, Sports, & Tourism''). Captions confirmed via .vtt track; streams openly.'
+    source: https://aart.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Asia/California Trade and Investment Promotion Select
+    still_meets: renamed (new name in Notes)
+    schedule: https://www.assembly.ca.gov/events/past?title=asia
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-asiacalifornia-trade-and-investment-20250820
+      captions: captions on the video
+      access: open
+    note: Official current name is 'Select Committee on Asia/California Trade and Investment' (no 'Promotion') — listed in 2025-26 Assembly Daily File (Caloza, Chair); committee established 2025-08-19 with first hearing 2025-08-20 (State Capitol Rm 444). Also held a 2025-09-25 informational forum at JAPAN HOUSE Los Angeles (no recording in archive). No standalone committee website found on assembly.ca.gov — hearings/agendas only via the Assembly events archive, so I points to the official filtered archive listing. Only recorded hearing is 2025-08-20 (page title names the select committee). Captions confirmed via .vtt track; streams openly.
+    source: https://www.assembly.ca.gov/events/past?title=asia
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Finance
+    still_meets: 'yes'
+    url: http://abnk.assembly.ca.gov
+    schedule: http://abnk.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-banking-and-finance-committee-20260622
+      captions: could not tell
+      access: open
+    note: 'Committee verified in the Assembly Daily File 2025-26 standing-committee list (Valencia Chair); media archive holds 11 Banking and Finance recordings (newest 2026-06-22, oldest shown 2025-04-28). /hearings page resolves but shows ''No hearings are scheduled'' (session largely adjourned). Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: http://abnk.assembly.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Biotechnology and Medical Technology Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Biotechnology%20and%20Medical%20Technology
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-hearing-select-committee-biotechnology-and-medical-technology-and-privacy-and-consumer-protection-committee-20260804
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Ward Chair). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing (each row links 'View Agenda'). Newest recording is a joint hearing with the Assembly Privacy and Consumer Protection Committee; the committee's own most recent solo hearing is 2026-02-18 (assembly-select-committee-biotechnology-and-medical-technology-20260218). Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Biotechnology%20and%20Medical%20Technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget
+    still_meets: 'yes'
+    url: https://abgt.assembly.ca.gov/committeehome
+    schedule: https://abgt.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-budget-committee-20260830
+      captions: could not tell
+      access: open
+    note: 'Committee verified in the Assembly Daily File 2025-26 standing-committee list (Gabriel Chair). /hearings page resolves but shows ''No hearings are scheduled''. Newest full-committee recording 2026-08-30; Budget subcommittee recordings are also listed in the archive. Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: https://abgt.assembly.ca.gov/committeehome
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Professions
+    still_meets: 'yes'
+    url: http://abp.assembly.ca.gov
+    schedule: http://abp.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-business-and-professions-committee-20260830
+      captions: could not tell
+      access: open
+    note: 'Committee verified in the Assembly Daily File 2025-26 standing-committee list (Berman Chair). /hearings page resolves but shows ''No hearings are scheduled''. Newest solo-committee recording 2026-08-30 (joint hearings with Senate Business, Professions and Economic Development also appear in the archive). Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: http://abp.assembly.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: CalFresh Enrollment and Nutrition Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=CalFresh
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-calfresh-enrollment-and-nutrition-20260408
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Bonta and Sharp-Collins Co-Chairs). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing (each row links 'View Agenda'). Archive spells the title 'Calfresh' (capital C only). Newest recording 2026-04-08; also a 2025-12-17 joint hearing with the Assembly Human Services Committee. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=CalFresh
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: California-México Bi-National Affairs Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Bi-National%20Affairs
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-hearing-assembly-economic-development-growth-and-household-impact-and-assembly-select-committee-california-mexico-bi-national-affairs-20251212
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Alvarez Chair). Official spelling on both the Daily File and the archive is 'California-Mexico' (no accent on the e) — accent difference from the spreadsheet name only, not a rename. No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Newest recording is the 2025-12-12 joint hearing with the Assembly Economic Development, Growth, and Household Impact Committee; the committee's own most recent solo hearing is 2024-06-05. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Bi-National%20Affairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Child Care Costs Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Child%20Care%20Costs
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-child-care-costs-20251209
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Aguiar-Curry and Nguyen Co-Chairs) and in Speaker Rivas's 2025-04-23 affordability select-committee announcement. No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Three recordings in archive (2025-08-20, 2025-10-15, 2025-12-09). Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Child%20Care%20Costs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Climate Innovation and Infrastructure Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Climate%20Innovation
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-climate-innovation-and-infrastructure-20251113
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Rogers Chair). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Only one recording in the archive (2025-11-13). Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Climate%20Innovation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Communications and Conveyance
+    still_meets: 'yes'
+    url: https://acom.assembly.ca.gov/
+    schedule: https://acom.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-communications-and-conveyance-committee-20260701
+      captions: could not tell
+      access: open
+    note: 'Committee verified in the Assembly Daily File 2025-26 standing-committee list (Boerner Chair). /hearings page resolves but shows ''No hearings are scheduled''. Newest recording 2026-07-01. Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: https://acom.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Economic Mobility and Investment Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Economic%20Mobility
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-community-economic-mobility-and-investment-20260805
+      captions: could not tell
+      access: open
+    note: Select committee verified in Assembly Daily File 2025-26 select-committee list (subcommittees of the General Research Committee; Arambula Chair). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Two recordings in archive (2026-04-02, 2026-08-05). Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Economic%20Mobility
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Community Reinvestment Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified active in 2025-26 session: listed in Assembly Daily File select-committee roster (chair Diane Papan) and established per Assembly Journal 4/24/2025 (clerk.assembly.ca.gov). Searched media archive with title=Community, title=Community+Reinvestment, title=Reinvestment, plus web search for an assembly.ca.gov/media recording - no hearing video found. Select committees have no individual pages on assembly.ca.gov (listed only in Daily File/Journal rosters), so H=none found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cybersecurity Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-hearing-assembly-select-committee-cybersecurity-and-assembly-privacy-and-consumer-protection-committee-20260810
+      captions: could not tell
+      access: open
+    note: Committee verified in 2025-26 Daily File select roster (chair Jacqui Irwin) and Assembly Journal 4/24/2025. Newest archive recording is a JOINT hearing with the Assembly Privacy and Consumer Protection Committee (title names the Cybersecurity select committee). Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Developing Pathways to Purpose for Young Men Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-developing-pathways-purpose-young-men-20260812
+      captions: could not tell
+      access: open
+    note: Committee created 4/23/2026 by Speaker Rivas per Assembly Journal communication (clerk.assembly.ca.gov), chair Avelino Valencia. Newest archive recording 2026-08-12. Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Domestic Violence Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-domestic-violence-20250708
+      captions: could not tell
+      access: open
+    note: Committee verified in 2025-26 Daily File select roster (chair Blanca Rubio) and Assembly Journal 4/24/2025. Newest archive recording 2025-07-08; older recordings 2024, 2019, 2018 also in archive. Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Downtown Recovery Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-downtown-recovery-20260812
+      captions: could not tell
+      access: open
+    note: Committee verified in 2025-26 Daily File select roster (chair Matt Haney) and Assembly Journal 4/24/2025. Newest archive recording 2026-08-12; prior 2026-03-02, 2024 hearings also in archive. Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Growth and Household Impact
+    still_meets: 'yes'
+    url: https://aedghi.assembly.ca.gov/
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-committee-economic-development-growth-and-household-impact-20260623
+      captions: could not tell
+      access: open
+    note: Standing committee verified via its own site aedghi.assembly.ca.gov and 2025-26 Assembly Daily File standing-committee roster. Newest archive recording 2026-06-23; committee also appears in joint hearings (2025-12-12, 2025-10-24). Committee rules state hearings are scheduled at the time/place designated in the Assembly File. Archive does not show rooms, so N=none found.
+    source: https://aedghi.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://aedn.assembly.ca.gov/welcome-committee-education
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-education-committee-20261013
+      captions: could not tell
+      access: open
+    note: 'Standing committee; verified example URL from brief still live and newest in archive (2026-10-13, title ''Assembly Education Committee''). Committee welcome page (aedn.assembly.ca.gov) shows chair Darshana Patel and a hearing schedule table listing the committee''s usual rooms: Capitol, Room 126 and 1021 O Street, Room 1100.'
+    source: https://aedn.assembly.ca.gov/welcome-committee-education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Effective Postsecondary Career Technical Education and Workforce Development Programs Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-effective-postsecondary-career-technical-education-and-workforce-development-programs-20251211
+      captions: could not tell
+      access: open
+    note: Committee verified in 2025-26 Daily File select roster (chair Mike Fong) and Assembly Journal 4/24/2025. Newest archive recording 2025-12-11. Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://aelc.assembly.ca.gov/
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-elections-committee-20260828
+      captions: could not tell
+      access: open
+    note: Standing committee verified via its own site aelc.assembly.ca.gov (chair Gail Pellerin, vice chair Natasha Johnson). Newest archive recording 2026-08-28; regular 2026 hearings also archived. Assembly Daily File standing-committee schedule lists Elections at 9 a.m. in Room 444 (1021 O Street).
+    source: https://aelc.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Electric Vehicles and Charging Infrastructure Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/events/upcoming
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-electric-vehicles-and-charging-infrastructure-20251120
+      captions: could not tell
+      access: open
+    note: Committee verified in 2025-26 Daily File select roster (chair Pilar Schiavo) and Assembly Journal 4/24/2025. Newest archived recording 2025-11-20 (informational hearing; also confirmed by third-party hearing recap linking the assembly.ca.gov/media URL). A joint hearing with the Senate Joint Legislative Committee on Climate Change Policies is scheduled 2026-10-20 at UCLA (per assembly.ca.gov/events/upcoming) - future, not a recording. Select committees have no individual pages on assembly.ca.gov, so H=none found. Archive does not show rooms, so N=none found.
+    source: https://www.assembly.ca.gov/events/upcoming
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Management
+    still_meets: 'yes'
+    url: https://aem.assembly.ca.gov/
+    schedule: https://aem.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-emergency-management-committee-20260831
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (webapi.assembly.ca.gov committee-data API, current session) and at https://www.assembly.ca.gov/media-archive?title=Emergency (newest 2026-08-31; also 2026-08-26). Committee's hearings/agenda page on its own aem.assembly.ca.gov site. No own video page/playlist; videos only in the chamber archive. Archive/events listings do not show the room per hearing (room-list page lists broadcast rooms without committee mapping). Media page player offers Audio/Video/Caption download links; Caption VTT verified on a hearing page. No impostor/duplicate committee found.
+    source: https://aem.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Safety and Toxic Materials
+    still_meets: 'yes'
+    url: https://aesm.assembly.ca.gov/
+    schedule: https://aesm.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-environmental-safety-and-toxic-materials-committee-20260630
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Environmental. Newest standalone committee hearing 2026-06-30; the 2026-08-04 and 2026-08-11 entries are joint hearings with the Senate Environmental Quality Committee and were excluded (joint-tab scope). Committee hearings/agenda page on aesm.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://aesm.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Organization
+    still_meets: 'yes'
+    url: https://agov.assembly.ca.gov/
+    schedule: https://agov.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-governmental-organization-committee-20260830
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Governmental (newest 2026-08-30; earlier 2026-08-11). Committee hearings/agenda page on agov.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://agov.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://ahea.assembly.ca.gov/
+    schedule: https://ahea.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-health-committee-20260827
+      captions: captions on the video
+      access: open
+    note: 'Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Health (newest 2026-08-27; also 2026-08-04). Committee hearings/agenda page on ahea.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Caption verified: the 2026-08-27 hearing page''s player exposes a downloadable Caption VTT (WEBVTT, real caption text: ''THE ASSEMBLY HEALTH COMMITTEE''); Audio and Video downloads also offered on each media page. No impostor committee.'
+    source: https://ahea.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://ahed.assembly.ca.gov/
+    schedule: https://ahed.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-higher-education-committee-20260830
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Higher+Education (newest 2026-08-30; earlier 2026-06-23). The 2026-03-17 joint hearing with Senate committees was excluded (joint-tab scope). Committee hearings/agenda page on ahed.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://ahed.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Community Development
+    still_meets: 'yes'
+    url: https://ahcd.assembly.ca.gov/
+    schedule: https://ahcd.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-housing-and-community-development-committee-20260827
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Housing (newest 2026-08-27; also 2026-08-11). A guessed 2026-08-12 slug returned 403 and was not used - not an official confirmed link. Committee hearings/agenda page on ahcd.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://ahcd.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing Construction Innovation Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/selectcommitteeonhousingconstructioninnovation
+    schedule: https://committees.assembly.ca.gov/selectcommitteeonhousingconstructioninnovation/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-housing-construction-innovation-20260114
+      captions: captions on the video
+      access: open
+    note: 'Verified in the official Assembly committees listing (current session select-committee list). Archive at https://www.assembly.ca.gov/media-archive?title=Construction shows only two hearings: 2026-01-06 and 2026-01-14; newest is 2026-01-14. Committee page and its all-hearings page on committees.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.'
+    source: https://committees.assembly.ca.gov/selectcommitteeonhousingconstructioninnovation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing Finance and Affordability Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/housing-finance-affordability
+    schedule: https://committees.assembly.ca.gov/housing-finance-affordability/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-housing-finance-and-affordability-20260511
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session select-committee list). Archive at https://www.assembly.ca.gov/media-archive?title=Finance shows the 2026-05-11 hearing as this select committee's only (and newest) 2026 entry. Committee page and its all-hearings page on committees.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://committees.assembly.ca.gov/housing-finance-affordability
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://ahum.assembly.ca.gov/
+    schedule: https://ahum.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-human-services-committee-20260630
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Human+Services. Newest standalone committee hearing 2026-06-30; the 2026-08-05 entry is Budget Subcommittee No. 2 on Human Services (a different body, excluded). Committee hearings/agenda page on ahum.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://ahum.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://ains.assembly.ca.gov/
+    schedule: https://ains.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-insurance-committee-20260624
+      captions: captions on the video
+      access: open
+    note: Verified in the official Assembly committees listing (current session) and at https://www.assembly.ca.gov/media-archive?title=Insurance (newest 2026-06-24; then 2026-06-17, 2026-04-22). Committee hearings/agenda page on ains.assembly.ca.gov. No own video page/playlist. Archive does not show rooms per hearing. Media player offers Audio/Video/Caption downloads. No impostor committee.
+    source: https://ains.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://ajud.assembly.ca.gov/
+    schedule: https://ajud.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-judiciary-committee-20260830
+      captions: captions on the video
+      access: open
+    note: Committee page + hearings page opened and verified (chair Kalra, 2025-26). Official archive title-filter 'Judiciary' returned 12 events; newest is 2026-08-30. Senate Judiciary items (senate.ca.gov, Digital Democracy) excluded — Senate, not Assembly. Media page embeds .vtt caption file. Archive does not list hearing rooms.
+    source: https://ajud.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Employment
+    still_meets: 'yes'
+    url: http://albr.assembly.ca.gov/
+    schedule: http://albr.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-labor-and-employment-20260830
+      captions: captions on the video
+      access: open
+    note: Committee page + hearings page opened and verified (chair Ortega, 2025-26). Official archive title-filter 'Labor and Employment' returned 12 events; newest is 2026-08-30. Media page embeds .vtt caption file. Archive does not list hearing rooms.
+    source: http://albr.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Latina Inequities Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/latina-inequities
+    schedule: https://committees.assembly.ca.gov/latina-inequities/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-latina-inequities-20260805
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on Latina Inequities' (2025-26 Daily File, chair Celeste Rodriguez). Committee page + all-hearings page verified via Assembly committees API. Archive title-filter returned 6 events; newest is 2026-08-05. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/latina-inequities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics Special
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/leg-ethics
+    schedule: https://committees.assembly.ca.gov/leg-ethics/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Official title 'Assembly Legislative Ethics' — a special committee (Assembly Rule 22.5), co-chairs Stefani/Chen per 2025-26 Daily File; ethics matters are typically handled in closed session. Committee page + all-hearings page verified. Its own past-hearings API reports 'no past committee hearings available'; official archive title-filter 'Legislative Ethics' returned 0 events. No video found in any official source checked. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://committees.assembly.ca.gov/leg-ethics
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Master Plan for Higher Education Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/higher-ed
+    schedule: https://committees.assembly.ca.gov/higher-ed/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-master-plan-higher-education-california-20240813
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on the Master Plan for Higher Education in California' (2025-26 Daily File, chair Berman) — still exists in 2025-26 session. Committee page + all-hearings page verified. Archive title-filter returned 4 events; newest is 2024-08-13 — stopped posting video after 2024-08-13. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/higher-ed
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Mental Health Crisis Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/mental-health
+    schedule: https://committees.assembly.ca.gov/mental-health/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-californias-mental-health-crisis-20251202
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on California's Mental Health Crisis' (2025-26 Daily File, chair Pellerin). Committee page + all-hearings page verified. Archive title-filter returned 6 events; newest is 2025-12-02. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/mental-health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://amva.assembly.ca.gov/
+    schedule: https://amva.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-military-and-veterans-affairs-committee-20260630
+      captions: captions on the video
+      access: open
+    note: Committee page + hearings page verified (chair Schiavo, 2025-26). Archive title-filter 'Military and Veterans Affairs' returned 12 events; newest is 2026-06-30. Media page embeds .vtt caption file. Archive does not list hearing rooms.
+    source: https://amva.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Native American Affairs Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/native-american-affairs
+    schedule: https://committees.assembly.ca.gov/native-american-affairs/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-assembly-hearing-native-american-affairs-and-joint-legislative-audit-committee-20260804
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on Native American Affairs' (2025-26 Daily File, chair Ramos). Committee page + all-hearings page verified. Newest archive event (2026-08-04) is a joint hearing with the Joint Legislative Audit Committee — title names Assembly + the committee, so used. Newest committee-only hearing is 2026-05-06. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/native-american-affairs
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Non-Profit Sector Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/nonprofit-sector
+    schedule: https://committees.assembly.ca.gov/nonprofit-sector/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-hearing-assembly-select-committee-nonprofit-sector-and-senate-select-committee-nonprofit-sector-20260805
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on the Nonprofit Sector' (2025-26 Daily File, chair Hart). Committee page + all-hearings page verified. Newest archive event (2026-08-05) is a joint hearing with the Senate Select Committee on the Nonprofit Sector — this committee routinely meets jointly; title names Assembly + the committee, so used. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/nonprofit-sector
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ports and Goods Movement Select
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/ports-goods
+    schedule: https://committees.assembly.ca.gov/ports-goods/hearings/all-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-ports-and-goods-movement-20231102
+      captions: captions on the video
+      access: open
+    note: Official title 'Select Committee on Ports and Goods Movement' (2025-26 Daily File, chair Gipson) — still exists in 2025-26 session. Committee page + all-hearings page verified. Archive title-filter returned 7 events; newest is 2023-11-02 — stopped posting video after 2023-11-02. Media page embeds .vtt caption file.
+    source: https://committees.assembly.ca.gov/ports-goods
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Privacy and Consumer Protection
+    still_meets: 'yes'
+    url: https://apcp.assembly.ca.gov/
+    schedule: https://apcp.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-privacy-and-consumer-protection-committee-20260616
+      captions: could not tell
+      access: open
+    note: Committee verified current under this name on its official site (chair Rebecca Bauer-Kahan, vice chair Alexandra M. Macedo); official site serves both apcp.assembly.ca.gov and privacycp.assembly.ca.gov. Media page shows 'View Agenda'; 'Copyright © 2026 State of California'. Archive does not show rooms — regular hearings Tuesdays per committee page; Assembly Daily File lists a 10/27/26 1:30pm hearing at 1021 O Street, Room 1100.
+    source: https://apcp.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Employment and Retirement
+    still_meets: 'yes'
+    url: https://aper.assembly.ca.gov/
+    schedule: https://aper.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-public-employment-and-retirement-committee-20260624
+      captions: could not tell
+      access: open
+    note: 'Chair Tina S. McKinnor (vice chair Tom Lackey); verified current in 2025-26 Assembly Daily File. Regular: Wed 9am, State Capitol Room 444 (Daily File). Committee /hearings page verified (shows ''No hearings are scheduled'' post-adjournment). Media page shows ''View Agenda''.'
+    source: https://aper.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://apsf.assembly.ca.gov/
+    schedule: https://apsf.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-public-safety-committee-20260825
+      captions: could not tell
+      access: open
+    note: 'Chair Nick Schultz (vice chair Juan Alanis); verified current. Regular: Tue 9am, State Capitol Room 126 (committee FAQ page). Committee /hearings page verified. Media page shows ''View Agenda''.'
+    source: https://apsf.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Racism, Hate and Xenophobia Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-racism-hate-and-xenophobia-committee-20260320
+      captions: could not tell
+      access: open
+    note: Official name 'Select Committee on Racism, Hate, and Xenophobia' (chair Corey Jackson); listed in 2025-26 Assembly Daily File — verified current. No standalone committee page found. 2026-03-20 hearing held at Autry Museum of the American West, Los Angeles (agenda); also met 2025-06-25 at State Capitol ('The State of Hate and Charting a Path Forward'). Schedule via Assembly Daily File; agendas via media-archive event pages.
+    source: https://www.assembly.ca.gov/dailyfile
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Reproductive Health Select
+    still_meets: 'yes'
+    url: https://www.assembly.ca.gov/media/2257
+    schedule: https://www.assembly.ca.gov/media/2257
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-reproductive-health-20240304
+      captions: could not tell
+      access: open
+    note: Chair Rebecca Bauer-Kahan; listed in 2025-26 Assembly Daily File — verified current. Committee page /media/2257 carries the 2024-03-04 informational-hearing agenda (menopause as social/workplace issue; 1021 O St Room 1100). Newest recording found is 2024-03-04 — stopped posting video after 2024-03-04. (May 8, 2024 joint menopause hearing with Senate Health is a lead only.)
+    source: https://www.assembly.ca.gov/media/2257
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://arev.assembly.ca.gov/
+    schedule: https://arev.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-revenue-and-taxation-20260427
+      captions: could not tell
+      access: open
+    note: 'Chair Mike Gipson (vice chair Kate Sanchez); verified current. Regular: Mon 2:30pm, State Capitol Room 126 (Daily File). Committee /hearings page verified. Media page shows ''View Agenda''. Note: archived slug omits ''-committee'' (assembly-revenue-and-taxation-20260427).'
+    source: https://arev.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-rules-committee-20260825
+      captions: could not tell
+      access: open
+    note: Chair Blanca Pacheco (vice chair Tom Lackey); verified current in 2025-26 Daily File. Rules Committee has no standalone site (searched assembly.ca.gov); roster and hearings appear in the Assembly Daily File. Rules oversees televising of Assembly proceedings per its 'Televising the Assembly' memo (assembly.ca.gov/system/files/2025-11/tv-schedule-as-of-11-5-25.pdf). Meets upon call, usually State Capitol Room 126.
+    source: https://www.assembly.ca.gov/dailyfile
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Sea Level Rise and the California Economy Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-sea-level-rise-and-california-economy-20251010
+      captions: could not tell
+      access: open
+    note: Official name 'Select Committee on Sea Level Rise and the California Economy' (chair Tasha Boerner); listed in 2025-26 Assembly Daily File — verified current. No standalone committee page found. Oct 10, 2025 hearing in Coronado (BCDC draft minutes 10/16/2025 note Boerner + select committee at Coronado Library). Media page shows 'View Agenda'.
+    source: https://www.assembly.ca.gov/dailyfile
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Regulatory Authority
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-regulatory-authority-20251106
+      captions: could not tell
+      access: open
+    note: Chair Blanca Pacheco; listed in 2025-26 Assembly Daily File — verified current. No standalone committee page found. Nov 6, 2025 hearing 9am, 1021 O Street Room 1100 (Rules 'Televising the Assembly' memo); Bay Area Council confirms the housing-regulation hearing. Media page shows 'View Agenda'.
+    source: https://www.assembly.ca.gov/dailyfile
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on the Independent Restaurant Industry in California
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee listed in 2025-26 Assembly Daily File (chair Josh Lowenthal) — verified current; new committee. No hearings, agendas, archived videos, or announcements found: checked assembly.ca.gov/media-archive (paginated through 2025-2026) plus site and web search. Committee appears not to have met yet. No standalone committee page found. No NEEDS_BROWSER flag — the official archive is the authoritative video source and was checked directly. Checked 2026-11-12 by Tocqueville Project hearing tools: the October research found no hearings held, agendas or recordings.'
+    source: https://www.assembly.ca.gov/dailyfile
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on the Transportation Costs and Impact of the Low Carbon Fuel Standard
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Low%20Carbon%20Fuel%20Standard
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/select-committee-transportation-costs-and-impact-low-carbon-fuel-standard-20250827
+      captions: could not tell
+      access: open
+    note: Select committee verified in the Assembly Daily File 2025-26 select-committee list (Alvarez and Wilson Co-Chairs); the 2025-08-27 hearing was also noticed in the Assembly Journal 2025-07-24 (Wednesday 2025-08-27, 1 p.m., Room 444). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Only one recording in the archive (2025-08-27); the media page offers 'View Agenda'. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Low%20Carbon%20Fuel%20Standard
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Serving Students with Disabilities Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Serving%20Students%20with%20Disabilities
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-serving-students-disabilities-20231116
+      captions: could not tell
+      access: open
+    note: Select committee verified in the Assembly Daily File 2025-26 select-committee list (Addis Chair) — still meets under this name. No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Only one recording in the archive (2023-11-16); newest recording is before 2025-01-01 — stopped posting video after 2023-11-16. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Serving%20Students%20with%20Disabilities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Housing Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Social%20Housing
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-social-housing-20211020
+      captions: could not tell
+      access: open
+    note: Select committee verified in the Assembly Daily File 2025-26 select-committee list (Lee Chair) — still meets under this name. No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Only one recording in the archive (2021-10-20); newest recording is before 2025-01-01 — stopped posting video after 2021-10-20. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Social%20Housing
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Status of Boys and Men of Color Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Boys%20and%20Men%20of%20Color
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-status-boys-and-men-color-20260428
+      captions: could not tell
+      access: open
+    note: Select committee verified in the Assembly Daily File 2025-26 select-committee list (Bryan Chair). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Five recordings in the archive (newest 2026-04-28; also 2026-02-27, 2021-08-17, 2019-07-01, 2018-01-26); the media page offers 'View Agenda'. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Boys%20and%20Men%20of%20Color
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://atrn.assembly.ca.gov/welcome-committee-transportation
+    schedule: https://atrn.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-transportation-committee-20260810
+      captions: could not tell
+      access: open
+    note: 'Standing committee verified on its official page (Wilson Chair, Davies Vice Chair; meets Mondays at 2:30 p.m. at 1021 O Street, RM 1100). /hearings page resolves but shows ''No hearings are scheduled'' (session largely adjourned). Newest recording 2026-08-10 (12 recordings under the ''assembly transportation committee'' title filter, back to 2025-08-25); the media page offers ''View Agenda''. Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: https://atrn.assembly.ca.gov/welcome-committee-transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water, Parks and Wildlife
+    still_meets: 'yes'
+    url: https://awpw.assembly.ca.gov/
+    schedule: https://awpw.assembly.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-water-parks-and-wildlife-committee-20260630
+      captions: could not tell
+      access: open
+    note: 'Standing committee verified on its official page (Papan Chair, Jeff Gonzalez Vice Chair; 1020 N Street, Room 160). /hearings page resolves but shows ''No hearings are scheduled'' (session largely adjourned). Newest recording 2026-06-30 (12 recordings under the ''wildlife'' title filter, back to 2025-07-15); the media page offers ''View Agenda''. Official spelling is ''Water, Parks, and Wildlife'' (comma) vs. the spreadsheet name. Archive does not display rooms; captions not visible in text view. K: no committee-owned video page or playlist exists separate from the chamber archive.'
+    source: https://awpw.assembly.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildfire Prevention Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Wildfire%20Prevention
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-wildfire-prevention-20260612
+      captions: could not tell
+      access: open
+    note: 'Select committee verified in the Assembly Daily File 2025-26 select-committee list (Connolly Chair); the 2026-06-12 hearing was also noticed in the Assembly Journal 2026-06-04 (Friday 2026-06-12, 10 a.m., Redwood Credit Union, 3033 Cleveland Avenue #100, Santa Rosa). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Three recordings in the archive (newest 2026-06-12; also the 2023-10-09 joint hearing with Insurance and 2023-07-19); the media page offers ''View Agenda''. Archive does not display rooms; captions not visible in text view.'
+    source: https://www.assembly.ca.gov/media-archive?title=Wildfire%20Prevention
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Youth Mental Health and Treatment Accessibility Select
+    still_meets: 'yes'
+    schedule: https://www.assembly.ca.gov/media-archive?title=Youth%20Mental%20Health
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/assembly-select-committee-youth-mental-health-and-treatment-accessibility-20260610
+      captions: could not tell
+      access: open
+    note: Select committee verified in the Assembly Daily File 2025-26 select-committee list (Patel Chair); the 2026-06-10 hearing was also noticed in the Assembly Journal 2026-05-26 (Wednesday 2026-06-10, 3 p.m., Room 126). No standalone committee subdomain/page found on official sources, so H is none found; I is the per-committee filtered archive listing. Three recordings in the archive (newest 2026-06-10; also 2025-12-02, plus a 2019-12-05 hearing under the shorter name 'Select Committee on Youth Mental Health'); the media page offers 'View Agenda'. Archive does not display rooms; captions not visible in text view.
+    source: https://www.assembly.ca.gov/media-archive?title=Youth%20Mental%20Health
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on California and Armenia Mutual Trade, Art, and Cultural Exchange
+    url: https://committees.assembly.ca.gov/select-committee-california-and-armenia-mutual-trade-art-and-cultural-exchange/about/overview
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ca/committees/lower-Select-Committee-on-California-and-Armenia-Mutual-Trade-Art-and-Cultural-Exchange-f1ca6a89-e93f-4da2-957e-e419598b1951.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Select Committee on Growing and Retaining the Creative Economy in California
+    url: https://committees.assembly.ca.gov/select-committee-on-growing-and-retaining-the-creative-economy-in-california/about/overview
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ca/committees/lower-Select-Committee-on-Growing-and-Retaining-the-Creative-Economy-in-California-7367ee25-5cad-4638-a9c4-83ff907b66c3.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.assembly.ca.gov/media-archive
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.assembly.ca.gov/
+  schedule: https://www.assembly.ca.gov/schedules-publications/todays-events
+  bills_listed: 'yes'
+  next_session: '2026-12-07'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.senate.ca.gov/media-archive
+    example: https://vod.senate.ca.gov/videos/2026/20261014_Jt_International_Sporting%20Events_2.mp4
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Joint and interim hearings appear in both houses' media archives; on either archive search the title keyword 'Joint'. Senate files follow https://vod.senate.ca.gov/videos/YYYY/YYYYMMDD_<Name>.mp4 - e.g., https://vod.senate.ca.gov/videos/2026/20261014_Jt_International_Sporting%20Events_2.mp4 (2026-10-14).
+  feed: https://www.senate.ca.gov/calendar
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2005-09-27'
+  live: https://www.assembly.ca.gov/schedules-publications/todays-events
+  access: open
+  note: 'M is an interim joint hearing (Oct 2026), listed in both the Senate and Assembly media archives. Z: 2005-09-27 from the Senate archive (where this video lives). W: Senate Events calendar (upcoming events; .ics support noted on the page). X/Y per the Senate archive''s .vtt caption and .mp4/.m4a download links.'
+  committees:
+  - name: Arts
+    still_meets: 'yes'
+    url: https://arts.legislature.ca.gov/
+    schedule: https://www.senate.ca.gov/senate-oversight-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20261014_Jt_International_Sporting%20Events_2.mp4
+      captions: captions on the video
+      access: open
+    note: 'Most recent Arts hearing is a joint hearing with the Senate Special Committee on International Sporting Events: Olympics, Paralympics and World Cup Soccer (2026-10-14; archive title names the Joint Committee on Arts). Also listed on the Assembly media archive as a single-hearing page: https://www.assembly.ca.gov/media/joint-hearing-senate-special-committee-international-sporting-events-olympics-paralympics-and-world-cup-soccer-and-joint-committee-arts-20261014.'
+    source: https://arts.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Climate Change Policies Legislative
+    still_meets: 'yes'
+    url: https://climatechangepolicies.legislature.ca.gov/
+    schedule: https://climatechangepolicies.legislature.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20250226_Jt_Climate_Change.mp4
+      captions: captions on the video
+      access: open
+    note: Official name 'Joint Legislative Committee on Climate Change Policies'. Committee site posts hearing agendas (e.g. final-agenda-jlcccp-hearing-2_26_25.pdf for this hearing). A joint hearing with the Assembly Select Committee on Electric Vehicles and Charging Infrastructure is scheduled 2026-10-20 at UCLA (after today's date, not yet recorded). The Assembly's own 2025-02-26 media page returned an access denial to the text fetcher, so the Senate archive copy is used.
+    source: https://climatechangepolicies.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fairs, Allocation and Classification
+    still_meets: 'yes'
+    url: https://committees.assembly.ca.gov/allocation-classification
+    schedule: https://committees.assembly.ca.gov/allocation-classification
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists (listed in 2025-26 Senate and Assembly joint committees; official page https://committees.assembly.ca.gov/allocation-classification is JS-rendered with no hearing links in text). No televised hearing found: scanned Senate media archive pages 1-14 (no ''Fairs'' entry) and the Assembly media archive; no ''Fairs'' video indexed. Committee meets very rarely. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://committees.assembly.ca.gov/allocation-classification
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fisheries and Aquaculture
+    still_meets: 'yes'
+    url: https://fisheries.legislature.ca.gov/
+    schedule: https://fisheries.legislature.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20251001_Jt_Fisheries_Aquaculture.mp4
+      captions: captions on the video
+      access: open
+    note: Newest archived hearing 2025-10-01 (archive title 'Joint Committee on Fisheries and Aquaculture'). Committee site's 'Upcoming Hearings' listing was stale (still showed the Aug 4, 2026 Zeke Grader Fisheries Forum on 2026-10-17); no archived video found for that forum.
+    source: https://fisheries.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit
+    still_meets: 'yes'
+    url: https://legaudit.legislature.ca.gov/
+    schedule: https://legaudit.legislature.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20250618_Jt_Leg_Audit.mp4
+      captions: captions on the video
+      access: open
+    note: Newest archived hearing 2025-06-18 (archive title 'Joint Legislative Audit Committee'); no newer Audit entry in Senate media archive pages 4-5 (Sep 2025-Jan 2026).
+    source: https://legaudit.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget
+    still_meets: 'yes'
+    url: https://jtlegbudget.legislature.ca.gov/
+    schedule: https://jtlegbudget.legislature.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20250225_Jt_Leg_Budget.mp4
+      captions: captions on the video
+      access: open
+    note: 'Joint Legislative Budget Committee (Gov. Code 9140-9147, continuous existence; site confirms 2025-26 membership, Chair John Laird). Most recent hearing in Senate media archive: 2025-02-25 ''Joint Legislative Budget Committee'' (Organizational Hearing & Oversight of the Legislative Analyst''s Office); mp4 + .vtt both posted in archive listing. Room per committee''s 2025-02-25 background document. Site has no separate hearings page (jtlegbudget.legislature.ca.gov/hearings returns 404); homepage used for H and I.'
+    source: https://jtlegbudget.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Emergency Management
+    still_meets: 'yes'
+    url: https://jtemergencymanagement.legislature.ca.gov/
+    schedule: https://jtemergencymanagement.legislature.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20250311_Jt_Leg_GO_Emergency.mp4
+      captions: captions on the video
+      access: open
+    note: 'Joint Legislative Committee on Emergency Management (ACR 38 (2011), continuous existence until abolished; jurisdiction: disaster preparedness, emergency management, homeland security). Most recent archive entry naming the committee: 2025-03-11 ''Joint Hearing Joint Legislative Committee on Emergency Management and Senate Governmental Organization Committee and Assembly Emergency Management Committee'' (subject: California''s Emergency Alert System); mp4 + .vtt both posted in Senate archive listing. Room per Assembly Daily File 2025-03-11. Committee''s hearings page exists but lists no 2026 hearings.'
+    source: https://jtemergencymanagement.legislature.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.assembly.ca.gov/media-archive?title=Joint+Committee+on+Rules
+    schedule: https://www.assembly.ca.gov/media-archive?title=Joint+Committee+on+Rules
+    video:
+      platform: same as the chamber's archive
+      example: https://www.assembly.ca.gov/media/joint-committee-rules-20210322
+      captions: could not tell
+      access: open
+    note: 'Joint Committee on Rules (Joint Rule 40, continuous existence; 2025-26 chair Blanca Pacheco per Senate Daily File). No standalone committee site found; H/I use the Assembly media archive filtered to the committee. Most recent recording of the full committee: 2021-03-22 ''Joint Committee On Rules'' (assembly.ca.gov/media/joint-committee-rules-20210322). stopped posting video after 2021-03-22. Note: the Senate archive has a newer 2025-02-05 ''Senate Contingent of the Joint Committee on Rules'' (mp4+ vtt: https://vod.senate.ca.gov/videos/2025/20250205_Contingent_Rules.mp4) but that is the Senate contingent, not the joint committee.'
+    source: https://www.assembly.ca.gov/media-archive?title=Joint+Committee+on+Rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.senate.ca.gov/media-archive
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.senate.ca.gov/
+  schedule: https://www.senate.ca.gov/senate-oversight-hearings
+  bills_listed: 'yes'
+  next_session: '2026-12-07'
+  hearings_video:
+    platform: legislature website video player
+    url: https://www.senate.ca.gov/media-archive
+    example: https://vod.senate.ca.gov/videos/2026/20260903_SelectCmte_CA_Wine_Industry2.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.senate.ca.gov/media-archive
+    example: https://vod.senate.ca.gov/videos/2026/20260901_Floor_Part2.mp4
+    status: found
+  organized: one recording per hearing
+  find_one: 'On senate.ca.gov/media-archive, search by title keyword or narrow by date range; video files follow https://vod.senate.ca.gov/videos/YYYY/YYYYMMDD_<Name>.mp4. Examples: https://vod.senate.ca.gov/videos/2026/20260903_SelectCmte_CA_Wine_Industry2.mp4 (Wine Industry, 2026-09-03); https://vod.senate.ca.gov/videos/2026/20260901_Floor_Part2.mp4 (Floor Part 2, 2026-09-01).'
+  feed: https://www.senate.ca.gov/calendar
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2005-09-27'
+  live: https://www.senate.ca.gov/calendar
+  access: open
+  note: 'X: .vtt caption files are linked beside each video; Y: direct .mp4 video and .m4a audio links are shown per recording. W: the Senate Events calendar page; the site notes .ics calendar-file support - it lists upcoming events rather than a recordings feed. Z: the archive page states coverage ''as of September 27th, 2005''. No official Senate YouTube channel found (searched). Per senate.ca.gov, Senate video also airs in downtown Sacramento on Comcast Capitol Channels 91 and 92.'
+  committees:
+  - name: Energy, Utilities and Communications
+    still_meets: 'yes'
+    url: https://seuc.senate.ca.gov/
+    schedule: https://seuc.senate.ca.gov/hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.ca.gov/media/senate-energy-utilities-and-communications-committee-20260804
+      captions: captions on the video
+      access: open
+    note: 'Name confirmed on senate.ca.gov/committees standing-committees list (identical). Searched the Senate media archive (title=energy, from 2026-01-01): 15 committee recordings in 2026, newest 2026-08-04, titled ''Senate Energy, Utilities and Communications Committee, Tuesday, August 4, 2026'' (weekday matches). Note: committee''s own hearings page lists 2026 bill hearings only through 2026-06-30, so the 8/4 recording is likely an informational/oversight hearing or the page is stale; the archive title names this committee. Committee meets 1st/3rd/5th Tuesdays 9:00 a.m. in Room 1200. Hearings page says ''To watch videos of all committee hearings, click on this link then search for the hearing date or the name of the committee'' -> links to the chamber media archive, i.e. no committee-owned video page. .vtt caption file listed for this recording in the archive and ''Download Caption'' on its watch page. No impostor committees (California State Senate site).'
+    source: https://seuc.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Quality
+    still_meets: 'yes'
+    url: https://senv.senate.ca.gov/
+    schedule: https://senv.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.ca.gov/media/senate-environmental-quality-committee-20260827
+      captions: captions on the video
+      access: open
+    note: 'Name confirmed on senate.ca.gov/committees standing-committees list (identical). Newest archive recording titled ''Senate Environmental Quality Committee, Thursday, August 27, 2026'' (weekday matches). Note: committee homepage''s Bill Hearings table lists the last 2026 hearing as July 1, 2026 (June 3 cancelled), so the homepage schedule appears stale relative to the 8/27 archive recording. Committee meets 1st/3rd/5th Wednesdays 9 a.m., O Street, Room 1200 (check Senate Daily File for changes). No committee-owned video page; videos live in the chamber-wide archive. .vtt caption file listed for this recording and ''Download Caption'' on its watch page. No impostors.'
+    source: https://senv.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://slcl.senate.ca.gov/
+    schedule: https://slcl.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.ca.gov/media/senate-local-government-committee-20260828
+      captions: captions on the video
+      access: open
+    note: Name confirmed on senate.ca.gov/committees standing-committees list (identical). Newest archive recording titled 'Senate Local Government Committee, Friday, August 28, 2026' (weekday matches). Committee's /agenda page currently says 'No hearings are scheduled' (post-session); homepage carries the 2026 Bill Hearing Dates table (6/10, 6/17, 6/23, 7/1 2026). Committee meets 1st/3rd/5th Wednesdays 9:30 a.m. No committee-owned video page; videos live in the chamber-wide archive. .vtt caption file listed for this recording and 'Download Caption' on its watch page. No impostors.
+    source: https://slcl.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Water
+    still_meets: 'yes'
+    url: https://sntr.senate.ca.gov/
+    schedule: https://sntr.senate.ca.gov/content/bill-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://www.senate.ca.gov/media/senate-natural-resources-and-water-committee-20260825
+      captions: captions on the video
+      access: open
+    note: Name confirmed on senate.ca.gov/committees standing-committees list (identical). Newest archive recording titled 'Senate Natural Resources and Water Committee, Tuesday, August 25, 2026' (weekday matches). Committee's 2026 Bill Hearings page lists 2026-08-25 as a bill hearing, 9 a.m., 1021 O Street, Room 2100, with agenda and vote-results PDFs; each hearing has a 'Video Recording of Hearing' link pointing to www.senate.ca.gov (the chamber archive), i.e. no committee-owned video page. .vtt caption file listed for this recording and 'Download Caption' on its watch page. No impostors.
+    source: https://sntr.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://sagri.senate.ca.gov
+    schedule: https://sagri.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260804_Joint_AG.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'Scheduled Hearings' shows no hearings scheduled. Archive video titled 'Joint Hearing Senate Agriculture Committee and Assembly Agriculture Committee' - a hearing of this committee held jointly with the Assembly Agriculture Committee; newest Agriculture-titled entry in the Senate media archive (all pages checked, Oct 2026 back to Apr 2025). A Senate-Agriculture-only hearing also archived 2026-06-30 (20260630_AG.mp4). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sagri.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://sapro.senate.ca.gov
+    schedule: https://sapro.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Appropriations.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'File Notice Agenda' shows no hearings scheduled. Newest Appropriations video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sapro.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Financial Institutions
+    still_meets: 'yes'
+    url: https://sbnk.senate.ca.gov
+    schedule: https://sbnk.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260415_Banking_Financial_Institutions.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'Today's Committee Agenda' shows no hearings scheduled. No Banking videos in archive Aug-Oct 2026 window; newest Banking entry anywhere in archive (checked all pages Oct 2026 back to Apr 2025) is 2026-04-15. Still well after 2025-01-01. Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sbnk.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget and Fiscal Review
+    still_meets: 'yes'
+    url: https://sbud.senate.ca.gov
+    schedule: https://sbud.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260831_Budget_Fiscal.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page draws from the Senate Daily File; shows a Subcommittee No. 5 informational hearing 2026-10-21, none for the full committee. Newest Budget and Fiscal Review Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sbud.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business, Professions and Economic Development
+    still_meets: 'yes'
+    url: https://sbp.senate.ca.gov
+    schedule: https://sbp.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260826_Business_Professions_Econ_Development.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'Committee Hearing' shows no hearings scheduled. Newest Business, Professions and Economic Development Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sbp.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: California-Mexico Cooperation and Dialogue Select
+    still_meets: 'yes'
+    url: https://calmex.senate.ca.gov
+    schedule: https://calmex.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      url: https://calmex.senate.ca.gov/media
+      captions: could not tell
+      access: open
+    note: 'Select committee verified current on senate.ca.gov/committees (Select Committees, expires 11/30/26) and on the Senate Daily File roster. Committee''s own site calmex.senate.ca.gov has a Media page but it is empty (no videos listed). Its Agenda page says ''No hearings are scheduled.'' Searched the Senate media archive for ''Mexico'' on all pages Oct 2026 back to Apr 2025 - no California-Mexico select hearing videos found. The committee''s last listed hearing was an informational hearing 2024-08-06 (per its site); no video found for it on official sources. No browser check needed: official committee Media page is empty and archive search is complete.'
+    source: https://calmex.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Community College: The Hub of the Community Select'
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20250827_Community_College.mp4
+      captions: captions on the video
+      access: open
+    note: 'Select committee verified current on senate.ca.gov/committees (Select Committees, expires 11/30/26) and on the Senate Daily File roster; created April 2025 per Senate Rules agenda. It has NO dedicated committee site on senate.ca.gov - the committees listing page is its official page (H). No committee agenda/schedule page exists (I = none found). The Senate media archive lists one hearing under this exact name: ''Senate Select Committee on Community College: The Hub of the Community'', 2025-08-27, with a matching .vtt caption file. Searched all archive pages Oct 2026 back to Apr 2025; this is the only entry, so it is the newest. Archive does not show rooms.'
+    source: https://www.senate.ca.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Technological Innovation Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260205_Economic_Development.mp4
+      captions: captions on the video
+      access: open
+    note: 'Select committee verified current on senate.ca.gov/committees (Select Committees, expires 11/30/26) and on the Senate Daily File roster; created April 2025 per Senate Rules agenda. It has NO dedicated committee site - the committees listing page is its official page (H). No committee agenda/schedule page exists (I = none found). Newest hearing under this exact name in the Senate media archive is 2026-02-05 (searched all archive pages Oct 2026 back to Apr 2025), with a matching .vtt caption file. CAUTION: an archive entry dated 2025-12-02 titled ''Senate Select Committee on Economic Development and Technological Innovation'' links to 20251202_Minority_Economic_Dev.mp4, which is actually the Minority Economic Development select''s hearing (listed separately under that name) - excluded as mislabeled; the 2026-02-05 file is this committee''s own. Archive does not show rooms.'
+    source: https://www.senate.ca.gov/committees
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://sedn.senate.ca.gov
+    schedule: https://sedn.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260828_Education.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'Agendas 2023' shows no hearings scheduled. Newest Education Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sedn.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections and Constitutional Amendments
+    still_meets: 'yes'
+    url: https://selc.senate.ca.gov
+    schedule: https://selc.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260826_Elections.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Its agenda page notes 'the hearing room has changed to Room 113 of the State Capitol, for our August 26th hearing' - used as the usual room (N). Newest Elections and Constitutional Amendments Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file.
+    source: https://selc.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Emergency Management
+    still_meets: 'yes'
+    url: https://sem.senate.ca.gov
+    schedule: https://sem.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Emergency_Management.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page shows no hearings scheduled. Newest Emergency Management Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sem.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Organization
+    still_meets: 'yes'
+    url: https://sgov.senate.ca.gov
+    schedule: https://sgov.senate.ca.gov/agenda
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260811_GO.mp4
+      captions: captions on the video
+      access: open
+    note: Committee verified current on senate.ca.gov/committees (Standing Committees). Agenda page 'Today's Committee Agenda' shows no hearings scheduled. Newest Governmental Organization Committee video in Senate media archive (checked all archive pages Oct 2026 back to Apr 2025). Archive lists a matching .vtt caption file. Archive does not show rooms.
+    source: https://sgov.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Green Economic Development Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/selectcommitteeongreeneconomicdevelopment
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee created April 2025 (Senate Rules agenda 4.02.2025) and still active: listed on senate.ca.gov/committees and in the 2026-07-09 Senate Daily File (Grayson chair, 9 members, exp. 11/30/26). Its official committee page shows members/office/staff only — no hearings section. No videos in the Senate media archive (browsed Oct 2026 back through Apr 2026, ~300 entries: no Green Economic Development entry) and none found via web search. If it meets, recordings would post to the chamber''s media archive at senate.ca.gov/media-archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.senate.ca.gov/committees/selectcommitteeongreeneconomicdevelopment
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://shea.senate.ca.gov
+    schedule: https://www.senate.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Health.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Health Committee', 2026-08-27 (mp4 HEAD check 200; matching .vtt and _audio.m4a also posted). Committee site states it meets every Wednesday at 1:30 p.m. at 1021 O Street, Room 1200. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://shea.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: https://shou.senate.ca.gov
+    schedule: https://www.senate.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Housing.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Housing Committee', 2026-08-27 (mp4 HEAD check 200; matching .vtt and _audio.m4a also posted). Committee meets 1st/3rd/5th Tuesdays at 1:30 p.m. per its site; the site states no room and the archive does not show rooms. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://shou.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://shum.senate.ca.gov
+    schedule: https://www.senate.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Human_Services.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Human Services Committee', 2026-08-27 (mp4 HEAD check 200; matching .vtt and _audio.m4a also posted). Committee site states hearing days are the 1st/3rd/5th Monday at 3:00 p.m. at 1021 O Street, Room 2200. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://shum.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Hydrogen Energy Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/selectcommitteeonhydrogenenergy
+    schedule: https://www.senate.ca.gov/committees/selectcommitteeonhydrogenenergy
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260513_Hydrogen_Energy.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Select Committee on Hydrogen Energy', 2026-05-13 (mp4 and .vtt both HEAD-checked 200). This was the 'California's Hydrogen Leadership' hearing listed on the committee's official page (1:30 p.m., State Capitol, Room 112). Older committee videos (2023-08-16, 2022-03-25, 2021-07-27) are linked on the committee page; 2026-05-13 is the most recent. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://www.senate.ca.gov/committees/selectcommitteeonhydrogenenergy
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://sins.senate.ca.gov
+    schedule: https://www.senate.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260624_Insurance.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Insurance Committee', 2026-06-24 (mp4 HEAD check 200; matching .vtt and _audio.m4a also posted). Committee site states 2025-26 hearings are 2nd and 4th Wednesdays at 1:30 p.m. in Room 2100, 1021 O Street, and lists this 06/24/26 hearing date. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://sins.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'International Sporting Events: Olympics and World Cup Soccer Special'
+    still_meets: 'yes'
+    url: https://scise.senate.ca.gov
+    schedule: https://scise.senate.ca.gov
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20261014_Jt_International_Sporting%20Events_2.mp4
+      captions: captions on the video
+      access: open
+    note: 'Official name is ''Special Committee on International Sporting Events: Olympics, Paralympics and World Cup Soccer'' (per senate.ca.gov/committees) — matches this row. The verified video belongs to THIS committee: archive title is ''Joint Hearing Special Committee on International Sporting Events: Olympics, Paralympics and World Cup Soccer and Joint Committee on Arts'', 2026-10-14 (mp4 HEAD check 200; .vtt also posted). Held at the Donald P. Loker Conference Center, Los Angeles, Allen chair, per sen.ca.gov/senate-oversight-hearings. It is a joint hearing with the Joint Committee on Arts. A standalone (non-joint) hearing also exists: 2026-05-13, https://vod.senate.ca.gov/videos/2026/20260513_International_Sports.mp4. Used the newer 2026-10-14 joint hearing for L. No committee-specific video page; committee homepage (scise.senate.ca.gov) has a ''Committee Live Stream'' schedule section.'
+    source: https://scise.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://sjud.senate.ca.gov
+    schedule: https://www.senate.ca.gov/dailyfile
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260826_Judiciary.mp4
+      captions: captions on the video
+      access: open
+    note: Archive entry titled 'Senate Judiciary Committee', 2026-08-26 (mp4 HEAD check 200; matching .vtt and _audio.m4a also posted). Committee homepage states no meeting room; the archive does not show rooms. No committee-specific video page; everything posts to the chamber's media archive.
+    source: https://sjud.senate.ca.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor, Public Employment and Retirement
+    still_meets: 'yes'
+    url: https://slper.senate.ca.gov/
+    schedule: https://slper.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260701_Pers.mp4
+      captions: captions on the video
+      access: open
+    note: Committee page states it meets every 2nd and 4th Wednesday at 9:30 a.m., check the Senate Daily File for changes; archive title 'Senate Labor, Public Employment and Retirement Committee'.
+    source: https://slper.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Ethics
+    still_meets: 'yes'
+    url: https://seth.senate.ca.gov/
+    schedule: https://seth.senate.ca.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: No hearing schedule posted on committee page; meets rarely/on call. Searched official Senate media archive for 'ethics' — no Ethics hearing recording found in the archive at all. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://seth.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs
+    still_meets: 'yes'
+    url: https://svet.senate.ca.gov/
+    schedule: https://svet.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260812_Military.mp4
+      captions: captions on the video
+      access: open
+    note: 'Committee page: designated hearing dates 2nd and 4th Mondays at 3:00 p.m. in 1021 O Street, Room 2200 (check daily file for changes).'
+    source: https://svet.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Minority Economic Development Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/selectcommitteeonminorityeconomicdevelopment
+    schedule: https://www.senate.ca.gov/committees/selectcommitteeonminorityeconomicdevelopment
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20251202_Minority_Economic_Dev.mp4
+      captions: captions on the video
+      access: open
+    note: Committee page lists members/staff only, no hearings section. Archive title 'Senate Select Committee on Minority Economic Development'.
+    source: https://www.senate.ca.gov/committees/selectcommitteeonminorityeconomicdevelopment
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Nonprofit Sector Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/selectcommitteeonthenonprofitsector
+    schedule: https://www.senate.ca.gov/committees/selectcommitteeonthenonprofitsector
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260805_Non_Profit.mp4
+      captions: captions on the video
+      access: open
+    note: Joint hearing with the Assembly Select Committee on the Nonprofit Sector; agendas posted on committee page. Most recent hearing 2026-08-05 in Room 126 (earlier ones Room 1200).
+    source: https://www.senate.ca.gov/committees/selectcommitteeonthenonprofitsector
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Older LGBTQ+ Californians Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/senateselectcommitteeonolderlgbtqcalifornians
+    schedule: https://www.senate.ca.gov/committees/senateselectcommitteeonolderlgbtqcalifornians
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee held an informational hearing 2026-04-27 (agenda posted on committee page; room was 1021 O Street, Room 2200) but no recording found in the official Senate media archive — only a third-party (citizenportal.ai) summary, not an official source. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.senate.ca.gov/committees/senateselectcommitteeonolderlgbtqcalifornians
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ports and Goods Movement Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/committees/selectcommitteeontheportsandgoodsmovement
+    schedule: https://www.senate.ca.gov/committees/selectcommitteeontheportsandgoodsmovement
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2021/20211103_Jt_Select_Comm_Ports.mp4
+      captions: captions on the video
+      access: open
+    note: stopped posting video after 2021-11-03. Committee page lists only that one joint hearing (agenda; State Capitol, Room 4202); no newer Senate recording in the official media archive.
+    source: https://www.senate.ca.gov/committees/selectcommitteeontheportsandgoodsmovement
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Privacy, Digital Technologies and Consumer Protection
+    still_meets: 'yes'
+    url: https://spdtcp.senate.ca.gov/
+    schedule: https://spdtcp.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260629_Privacy_Digital.mp4
+      captions: captions on the video
+      access: open
+    note: New standing committee created by SR 74, adopted 2026-01-29; own site spdtcp.senate.ca.gov with a tentative bill-hearing schedule (standing time Mondays 3:00 p.m.); not yet listed in the senate.ca.gov/committees directory. Meeting rooms vary per schedule; Room 1200 is the usual Monday room per the Daily File.
+    source: https://spdtcp.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://spsf.senate.ca.gov/
+    schedule: https://spsf.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Public_Safety.mp4
+      captions: captions on the video
+      access: open
+    note: Committee page posts 2026 bill-hearing deadlines but no standing meeting room.
+    source: https://spsf.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Taxation
+    still_meets: 'yes'
+    url: https://srev.senate.ca.gov/
+    schedule: https://srev.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Rev_and_Tax.mp4
+      captions: captions on the video
+      access: open
+    note: 'Committee page: meets 2nd and 4th Wednesdays at 9:30 a.m. in Hearing Room 1200.'
+    source: https://srev.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://srul.senate.ca.gov/
+    schedule: https://srul.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260825_Rules.mp4
+      captions: captions on the video
+      access: open
+    note: Newest archived Senate Rules Committee hearing is 2026-08-25 (archive title 'Senate Rules Committee'). Committee page states it meets every Wednesday at 1:30 pm in 1021 O Street, Room 2200. Video has matching .vtt captions.
+    source: https://srul.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Select Committee on Bay Area Public Transit
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/senate-select-committee-bay-area-public-transit
+    schedule: https://www.senate.ca.gov/senate-select-committee-bay-area-public-transit
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2023/20231127_Select_Bay_Public_Transit.mp4
+      captions: captions on the video
+      access: open
+    note: 'stopped posting video after 2023-11-27. Committee page lists only two hearings ever: 2023-05-16 (archived: 20230516_Selectcmte_Bay_Area_Transit.mp4) and 2023-11-27 (archived: 20231127_Select_Bay_Public_Transit.mp4). No newer hearing on the committee page or in the Senate media archive.'
+    source: https://www.senate.ca.gov/senate-select-committee-bay-area-public-transit
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Social Determinants of Health Select
+    still_meets: 'yes'
+    url: https://www.senate.ca.gov/senate-oversight-hearings
+    schedule: https://www.senate.ca.gov/senate-oversight-hearings
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2025/20251001_Social_Determinants_Health2.mp4
+      captions: captions on the video
+      access: open
+    note: Committee has no dedicated page on senate.ca.gov and is not listed on the Senate committees index; official references are the Senate Oversight Hearings page ('SELECT COMMITTEE ON SOCIAL DETERMINANTS OF HEALTH - WEBER PIERSON, Chair') and the media archive. The 2025-10-01 hearing covered adverse childhood experiences. A further hearing is scheduled 2026-10-21 in San Diego (after today's date, not yet recorded).
+    source: https://www.senate.ca.gov/senate-oversight-hearings
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://stran.senate.ca.gov/
+    schedule: https://stran.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260827_Transportation.mp4
+      captions: captions on the video
+      access: open
+    note: Committee page states it meets regularly on the 2nd and 4th Tuesdays at 1:30 pm; meeting room not listed on the page. Newest archived hearing 2026-08-27.
+    source: https://stran.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wine Industry Select
+    still_meets: renamed (new name in Notes)
+    url: https://cawine.senate.ca.gov/
+    schedule: https://cawine.senate.ca.gov/
+    video:
+      platform: same as the chamber's archive
+      example: https://vod.senate.ca.gov/videos/2026/20260903_SelectCmte_CA_Wine_Industry2.mp4
+      captions: captions on the video
+      access: open
+    note: Official name is 'Select Committee on California's Wine Industry' (cawine.senate.ca.gov). Newest archived hearing 2026-09-03 (archive title 'Senate Select Committee on California's Wine Industry').
+    source: https://cawine.senate.ca.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.senate.ca.gov/media-archive
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: California Public Utilities Commission (CPUC)
+  kind: utility commission
+  url: https://www.cpuc.ca.gov/
+  holds_meetings: 'yes'
+  calendar: https://docs.cpuc.ca.gov/dailycalendarsearchform.aspx
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    url: http://www.adminmonitor.com/ca/cpuc/
+    example: https://www.adminmonitor.com/ca/cpuc/voting_meeting/20261008/
+    status: found
+  hearings_video:
+    platform: other
+    url: http://www.adminmonitor.com/ca/cpuc/
+    example: http://www.adminmonitor.com/ca/cpuc/
+    status: found
+  organized: one recording per meeting or hearing
+  captions: captions on the video
+  live: http://www.adminmonitor.com/ca/cpuc/
+  access: open
+  note: 'Video host is AdminMonitor (name per ''other'' pick) - the CPUC webcast-information page says ''We broadcast our CPUC Voting Meetings, Commissioner Committees, and other events over the Internet in video and audio format - free of charge, no registration needed'' and ''The webcast will also be recorded and archived for future viewing.'' English/Spanish captions are toggled from the video (green button under the video). Per-meeting archive links on the AdminMonitor page are JavaScript-driven and could not be enumerated by a text fetch; the most recent voting meeting confirmed held was Oct 8, 2026 (calregulatory.com). Public participation hearings (PPHs) are webcast/recorded on the same AdminMonitor page (e.g., the Oct 13, 2026 virtual PPH in A.26-01-022 was ''recorded and archived for future viewing''). Evidentiary hearings are transcribed by a court reporter; the CPUC transcript-order form says transcripts are ''Web Published'' (expedited in 1-5 business days, regular 8 weeks after the hearing), and transcript availability is posted through the proceeding''s Docket Card - no public video archive of evidentiary hearings was found. CPUC proceedings list the proceeding number on every voting-meeting agenda item. No official CPUC YouTube channel carrying meeting videos was found; CPUC offers a proceeding/event subscription service at www.cpuc.ca.gov/subscription but no recordings-only RSS/podcast feed was found. Live-browser check 2026-10-17: one-meeting link verified -- page titled ''California - California Public Utilities Commission - Voting Meeting'', Oct 8 2026 11:00 AM, video player plus the 10/08/2026 agenda. AdminMonitor is CPUC''s own linked webcast provider (CPUC''s webcast-information page names the Admin Monitor Help Desk for broadcast problems).'
+  source: https://www.cpuc.ca.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: California Legislative Information database export (pubinfo zips)
+  kind: official bulk download
+  carries: 'The tables behind leginfo.legislature.ca.gov: bills, every bill version with full text, analyses, votes, histories, committee hearings, legislators and committees, from 1989. One zip per two-year session (2025 is 1.2 GB), a full daily zip (about 1.1 GB) and small day-of-week change files (pubinfo_Mon.zip is 131 KB). Open States loads it into MySQL.'
+  url: https://downloads.leginfo.legislature.ca.gov/pubinfo_Readme.pdf
+  example: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  kept_up: pubinfo_2025.zip dated 2026-10-11; daily files dated 2026-10-13. Open States CA scraper (pushed 2026-10-14) reads it.
+  note: 2026-10-14 GET downloads.leginfo.legislature.ca.gov/ 200 directory listing; GET pubinfo_daily_Tue.zip returned 200 application/zip (1,161,589,657 bytes, first bytes read only). Terms in the Readme PDF not read.
+  source: https://downloads.leginfo.legislature.ca.gov/pubinfo_Readme.pdf
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: lobbying and campaign money
+  name: California Cal-Access raw data (Secretary of State) campaign finance and lobbying
+  kind: official bulk download
+  carries: 'Daily export (1.6 GB zip) of every Cal-Access table: campaign contributions and expenditures, lobbying registrations, employer and firm reports, payments to lobbyists.'
+  terms: Secretary of State public data; no stated limit.
+  url: https://www.sos.ca.gov/campaign-lobbying/helpful-resources/raw-data-campaign-finance-and-lobbying-activity
+  example: https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip
+  kept_up: File dated 2026-10-14.
+  note: 2026-10-14 GET dbwebexport.zip returned 200 application/x-zip-compressed (1,595,216,828 bytes, first bytes read only).
+  source: https://www.sos.ca.gov/campaign-lobbying/helpful-resources/raw-data-campaign-finance-and-lobbying-activity
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: California Regulatory Notice Register (Office of Administrative Law)
+  carries: Weekly PDF issues, one page of links per month. OAL's WordPress feed (oal.ca.gov/feed/) carries only 4 items and the newest is January 2024, so it no longer announces issues; its REST API returns 401. Print subscription only.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: oal.ca.gov: robots.txt allows this path; asks for a 10 second pause between requests.'
+  url: https://oal.ca.gov/publications/notice_register/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://oal.ca.gov/publications/notice_register/ returned 200 (156288 bytes). oal.ca.gov/feed/ returned 200 with 4 items, newest Fri 5 Jan 2024.
+  source: https://oal.ca.gov/publications/notice_register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: California Legislative Counsel pubinfo database (whole law and bills), 2025-26 session
+  kind: official bulk download
+  carries: Tab-delimited .dat files, SQL schema and load scripts for the entire code, bills and analyses; 1.29 GB; the directory also keeps every two-year file back to 1989.
+  terms: 'Earlier research quoted the leginfo privacy page: "Some of the information presented on this web site may be protected by copyright. Permission to use that material must be obtained in advance..." (leginfo itself refuses scripts, so not re-read). The downloads host has no robots.txt (404).'
+  url: https://downloads.leginfo.legislature.ca.gov/pubinfo_Readme.pdf
+  example: https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+  kept_up: Directory listing shows pubinfo_2025.zip modified 2026-10-11 21:26 and a new daily file every night; Codex gaps sheet says it uses this file.
+  note: 2026-10-14 GET example_call returned 200 (application/zip, 1288568136 bytes, Last-Modified Mon, 12 Oct 2026 04:26:09 GMT)
+  source: https://downloads.leginfo.legislature.ca.gov/pubinfo_Readme.pdf
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: California pubinfo daily change files (pubinfo_Mon.zip through pubinfo_Sun.zip)
+  kind: official bulk download
+  carries: Small weekday files (131 KB to 3.4 MB) holding the changes since the last full load, plus pubinfo_daily_<Day>.zip full snapshots of 1.1 GB.
+  url: https://downloads.leginfo.legislature.ca.gov/
+  example: https://downloads.leginfo.legislature.ca.gov/pubinfo_Tue.zip
+  kept_up: pubinfo_Tue.zip dated 2026-10-13 21:20 in the directory listing.
+  note: 2026-10-14 GET example_call returned 200 (application/zip, 3550024 bytes, Last-Modified Wed, 14 Oct 2026 04:20:05 GMT)
+  source: https://downloads.leginfo.legislature.ca.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: California PUC Docket Card and Subscription Service
+  carries: The Docket Card (Oracle APEX) lists a proceeding's filings and decisions; the reader uses its date-range listing. The CPUC Subscription Service emails a subscriber when a document matching a proceeding, industry or document type is published (immediate or daily digest; an account number is emailed, no password). Advice letters are not covered. docs.cpuc.ca.gov holds the published documents.
+  terms: 'Public record; no license found. The site''s robots.txt asks programs to stay out; government affairs decided on 6 Oct 2026 that the team may read it politely (per the reader notes). The CPUC page says the Docket Card is closed to programs only by its robots file. Robots check 14 Oct 2026: apps.cpuc.ca.gov: robots.txt disallows this path for all agents; subscribecpuc.cpuc.ca.gov: no robots.txt (HTTP 404).'
+  url: https://apps.cpuc.ca.gov/apex/f?p=401:1:0
+  example: https://subscribecpuc.cpuc.ca.gov/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.cpuc.ca.gov/apex/f?p=401:1:0 returned 200 (26022 bytes). Subscription Service home page (subscribecpuc.cpuc.ca.gov) returned 200 and explains alerts; the CPUC's subscription brochure PDF describes the options.
+  source: https://apps.cpuc.ca.gov/apex/f?p=401:1:0
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

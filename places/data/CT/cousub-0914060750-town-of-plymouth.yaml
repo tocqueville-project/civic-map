@@ -1,0 +1,45 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0914060750
+name: Town of Plymouth
+kind: town
+state: CT
+county_id: us-ct/county-09140
+census:
+  geoid: 0914060750
+  cog_id: '183948'
+  gnis: 00213489
+  census_name: Plymouth town
+  cog_name: TOWN OF PLYMOUTH
+  funcstat: A
+  population: 11902
+  population_year: 2025
+  lat: 41.666392
+  lon: -73.026516
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.plymouthct.us/
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes:
+- what: code of ordinances
+  url: https://ecode360.com/PL6921
+  host: ecode360
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-10-20'
+  by: publisher client list (eCode360, saved 20 Oct 2026)
+  note: Taken from eCode360's public library list, which names this government and its county, and matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

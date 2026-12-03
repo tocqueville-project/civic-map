@@ -1,0 +1,744 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-in
+name: Indiana
+kind: state
+state: IN
+census:
+  geoid: '18'
+law:
+- what: statutes
+  name: Indiana Code
+  publisher: Indiana General Assembly (iga.in.gov)
+  url: https://iga.in.gov/
+  contents: https://iga.in.gov/
+  unit: 'section (IC structure: title > article > chapter > section)'
+  link_pattern: https://iga.in.gov/legislative/laws/{YEAR}/ic/titles/{TTT}/#{T-A-C} (observed in third-party citation, e.g. /2018/ic/titles/008/#8-1-8.5-3)
+  example: https://iga.in.gov/legislative/laws/2018/ic/titles/008/
+  pages: 36 titles
+  format: HTML (JS app)
+  current_through: not stated on accessible pages
+  bulk:
+    status: none found
+  terms:
+    text: none found (no terms-of-use/copyright page applicable to iga.in.gov or the in.gov IR/IAC database was located on official sources reviewed)
+  crawl_delay: could not fetch robots.txt (JS shell page)
+  blocks: pages built by JavaScript (CloudFront SPA); text not in fetched page
+  note: The current code and archives are officially at iga.in.gov per the Legislative Services Agency; a live browser is needed to read the text.
+  source: https://iga.in.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-in/ic
+    sections: 84473
+    current_to: Indiana Code 2026
+    built: '2026-10-27'
+- what: agency rules
+  name: Indiana Administrative Code
+  publisher: Indiana General Assembly (iar.iga.in.gov)
+  url: https://www.in.gov/legislative/iac/
+  contents: https://www.in.gov/legislative/iac/
+  unit: rule section (IAC cite Title-Article-Rule-Section, e.g. 170 IAC 4-4.2-1)
+  link_pattern: could not establish current static pattern (legacy T{TTTTT}/A{AAAAA}.PDF no longer resolves; current site is search-form driven)
+  example: http://www.in.gov/legislative/iac/T01700/A00040.PDF
+  pages: not stated on site
+  format: HTML search (PDF historically)
+  current_through: 'Latest Update: April 3, 2024 (rules filed before March 8, 2024)'
+  bulk:
+    status: none found
+  terms:
+    text: none found (no terms-of-use/copyright page applicable to iga.in.gov or the in.gov IR/IAC database was located on official sources reviewed)
+  crawl_delay: 'none (in.gov/robots.txt: no Crawl-delay, no disallows, only sitemap)'
+  blocks: current IAC browse requires the site search form; no static TOC/section URLs; legacy article PDFs dead
+  note: iac.iga.in.gov is an Apache Cocoon default page (register-doc host only); indexed .xml.pdf documents are Indiana Register filings, not the codified IAC.
+  source: https://www.in.gov/legislative/iac/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-in/iac
+    sections: 37514
+    current_to: 2027 edition, as posted 24 Oct 2026
+    built: '2026-10-27'
+- what: constitution
+  name: Constitution of the State of Indiana
+  publisher: Indiana General Assembly (iga.in.gov)
+  url: https://iga.in.gov/laws/ic/downloads
+  source: https://iga.in.gov/laws/ic/downloads
+  checked: '2026-10-27'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-in/const
+    sections: 198
+    current_to: Amendments through November 5, 2024
+    built: '2026-10-27'
+- what: rules register
+  name: Indiana Register (iar.iga.in.gov) and agency rulemaking pages
+  url: https://www.in.gov/idem/legal/rulemaking/
+  source: https://www.in.gov/idem/legal/rulemaking/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://iga.in.gov
+  schedule: https://iga.in.gov
+  bills_listed: 'yes'
+  next_session: '2026-11-17'
+  hearings_video:
+    platform: legislature website video player
+    url: https://iga.in.gov/session/2026/video/house
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://iga.in.gov/session/2026/video/house
+    status: found
+  organized: one recording per hearing
+  find_one: On iga.in.gov, use the homepage meeting calendar (filter House/Senate), click a committee name for its agenda, bills, and the camera icon — 'Watch Video' when live, archived video after. Archived videos live at iga.in.gov/session/{year}/video/{meeting-slug}; e.g. https://iga.in.gov/session/2026/video/house (House video hub) and https://iga.in.gov/session/2025/video/committee_i_pension_management_oversight_interim_study_committee_on/ (2025 interim committee video, cited in an official LSA fiscal note).
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-09-24'
+  live: https://iga.in.gov/session/2026/video/house
+  access: open
+  note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA — no page text was extractable via text fetch (homepage 301s; video/committee pages return no extractable content). Open https://iga.in.gov/session/2026/video/house in a live browser, pick a 2026 House standing-committee hearing, and record its single-meeting video URL, committee name, and date; also record a recent House floor session video URL + date. Leads: House Ways and Means 2026-02-16 and House Commerce and Technology 2026-02-12 (named on third-party FastDemocracy video-details pages; lead only). Verified via text: the video-hub URL pattern (IHDC FAQ quotes the official disclaimer from iga.in.gov/session/2026/video/house); captions (disclaimer mentions ''closed captioned text'' provided with coverage); committee pages list bills heard (IHDC media guide, Aug 2026). No official legislature YouTube found; caucus channels INHouseGOP/INSenateGOP are partisan — not counted. I: direct committee-schedule deep URLs are JS-rendered; navigate via homepage calendar -> ''Calendars and Schedules''.'
+  committees:
+  - name: Agriculture and Rural Development
+    still_meets: 'yes'
+    url: https://iga.in.gov/2026/committees/house/agriculture-and-rural-development
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      example: https://iga.in.gov/session/2026/video/committee_agriculture_and_rural_development_0100/
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: House Committee on Agriculture and Rural Development, 2026-01-08 hearing video captured from iga.in.gov (official committee page + single-meeting video page verified). iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/house, pick a 2026 Agriculture and Rural Development hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: official LSA vote sheet titled ''House Committee on Agriculture and Rural Development 01-08-2026'' (HB1185, chair Rep. Aylesworth, 10-0 vote) and HB 1192 referred to this committee 2026-01-05 (official LSA docs). No legislature-linked YouTube channel found (only partisan caucus channels such as INSenateGOP). K=none found: no own playlist/archive found via text methods.'
+    source: https://iga.in.gov/2026/committees/house/agriculture-and-rural-development
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Affairs
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_environmental_affairs_0700
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/house, pick a 2026 Environmental Affairs hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: SB 277 assigned to the House Committee on Environmental Affairs with a hearing held Wednesday 2026-02-11 (amended, passed 6-5, per INAFSM 2026 legislative report). No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_local_government_1300
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/house, pick a 2026 Local Government hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: 2026 session daily schedule (Howey Politics/State Affairs) lists House Local Government meeting at 8:30 a.m. in Room 156-C; Room 156-C from press schedule (not from the video archive itself). No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities, Energy and Telecommunications
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_utilities_and_energy_2000
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/house, pick a 2026 Utilities, Energy and Telecommunications hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: Rep. Ed Soliday statement 2026-09-29 identifies him as chair of the House Utilities, Energy and Telecommunications Committee; 2026 session schedule has the committee meeting at 10:30 a.m. in Room 156-A (Room 156-A from press schedule, e.g. HB 1002 hearing 2026-01-13 10:30 a.m. Room 156-A, not from the video archive itself). Related but separate: Interim Study Committee on Energy, Utilities and Telecommunications met 2026-09-29 (final report issued). No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce, Small Business and Economic Development
+    still_meets: 'yes'
+    video:
+      platform: same as the chamber's archive
+      example: https://iga.in.gov/session/2026/video/committee_commerce_small_business_and_economic_development_0200/
+      captions: could not tell
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-17: House Commerce, Small Business and Economic Development, 2026-01-14 hearing video captured from iga.in.gov (single-meeting video page verified). open iga.in.gov -> Committees -> Standing -> House Commerce, Small Business and Economic Development; capture committee page URL + schedule/agenda meeting boxes + room; open a meeting box''s archived video and capture single-meeting playable URL + date. Name verified (secondary sources): chair Robert Morris (R-84); longstanding House standing committee (statehouse toolkit, ipbs.org, Wikipedia House list crawled 13 days ago). No recent hearing date found via text. Text methods could not open iga.in.gov (JS-only SPA). Caucus channels excluded per rules.'
+    source: https://iga.in.gov/session/2026/video/committee_commerce_small_business_and_economic_development_0200/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Joint Rules
+    url: https://iga.in.gov/2024/committees/house/committee-on-joint-rules
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Committee-on-Joint-Rules-2b09b2ff-ecfe-4401-a5c9-c9740a2bd0de.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Courts and Criminal Code
+    url: https://iga.in.gov/2024/committees/house/courts-and-criminal-code
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Courts-and-Criminal-Code-8d3414b5-db44-4498-9bf0-10c6073121cf.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Education
+    url: https://iga.in.gov/2024/committees/house/education
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Education-e514f677-1f17-44aa-827e-bb19e4b347f9.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Elections and Apportionment
+    url: https://iga.in.gov/2024/committees/house/elections-and-apportionment
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Elections-and-Apportionment-817fdaf5-1986-4c98-92f4-cfb4262502aa.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Employment, Labor and Pensions
+    url: https://iga.in.gov/2024/committees/house/employment-labor-and-pensions
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Employment-Labor-and-Pensions-e0212309-7e81-4e58-b2c4-ee47ae99faeb.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Family, Children and Human Affairs
+    url: https://iga.in.gov/2024/committees/house/family-children-and-human-affairs
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Family-Children-and-Human-Affairs-c263bad8-e807-4b72-93c1-0d095f0061e0.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Financial Institutions
+    url: https://iga.in.gov/2024/committees/house/financial-institutions
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Financial-Institutions-786bfacd-b4b8-47e4-b290-b3a3e8d9e592.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Government and Regulatory Reform
+    url: https://iga.in.gov/2024/committees/house/government-and-regulatory-reform
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Government-and-Regulatory-Reform-fd3c0625-8a5c-4b15-9fb4-aaa267b43420.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Insurance
+    url: https://iga.in.gov/2024/committees/house/insurance
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Insurance-2e445b23-fe12-4a37-977c-b931fb6b328c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Judiciary
+    url: https://iga.in.gov/2024/committees/house/judiciary
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Judiciary-c552f719-1a82-4324-920e-0ac7e691b86c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Natural Resources
+    url: https://iga.in.gov/2024/committees/house/natural-resources
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Natural-Resources-d3adb740-d06f-4029-a0e7-837eafe4abb4.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Health
+    url: https://iga.in.gov/2024/committees/house/public-health
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Public-Health-c89c9ddd-9e10-4353-90ee-0cc52d7dc584.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Policy
+    url: https://iga.in.gov/2024/committees/house/public-policy
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Public-Policy-437a1026-866b-469c-b112-d7ab8686e244.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Roads and Transportation
+    url: https://iga.in.gov/2024/committees/house/roads-and-transportation
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Roads-and-Transportation-e89be621-1c79-477a-a2da-a1e6a6f15879.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rules and Legislative Procedures
+    url: https://iga.in.gov/2024/committees/house/rules-and-legislative-procedures
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Rules-and-Legislative-Procedures-795584b0-1f94-4053-9249-77898c85c204.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Statutory Ethics
+    url: https://iga.in.gov/2024/committees/house/statutory-committee-on-ethics
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Statutory-Committee-on-Ethics-7b25b7f6-61b3-4dd5-9dcd-6fa94658910b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Veterans Affairs and Public Safety
+    url: https://iga.in.gov/2024/committees/house/veterans-affairs-and-public-safety
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Veterans-Affairs-and-Public-Safety-c218c923-0a38-4bc5-afa0-8386410d9cf3.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Ways and Means
+    url: https://iga.in.gov/2024/committees/house/ways-and-means
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/lower-Ways-and-Means-c07ec5aa-cf99-4ff1-a377-acc592af8ddb.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://iga.in.gov/session/2026/video/house
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://iga.in.gov
+  schedule: https://iga.in.gov
+  bills_listed: 'yes'
+  next_session: '2026-11-17'
+  hearings_video:
+    platform: legislature website video player
+    example: https://iga.in.gov/session/2025/video/committee_i_pension_management_oversight_interim_study_committee_on/
+    status: none found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Interim/joint committee videos are per-meeting pages at iga.in.gov/session/{year}/video/{meeting-slug}, reached from the committee's page on iga.in.gov (Committees -> interim study committees) or the homepage meeting calendar's camera icon; e.g. https://iga.in.gov/session/2025/video/committee_i_pension_management_oversight_interim_study_committee_on/ (cited in an official LSA fiscal note).
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-09-24'
+  live: https://iga.in.gov
+  access: open
+  note: 'NEEDS_BROWSER: upgrade M to a 2026 interim-study-committee hearing video (2026 interim video slugs are JS-only). 2026 interim candidates: Interim Study Committee on Fiscal Policy (first met 2026-09-16), Interim Study Committee on Education (NIL topic), Interim Study Committee on Public Health, Behavioral Health, and Human Services. All interim study committees are livestreamed and archived at iga.in.gov (per Indiana Senate Republicans). L is ''none found'' because the interim video listing page URL is not text-verifiable (JS site). Floor columns are not applicable for this row.'
+  source: https://iga.in.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  committees:
+  - name: Agricultural Promotion and Regulation Task Force
+    url: https://iga.in.gov/2026/committees/interim/agricultural-promotion-and-regulation-task-force
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Agricultural-Promotion-and-Regulation-Task-Force-f23a2b85-a4d8-4315-b0b9-e3cf25377a9b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Agriculture and Natural Resources Interim Study
+    url: https://iga.in.gov/2023/committees/interim/agriculture-and-natural-resources-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Agriculture-and-Natural-Resources-Interim-Study-8712cc8c-1ce1-42a2-80b3-36eced767f63.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Artificial Intelligence Task Force
+    url: https://iga.in.gov/2026/committees/interim/artificial-intelligence-task-force
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Artificial-Intelligence-Task-Force-2d8c5277-fdf0-450c-a807-573b13c4fa1e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Child Services Interim Study
+    url: https://iga.in.gov/2023/committees/interim/child-services-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Child-Services-Interim-Study-fb0ada12-65e4-44dc-aa7a-ced49b6b27f1.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Code Revision
+    url: https://iga.in.gov/2023/committees/interim/code-revision-commission
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Code-Revision-614f46c0-28fc-4f43-b9b3-a59d315d36d8.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Commerce and Economic Development Interim Study
+    url: https://iga.in.gov/2023/committees/interim/commerce-and-economic-development-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Commerce-and-Economic-Development-Interim-Study-739c9cd9-712f-4781-82c4-12234aa3e486.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Corrections and Criminal Code Interim Study
+    url: https://iga.in.gov/2023/committees/interim/corrections-and-criminal-code-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Corrections-and-Criminal-Code-Interim-Study-6a6b53b7-4341-4a8b-bee7-54926d73a514.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Courts and the Judiciary Interim Study
+    url: https://iga.in.gov/2023/committees/interim/courts-and-the-judiciary-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Courts-and-the-Judiciary-Interim-Study-ca9adaf5-c3c4-4a0e-8f28-6022c4671e92.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Education Interim Study
+    url: https://iga.in.gov/2023/committees/interim/education-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Education-Interim-Study-46234983-53cb-464c-90f0-0d525ff78708.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Elections Interim Study
+    url: https://iga.in.gov/2023/committees/interim/elections-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Elections-Interim-Study-8c857c61-2014-4477-bcce-13f0a209e8ae.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Employment and Labor Interim Study
+    url: https://iga.in.gov/2023/committees/interim/employment-and-labor-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Employment-and-Labor-Interim-Study-972a9693-b72b-47f2-91ef-80e44506e8d1.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Energy, Utilities and Telecommunications Interim Study
+    url: https://iga.in.gov/2023/committees/interim/energy-utilities-and-telecommunications-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Energy-Utilities-and-Telecommunications-Interim-Study-240542cf-4038-4f88-adc3-7b03ef8000d4.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Environmental Affairs Interim Study
+    url: https://iga.in.gov/2023/committees/interim/environmental-affairs-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Environmental-Affairs-Interim-Study-86b118b3-b632-4619-a5ef-f6a76e157fd9.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Financial Institutions and Insurance Interim Study
+    url: https://iga.in.gov/2023/committees/interim/financial-institutions-and-insurance-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Financial-Institutions-and-Insurance-Interim-Study-7968df3e-029a-42fa-8b41-180d6006a0fb.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Fiscal Policy Interim Study
+    url: https://iga.in.gov/2023/committees/interim/fiscal-policy-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Fiscal-Policy-Interim-Study-7dbe8acc-bf66-4f6e-84fa-4abb9f27315b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Government Interim Study
+    url: https://iga.in.gov/2023/committees/interim/government-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Government-Interim-Study-11f0549e-efbf-4989-a200-aef4c0b67263.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Health Care Cost Oversight Task Force
+    url: https://iga.in.gov/2023/committees/interim/health-care-cost-oversight-task-force
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Health-Care-Cost-Oversight-Task-Force-1f83b57a-3135-49d0-a1c1-cb1c6373c304.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Legislative Council
+    url: https://iga.in.gov/2026/committees/interim/legislative-council
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Legislative-Council-d9ad4e28-0120-4ada-82a9-9b2cc96b3bf1.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Medicaid Oversight
+    url: https://iga.in.gov/2023/committees/interim/medicaid-oversight-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Medicaid-Oversight-da5ce1a2-2438-487f-b608-5407a8a31553.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Pension Management Oversight Interim Study
+    url: https://iga.in.gov/2023/committees/interim/pension-management-oversight-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Pension-Management-Oversight-Interim-Study-53c98143-467f-475c-a3cb-552a082e985b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Probate Code Study Commission
+    url: https://iga.in.gov/2023/committees/interim/probate-code-study-commission
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Probate-Code-Study-Commission-406d499f-d35e-4d96-839a-897e5c89470e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Health, Behavioral Health and Human Services Interim Study
+    url: https://iga.in.gov/2023/committees/interim/public-health-behavioral-health-and-human-services-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Public-Health-Behavioral-Health-and-Human-Services-Interim-Study-c10d068d-b017-4dad-9024-335be79cc595.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Policy Interim Study
+    url: https://iga.in.gov/2023/committees/interim/public-policy-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Public-Policy-Interim-Study-8d1f7252-9876-413b-a0da-c52a70cd119a.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Safety and Military Affairs Interim Study
+    url: https://iga.in.gov/2023/committees/interim/public-safety-and-military-affairs-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Public-Safety-and-Military-Affairs-Interim-Study-2eb09ec2-ecda-4454-a416-aa4ecfe933d0.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Roads and Transportation Interim Study
+    url: https://iga.in.gov/2023/committees/interim/roads-and-transportation-interim-study-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-Roads-and-Transportation-Interim-Study-019a34c0-c0cf-4a44-ad95-c4c948cd053a.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: State Fair Advisory
+    url: https://iga.in.gov/2023/committees/interim/state-fair-advisory-committee
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/legislature-State-Fair-Advisory-9435bfc2-0b15-48c4-b652-2d05f9f6fc4d.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+- body: Senate
+  website: https://iga.in.gov
+  schedule: https://iga.in.gov
+  bills_listed: 'yes'
+  next_session: '2026-11-17'
+  hearings_video:
+    platform: legislature website video player
+    url: https://iga.in.gov/session/2026/video/livestreams/senate
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://iga.in.gov/session/2026/video/livestreams/senate
+    status: found
+  organized: one recording per hearing
+  find_one: On iga.in.gov, use the homepage meeting calendar (filter Senate), click a committee name for its agenda, bills, and the camera icon — 'Watch Video' when live, archived video after. Archived videos live at iga.in.gov/session/{year}/video/{meeting-slug}; the Senate video hub is reached via the livestreams page https://iga.in.gov/session/2026/video/livestreams/senate (press-cited).
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2025-09-24'
+  live: https://iga.in.gov/session/2026/video/livestreams/senate
+  access: open
+  note: 'NEEDS_BROWSER: same JS-only SPA issue as the House row — open the Senate video hub (https://iga.in.gov/session/2026/video/livestreams/senate, press-cited; the archive listing URL itself is not text-verifiable) in a live browser and record a 2026 Senate standing-committee hearing video URL + committee + date, and a recent Senate floor session video URL + date. Leads: Senate Tax and Fiscal Policy 2026-02-17, Senate Judiciary 2026-02-18, Senate Appropriations 2026-02-12 (third-party FastDemocracy video-details pages; lead only). Captions confirmed via the official video disclaimer (''closed captioned text''); committee pages list bills heard (IHDC media guide). No official legislature YouTube; caucus channels are partisan, not counted.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_agriculture_and_natural_resources_3100
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/livestreams/senate (press-cited Senate video hub), pick a 2026 Agriculture hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: official LSA committee report AM119205 (HB 1192) from the Senate Committee on Agriculture, 2026-02-09, chair Sen. Leising. No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Affairs
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_environmental_affairs_4800
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/livestreams/senate (press-cited Senate video hub), pick a 2026 Environmental Affairs hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: Senate Committee on Environmental Affairs heard SB 277 on 2026-01-12 (5-3) and passed SB 7 on 2026-01-27 (7-3); committee report AM018701 (SB 187) signed by Sen. Niemeyer as chairperson (official LSA docs). No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://iga.in.gov
+    schedule: https://iga.in.gov
+    video:
+      platform: same as the chamber's archive
+      url: https://iga.in.gov/session/2026/video/committee_local_government_4300
+      captions: captions on the video
+      access: open
+    note: 'NEEDS_BROWSER: iga.in.gov is a JS-only SPA (no extractable text). Open https://iga.in.gov/session/2026/video/livestreams/senate (press-cited Senate video hub), pick a 2026 Local Government hearing, record its single-meeting video URL + date; also capture the committee''s own page URL (under Committees) and its agendas page. G=yes: Senate Local Government Committee met Thursday 2026-12-11 10:00 a.m. (per 2026 interim schedule update) and heard bills in 2026 session (indianasenaterepublicans.com news releases). No legislature-linked YouTube channel found. K=none found: no own playlist/archive found via text methods. Recording page added 2026-11-12 by Tocqueville Project hearing tools, read in a browser: the committee''s page in the General Assembly''s 2026 video archive, which lists its meetings.'
+    source: https://iga.in.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Utilities
+    still_meets: 'yes'
+    url: https://iga.in.gov/2026/committees/senate/utilities
+    video:
+      platform: same as the chamber's archive
+      example: https://iga.in.gov/session/2026/video/committee_utilities_3800/
+      captions: could not tell
+      access: could not open
+    note: 'BROWSER-RESOLVED 2026-10-17: Senate Committee on Utilities, 2026-02-05 hearing video captured from iga.in.gov (committee page + single-meeting video page verified, player loading). open iga.in.gov -> Committees -> Standing -> Senate Committee on Utilities; capture committee page URL + schedule/agenda meeting boxes + room; open a meeting box''s archived video and capture single-meeting playable URL + date. Browser targets: 2026-02-05 hearing (HB 1368 amended 6-2, passed 5-3) or 2026-01-15 SB 258 committee report. Name verified (secondary sources): Senate Committee on Utilities, chaired by Sen. Eric Koch in 2026 (citact.org, indianasenaterepublicans.com, Open States 2026 bill referrals). NOTE: do not confuse with the Interim Study Committee on Energy, Utilities, and Telecommunications (met 2026-09-29 on derecho) — different body. Text methods could not open iga.in.gov (JS-only SPA; chamber video hubs House https://iga.in.gov/session/2026/video/house and Senate https://iga.in.gov/session/2026/video/livestreams/senate failed text fetch). Caucus channels excluded per rules.'
+    source: https://iga.in.gov/2026/committees/senate/utilities
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    url: https://iga.in.gov/2024/committees/senate/appropriations
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Appropriations-6cfc5f0b-76c0-4ba2-bdb4-1ddd270b9dbb.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Commerce and Technology
+    url: https://iga.in.gov/2024/committees/senate/commerce-and-technology
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Commerce-and-Technology-591cbe16-efe8-4c4c-9220-41448ad78529.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Corrections and Criminal Law
+    url: https://iga.in.gov/2024/committees/senate/corrections-and-criminal-law
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Corrections-and-Criminal-Law-89bfc37a-c4bb-4245-add7-d34362a40601.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Education and Career Development
+    url: https://iga.in.gov/2024/committees/senate/education-and-career-development
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Education-and-Career-Development-40d87a74-0de5-4cc4-8638-60b56a96604e.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Elections
+    url: https://iga.in.gov/2024/committees/senate/elections
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Elections-7b8e91a8-b225-42fe-9add-eec921db638c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Ethics
+    url: https://iga.in.gov/2024/committees/senate/ethics
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Ethics-f497cc46-58f7-4ba8-9237-e233005a7612.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Family and Children Services
+    url: https://iga.in.gov/2024/committees/senate/family-and-children-services
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Family-and-Children-Services-ab8368a5-beb6-42e4-ab1f-dee35895846b.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Health and Provider Services
+    url: https://iga.in.gov/2024/committees/senate/health-and-provider-services
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Health-and-Provider-Services-4bd9215c-1968-4e77-a1e9-258d3e672cdd.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Homeland Security and Transportation
+    url: https://iga.in.gov/2024/committees/senate/homeland-security-and-transportation
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Homeland-Security-and-Transportation-e6f05b09-2dff-41d1-911c-144699afb0fa.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Insurance and Financial Institutions
+    url: https://iga.in.gov/2024/committees/senate/insurance-and-financial-institutions
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Insurance-and-Financial-Institutions-c7edf2e7-cb6e-4443-8b14-f01179e4eed8.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Joint Rules
+    url: https://iga.in.gov/2024/committees/senate/joint-rules
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Joint-Rules-5068262a-78dd-4725-a8f5-47d625f124df.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Judiciary
+    url: https://iga.in.gov/2024/committees/senate/judiciary
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Judiciary-a33b3d18-4cbb-4baa-9b0b-6a02d0335e84.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Natural Resources
+    url: https://iga.in.gov/2024/committees/senate/natural-resources
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Natural-Resources-a7a310b7-f1b1-4027-bafd-647d9157575c.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Pensions and Labor
+    url: https://iga.in.gov/2024/committees/senate/pensions-and-labor
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Pensions-and-Labor-330e569a-d918-47e0-b530-0a9815bb17e7.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Public Policy
+    url: https://iga.in.gov/2024/committees/senate/public-policy
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Public-Policy-f11f2f34-5123-4d28-a8ac-b4b11e1b79db.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rules and Legislative Procedure
+    url: https://iga.in.gov/2024/committees/senate/rules-and-legislative-procedure
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Rules-and-Legislative-Procedure-9480826e-280a-4849-847f-01426e89e9fe.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Tax and Fiscal Policy
+    url: https://iga.in.gov/2024/committees/senate/tax-and-fiscal-policy
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Tax-and-Fiscal-Policy-8cee2c23-8d90-41dd-b33d-cafae6e240c8.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Veterans Affairs and The Military
+    url: https://iga.in.gov/2024/committees/senate/veterans-affairs-and-the-military
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/in/committees/upper-Veterans-Affairs-and-The-Military-6e00314f-b9cc-44c2-b523-ccfdfef42c60.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://iga.in.gov/session/2026/video/livestreams/senate
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Indiana Utility Regulatory Commission (IURC)
+  kind: utility commission
+  url: https://www.in.gov/iurc/
+  holds_meetings: 'yes'
+  calendar: https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-agendas
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@iurcstateofindiana6982
+    example: https://www.youtube.com/watch?v=qVP5ZfMdPRs
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@iurcstateofindiana6982
+    example: https://www.youtube.com/@iurcstateofindiana6982
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@iurcstateofindiana6982
+  captions: captions on the video
+  download: 'no'
+  live: https://www.in.gov/iurc/watch-the-iurc-live
+  access: open
+  note: 'The IURC streams its Weekly Conferences (Wednesdays 10am), evidentiary hearings and technical conferences from Hearing Room 222 on its own YouTube channel (@iurcstateofindiana6982, linked from in.gov). Hearing titles carry the cause number (e.g. ''CN 46417 - IPL (EH)''). The livestream is not the official record of the hearing. Only hearings in Room 222 that include cross examination, discussion or questions from the hearing officers are streamed; routine prehearing conferences are not. No RSS or feed of new recordings found. CORRECTED 2026-10-17: the earlier entry ("CN 46417 - IPL (EH)", 2026-10-20) was a scheduled upcoming livestream, not a completed hearing. The most recent completed cause-numbered hearing on the official channel is "CN 46391 - NIPSCO (EH) Part 1" (streamed 3w ago); the weekly hearings list confirms Cause No. 46391 (NIPSCO demand-side management / demand response program, ALJ Kresge) had its evidentiary hearing Tuesday September 22, 2026, 9:30 AM, Room 222 (in.gov weekly hearings list for the week of September 21, 2026). A per-video watch URL could not be extracted via text-only fetching, so the channel URL is given with the exact video title as the lookup key.'
+  source: https://www.in.gov/iurc/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Indiana General Assembly API (api.iga.in.gov)
+  kind: official API
+  carries: Bills, committees, events, legislators and documents as JSON, including the pdf-documents path for every bill version.
+  key: free key, by request
+  terms: Access only by request to the agency. Per the Open States docs a signed terms-of-service acknowledgement and a User-Agent string are required. The docs site returned 403 to plain requests, so the terms text was not read.
+  url: https://docs.api.iga.in.gov/
+  example: https://api.iga.in.gov/2026/bills?per_page=25
+  kept_up: Open States IN scraper (pushed 2026-10-14) uses the API.
+  note: 2026-10-14 GET api.iga.in.gov/2026/bills without a key returned 403 JSON 'Invalid API key' (service is up); docs.api.iga.in.gov returned 403 to both WebFetch and plain Python.
+  source: https://docs.api.iga.in.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Indiana Administrative Code and Indiana Register (iar.iga.in.gov)
+  kind: none found (official web pages only)
+  carries: JavaScript application; no download link, feed or API found; the IGA API root needs a key.
+  url: https://iar.iga.in.gov/
+  example: https://iar.iga.in.gov/
+  kept_up: Shell Last-Modified 2026-09-04.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 735 bytes, Last-Modified Fri, 04 Sep 2026 14:42:46 GMT)
+  source: https://iar.iga.in.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Indiana Register (iar.iga.in.gov) and agency rulemaking pages
+  carries: 'The Register is a single-page app: every address returns the same 735-byte empty shell to a script, so the reader uses the agencies'' own rulemaking pages on in.gov, which list Register notice numbers. IN.gov offers GovDelivery email updates.'
+  terms: Public record; no license, API terms or reuse terms found on the pages read.
+  url: https://www.in.gov/idem/legal/rulemaking/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.in.gov/idem/legal/rulemaking/ returned 200 (39623 bytes). GET of https://iar.iga.in.gov/register/ returned 200 with a 735-byte empty page.
+  source: https://www.in.gov/idem/legal/rulemaking/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Indiana Code, whole code as HTML zip (year-templated file named by Vaquill)
+  kind: official bulk download
+  carries: Vaquill reports a roughly 43 MB zip with one HTML file per title, each section tagged with its Title-Article-Chapter-Section id.
+  url: https://iga.in.gov/laws/2025/ic/titles/1
+  example: https://iga.in.gov/ic/2025/2025-Indiana-Code-html.zip
+  kept_up: 'Not verified: both URLs answer 200 with the app shell.'
+  note: 2026-10-14 GET example_call returned 200 (text/html, 691 bytes, Last-Modified Wed, 19 Aug 2026 19:19:57 GMT); WebFetch also returned only the site title
+  source: https://iga.in.gov/laws/2025/ic/titles/1
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Indiana General Assembly API (api.iga.in.gov) for the Indiana Code
+  kind: official API
+  carries: Bills and the Indiana Code through MyIGA; an Open States proxy exists for bill PDFs.
+  key: free key, self sign-up
+  terms: 'Key required: the API root answers 403 ''Invalid API key''; the docs host answers 403 to scripts. Sign-up process not verified.'
+  url: https://docs.api.iga.in.gov/
+  example: https://api.iga.in.gov/
+  kept_up: Not verified.
+  note: 2026-10-14 GET returned 403 JSON 'Invalid API key'; docs.api.iga.in.gov returned 403; not checked further (needs a key)
+  source: https://docs.api.iga.in.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Indiana IURC weekly filing and hearing lists, and Online Services Portal
+  carries: The Commission posts a PDF each week of every document filed (date, cause number, filer, what was filed) and of hearings set. The Online Services Portal (iurc.portal.in.gov) will not search until a reCAPTCHA is solved. The IURC page says users can 'Subscribe to a Legal Case' for notices of new filings; whether an account is needed was not stated. No RSS or API was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.in.gov: robots.txt allows this path.'
+  url: https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-filings
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-filings returned 200 (107500 bytes).
+  source: https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-filings
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

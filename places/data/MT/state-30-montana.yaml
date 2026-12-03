@@ -1,0 +1,1095 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-mt
+name: Montana
+kind: state
+state: MT
+census:
+  geoid: '30'
+law:
+- what: statutes
+  name: Montana Code Annotated
+  publisher: Montana Legislative Services Division
+  url: https://mca.legmt.gov/bills/mca/index.html
+  contents: https://mca.legmt.gov/bills/mca/index.html
+  unit: 'section (own HTML page); larger index units: title/chapter/part indexes (sections_index pages)'
+  link_pattern: https://mca.legmt.gov/bills/mca/title_{TTTT}/chapter_{CCCC}/part_{PPPP}/section_{SSSS}/{TTTT}-{CCCC}-{PPPP}-{SSSS}.html — TTTT/CCCC/PPPP/SSSS are zero-padded 4-digit (e.g. 69-3-105 = title_0690/chapter_0030/part_0010/section_0050/0690-0030-0010-0050.html)
+  example: https://mca.legmt.gov/bills/mca/title_0690/chapter_0030/part_0010/section_0050/0690-0030-0010-0050.html
+  pages: not stated on site (titles numbered 1–96)
+  format: HTML
+  current_through: Montana Code Annotated 2025, Updated August 2026
+  bulk:
+    status: none found
+    format: HTML browse; 2025 edition, updated 2026-08
+  crawl_delay: none (no robots.txt — 404)
+  note: Section number in the URL is the section's serial number without hyphens, zero-padded to 4 digits (69-3-105 → 0050; 10-1-101 → 0010).
+  source: https://mca.legmt.gov/bills/mca/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mt/mca
+    sections: 41778
+    current_to: Montana Code Annotated 2025, pages as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Administrative Rules of Montana
+  publisher: Montana Secretary of State
+  url: https://rules.mt.gov/
+  contents: https://rules.mt.gov/
+  unit: individual rule
+  link_pattern: Lookup via https://rules.mt.gov/gateway/RuleNo.asp?RN={RULE} — RULE in dot form like 36.22.1011; rule/chapter pages live at https://rules.mt.gov/browse/collections/{uuid}/sections/{uuid} (opaque UUIDs, not derivable — reach them through the gateway search)
+  example: https://rules.mt.gov/gateway/RuleNo.asp?RN=36.22.1011
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site
+  bulk:
+    status: none found
+    format: HTML browse; no date shown
+  crawl_delay: none (no Crawl-delay; 'Disallow:' blank)
+  blocks: none found; UUID-based browse URLs mean there is no clean derivable per-rule pattern — use the RuleNo gateway
+  note: Both example gateway pages opened and displayed rule text (36.22.1011 Well Completion and Recompletion Reports; 36.25.702 Transaction Costs). The site also hosts the Montana Administrative Register (1976–2026) alongside the ARM.
+  source: https://rules.mt.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-mt/arm
+    sections: 13901
+    current_to: Administrative Rules of Montana in effect, as the Secretary of State's site exported them 23 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of the State of Montana
+  publisher: Montana Legislative Services Division
+  url: https://mca.legmt.gov/bills/mca/title_0000/chapters_index.html
+  source: https://mca.legmt.gov/bills/mca/title_0000/chapters_index.html
+  checked: '2026-10-22'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-mt/const
+    sections: 169
+    current_to: Montana Code Annotated 2025, pages as saved 14 and 17 Oct 2026
+    built: '2026-10-22'
+- what: rules register
+  name: Montana Administrative Register on rules.mt.gov (policy-library-public JSON API)
+  url: https://rules.mt.gov
+  example: https://rules.mt.gov/api/policy-library-public/collections
+  source: https://rules.mt.gov
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.legmt.gov/
+  schedule: https://www.legmt.gov/committees/
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://media.legmt.gov
+    example: https://streaming-video.legmt.gov/browse/item/f64dc595-2766-463a-af72-c3232ff53771?videoPlayback=true
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://media.legmt.gov
+    example: https://streaming-video.legmt.gov/browse/item/9518f54a-3c97-4d54-b581-f7a3ca1e07bc?videoPlayback=true
+    status: found
+  organized: other (say how in Notes)
+  find_one: On legmt.gov open Committee Explorer, choose a committee, then the Meetings tab -> Past Meetings to find that meeting's video; or search the legislature's Harmony archive (sg001-harmony.sliq.net/00309/Harmony/en) or Media Explorer (media.legmt.gov) by committee and date. No text-extractable clip URL pattern (event IDs not exposed via text).
+  youtube: https://www.youtube.com/@montanalegislature4103
+  captions: could not tell
+  download: 'no'
+  archive_from: '2005-01-01'
+  live: https://media.legmt.gov
+  access: open
+  note: 'NOTE 2026-10-17: the Sliq/Harmony PowerBrowser endpoint (sg001-harmony.sliq.net/00309) now returns 404 — the legislature has migrated to the streaming-video.legmt.gov (Nomad) player; the URLs below are the current official single-event playable URLs, linked from Media Explorer Watch Video buttons. BROWSER-RESOLVED 2026-10-17: committee hearing is (H) Agriculture 2025-04-17 (31m37s, Capitol Room 137); floor session is House Floor Session 2025-04-30 (3h57m). Both verified by player title + MPAN title slate. 2025 newest expected (odd-year sessions). open the Harmony archive (https://sg001-harmony.sliq.net/00309/Harmony/en) or Media Explorer (https://media.legmt.gov), use its archive/calendar to pick one completed 2025 House standing-committee meeting (e.g. House Judiciary) and one 2025 House floor session; extract each single event''s playable PowerBrowserV2 URL + meeting date. Text-only fetch cannot expose Harmony event IDs.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/3
+    schedule: https://committees.legmt.gov/#/standingCommittees/3
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/f64dc595-2766-463a-af72-c3232ff53771?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 3, code AGH, ''(H) Agriculture'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=AGH) lists 18 video meetings 2025-01-07–2025-04-17, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-17) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Agriculture-Room 137-163412_54792_1117.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 137 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/3
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Technology and Federal Relations
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/7
+    schedule: https://committees.legmt.gov/#/standingCommittees/7
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/76355197-ed2f-4b69-8014-406e3e988138?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 7, code FEH, ''(H) Energy, Technology and Federal Relations'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=FEH) lists 31 video meetings 2025-01-08–2025-04-23, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-23) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Energy, Technology, and Federal Relations-Room 472-153851_54512_1108.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 472 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/7
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/24
+    schedule: https://committees.legmt.gov/#/standingCommittees/24
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/82276b16-55ee-4745-8f8f-edbe0e2790d9?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 24, code LOH, ''(H) Local Government'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=LOH) lists 25 video meetings 2025-01-09–2025-04-17, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-17) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Local Government-Room 472-163316_54824_1108.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 472 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/24
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/8
+    schedule: https://committees.legmt.gov/#/standingCommittees/8
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/25433505-99a8-4f05-94e9-0384ba2513ff?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 8, code NAH, ''(H) Natural Resources'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=NAH) lists 33 video meetings 2025-01-08–2025-04-23, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-23) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Natural Resources-Room 172-153902_54579_1089.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 172 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/8
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/4
+    schedule: https://committees.legmt.gov/#/standingCommittees/4
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/5a9284b1-c1c9-46ca-b1e6-c8f8783e3c9e?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 4, code APH, ''(H) Appropriations'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=APH) lists 81 video meetings 2025-01-06–2025-04-24, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-24) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Appropriations-Room 102-165052_54461_1115.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 102 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/4
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Labor
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/5
+    schedule: https://committees.legmt.gov/#/standingCommittees/5
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/07b5e59f-cc60-4b22-8986-a939724575db?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 5, code BUH, ''(H) Business and Labor'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=BUH) lists 66 video meetings 2025-01-07–2025-04-29, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-29) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''House Business and Labor-Room 172-090046_52981_1089.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 172 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/5
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/6
+    schedule: https://committees.legmt.gov/#/StandingCommittees/6
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/6c538591-dfd5-4111-adef-e5dfc0290351?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Education-Room 137-154030_54487_1117'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "Capitol Room 137 | April 23, 2025". open https://committees.legmt.gov/#/StandingCommittees/6 (official Committee Explorer page for (H) Education), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Education''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Education'' (code EDH). API lists Room 137, 3:00 PM Mon/Wed/Fri. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/6
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/36
+    schedule: https://committees.legmt.gov/#/StandingCommittees/36
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-18: the Committee Explorer Meetings grid for (H) Ethics showed no meetings ("No meetings available" / "0 to 0 of 0") after loading settled - no archived hearing video. Kept as none found. open https://committees.legmt.gov/#/StandingCommittees/36 (official Committee Explorer page for (H) Ethics), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Ethics''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Ethics'' (code ETH). API lists no default room/time (meets as needed). J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://committees.legmt.gov/#/StandingCommittees/36
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fish, Wildlife and Parks
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/9
+    schedule: https://committees.legmt.gov/#/StandingCommittees/9
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/3f7e6dee-c8ad-4dea-8851-0188ea96e01e?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Fish, Wildlife, and Parks-Room 172-164344_54809_1089'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "HOUSE FISH, WILDLIFE AND PARKS COMMITTEE | APRIL 24, 2025". open https://committees.legmt.gov/#/StandingCommittees/9 (official Committee Explorer page for (H) Fish, Wildlife and Parks), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Fish, Wildlife and Parks''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Fish, Wildlife and Parks'' (code FIH). API lists Room 172, 3:00 PM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/9
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Services
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/28
+    schedule: https://committees.legmt.gov/#/StandingCommittees/28
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/d7a1bc8c-5af2-4d18-af9a-58cdde82f57b?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Human Services-Room 152-095948_54555_1087'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "HOUSE HUMAN SERVICES COMMITTEE | APRIL 28, 2025". open https://committees.legmt.gov/#/StandingCommittees/28 (official Committee Explorer page for (H) Human Services), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Human Services''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Human Services'' (code HUH). API lists Room 152, 3:00 PM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/28
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judicial Standards Nominations Special Select
+    still_meets: renamed (new name in Notes)
+    url: https://committees.legmt.gov/#/StandingCommittees/46
+    schedule: https://committees.legmt.gov/#/StandingCommittees/46
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/d6097040-2950-48ca-8a10-5cc665518612?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Special Select Judicial Standards Nominations-Room 472-091351_56566_1108'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SPECIAL SELECT JUDICIAL STANDARDS NOMINATIONS COMMITTEE | APRIL 10, 2025". open https://committees.legmt.gov/#/StandingCommittees/46 (official Committee Explorer page for (H) Special Select Judicial Standards Nominations Committee), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Special Select Judicial Standards Nominations Committee''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Special Select Judicial Standards Nominations Committee'' (code SSNC). API lists no default room (special select committee). J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session). Sept 2026 list name ''Judicial Standards Nominations Special Select'' is a word-order variant of the official name.'
+    source: https://committees.legmt.gov/#/StandingCommittees/46
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/11
+    schedule: https://committees.legmt.gov/#/StandingCommittees/11
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/eb5940ab-ba7b-4120-ba54-79c1aa35b66f?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Judiciary-Room 137-111408_56903_1117'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/StandingCommittees/11 (official Committee Explorer page for (H) Judiciary), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Judiciary''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Judiciary'' (code JUH). API lists Room 137, 8:00 AM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/11
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Administration
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/15
+    schedule: https://committees.legmt.gov/#/StandingCommittees/15
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/47cd9610-0653-4067-9d81-1c00fe237521?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Legislative Administration-Room 472-112900_56833_1108'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/StandingCommittees/15 (official Committee Explorer page for (H) Legislative Administration), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Legislative Administration''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Legislative Administration'' (code LEH). API lists no default room/time. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/15
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/10
+    schedule: https://committees.legmt.gov/#/StandingCommittees/10
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/da6a0e51-bf60-4497-ab5d-25ffe5e96a78?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Rules-Room 455-163652_56780_1106'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/StandingCommittees/10 (official Committee Explorer page for (H) Rules), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Rules''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Rules'' (code RUH). API lists no default room, 8:00 AM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/10
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Administration
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/12
+    schedule: https://committees.legmt.gov/#/StandingCommittees/12
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/83c0b92b-4cc9-4762-81ec-4a35482b6288?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House State Administration-Room 455-085912_56880_1106'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "HOUSE STATE ADMINISTRATION COMMITTEE | APRIL 29, 2025". Newest grid row (5/1/25) had no media button, so the newest row with a video was used. open https://committees.legmt.gov/#/StandingCommittees/12 (official Committee Explorer page for (H) State Administration), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''State Administration''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) State Administration'' (code STH). API lists Room 455, 8:00 AM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/13
+    schedule: https://committees.legmt.gov/#/StandingCommittees/13
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/14839d16-f5c2-40fb-a017-1d4fe448bfed?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Taxation-Room 152-080027_56778_1087'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "HOUSE TAXATION COMMITTEE | CAPITOL ROOM 152 | APRIL 18, 2025". open https://committees.legmt.gov/#/StandingCommittees/13 (official Committee Explorer page for (H) Taxation), use the Meetings tab -> Past Meetings, open the most recent 2025 meeting''s video and record the single playable Nomad URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) and its meeting date; verify the item title names ''Taxation''. Text-only research could not list meetings: the legmt.gov meetings search API is POST-only and POSTs are blocked from this environment, and the archive''s own search API requires auth. Official name verified via legmt.gov committees API and WP API: ''(H) Taxation'' (code TAH). API lists Room 152, 8:00 AM. J = chamber archive (streaming-video.legmt.gov Nomad player via media.legmt.gov) per MT House chamber row. No 2025 meeting dates cross-checkable from text; no impostor candidates found; no stale flag (2025 is the current session).'
+    source: https://committees.legmt.gov/#/StandingCommittees/13
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/18
+    schedule: https://committees.legmt.gov/#/StandingCommittees/18
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/28f804d2-4810-4a3b-84b3-4801cab6c099?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''House Transportation-Room 455-153832_54604_1106'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "Capitol Room 455 | April 23, 2025 | MONTANA LEGISLATURE". Page id 18 confirmed to be House Transportation (TRH), matching this House row. open https://committees.legmt.gov/#/StandingCommittees/18 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Transportation committee; note captions/transcript for O. Official name for lookup: ''(H) Transportation'' (committee code TRH, explorer id 18), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 455, meets Mon/Wed/Fri. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No official YouTube channel for 2025 committee hearings; citizenportal.ai copies excluded as third-party.'
+    source: https://committees.legmt.gov/#/StandingCommittees/18
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legmt.gov/media/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legmt.gov/
+  schedule: https://www.legmt.gov/committees/
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://media.legmt.gov
+    example: https://streaming-video.legmt.gov/browse/item/41e1190a-6303-44d2-b01b-e302894dfd66?videoPlayback=true
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: other (say how in Notes)
+  find_one: On legmt.gov open Committee Explorer, choose an interim committee, then the Meetings tab -> Past Meetings to find that meeting's video; or search the legislature's Harmony archive (sg001-harmony.sliq.net/00309/Harmony/en) or Media Explorer (media.legmt.gov) by committee and date.
+  youtube: https://www.youtube.com/@montanalegislature4103
+  captions: could not tell
+  download: 'no'
+  archive_from: '2005-01-01'
+  live: https://media.legmt.gov
+  access: open
+  note: 'NOTE 2026-10-17: the Sliq/Harmony PowerBrowser endpoint (sg001-harmony.sliq.net/00309) now returns 404 — the legislature has migrated to the streaming-video.legmt.gov (Nomad) player; the URLs below are the current official single-event playable URLs, linked from Media Explorer Watch Video buttons. BROWSER-RESOLVED 2026-10-17: interim hearing is Modernization and Risk Analysis Committee 2026-10-14 8:30 AM (3h57m), verified by player title + MPAN title slate. open the Harmony archive (https://sg001-harmony.sliq.net/00309/Harmony/en) or Media Explorer, pick one completed 2026 interim committee meeting (e.g. SAVA 2026-10-27); extract the single event''s playable URL + date.'
+  committees:
+  - name: Children, Families, Health and Human Services Interim
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/7
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/7
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/4dada76f-bd10-43af-9bdb-7f178e84bb39?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/nonStandingCommittees/findByLegislatureId, 69th legislature, id 7, code CHS, ''Children, Families, Health and Human Services Interim Committee''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=CHS) lists 7 video meetings 2025-07-08..2026-05-05, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Children, Families, Health and Human Services Committee-Room 152-090045_56967_1087.mp4''. No impostor committee. Archive titles use shorthand ''Children, Families, Health and Human Services Committee'' (Interim omitted) — same committee per archive committeeCode CHS.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/7
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Rights Violations and Censorship by Montana University System Interim
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/45
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/45
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/32f81512-486a-4997-91ba-f2e68651a8f6?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/nonStandingCommittees/findByLegislatureId, 69th legislature, id 45, code CRV, ''Civil Rights Violations and Censorship by MUS''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=CRV) lists 2 video meetings 2025-11-03..2026-03-02, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Civil Rights Violations and Censorship by MUS-Room 317C-092354_57476_1096.mp4''. No impostor committee. Official API name abbreviates the Sept 2026 list name: ''Civil Rights Violations and Censorship by MUS'' (MUS = Montana University System). Same committee — not a rename. 2025-11-03 archive title read ''Civil Violations and Censorship by MUS Committee'' (typo in archive title only).'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/45
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice Oversight Council
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/1
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/1
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/60c9c53a-7bd4-4e98-becf-b68219aca201?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/nonStandingCommittees/findByLegislatureId, 69th legislature, id 1, code CJOC, ''Criminal Justice Oversight Council''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=CJOC) lists 7 video meetings 2025-05-28..2026-05-08, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Criminal Justice Oversight Council-Room 172-080031_57127_1089.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/1
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Affairs Interim
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/9
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/9
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/b4a88696-32f8-4f48-bd3b-024158d6fc67?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/nonStandingCommittees/findByLegislatureId, 69th legislature, id 9, code EAI, ''Economic Affairs Interim Committee''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=EAI) lists 7 video meetings 2025-07-22..2026-05-19, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Economic Affairs Committee-Room 317C-090514_57117_1096.mp4''. No impostor committee. Archive titles use shorthand ''Economic Affairs Committee'' (Interim omitted) — same committee per archive committeeCode EAI.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/9
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Interim
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/4
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/4
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/2d9e511f-9f0d-4032-bbc1-7c09d7805c4c?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/nonStandingCommittees/findByLegislatureId, 69th legislature, id 4, code EDIC, ''Education Interim Committee''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=EDIC) lists 4 video meetings 2025-07-22..2026-03-16, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Education Committee-Room 317C-095958_57200_1096.mp4''. No impostor committee. Archive titles use shorthand ''Education Committee'' (Interim omitted) — same committee per archive committeeCode EDIC.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/4
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Interim Budget
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/10
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/10?tab=Meeting+Materials
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/e32cb227-33f9-409e-9a4b-3182721469c5?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Education Interim Budget Committee'' (legmt.gov committees API, 69th legislature, non-standing id 10, code IBC-E). L is the verbatim ''Video'' link for the 06/23/26 meeting on the committee''s official meeting-materials page (legmt.gov). Meeting dates cross-checked: 2026-09-15/16, 2026-06-23, 2026-03-17/18, 2025-12-16/17, 2025-09-17. Note: the most recent meeting (Sept 15-16, 2026) has no video link on the official page; most recent video found is 2026-06-23. Item-page title/playback could not be verified via text (streaming-video.legmt.gov API requires auth; page returns 403 to text fetch).'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/10
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Technology Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/etic/
+    schedule: https://www.legmt.gov/committees/interim/etic/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/0508f2a2-de93-49e8-b0aa-627f181c4ab8
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Energy and Technology Interim Committee'' (legmt.gov committees API, 69th legislature, non-standing id 11, code ETIC). L is the verbatim ''Video'' link for the May 11, 2026 meeting on the committee''s official previous-materials page. Meeting videos cross-checked: 2026-05-11, 2026-03-26, 2026-01-15, 2025-11-12, 2025-09-09, 2025-07-28. Note: the most recent meeting (Sept 9, 2026, final report) has no video link on official pages found via text; most recent video found is 2026-05-11. Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://www.legmt.gov/committees/interim/etic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Quality Council
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/eqc/
+    schedule: https://www.legmt.gov/committees/interim/eqc/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/38bf67e8-a315-400c-819e-806c8ecd442e?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Environmental Quality Council'' (legmt.gov committees API, 69th legislature, non-standing id 5, code EQC). L is the verbatim ''Video'' link for the May 13, 2026 meeting on the council''s official previous-materials page. Meeting videos cross-checked: 2026-05-13, 2026-05-12, 2026-03-25, 2026-03-24, 2026-01-14, 2026-01-13, 2025-12-02, 2025-10-23, 2025-10-22, 2025-07-29. Note: the most recent meeting (Sept 8, 2026) has no video link on official pages found via text; most recent video found is 2026-05-13. Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://www.legmt.gov/committees/interim/eqc/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fish and Wildlife
+    still_meets: could not tell
+    url: https://www.legmt.gov/committees/
+    schedule: https://www.legmt.gov/committees/
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'No committee named ''Fish and Wildlife'' exists in the official legmt.gov committees API for the 69th (2025-26) legislature: all 36 non-standing committees listed, none matches. Closest official entities: standing committees ''(H) Fish, Wildlife and Parks'' and ''(S) Fish and Game'', and a joint-meeting page ''Joint Fish, Wildlife and Parks and Senate Fish and Game'' (not an interim committee). The Sept 2026 Open States name appears to be an artifact (cf. NE Open States prefix artifacts in wave 19). H/I point to the official committee finder since no own page exists. Not a NEEDS_BROWSER case: there is no official committee page to open.'
+    source: https://www.legmt.gov/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: General Government Interim Budget
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/12
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/12?tab=Meeting+Materials
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/2f0ac44d-8219-4de9-aa96-88593892ee2d?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''General Government Interim Budget Committee'' (legmt.gov committees API, 69th legislature, non-standing id 12, code IBC-A). L is the verbatim ''Video'' link for the 06/23/26 meeting on the committee''s official meeting-materials page (legmt.gov). Meeting dates cross-checked: 2026-06-22/23, 2026-03-17/18, 2025-12-16/17, 2025-09-16/17. Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/12
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services Interim Budget
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/41
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/41?tab=Meeting+Materials
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/efef1c4c-33f6-4910-b9c6-610e1302fe3c?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Health and Human Services Interim Budget Committee'' (legmt.gov committees API, 69th legislature, non-standing id 41, code IBC-B). L is the verbatim ''Video'' link for the 06/23/26 meeting on the committee''s official meeting-materials page (legmt.gov). Meeting dates cross-checked: 2026-06-22/23, 2026-03-17/18, 2025-12-16/17, 2025-09-16/17. Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/41
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Planning Council
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/itpc/
+    schedule: https://www.legmt.gov/committees/interim/itpc/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/01b518ec-cf8f-43a3-a482-0173bab89e7f?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Information Technology Planning Council'' (legmt.gov committees API, 69th legislature, non-standing id 42, code ITPC). L is the verbatim ''Video'' link for the September 23, 2026 meeting on the council''s official meeting-materials page (legmt.gov) — the most recent meeting listed. Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://www.legmt.gov/committees/interim/itpc/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law and Justice Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/ljic/
+    schedule: https://www.legmt.gov/committees/interim/ljic/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/7188b538-2120-4146-a31b-1aa52a7a9c5e?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name for lookup: ''Law and Justice Interim Committee'' (legmt.gov committees API, 69th legislature, non-standing id 2, code LJIC). L is the verbatim ''Video'' link for the September 1, 2026 meeting on the committee''s official previous-materials page — the most recent meeting listed. Meeting videos cross-checked: 2026-09-01, 2026-07-14, 2026-05-07, 2026-03-05, 2026-03-06, 2026-01-14, 2025-11-18/19, 2025-09-10, 2025-07-16. Page notes the committee ''has completed its regular interim work.'' Item-page title/playback could not be verified via text (Nomad API requires auth).'
+    source: https://www.legmt.gov/committees/interim/ljic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/15
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/15?tab=Meeting+Materials
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/4bc4bb78-1909-40c3-a408-b0b184a3a7de?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "LEGISLATIVE AUDIT COMMITTEE — SEPTEMBER 18, 2026" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/15, choose the Meetings tab, then Past Meetings; record the single-meeting streaming-video.legmt.gov URL + date for the September 17-18, 2026 meeting (most recent per the committee''s official meeting materials; earlier: June 24, 2026; April 9-10, 2026; January 15, 2026), and confirm captions/transcript. No video links exist in the text-accessible official pages (legmt.gov WP meeting materials); the streaming-video Nomad API requires auth and POST requests to legmt.gov APIs hang from the text network. G=yes: official committees API lists ''Legislative Audit Committee'' (69th legislature, non-standing id 15, code LAC). Impostor exclusion: https://www.legmt.gov/committees/administration/audit/previous-materials/ serves the Revenue Interim Committee''s page (canonical URL confirms) — its videos were NOT used.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/15
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Consumer
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/nonStandingCommittees/16
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/16?tab=Meeting+Materials
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/266e495e-85c4-4ae1-a74e-f731b8c7396f?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "LEGISLATIVE CONSUMER COMMITTEE | OCTOBER 1, 2026" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/16, choose the Meetings tab, then Past Meetings; record the single-meeting streaming-video.legmt.gov URL + date for the October 1, 2026 meeting (most recent; the committee meets quarterly per its official page — meeting materials list 10/01/2026, 05/21/2026, 02/04/2026, 10/29/2025, 07/25/2025), and confirm captions/transcript. No video links exist in the text-accessible official pages; the streaming-video Nomad API requires auth and POST requests to legmt.gov APIs hang from the text network. G=yes: official committees API lists ''Legislative Consumer Committee'' (69th legislature, non-standing id 16, code LCC). Impostor exclusion: https://www.legmt.gov/committees/administration/consumer/previous-materials/ serves the Revenue Interim Committee''s page (canonical URL confirms) — its videos were NOT used.'
+    source: https://committees.legmt.gov/#/nonStandingCommittees/16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/admin/lc/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/40
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/meeting-1-00-pm-legislative-council-9-29-2026-d30e?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "LEGISLATIVE COUNCIL / CAPITOL ROOM 154 | SEPTEMBER 29, 2026" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Item ID is a slug, not a UUID. open https://committees.legmt.gov/#/nonStandingCommittees/40 -> Meetings tab -> Past Meetings; the Legislative Council''s newest completed meeting is 2026-09-29 (Room 154; API mtg id 450); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Legislative Council, and record the meeting date. Official name ''Legislative Council'' verified via committees.legmt.gov API (id 40, active: meetings 2026-06-09, 2026-08-04, 2026-09-29; 2026-11-26 canceled). Videos live on the legislature''s Nomad archive (streaming-video.legmt.gov; migrated from Harmony/Sliq per wave-2 note) but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render. The Council has no previous-materials page (/committees/admin/lc/previous-materials/ redirects to the RIC page).'
+    source: https://www.legmt.gov/committees/admin/lc/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Finance
+    still_meets: 'yes'
+    url: https://www.legmt.gov/lfd/committees/legislative-finance-committee/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/19
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/7c6cb784-3143-4250-b8e4-6bffc69e056f?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "LEGISLATIVE FINANCE COMMITTEE / MEETING BEGINS AT 8:30 AM" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/19 -> Meetings tab -> Past Meetings; the Legislative Finance Committee''s newest completed meeting is 2026-09-17 (Room 172; API mtg id 85); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Legislative Finance Committee, and record the meeting date. Official name ''Legislative Finance Committee'' verified via committees.legmt.gov API (id 19, active; future meeting 2026-12-17). Videos live on the legislature''s Nomad archive (streaming-video.legmt.gov) but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render; the LFC posts no previous-materials page with video links.'
+    source: https://www.legmt.gov/lfd/committees/legislative-finance-committee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/lgic/
+    schedule: https://www.legmt.gov/committees/interim/lgic/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/9463916f-9d96-443f-a2c2-05562611704e?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'J normalized: video comes from the legislature''s own Nomad player (chamber''s archive); original host pick was ''legislature website video player''. Official name ''Local Government Interim Committee'' verified via committees.legmt.gov API (id 20, active). L is the Video link posted under the 2026-01-22 meeting heading on the committee''s own previous-materials page (legmt.gov). Note: that page is stale after Jan 2026; the API and govdelivery bulletins confirm later meetings (2026-04-02, 2026-05-28, 2026-07-23, 2026-09-10, 2026-09-17, newest Room 137) whose video links are only in the Committee Explorer (browser needed to upgrade L/M). Player title not re-verifiable from text (streaming-video.legmt.gov returns 403 to fetch); link provenance is the committee''s own official page. Host = legislature''s own Nomad archive (streaming-video.legmt.gov; migrated from Harmony/Sliq per wave-2 note).'
+    source: https://www.legmt.gov/committees/interim/lgic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Long Range Planning Interim Budget Committee
+    still_meets: 'yes'
+    url: https://www.legmt.gov/lfd/committees/section-f/long-range-planning-interim-budget-committee/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/21
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/971d8691-3079-47b2-aab5-b2ab609c1a45?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Capitol Room 472 | June 23, 2026 | MONTANA LEGISLATURE (Interim Budget Committee Section F — Long Range Planning)" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Newest completed meeting (2026-10-08, Zoom Only) has no video; this is the newest meeting with video. open https://committees.legmt.gov/#/nonStandingCommittees/21 -> Meetings tab -> Past Meetings; the Long Range Planning Interim Budget Committee''s newest completed meeting is 2026-10-08 (Zoom Only; API mtg id 454); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Long Range Planning Interim Budget Committee, and record the meeting date. Official name ''Long Range Planning Interim Budget Committee'' verified via committees.legmt.gov API (id 21, active; also met 2026-09-15/16; future 2026-12-15/16). Videos live on the legislature''s Nomad archive but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render.'
+    source: https://www.legmt.gov/lfd/committees/section-f/long-range-planning-interim-budget-committee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Modernization and Risk Analysis Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/lfd/committees/modernization-and-risk-analysis-committee/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/44
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/b7fc63b7-444e-4cee-a470-c97a88fa2a62?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "MPAN / MODERNIZATION AND RISK ANALYSIS COMMITTEE | MAY 14, 2026" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Newest completed meeting (Oct 13-14, 2026) has no video; this is the newest meeting with video. open https://committees.legmt.gov/#/nonStandingCommittees/44 -> Meetings tab -> Past Meetings; the Modernization and Risk Analysis Committee''s newest completed meeting is 2026-10-14 (Room 172; API mtg id 312; also 2026-10-13); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Modernization and Risk Analysis Committee, and record the meeting date. Official name is ''Modernization and Risk Analysis Committee'' (MARA; committees.legmt.gov API id 44) — the Sept 2026 list''s ''Modernization and Risk Analysis Interim'' is a naming variant. A separate ''Modernization and Risk Analysis Study Committee'' (LFCR, API id 22) has no meetings in 2024-2026 and is not the Sept 2026 committee — excluded. Videos live on the legislature''s Nomad archive but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render.'
+    source: https://www.legmt.gov/lfd/committees/modernization-and-risk-analysis-committee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources Interim Budget
+    still_meets: 'yes'
+    url: https://www.legmt.gov/lfd/committees/section-c/natural-resources-interim-budget-committee/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/24
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/4dd47704-a3db-410f-88ed-8ad482221764?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "NATURAL RESOURCES & TRANSPORTATION INTERIM BUDGET COMMITTEE / JUNE 23, 2026 (older combined committee name; committee page is IBC-C)" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Newest completed meeting (Sept 15-16, 2026) has no video; this is the newest meeting with video. open https://committees.legmt.gov/#/nonStandingCommittees/24 -> Meetings tab -> Past Meetings; the Natural Resources Interim Budget Committee''s newest completed meeting is 2026-09-16 (Room 455; API mtg id 138); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Natural Resources Interim Budget Committee, and record the meeting date. Official name ''Natural Resources Interim Budget Committee'' verified via committees.legmt.gov API (id 24, active; future meetings 2026-12-15/16). Videos live on the legislature''s Nomad archive but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render.'
+    source: https://www.legmt.gov/lfd/committees/section-c/natural-resources-interim-budget-committee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety Interim Budget
+    still_meets: 'yes'
+    url: https://www.legmt.gov/lfd/committees/section-d/public-safety-interim-budget-committee/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/25
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/fcde56aa-7c2a-45e8-99b8-d41b53d488ff?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "PUBLIC SAFETY INTERIM BUDGET COMMITTEE / JUNE 22, 2026 (MPAN slate reads June 22, one day off the committee-page label 06/23/26)" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Newest completed meeting (Sept 15-16, 2026) has no video; this is the newest meeting with video. open https://committees.legmt.gov/#/nonStandingCommittees/25 -> Meetings tab -> Past Meetings; the Public Safety Interim Budget Committee''s newest completed meeting is 2026-09-16 (Room 172; API mtg id 150); click its Watch Video button and extract the streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true URL, verify the player title/MPAN slate names the Montana Public Safety Interim Budget Committee, and record the meeting date. Official name ''Public Safety Interim Budget Committee'' verified via committees.legmt.gov API (id 25, active; future meetings 2026-12-15/16). Videos live on the legislature''s Nomad archive but per-meeting URLs are only exposed via the Committee Explorer SPA, which text fetch cannot render.'
+    source: https://www.legmt.gov/lfd/committees/section-d/public-safety-interim-budget-committee/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/ric/
+    schedule: https://www.legmt.gov/committees/interim/ric/previous-materials/
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/3df82af8-b11c-4028-9990-c0d1ad74c4d8?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'J normalized: video comes from the legislature''s own Nomad player (chamber''s archive); original host pick was ''legislature website video player''. Official name ''Revenue Interim Committee'' verified via committees.legmt.gov API (id 26, active). L is the Video link posted under the 2026-08-24 meeting heading on the committee''s own previous-materials page (legmt.gov). API confirms a future meeting 2026-11-16. Player title not re-verifiable from text (streaming-video.legmt.gov returns 403 to fetch); link provenance is the committee''s own official page. Host = legislature''s own Nomad archive (streaming-video.legmt.gov; migrated from Harmony/Sliq per wave-2 note).'
+    source: https://www.legmt.gov/committees/interim/ric/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: School Funding Interim Commission
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/sfic/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/43
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/c86ed703-2924-4fcc-b5a1-7aebf946033c?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "SCHOOL FUNDING INTERIM COMMISSION / IN RECESS UNTIL 1:00 PM" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/43 in a live browser, choose the Meetings tab -> Past Meetings, find the newest School Funding Interim Commission meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API (bearbeta.legmt.gov): ''School Funding Interim Commission'' (code SFIC, id 43); active, memberships 2025-05-12 to 2026-12-31. Past meetings cross-checked via legmt.gov events API (tribe/events/v1): 2025-09-15, 2025-09-16, 2025-10-14, 2025-10-15, 2025-11-13, 2025-11-14, 2025-12-15, 2026-01-13, 2026-02-11, 2026-02-12, 2026-04-07, 2026-04-08, 2026-06-17, 2026-06-18, 2026-07-20, 2026-07-21, 2026-08-12, newest 2026-08-13. No impostor committee. Recordings live in the chamber''s Nomad archive (same platform as MT joint chamber row 103, Access open); per-meeting item URLs only render in the JS Committee Explorer (its POST meetings API times out from text fetch; Nomad item pages 403 text fetch).'
+    source: https://www.legmt.gov/committees/interim/sfic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Administration and Veterans' Affairs Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/sava/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/3
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/e81ba6ad-5fce-4116-aecb-f697340aaad5?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "STATE ADMINISTRATION & VETERANS'' AFFAIRS INTERIM COMMITTEE / SEPTEMBER 2, 2026" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/3 in a live browser, choose the Meetings tab -> Past Meetings, find the newest State Administration and Veterans'' Affairs Interim Committee meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API: "State Administration and Veterans'' Affairs Interim Committee" (code SAVA, id 3); active, memberships through 2026-12-31. Past meetings via legmt.gov events API: 2025-09-25, 2025-11-17, 2026-01-12, 2026-03-09, 2026-05-04, 2026-07-09, newest past 2026-09-02; next meeting 2026-10-27 (upcoming per legmt.gov event page). No impostor committee. Recordings in the chamber''s Nomad archive (Access open per MT joint chamber row 103); per-meeting item URLs only in the JS Committee Explorer (POST meetings API times out from text fetch; Nomad 403s text fetch).'
+    source: https://www.legmt.gov/committees/interim/sava/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State-Tribal Relations
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/str/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/29
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/b1e2994c-225a-482f-b28f-99a6d29d0b0e?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "STATE-TRIBAL RELATIONS INTERIM COMMITTEE / MEETING BEGINS AT 10:00 AM" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/29 in a live browser, choose the Meetings tab -> Past Meetings, find the newest State Tribal Relations Committee meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API: ''State Tribal Relations Committee'' (code STR, id 29) - Sept 2026 list''s ''State-Tribal Relations'' is the same committee. Active, memberships through 2026-12-31. Past meetings via legmt.gov events API: 2025-12-09, 2026-02-10, 2026-04-07, 2026-04-08, 2026-06-17, 2026-06-18, newest 2026-07-14. No impostor committee. Recordings in the chamber''s Nomad archive (Access open per MT joint chamber row 103); per-meeting item URLs only in the JS Committee Explorer (POST meetings API times out from text fetch; Nomad 403s text fetch).'
+    source: https://www.legmt.gov/committees/interim/str/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transition Review Interim
+    still_meets: merged or gone
+    url: https://www.legmt.gov/committees/interim/trc/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/31
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/81bcdcbf-f35e-4bfb-973d-e3266959eaec?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "TRANSITION REVIEW COMMITTEE / CAPITOL ROOM 102 | JUNE 13, 2025" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/nonStandingCommittees/31 in a live browser, choose the Meetings tab -> Past Meetings, find the newest Transition Review Committee meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API: ''Transition Review Committee'' (code TRC, id 31) - Sept 2026 list''s ''Transition Review Interim'' is the same committee. G=merged or gone: the legislature''s official meeting notice (content.govdelivery.com/accounts/MTLSB/bulletins/3e3f832) states the Friday, June 13 meeting was ''the final meeting of the Transition Review Committee''; the May 7, 2025 agenda likewise lists ''Final meeting date: June 13, 2025''. Temporary committee established by HB 29 (2023) to monitor community-based services for Montana State Hospital transition populations. No 2026 meetings in the legmt.gov events calendar. If a recording of the 2025-06-13 final meeting (Capitol Room 102 & Zoom) is needed, the May 7, 2025 bulletin notes recordings are found via the meeting calendar (MPAN/OLIS). No impostor committee.'
+    source: https://www.legmt.gov/committees/interim/trc/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/tic/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/32
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/4966f923-7d40-4d8b-91ac-424e0c8a9de5?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "TRANSPORTATION INTERIM COMMITTEE / IN RECESS UNTIL 1:00 PM" — single-video Nomad item page opened on streaming-video.legmt.gov; MPAN slate names the MT committee; English subtitles available; no sign-in walls or bot checks. Newest meeting (Sept 11, 2026) has no video (Agenda only); this is the newest meeting with video. open https://committees.legmt.gov/#/nonStandingCommittees/32 in a live browser, choose the Meetings tab -> Past Meetings, find the newest Transportation Interim Committee meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API: ''Transportation Interim Committee'' (code TIC, id 32); active, memberships through 2026-12-31. Past meetings via legmt.gov events API: 2025-09-12, 2025-11-24, 2026-01-23, 2026-03-13, 2026-05-11, 2026-05-12 (offsite Bozeman), 2026-07-08, newest 2026-09-11. Committee''s legmt.gov studies page confirms ''The 2025-2026 Transportation Interim Committee (TIC) has completed its interim work'' with final reports adopted 9/11/2026. No impostor committee. Recordings in the chamber''s Nomad archive (Access open per MT joint chamber row 103); per-meeting item URLs only in the JS Committee Explorer (POST meetings API times out from text fetch; Nomad 403s text fetch).'
+    source: https://www.legmt.gov/committees/interim/tic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Water Policy Interim
+    still_meets: 'yes'
+    url: https://www.legmt.gov/committees/interim/wpic/
+    schedule: https://committees.legmt.gov/#/nonStandingCommittees/33
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/f63e6b9a-11af-4b40-8a5a-cb09beed91e7?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'BROWSER-CHECKED 2026-10-18: the newest Water Policy Interim Committee videos (July 21 & 22, 2026) have BROKEN streaming assets ("COULD NOT LOAD THE ASSET. PLEASE CHECK THE ASSET URL"). The newest video item that exists is May 11, 2026 (modal thumbnail MPAN slate "WATER POLICY INTERIM COMMITTEE / CAPITOL ROOM 317 | MAY 11, 2026", 8h 34m; page title "Water Policy Committee-Room 317C-090135_57053_1096"), but the video stream itself would not initialize in the browser, so playback and captions could not be confirmed. open https://committees.legmt.gov/#/nonStandingCommittees/33 in a live browser, choose the Meetings tab -> Past Meetings, find the newest Water Policy Interim Committee meeting with a video, and copy the streaming-video.legmt.gov/browse/item/...?videoPlayback=true URL plus its meeting date. Official name per legislature API: ''Water Policy Interim Committee'' (code WPIC, id 33); active, memberships through 2026-12-31. Past meetings via legmt.gov events API: 2025-10-20, 2025-10-21, 2026-01-12, 2026-03-26, 2026-03-27, 2026-05-11, 2026-07-21, 2026-07-22, newest 2026-09-09. Legislature news releases (news.mt.gov) confirm meetings are streamed live and ''an archived recording of the meeting will also be made immediately available on www.leg.mt.gov''. No impostor committee. Recordings in the chamber''s Nomad archive (Access open per MT joint chamber row 103); per-meeting item URLs only in the JS Committee Explorer (POST meetings API times out from text fetch; Nomad 403s text fetch).'
+    source: https://www.legmt.gov/committees/interim/wpic/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    url: https://committees.legmt.gov/#/standingCommittees/47
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mt/committees/legislature-Natural-Resources-4227ed56-5999-4274-8b88-5fd6591eed02.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Rules
+    url: https://committees.legmt.gov/#/standingCommittees/44
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/mt/committees/legislature-Rules-428e6ba6-c10d-42c1-996f-b385392efea2.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.legmt.gov/media/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.legmt.gov/
+  schedule: https://www.legmt.gov/committees/
+  bills_listed: 'yes'
+  next_session: '2027-01-04'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://media.legmt.gov
+    example: https://streaming-video.legmt.gov/browse/item/0dabf16e-80b2-4fd9-a9f7-4195c4fa3250?videoPlayback=true
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://media.legmt.gov
+    example: https://streaming-video.legmt.gov/browse/item/9901c95e-2015-4f7f-a034-69d5c680edbe?videoPlayback=true
+    status: found
+  organized: other (say how in Notes)
+  find_one: On legmt.gov open Committee Explorer, choose a committee, then the Meetings tab -> Past Meetings to find that meeting's video; or search the legislature's Harmony archive (sg001-harmony.sliq.net/00309/Harmony/en) or Media Explorer (media.legmt.gov) by committee and date. No text-extractable clip URL pattern (event IDs not exposed via text).
+  youtube: https://www.youtube.com/@montanalegislature4103
+  captions: could not tell
+  download: 'no'
+  archive_from: '2005-01-01'
+  live: https://media.legmt.gov
+  access: open
+  note: 'NOTE 2026-10-17: the Sliq/Harmony PowerBrowser endpoint (sg001-harmony.sliq.net/00309) now returns 404 — the legislature has migrated to the streaming-video.legmt.gov (Nomad) player; the URLs below are the current official single-event playable URLs, linked from Media Explorer Watch Video buttons. BROWSER-RESOLVED 2026-10-17: committee hearing is (S) Agriculture, Livestock and Irrigation 2025-04-28 (11m36s); floor session is Senate Floor Session 2025-04-30 (2h08m). Both verified by player title + MPAN title slate. 2025 newest expected (odd-year sessions). open the Harmony archive or Media Explorer, pick one completed 2025 Senate standing-committee meeting and one 2025 Senate floor session; extract each single event''s playable PowerBrowserV2 URL + date. Text-only fetch cannot expose Harmony event IDs.'
+  committees:
+  - name: Agriculture, Livestock and Irrigation
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/22
+    schedule: https://committees.legmt.gov/#/standingCommittees/22
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/0dabf16e-80b2-4fd9-a9f7-4195c4fa3250?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 22, code AGS, ''(S) Agriculture, Livestock and Irrigation'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=AGS) lists 25 video meetings 2025-01-09–2025-04-28, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-28) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''Senate Agriculture, Livestock, and Irrigation-Room 335-120401_56863_1098.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 335 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/22
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Technology and Federal Relations
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/25
+    schedule: https://committees.legmt.gov/#/standingCommittees/25
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/ac8913b6-7a61-4987-8314-432ec32cea09?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 25, code ENS, ''(S) Energy, Technology & Federal Relations'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=ENS) lists 20 video meetings 2025-01-09–2025-04-24, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-24) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''Senate Energy and Telecommunications-Room 405-165659_54879_1102.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 405 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Archive filename labels this meeting ''Senate Energy and Telecommunications'' (room/legacy label); the legislature API maps the recording to committeeCode=ENS, i.e. (S) Energy, Technology & Federal Relations — authoritative mapping, not an impostor. Official Senate styling uses ''&'' vs the Sept-2026 list''s ''and''. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/25
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/16
+    schedule: https://committees.legmt.gov/#/standingCommittees/16
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/a01d2379-03b6-4da0-97a0-135db0039889?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 16, code LOS, ''(S) Local Government'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=LOS) lists 36 video meetings 2025-01-08–2025-04-28, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-28) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''Senate Local Government-Room 422-160114_54656_1104.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 405 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Newest meeting met in Room 422; usual room is Room 405 (35 of 36 archived meetings). Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/16
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/17
+    schedule: https://committees.legmt.gov/#/standingCommittees/17
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/d7e1fad4-9584-413c-8dde-7b1fe93316b7?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via legmt.gov Committee Explorer API (committees/v1/standingCommittees/findBySessionId, 2025 session, id 17, code NAS, ''(S) Natural Resources'') and the 2025 session committee PDF on archive.legmt.gov. Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences, sessionId=20251, committeeCode=NAS) lists 31 video meetings 2025-01-08–2025-04-28, all captureType VIDEO with Nomad asset UUIDs; newest (2025-04-28) used for L. L is the legislature''s own Nomad player URL for that meeting''s UUID — the committee→recording mapping comes from the legislature''s API, no third-party source, no impostor. Archive filename ''Senate Natural Resources-Room 303-160046_56859_1090.mp4'' confirms committee and room. I points to the committee''s Explorer page (Meetings tab holds schedule/agendas). Usual room Room 303 (matches committee''s default room and nearly all archived meetings). MT is odd-year: 2025 dates are fresh, no stale flag. Automated fetches of streaming-video.legmt.gov return a 403 bot-wall (Nomad app shell); the player URL pattern is the same one verified playable for the MT chamber rows — no sign-in.'
+    source: https://committees.legmt.gov/#/standingCommittees/17
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business, Labor and Economic Affairs
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/23
+    schedule: https://committees.legmt.gov/#/StandingCommittees/23
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/37395b61-c086-4bca-ba1a-11932d75a116?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Business, Labor, and Economic Affairs-Room 422-113002_56884_1104'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE BUSINESS, LABOR AND ECONOMIC AFFAIRS | CAPITOL ROOM 422 | APRIL 28, 2025". open https://committees.legmt.gov/#/StandingCommittees/23 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Business, Labor and Economic Affairs committee; note captions/transcript for O. Official name for lookup: ''(S) Business, Labor  and Economic Affairs'' (committee code BUS, explorer id 23), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 422. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/23
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/1
+    schedule: https://committees.legmt.gov/#/StandingCommittees/1
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/f923496b-3cfc-4867-8745-68e520e43394?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Committee on Committees-Remote, Helena, MT-160101_57037_1100'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE COMMITTEE ON COMMITTEES | JULY 1, 2025". Newest meeting overall was 5/4/26, so the most recent 2025 meeting was used. open https://committees.legmt.gov/#/StandingCommittees/1 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Committee on Committees; note captions/transcript for O. Official name for lookup: ''(S) Committee on Committees'' (committee code COS, explorer standing-committee id 1), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API (WP also lists it as a non-standing committee record, lawsId 46, but the standing record matches the Sept 2026 name); no default room in API. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. This committee typically meets rarely/on call; verify in the Meetings tab whether any 2025 meeting was recorded. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/1
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Cultural Resources
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/32
+    schedule: https://committees.legmt.gov/#/StandingCommittees/32
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/72afb794-9a14-4302-b9f7-20dce6bc86a3?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Education and Cultural Resources-Room 405-161312_56897_1102'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks.  open https://committees.legmt.gov/#/StandingCommittees/32 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Education and Cultural Resources committee; note captions/transcript for O. Official name for lookup: ''(S) Education and Cultural Resources'' (committee code EDS, explorer id 32), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 317, meets Tue/Thu. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/32
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/26
+    schedule: https://committees.legmt.gov/#/StandingCommittees/26
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/2c327c3b-971b-4e0c-abdc-578cbbc69b11?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Ethics-Room 350-110202_56242_1100'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE ETHICS COMMITTEE | MARCH 19, 2025". open https://committees.legmt.gov/#/StandingCommittees/26 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Ethics committee; note captions/transcript for O. Official name for lookup: ''(S) Ethics'' (committee code ETS, explorer id 26), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room listed as ''Room TBD'', meets Tue/Thu. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. Committee posted an ''Approved Report and Findings of Fact'' doc in 2025 (per WP tabs), so at least one 2025 proceeding exists; verify its video in the Meetings tab. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/26
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Branch Review
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/33
+    schedule: https://committees.legmt.gov/#/StandingCommittees/33
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/2540e6f5-f2a4-4c4b-94c9-b3886227e791?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Executive Review-Room 335-100140_51224_1098'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE EXECUTIVE REVIEW COMMITTEE | CAPITOL ROOM 335 | JANUARY 7, 2025" confirms the committee; this was its only meeting. open https://committees.legmt.gov/#/StandingCommittees/33 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Executive Branch Review committee; note captions/transcript for O. Official name for lookup: ''(S) Executive Branch Review'' (committee code ERS, explorer id 33), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; API shows no default meeting days and no default room, so it may not have met during the 2025 session - verify in the Meetings tab; if no 2025 meeting was recorded, keep L/M as ''none found'' and note that. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/33
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance and Claims
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/27
+    schedule: https://committees.legmt.gov/#/StandingCommittees/27
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/00b8ecff-256c-4761-8f33-75a0977f6c0f?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Finance and Claims-317C-075900_53086_1096'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE FINANCE AND CLAIMS COMMITTEE | APRIL 18, 2025". open https://committees.legmt.gov/#/StandingCommittees/27 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Finance and Claims committee; note captions/transcript for O. Official name for lookup: ''(S) Finance and Claims'' (committee code FCS, explorer id 27), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 317, meets Mon-Fri. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/27
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fish and Game
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/29
+    schedule: https://committees.legmt.gov/#/StandingCommittees/29
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/746e6af4-67fe-4f49-939e-014654cbdcb6?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Fish and Game-Room 422-153225_54893_1104'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE FISH AND GAME COMMITTEE | CAPITOL ROOM 422 | APRIL 15, 2025". open https://committees.legmt.gov/#/StandingCommittees/29 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Fish and Game committee; note captions/transcript for O. Official name for lookup: ''(S) Fish and Game'' (committee code FIS, explorer id 29), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 422, meets Tue/Thu. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/29
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Highways and Transportation
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/30
+    schedule: https://committees.legmt.gov/#/StandingCommittees/30
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/217a2464-3ec8-4bbb-a0b3-b4d153c2293a?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Highways and Transportation-Room 335-160040_56860_1098'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE HIGHWAYS AND TRANSPORTATION | CAPITOL ROOM 335 | APRIL 28, 2025" confirms the committee and date; the Meetings grid lists Room 422 but the recording title and slate say Room 335. open https://committees.legmt.gov/#/StandingCommittees/30 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Highways and Transportation committee; note captions/transcript for O. Official name for lookup: ''(S) Highways and Transportation'' (committee code HIS, explorer id 30), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 422. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/30
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/StandingCommittees/31
+    schedule: https://committees.legmt.gov/#/StandingCommittees/31
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/9bba49fc-c873-4367-84b5-a4772f90357f?videoPlayback=true
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Judiciary-Room 422-164555_56885_1104'' - single-video Nomad item page opened on streaming-video.legmt.gov; item title names the MT committee; English captions verified via the player''s Subtitles menu; no transcript UI on item pages; no sign-in walls or bot checks. On-screen slate "SENATE JUDICIARY COMMITTEE - MEETING BEGINS AT 4:45 PM". open https://committees.legmt.gov/#/StandingCommittees/31 -> Meetings tab -> Past Meetings; click ''View Media'' on the most recent 2025 meeting of this committee; copy the single-hearing URL (https://streaming-video.legmt.gov/browse/item/<uuid>?videoPlayback=true) into L and its meeting date (YYYY-MM-DD) into M; confirm page/title names Montana and the Judiciary committee; note captions/transcript for O. Official name for lookup: ''(S) Judiciary'' (committee code JUS, explorer id 31), verified as a 2025-session (69th Legislature) standing committee via bearbeta.legmt.gov API; default room Room 303, meets Mon-Fri. Meeting list + View Media links load via the explorer''s JS Meetings tab (its API is POST-only, Nomad streaming API is auth-gated), so no per-committee video URL was extractable by text methods. Videos live in the same Nomad archive as the chamber (media.legmt.gov / streaming-video.legmt.gov); MPAN (Montana Public Affairs Network) is the state public-affairs TV channel per leg.mt.gov/audio-video. MT 2025 session is the current odd-year session: 2025 dates are fresh, not stale. No impostors found.'
+    source: https://committees.legmt.gov/#/StandingCommittees/31
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Administration
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/14
+    schedule: https://committees.legmt.gov/#/standingCommittees/14
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/bdd552e2-bebd-4602-b723-4d764d3fec67?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/standingCommittees/findBySessionId, 2025 session, id 14, code LES, ''(S) Legislative Administration''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=LES) lists 11 video meetings 2025-01-24..2025-04-24, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Senate Legislative Administration-Room 303-075900_56832_1090.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/standingCommittees/14
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health, Welfare and Safety
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/19
+    schedule: https://committees.legmt.gov/#/standingCommittees/19
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/f7f43530-947c-468e-abd9-d298ab79220f?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/standingCommittees/findBySessionId, 2025 session, id 19, code PHS, ''(S) Public Health, Welfare and Safety''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=PHS) lists 36 video meetings 2025-01-13..2025-04-28, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Senate Public Health, Welfare, and Safety-Room 317C-160048_56881_1090.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/standingCommittees/19
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/2
+    schedule: https://committees.legmt.gov/#/standingCommittees/2
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/59a8cdfc-330e-4b35-a2d2-76c61bada4d0?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/standingCommittees/findBySessionId, 2025 session, id 2, code RUS, ''(S) Rules''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=RUS) lists 5 video meetings 2025-01-08..2025-04-29, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Senate Rules-Room 317C-143348_56904_1096.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/standingCommittees/2
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Administration
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/20
+    schedule: https://committees.legmt.gov/#/standingCommittees/20
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/268b40a4-842b-4e32-a956-7db5e1031f7d?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/standingCommittees/findBySessionId, 2025 session, id 20, code STS, ''(S) State Administration''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=STS) lists 43 video meetings 2025-01-06..2025-04-25, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Senate State Administration-Room 335-114014_54730_1098.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/standingCommittees/20
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://committees.legmt.gov/#/standingCommittees/21
+    schedule: https://committees.legmt.gov/#/standingCommittees/21
+    video:
+      platform: same as the chamber's archive
+      example: https://streaming-video.legmt.gov/browse/item/3bfaa407-9d7d-4d9c-9e60-3e3ee88f2e15?videoPlayback=true
+      captions: could not tell
+      access: open
+    note: 'Official name verified via Committee Explorer API (bearbeta.legmt.gov/committees/v1/standingCommittees/findBySessionId, 2025 session, id 21, code TAS, ''(S) Taxation''). Archive API (bearbeta.legmt.gov/media/v1/archiveMeetingReferences/findBySessionIdAndCommitteeCode, sessionId=20251, committeeCode=TAS) lists 42 video meetings 2025-01-09..2025-04-18, all captureType VIDEO with Nomad item UUIDs. Newest item''s archive title: ''Senate Taxation-Room 405-082947_53198_1102.mp4''. No impostor committee.'
+    source: https://committees.legmt.gov/#/standingCommittees/21
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legmt.gov/media/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Montana Public Service Commission
+  kind: utility commission
+  url: https://psc.mt.gov
+  holds_meetings: 'yes'
+  calendar: https://psc.mt.gov/_docs/Current-Agenda.pdf
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@montanapublicservicecommis2127
+    example: https://www.youtube.com/watch?v=eUy8jjiO_yc
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@montanapublicservicecommis2127
+    example: https://www.youtube.com/watch?v=quQSKaiMo1U
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@montanapublicservicecommis2127
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCm9rwuz3duxcrQF47Ky6HCg
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2023-02-27'
+  live: https://psc.mt.gov/livestream
+  access: open
+  note: Most recent business meeting on the channel was the September 22, 2026 meeting (published 2026-09-23); weekly October meetings were not yet on the channel's RSS feed as of 2026-10-17. The hearing video quQSKaiMo1U is titled 'MT PSC 2025.10.078 Northwestern Energy and Black Hills Merger Hearing'; the evidentiary hearing ran May 12-14, 2026 (transcripts filed in Docket 2025.10.078, e.g. May 12 p.114, May 13 p.370-371, May 14 p.587 per third-party reporting), but the exact day of this video part could not be verified via text fetch. The commission site says archived meeting recordings are available by email request. Video captions not verified; written transcripts are filed in case dockets. Recordings on the channel date back at least to Feb 2023 ('PSC 2019.10.076 CED Winds Hearing February 27th 2023'); earlier items may exist but are not discoverable through the channel's 15-item RSS feed.
+  source: https://psc.mt.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Montana Legislature API (api.legmt.gov)
+  kind: official API
+  carries: JSON services for bills (search, statuses, fiscal notes), legislators, committees (standing and non-standing) and sessions, including an archive service for earlier sessions. The /docs/v1/ page answered 401 to a plain request.
+  url: https://api.legmt.gov/docs/v1/
+  example: https://api.legmt.gov/bills/v1/bills?limit=1
+  kept_up: Session list includes the 2025 session (ordinal 20251) as inactive; Open States MT scraper (pushed 2026-10-14) uses it.
+  note: 2026-10-14 GET /bills/v1/bills?limit=1 200 JSON; GET /legislators/v1/sessions 200 JSON.
+  source: https://api.legmt.gov/docs/v1/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Administrative Rules of Montana (Secretary of State, Esper platform at rules.mt.gov)
+  kind: none found (official web pages only)
+  carries: Rules portal built on the Esper policy library; its API (api/context) returns AccessDenied.
+  url: https://rules.mt.gov/
+  example: https://rules.mt.gov/
+  kept_up: Shell 200; /api/context 403 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 894 bytes, Last-Modified Tue, 13 Oct 2026 19:45:46 GMT); https://rules.mt.gov/api/context returned 403 AccessDenied
+  source: https://rules.mt.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Montana Administrative Register on rules.mt.gov (policy-library-public JSON API)
+  kind: undocumented JSON on an official site
+  carries: JSON sections by year and issue, notices with department and type, and an accessible HTML copy of each notice. The collection metadata for the Administrative Rules of Montana lists a DOWNLOAD_COLLECTIONS action (not tried). Same product as Kansas.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.mt.gov: robots.txt allows this path.'
+  url: https://rules.mt.gov
+  example: https://rules.mt.gov/api/policy-library-public/collections
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://rules.mt.gov returned 200 (894 bytes). GET of /collections returned 200 JSON, 1,324 bytes.
+  source: https://rules.mt.gov
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Montana Code Annotated (Legislative Services Division), HTML per section
+  kind: none found (official web pages only)
+  carries: Title and chapter index pages (Title 69 Public Utilities), sections as small HTML files.
+  url: https://mca.legmt.gov/bills/mca/index.html
+  example: https://mca.legmt.gov/bills/mca/title_0690/chapters_index.html
+  kept_up: Title index Last-Modified 2026-08-27; site sits .
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Thu, 27 Aug 2026 14:34:20 GMT)
+  source: https://mca.legmt.gov/bills/mca/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Montana PSC REDDI docket system
+  carries: REDDI is a Pega application with guest search for dockets and filings; the reader treats it as sign-in only. The PSC site (psc.mt.gov) fails TLS from Python (incomplete chain) but loads in WebFetch; it posts a weekly agenda PDF and offers GovDelivery email for agendas and the newsroom. Email notifications of proceedings are for credentialed REDDI users.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: reddi.mt.gov: no robots.txt (HTTP 404).'
+  url: https://reddi.mt.gov/
+  kept_up: Site answered 14 Oct 2026; no dated signal of updates
+  note: '2026-10-14 plain Python GET https://psc.mt.gov/_docs/Current-Agenda.pdf failed (SSLError: HTTPSConnectionPool(host=''psc.mt.gov'', port=443): Max retries exceeded with url:). WebFetch of psc.mt.gov loaded and listed the REDDI links; no RSS link on the page.'
+  source: https://reddi.mt.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

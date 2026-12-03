@@ -1,0 +1,1245 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ga
+name: Georgia
+kind: state
+state: GA
+census:
+  geoid: '13'
+law:
+- what: statutes
+  name: Official Code of Georgia
+  url: https://www.lexisnexis.com/hottopics/gacode/
+  contents: https://www.lexisnexis.com/hottopics/gacode/
+  unit: n/a (official publisher pages could not be opened)
+  link_pattern: n/a (official publisher pages could not be opened)
+  example: https://www.lexisnexis.com/hottopics/gacode/
+  pages: n/a (official publisher pages could not be opened)
+  format: n/a (official publisher pages could not be opened)
+  current_through: n/a (official publisher pages could not be opened)
+  bulk:
+    status: none found
+    format: none found; published as HTML browse (one page per section) on the free LexisNexis-hosted official code site — official page at lexisnexis.com/hottopics/gacode could not be opened (domain policy blocked); no date verifiable from official source
+  terms:
+    text: 'Statutes terms page text preserved verbatim in court exhibit at https://docs.justia.com/cases/federal/district-courts/georgia/gandce/1:2015cv02594/218354/6/6.html — ''Neither the O.C.G.A. nor any portions thereof shall be reproduced in any form without written permission from the Georgia Code Revision Commission, except for: (1) fair use under the copyright laws of the United States; or (2) those limited portions that are in the public domain (statute text and numbering).'' Rules site (rules.sos.ga.gov): none found.'
+    url: https://docs.justia.com/cases/federal/district-courts/georgia/gandce/1:2015cv02594/218354/6/6.html
+  crawl_delay: could not fetch robots.txt (lexisnexis.com is policy-blocked)
+  blocks: lexisnexis.com is policy-blocked for text fetch; LexisNexis presents an 'I Agree' clickwrap before the code — needs live-browser verification by a capable agent.
+  note: Official-publisher status VERIFIED via multiple sos.ga.gov board pages (Psychology, Optometry, Funeral Service, etc.) directing users to https://www.lexisnexis.com/hottopics/gacode/ for 'the official annotated code' / 'Official Code of Georgia Annotated' TOC. Could not open the LexisNexis pages because lexisnexis.com is policy-blocked for text fetch; delegate to a live-browser-capable agent for verification of the actual statute pages.
+  source: https://www.lexisnexis.com/hottopics/gacode/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ga/ocga
+    sections: 29404
+    current_to: Including Acts of the 2025 Regular Session of the General Assembly
+    built: '2026-10-22'
+- what: agency rules
+  name: Rules and Regulations of the State of Georgia
+  publisher: Georgia Secretary of State
+  url: https://rules.sos.ga.gov/
+  contents: https://rules.sos.ga.gov/gac/
+  unit: chapter (one HTML page)
+  link_pattern: https://rules.sos.ga.gov/gac/{DEPT}-{CHAPTER} — DEPT = department number (e.g., 220, 391), CHAPTER = chapter number within the department. Department pages at https://rules.sos.ga.gov/gac/{DEPT} (verified /gac/220, /gac/391).
+  example: https://rules.sos.ga.gov/gac/220-2
+  pages: ~154 departments, thousands of rules
+  format: HTML
+  current_through: 2026-09-17 ('Current through Rules and Regulations filed through September 17, 2026')
+  bulk:
+    status: none found
+    format: HTML browse, one page per rule, plus monthly Bulletin PDFs (new/amended rules only, not a full set); site current through 2026-09-17; full XML source/update feeds exist only as a paid reseller subscription via Fastcase
+  terms:
+    text: 'Statutes terms page text preserved verbatim in court exhibit at https://docs.justia.com/cases/federal/district-courts/georgia/gandce/1:2015cv02594/218354/6/6.html — ''Neither the O.C.G.A. nor any portions thereof shall be reproduced in any form without written permission from the Georgia Code Revision Commission, except for: (1) fair use under the copyright laws of the United States; or (2) those limited portions that are in the public domain (statute text and numbering).'' Rules site (rules.sos.ga.gov): none found.'
+    url: https://docs.justia.com/cases/federal/district-courts/georgia/gandce/1:2015cv02594/218354/6/6.html
+  crawl_delay: 'Crawl-delay: 2; disallows code chapter pages (Disallow: /gac/*-.*) plus /gac/search/, /gac/page/, /gac/gac/, /docs/, etc.'
+  blocks: none found (an IE8 user-agent warning banner is display-only)
+  note: Fastcase is the designated publisher of the Georgia Rules and Regulations (per the site).
+  source: https://rules.sos.ga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ga/gac
+    sections: 20327
+    current_to: Rules and Regulations of the State of Georgia, 2026 department PDFs, rules filed through 8 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Georgia
+  url: https://sos.ga.gov/sites/default/files/forms/Georgia%20Constitution.pdf
+  source: https://sos.ga.gov/sites/default/files/forms/Georgia%20Constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ga/const
+    sections: 295
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Georgia Rules and Regulations site (Secretary of State) and EPD proposed rules page
+  url: https://rules.sos.ga.gov/
+  source: https://rules.sos.ga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.legis.ga.gov
+  schedule: https://house-press.com/
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Vimeo
+    url: https://vimeo.com/georgiahouse/videos
+    example: https://vimeo.com/1233361081
+    status: found
+  floor_video:
+    platform: Vimeo
+    url: https://vimeo.com/georgiahouse/videos
+    example: https://vimeo.com/1202552374
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open the ''Georgia House of Representatives'' Vimeo channel (vimeo.com/georgiahouse) and use the Videos list or channel search; each recording is titled with the date and committee/meeting name. Examples: https://vimeo.com/1233361081 (''10.6.26 Blue-Ribbon Study Committee on the Impact of Online Platforms on Georgia Youth''); https://vimeo.com/1202552374 (''Special Session Day 3 6.20.26'').'
+  feed: https://vimeo.com/georgiahouse/videos/rss
+  captions: could not tell
+  download: 'no'
+  archive_from: '2019-07-23'
+  live: https://www.legis.ga.gov/news/house/video-archives-index
+  access: open
+  note: 'Vimeo account ''Georgia House of Representatives'' is the House Media Services archive (House streaming policy: archived videos posted on the House website are not downloadable). R video ''Special Session Day 3 6.20.26'' carries a Vimeo publish stamp of 2026-06-18; the title date 2026-06-20 (Legislative Day 3 of the special session) is used. No verifiable official GA House YouTube channel found (YouTube links in official study-committee reports could not be attributed to an official channel). Recordings are one per hearing.'
+  committees:
+  - name: Agriculture and Consumer Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/8412641
+      example: https://vimeo.com/1176582204
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03.24.26 Agriculture and Consumer Affairs'', author ''Georgia House of Representatives''. Committee''s own showcase ''Agriculture & Consumer Affairs'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Utilities and Telecommunications
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9171407
+      example: https://vimeo.com/1170776882
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''3.5.26 Energy, Utilities & Telecommunications'', author ''Georgia House of Representatives''. Committee''s own showcase ''Energy, Utilities & Telecommunications'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Environment
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9171784
+      example: https://vimeo.com/1174908113
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03.19.26 Natural Resources and Environment'', author ''Georgia House of Representatives''; used the newest full-committee meeting (newer showcase entries are subcommittee meetings). Committee''s own showcase ''Natural Resources & Environment'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9158119
+      example: https://vimeo.com/1176199426
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''3.24.26 Appropriations'', author ''Georgia House of Representatives''. Newest showcase entries (2026-04-02, 2026-03-23) are Joint Appropriations Conference Committee meetings, not the standing House Appropriations committee; used the newest full standing-committee meeting (2026-03-24). Committee''s own showcase ''Appropriations'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banks and Banking
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9158125
+      example: https://vimeo.com/1177371168
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03.26.26 Banks and Banking'', author ''Georgia House of Representatives''. Committee''s own showcase ''Banks & Banking'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Budget and Fiscal Affairs Oversight
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9171177
+      example: https://vimeo.com/1172594958
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03.12.26 Budget & Fiscal Affairs Oversight'', author ''Georgia House of Representatives''. Committee''s own showcase ''Budget & Fiscal Affairs Oversight'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Code Revision
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house
+    schedule: https://www.legis.ga.gov/schedule/house
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9171346
+      example: https://vimeo.com/1167469925
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''2.24.26 Code Revision'', author ''Georgia House of Representatives''. Committee''s own showcase ''Code Revision'' on the official House Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/house
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Creative Arts and Entertainment
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/194
+    schedule: https://www.legis.ga.gov/committees/house/archive/194
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1171904991
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest 2026 recording on official ''Georgia House of Representatives'' Vimeo channel (vimeo.com/georgiahouse): ''3.11.26 Creative Arts & Entertainment'' (https://vimeo.com/1171904991), verified via Vimeo oEmbed (author: Georgia House of Representatives). Earlier 2026 meetings: 3.4.26, 02.25.26. Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/194
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Defense and Veterans Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/90
+    schedule: https://www.legis.ga.gov/committees/house/archive/90
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176637735
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest 2026 recording on official ''Georgia House of Representatives'' Vimeo channel: ''3.24.26 Defense and Veterans Affairs'' (https://vimeo.com/1176637735), verified via Vimeo oEmbed. Earlier 2026 meetings: 3.11.26, 2.11.26, 1.27.26; also ''2.19.26 Defense & Veterans Affairs (Joint)'' (joint meeting, not used). Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/90
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Tourism
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/144
+    schedule: https://www.legis.ga.gov/committees/house/archive/144
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1170450457
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) to replace the best-effort H and confirm the agendas page (col I best-effort is a verbatim official agenda PDF for the 2025-12-12 meeting). | Newest 2026 recording on official ''Georgia House of Representatives'' Vimeo channel: ''3.5.26 Economic Development & Tourism'' (https://vimeo.com/1170450457), verified via Vimeo oEmbed. Earlier 2026 meetings: 3.2.26, 2.19.26, 2.12.26, 2.5.26, 01.29.26. The 2025-12-12 meeting notice was an offsite informational meeting at Jekyll Island Convention Center (offsite meetings are typically not streamed/recorded per House Media Services streaming policy). Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/144
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/102
+    schedule: https://www.legis.ga.gov/committees/house/archive/102
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1175467946
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest standing-committee recording on official ''Georgia House of Representatives'' Vimeo channel: ''3.23.26 Education'' (https://vimeo.com/1175467946), verified via Vimeo oEmbed. ''6.22.26 Education (Joint)'' is also on the channel but is a joint meeting, not the standing committee''s own. Not used: Blue-Ribbon Study Committee on Education Performance Metrics & Workforce Stability (separate body). Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/102
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/104
+    schedule: https://www.legis.ga.gov/committees/house/archive/104
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-CHECKED 2026-10-17: the official HOUSE ETHICS COMMITTEE VIDEO ARCHIVE (legis.ga.gov/committees/house/archive/104) shows ''No data found.'' for both the 2025-2026 and 2023-2024 Regular Sessions — no posted Ethics recordings. BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I), and double-check for any posted Ethics recordings. | House Ethics is a standing committee (GA House Rules 2025-2026, Rule 10.10.1), and it met in the 2025 session (advanced HB 414 substitute, per Capitol Beat), but no Ethics recordings were found among ~2,068 videos scanned on the official ''Georgia House of Representatives'' Vimeo channel (channel video pages 1-190, 2026-10 back to 2022-04). Not the Senate''s ''Committee on Ethics'' (different body, vimeo.com/georgiastatesenate). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.legis.ga.gov/committees/house/104
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Game, Fish and Parks
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/91
+    schedule: https://www.legis.ga.gov/committees/house/archive/91
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1167885787
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest 2026 recording on official ''Georgia House of Representatives'' Vimeo channel: ''2.24.26 Game, Fish & Parks'' (https://vimeo.com/1167885787), verified via Vimeo oEmbed (author: Georgia House of Representatives). Earlier 2026 meetings: 02.11.26, 1.28.26. Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/91
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Governmental Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/92
+    schedule: https://www.legis.ga.gov/committees/house/archive/92
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1203525657
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest recording on official ''Georgia House of Representatives'' Vimeo channel: ''6.23.26 Governmental Affairs'' (https://vimeo.com/1203525657), verified via Vimeo oEmbed (June 2026, during the special session). Earlier 2026 meetings: 6.22.26, 3.26.26, 03.18.26, 3.17.26, 3.5.26, 03.02.26, 2.25.26 (one title reads ''3.5.36 Governmental Affairs'', an apparent typo for 2026). Committee is a standing committee (GA House Rules 2025-2026, Rule 10.10.1). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/92
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/196
+    schedule: https://www.legis.ga.gov/committees/house/archive/196
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1203831946
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest recording on official ''Georgia House of Representatives'' Vimeo channel: ''6.23.26 Health'' (https://vimeo.com/1203831946), verified via Vimeo oEmbed (June 2026, during the special session). Earlier 2026 meetings: ''Health 04.01.26'', 3.23.26. Not used: Blue-Ribbon Study Committee on Community Health & Healthcare Oversight (separate interim body). Committee is a standing committee (Rep. Lee Hawkins is Health chairman per current official member info; GA House Rules 2025-2026). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/196
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Healthcare Special
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/201
+    schedule: https://www.legis.ga.gov/committees/house/archive/201
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/808022381
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Row name ''Healthcare Special'' = the House Special Committee on Healthcare (official name), chaired by Rep. Butch Parrish per official house-press.com (2025-2026). Newest recording on official ''Georgia House of Representatives'' Vimeo channel: ''Special Committee on Healthcare 03.14.23'' (https://vimeo.com/808022381), verified via Vimeo oEmbed; stopped posting video after 2023-03-14. Not used: Blue-Ribbon Study Committee on Community Health & Healthcare Oversight (separate interim body). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/201
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/100
+    schedule: https://www.legis.ga.gov/committees/house/archive/100
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177406379
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov unreachable from text environment (curl empty reply via egress proxy; browser.open network/DNS error; reader proxy timeout). In the live browser open house.ga.gov, find this committee''s standing-committee page (col H) and its hearing schedule/agendas link (col I). | Newest 2026 recording on official ''Georgia House of Representatives'' Vimeo channel: ''04.01.26 Higher Education'' (https://vimeo.com/1177406379), verified via Vimeo oEmbed (author: Georgia House of Representatives). Earlier 2026 meetings: 3.26.26, 3.18.26, 03.11.26, 03.06.26, 3.2.26, 2.26.26, 2.25.26. Committee is a standing committee (current member assignments on official sources; GA House Rules 2025-2026). H best-effort: official GA General Assembly House committees listing https://www.legis.ga.gov/committees/house (opened OK).'
+    source: https://www.legis.ga.gov/committees/house/100
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Human Relations and Aging
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/93
+    schedule: https://www.legis.ga.gov/committees/house/archive/93
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1166478095
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Human Relations and Aging (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel (vimeo.com/georgiahouse) is ''02.20.26 Human Relations & Aging'' (oEmbed-verified, 2026-02-20); captions present (English auto-generated track in player config). Committee name confirmed current on official house.ga.gov member pages and House daily reports (Human Relations and Aging meets in 515 CLOB). Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/93
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Industry and Labor
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/180
+    schedule: https://www.legis.ga.gov/committees/house/archive/180
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1169573579
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Industry and Labor (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''03.02.26 Industry and Labor'' (oEmbed-verified, 2026-03-02); captions present. Committee name confirmed current on official house.ga.gov member pages (Industry and Labor). Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/180
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information and Audits
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/118
+    schedule: https://www.legis.ga.gov/committees/house/archive/118
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1070087454
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Information and Audits (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Video columns verified via text: only 2 recordings of this committee exist on the official ''Georgia House of Representatives'' Vimeo channel; newest is ''3.28.25 Information and Audits'' (oEmbed-verified, 2025-03-28); captions present. Committee is a current standing committee per the official House committee list. Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/118
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/96
+    schedule: https://www.legis.ga.gov/committees/house/archive/96
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1175251652
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Insurance (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Lead: agendas are posted under https://www.house.ga.gov/Documents/Agendas/Insurance/ (e.g. subcommittee notices indexed by search engines). Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''03.20.26 Insurance'' (oEmbed-verified, 2026-03-20); captions present. Committee name confirmed current on official house.ga.gov member pages (Insurance - Chairman) and agenda PDFs. Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/96
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/105
+    schedule: https://www.legis.ga.gov/committees/house/archive/105
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1170776554
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Interstate Cooperation (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''3.11.26 Interstate Cooperation'' (oEmbed-verified, 2026-03-11); captions present. Committee is a current standing committee per the official House committee list. Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/105
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Intragovernmental Coordination
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/94
+    schedule: https://www.legis.ga.gov/committees/house/archive/94
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1179655860
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Intragovernmental Coordination (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''4.2.26 Intragovernmental Coordination'' (oEmbed-verified, 2026-04-02); captions present. Committee name confirmed current in official House daily reports (INTRAGOVERNMENTAL COORDINATION). Note: do not confuse with ''Intergovernmental'' spelling used by some secondary lists. Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/94
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/106
+    schedule: https://www.legis.ga.gov/committees/house/archive/106
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177377705
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Judiciary (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Verified-working official agenda example: https://www.legis.ga.gov/api/document/agendas/house/Judiciary-Civil%2FJudiciary%20Meeting%20Notice%20Feb%2019.pdf (legis.ga.gov document API, fetched 200 on 2026-10-17; note the House Judiciary committee''s agenda folder is named ''Judiciary-Civil''). Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''03.26.26 Judiciary PM'' (oEmbed-verified, 2026-03-26); captions present. Committee name confirmed current in official House meeting notices (''The House Judiciary Committee will meet...'', Feb 2026). Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/106
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary Juvenile
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/203
+    schedule: https://www.legis.ga.gov/committees/house/archive/203
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1175275468
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Judiciary Juvenile (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Note: ''Judiciary Juvenile'' is the current official name (Rep. Mandi Ballinger''s official house.ga.gov page lists ''Judiciary Juvenile, Chairman''; meeting notices address ''House Judiciary Juvenile Committee Members''; agenda folder ''Juvenile Justice''). Older Vimeo titles (2023-2024) use ''Juvenile Justice'' but 2026 recordings use the official name ''Judiciary Juvenile'' - not a rename. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''03.23.26 Judiciary Juvenile'' (oEmbed-verified, 2026-03-23); captions present (English auto-generated). Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/203
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: 'Judiciary: Non-Civil'
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/146
+    schedule: https://www.legis.ga.gov/committees/house/archive/146
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177335287
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > Judiciary Non-Civil (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Lead: agendas are posted under https://www.house.ga.gov/Documents/Agendas/Judiciary Non-Civil/ (indexed by search engines). Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''03.26.26 Judiciary Non-Civil'' (oEmbed-verified, 2026-03-26); captions present. Official name is ''Judiciary Non-Civil'' (row''s ''Judiciary: Non-Civil'' differs only by punctuation; official member pages show ''Judiciary Non-Civil - Chairman'' / ''Judiciary (Non Civil)''). Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/146
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Metropolitan Atlanta Rapid Transit Overview
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/119
+    schedule: https://www.legis.ga.gov/committees/house/archive/119
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1145023043
+      captions: captions on the video
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: vimeo.com/1145023043 (''1.8.2026 MARTOC'') on the official ''Georgia House of Representatives'' Vimeo channel verified — plays; opening frame names MARTOC, dated January 8, 2026. Committee page confirms MARTOC is the joint House-Senate statutory oversight committee (MARTA budget; handles no legislation). BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. house.ga.gov was unreachable from this environment on 2026-10-17 (curl timed out, browser.open DNS/timeout); open https://www.house.ga.gov/ , go to Committees > MARTOC (committee pages follow https://www.house.ga.gov/Committees/en-US/Committee.aspx?Committee=<ID>), extract the committee''s own page URL for H and its meeting schedule/agendas link for I, and confirm the name for G. Note: the committee''s official short name is MARTOC (Metropolitan Atlanta Rapid Transit Overview Committee), a joint House-Senate statutory oversight committee; Vimeo titles use ''MARTOC''. Video columns verified via text: newest recording on the official ''Georgia House of Representatives'' Vimeo channel is ''1.8.2026 MARTOC'' (oEmbed-verified); captions present. Caveat: the video''s upload stamp is 2025-12-09 while its title dates the meeting 2026-01-08, so M uses the title date. Archive is organized per-hearing; no room named in titles.'
+    source: https://www.legis.ga.gov/committees/house/119
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Motor Vehicles
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/97
+    schedule: https://www.legis.ga.gov/api/document/agendas/house/Motor%20Vehicles%2F3.2.26-Motor%20Vehicles%20Meeting%20Notice.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1179256671
+      captions: could not tell
+      access: open
+    note: Video '4.1.26 Motor Vehicles' is the committee's 2026-04-01 hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee's official 2026-03-02 meeting notice/agenda PDF.
+    source: https://www.legis.ga.gov/committees/house/97
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public and Community Health
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/204
+    schedule: https://www.legis.ga.gov/committees/house/204
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1174137824
+      captions: could not tell
+      access: open
+    note: Video '3.19.26 Public and Community Health' is the committee's 2026-03-19 hearing on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee page, which hosts its meeting schedule/agendas. Not the separate 'Health' committee (its videos are titled 'Health').
+    source: https://www.legis.ga.gov/committees/house/204
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety and Homeland Security
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/129
+    schedule: https://www.legis.ga.gov/api/document/agendas/house/Public%20Safety%2FUPDATED%20Public%20Safety%20&%20Homeland%20Security%20Committee%20Meeting%20Notice%203-11-26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1178567736
+      captions: could not tell
+      access: open
+    note: Video '4.1.26 Public Safety and Homeland Security' is the committee's 2026-04-01 hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee's official 2026-03-11 updated meeting notice/agenda PDF.
+    source: https://www.legis.ga.gov/committees/house/129
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Reapportionment and Redistricting
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/199
+    schedule: https://www.legis.ga.gov/committees/house/199
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee still meets under this name (chair Rep. Rob Leverett; bills assigned in 2026). No committee hearing video found on the official Vimeo channel (vimeo.com/georgiahouse): checked 2026 uploads, the June 2026 special-session videos, and the channel''s alphabetical listing. The June 2026 special session did not take up redistricting (leadership postponed it), so the committee did not meet then; last known hearings were Dec 2023 (remedial map) but no recording was located on the channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.legis.ga.gov/committees/house/199
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulated Industries
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/116
+    schedule: https://www.legis.ga.gov/committees/house/116
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1174127808
+      captions: could not tell
+      access: open
+    note: Video '3.17.26 Regulated Industries' is the committee's 2026-03-17 hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee page, which hosts its meeting schedule/agendas.
+    source: https://www.legis.ga.gov/committees/house/116
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Resource Management Special
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/205
+    schedule: https://www.legis.ga.gov/committees/house/205
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Official name is 'House Special Committee on Resource Management' (row name is shorthand for the same committee). No full-committee hearing video found on the official Vimeo channel (vimeo.com/georgiahouse); only subcommittee meetings are posted ('08.27.25 Special Committee on Resource Management Water Subcommittee', 'Special Committee on Resource Management Subcommittee 9.4.25'). The full committee's inaugural meeting was 2025-05-22 but no recording of a full-committee meeting was located. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.legis.ga.gov/committees/house/205
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/108
+    schedule: https://www.legis.ga.gov/committees/house/108
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176637537
+      captions: could not tell
+      access: open
+    note: Video '3.24.26 Retirement' is the committee's 2026-03-24 hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee page, which hosts its meeting schedule/agendas.
+    source: https://www.legis.ga.gov/committees/house/108
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/109
+    schedule: https://www.legis.ga.gov/committees/house/archive/109
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1203042113
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov House committees list (2025-2026 Regular Session); house.ga.gov unreachable (persistent network-level connection reset, not a sign-in gate) — H/I use the legis.ga.gov pages. open https://www.legis.ga.gov/committees/house in the live browser, click the Rules committee, and replace H with its direct committee page URL (https://www.legis.ga.gov/committees/house/<id>). Video ''6.23.26 Rules'' is the Rules Committee''s 2026-06-23 meeting during the special session, posted by ''Georgia House of Representatives'' on the chamber''s official Vimeo channel (vimeo.com/georgiahouse). I is the committee''s official 2026-03-09 meeting notice/agenda PDF. Not the separate Special Rules Committee (its videos are titled ''Special Rules'').'
+    source: https://www.legis.ga.gov/committees/house/109
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rural Development
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/202
+    schedule: https://www.legis.ga.gov/committees/house/202
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1227351902
+      captions: could not tell
+      access: open
+    note: Video '9.16.26 Rural Development' is the committee's 2026-09-16 interim hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee page, which hosts its meeting schedule/agendas.
+    source: https://www.legis.ga.gov/committees/house/202
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business Development
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/house/181
+    schedule: https://www.legis.ga.gov/committees/house/181
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1167515929
+      captions: could not tell
+      access: open
+    note: Video '2.24.26 Small Business Development' is the committee's 2026-02-24 hearing, posted by 'Georgia House of Representatives' on the chamber's official Vimeo channel (vimeo.com/georgiahouse). I is the committee page, which hosts its meeting schedule/agendas.
+    source: https://www.legis.ga.gov/committees/house/181
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Rules
+    still_meets: 'yes'
+    url: https://house-press.com/rep-mitchell-scoggins-named-chairman-of-the-house-special-rules-committee/
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176339605
+      captions: could not tell
+      access: open
+    note: 'Newest ''Special Rules'' hearing on the official georgiahouse Vimeo channel (user: Georgia House of Representatives): ''03.27.26 Special Rules''. Meeting notices/agendas are posted on house-press.com (House Media Services) and house.ga.gov/Documents/Agendas/Special Rules/. One recording per hearing; archive organized per-hearing, not by room.'
+    source: https://house-press.com/rep-mitchell-scoggins-named-chairman-of-the-house-special-rules-committee/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Planning and Community Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/api/document/agendas/house/Small%20Business%2FState%20Planning%20and%20Community%20Affairs%20Meeting%20Notice%20Feb.%2019th.pdf
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1060124296
+      captions: could not tell
+      access: open
+    note: 'Newest recording found on the official georgiahouse Vimeo channel: ''2.25.25 State Planning & community Affairs'' (user: Georgia House of Representatives). The committee met 2026-02-19 (official meeting notice) but no 2026 recording was posted; checked channel pages covering Oct 2026 back through the 2026 session with no newer video.'
+    source: https://www.legis.ga.gov/api/document/agendas/house/Small%20Business%2FState%20Planning%20and%20Community%20Affairs%20Meeting%20Notice%20Feb.%2019th.pdf
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Properties
+    still_meets: 'yes'
+    url: https://house-press.com/rep-gerald-greene-reappointed-chairman-of-house-state-properties-committee-and-vice-chair-of-appropriations-subcommittee-on-economic-development/
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1058990900
+      captions: could not tell
+      access: open
+    note: 'Newest recording on the official georgiahouse Vimeo channel: ''02.25.2025 State Properties'' (user: Georgia House of Representatives). No 2026 recording found; checked channel pages from Oct 2026 through the 2026 session.'
+    source: https://house-press.com/rep-gerald-greene-reappointed-chairman-of-house-state-properties-committee-and-vice-chair-of-appropriations-subcommittee-on-economic-development/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology and Infrastructure Innovation
+    still_meets: 'yes'
+    url: https://house-press.com/rep-todd-jones-reappointed-chairman-of-the-house-technology-and-infrastructure-innovation-committee/
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1175480708
+      captions: could not tell
+      access: open
+    note: 'Newest on the official georgiahouse Vimeo channel: ''3.24.26 Technology and Infrastructure'' (user: Georgia House of Representatives). Title abbreviates the Technology and Infrastructure Innovation Committee.'
+    source: https://house-press.com/rep-todd-jones-reappointed-chairman-of-the-house-technology-and-infrastructure-innovation-committee/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.house.ga.gov/Documents/Agendas/Transportation/032025
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1178929236
+      captions: could not tell
+      access: open
+    note: 'Newest on the official georgiahouse Vimeo channel: ''4.1.26 Transportation'' (user: Georgia House of Representatives). This is the standing Transportation Committee - distinct from the House Blue-Ribbon Study Committee on Transportation Infrastructure and Vehicle Regulation, whose videos carry ''Blue-Ribbon Study Committee'' in the title.'
+    source: https://www.house.ga.gov/Documents/Agendas/Transportation/032025
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Affairs
+    still_meets: 'yes'
+    url: https://house-press.com/rep-brian-prince-reappointed-chairman-of-house-urban-affairs-committee/
+    schedule: https://house-press.com/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists (House Urban Affairs, chair Brian Prince per House Media Services). No recording found on the official georgiahouse Vimeo channel - checked ~30 channel listing pages covering Oct 2026 back to Dec 2024. The committee met 2025-10-12 but lacked a quorum (rules not adopted) and no video was posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://house-press.com/rep-brian-prince-reappointed-chairman-of-house-urban-affairs-committee/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://house-press.com/rep-carter-barrett-appointed-to-the-house-committee-on-ways-and-means/
+    schedule: https://house-press.com/
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1187190298
+      captions: could not tell
+      access: open
+    note: 'Newest on the official georgiahouse Vimeo channel: ''6.18.26 Ways & Means'' (user: Georgia House of Representatives), from the June 2026 special session.'
+    source: https://house-press.com/rep-carter-barrett-appointed-to-the-house-committee-on-ways-and-means/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.ga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legis.ga.gov
+  schedule: https://senatepress.net/category/media-advisory
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Vimeo
+    url: https://vimeo.com/georgiastatesenate/videos
+    example: https://vimeo.com/1230275510
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Joint/interim committee recordings are posted on the Senate''s official Vimeo channel (vimeo.com/georgiastatesenate); use the Videos list or channel search by committee name and date. Examples: https://vimeo.com/1230275510 (''2026-10-01 | Senate | Joint Election Equipment Specifications and Standards Committee''); https://vimeo.com/1224037199 (''2026-09-17 | Senate | Joint Study Committee on Evaluating Escalating Costs in Georgia''s Foster Care System'').'
+  feed: https://vimeo.com/georgiastatesenate/videos/rss
+  captions: could not tell
+  download: 'no'
+  archive_from: '2022-01-12'
+  live: https://www.senate.ga.gov
+  access: open
+  note: Joint and interim committee hearings are posted on the Senate's official Vimeo channel (joint committees appear there, e.g. the 2026-10-01 Joint Election Equipment Specifications and Standards Committee). Floor columns are not applicable per instructions.
+  committees:
+  - name: Investigating Licensing Issues Special
+    still_meets: renamed (new name in Notes)
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/985811415
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-17: RENAMED — official name per legis.ga.gov Special & Study Committees (2024, Joint Special Committees): ''Joint Blue-Ribbon Committee to Investigate Licensing Issues'' (joint House-Senate body). Only recording found on the official Georgia State Senate Vimeo channel (in-site search for ''Licensing Issues'' returned exactly 1 of 2,971 videos): ''7/25/2024 Joint Blue Ribbon Committee on Licensing Issues'' (streamed 2024-07-25 11:33 am), used here. Newest recording found is before 2025-01-01 — stopped posting video after 2024-07-25. https://vimeo.com/georgiastatesenate/videos — page through the channel video list (248 pages) or the per-committee showcase albums to find a ''Licensing Issues'' joint committee hearing video; extract the single-video URL + meeting date. Checked via text: Vimeo v2 API newest 60 videos (no licensing video) and showcase album pages 1-3 (no licensing showcase; album page 4 returned 403). Committee verified: Special Joint Committee Investigating Licensing Issues — 2024 joint special committee (senate.ga.gov 2024 special/study committees page lists appointments, co-chaired by Sen. Blake Tillery and Rep. Matt Hatchett); first hearing 2024-06-26 in Macon (offsite). Sen. Larry Walker (Jan 2025 Senate press column) said he was continuing as a member of the Special Joint Committee Investigating Licensing Issues in the 2025 session.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.ga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.legis.ga.gov
+  schedule: https://senatepress.net/category/media-advisory
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Vimeo
+    url: https://vimeo.com/georgiastatesenate/videos
+    example: https://vimeo.com/1232130615
+    status: found
+  floor_video:
+    platform: Vimeo
+    url: https://vimeo.com/georgiastatesenate/videos
+    example: https://vimeo.com/1203590890
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open the ''Georgia State Senate'' Vimeo channel (vimeo.com/georgiastatesenate) and use the Videos list or channel search; each recording is titled with the date and committee/meeting name. Examples: https://vimeo.com/1232130615 (''2026-10-06 | Senate | Senate Urban Affairs Committee''); https://vimeo.com/1203590890 (''Legislative Day 5 | 2026 Special Session | 06/23/2026'').'
+  feed: https://vimeo.com/georgiastatesenate/videos/rss
+  captions: could not tell
+  download: 'no'
+  archive_from: '2022-01-12'
+  live: https://www.senate.ga.gov
+  access: open
+  note: 'Vimeo account ''Georgia State Senate'' is the Senate''s official video host (Senate Press Office 2027-session job posting on legis.ga.gov: ''Vimeo as the primary hosting platform'' for livestreaming/archiving Senate committee meetings). One recording per hearing. No verifiable official GA Senate YouTube channel found.'
+  committees:
+  - name: Agriculture and Consumer Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014208
+      example: https://vimeo.com/1176725580
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live; Senate Vimeo channel bio links legis.ga.gov/schedule/senate for live streams). Video verified via Vimeo oEmbed: title ''03/25/2026 Senate Committee on Agriculture and Consumer Affairs'', author ''Georgia State Senate''. Committee''s own showcase ''2026 Agriculture and Consumer Affairs Committee'' on the official Senate Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and the Environment
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014157
+      example: https://vimeo.com/1174162502
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03/17/2026 Senate Committee on Natural Resources and the Environment'', author ''Georgia State Senate''. Committee''s own showcase ''2026 Natural Resources and the Environment Committee'' on the official Senate Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Regulated Industries and Utilities
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014147
+      example: https://vimeo.com/1169598723
+      captions: could not tell
+      access: open
+    note: 'house.ga.gov/senate.ga.gov are offline (connection timeout); official committee and schedule pages now on legis.ga.gov (links verified live). Video verified via Vimeo oEmbed: title ''03/02/2026 Senate Committee on Regulated Industries and Utilities'', author ''Georgia State Senate''. Committee''s own showcase ''2026 Regulated Industries and Utilities Committee'' on the official Senate Vimeo channel.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Affairs
+    still_meets: 'yes'
+    url: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=134&Session=1031
+    schedule: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=134&Session=1031
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists (Senate Administrative Affairs - internal personnel/travel oversight). The Senate Rules index on senate.ga.gov lists 'Meetings; not open to public' (Rule 1-5.1(b)) under the Committee on Administrative Affairs entry, so no public recordings are expected; none found on the official georgiastatesenate Vimeo channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=134&Session=1031
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=103&Session=1031
+    schedule: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=103&Session=1031
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1167877358
+      captions: could not tell
+      access: open
+    note: 'Newest full-committee recording on the official georgiastatesenate Vimeo channel (user: Georgia State Senate): ''03/25/2026 Senate Committee on Appropriations''. Subcommittee hearings use titles like ''Senate Committee on Appropriations Subcommittee on HB 1193'' - not used here. Committee page (verified live) hosts assigned-legislation and meeting-minutes links.'
+    source: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=103&Session=1031
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Assignments
+    still_meets: 'yes'
+    url: http://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=133&Session=1031
+    schedule: http://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=133&Session=1031
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Committee exists (Senate Assignments; per its senate.ga.gov page, duties are assigned at the President of the Senate's discretion - internal leadership committee). No public recorded hearings found on the official georgiastatesenate Vimeo channel (checked pages covering Oct 2026 back to late Feb 2026); its committee page lists no meeting minutes. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: http://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=133&Session=1031
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Financial Institutions
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/74
+    schedule: https://www.legis.ga.gov/api/document/agendas/senate/BFIAgenda2.19.26.pdf
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176351223
+      captions: could not tell
+      access: open
+    note: 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Committee page ID 74 per Levin Center GA Senate committee directory. Official agenda BFIAgenda2.19.26.pdf (2026-02-19 meeting). Newest Vimeo recording 2026-03-24 ('03/24/2026 Senate Committee on Banking and Financial Institutions', by Georgia State Senate, on the official georgiastatesenate channel).
+    source: https://www.legis.ga.gov/committees/senate/74
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/195
+    schedule: https://www.legis.ga.gov/committees/senate/195
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1174463111
+      captions: could not tell
+      access: open
+    note: 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Committee page ID 195 per Levin Center GA Senate committee directory; committee page hosts schedule/agendas. Newest Vimeo recording 2026-03-17 ('03/17/2026 Senate Committee on Children and Families', by Georgia State Senate, on the official georgiastatesenate channel).
+    source: https://www.legis.ga.gov/committees/senate/195
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Tourism
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/165
+    schedule: https://www.legis.ga.gov/committees/senate/165
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176644771
+      captions: could not tell
+      access: open
+    note: 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Committee page ID 165 per Levin Center GA Senate committee directory; committee page hosts schedule/agendas. Newest Vimeo recording 2026-03-26 ('03/26/2026 Senate Committee on Economic Development & Tourism', by Georgia State Senate, on the official georgiastatesenate channel).
+    source: https://www.legis.ga.gov/committees/senate/165
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Youth
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/120
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/120
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177124314
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Education and Youth''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014180) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Education and Youth committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording 2026-03-26 (''03/26/2026 Senate Committee on Education and Youth'', by Georgia State Senate, on the official georgiastatesenate channel). Committee pages exist on legis.ga.gov but numeric page IDs could not be verified via text.'
+    source: https://www.legis.ga.gov/committees/senate/120
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/75
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/75
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177487025
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Ethics''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014179) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Ethics committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording titled ''06/18/2026 Senate Committee on Ethics'' (by Georgia State Senate, on the official georgiastatesenate channel); Vimeo publish stamp is 2026-03-26 but the title date 2026-06-18 is used (special-session dating, same pattern as the 06/22/2026 Finance video).'
+    source: https://www.legis.ga.gov/committees/senate/75
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/138
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/138
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1202541987
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Finance''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014177) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Finance committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording 2026-06-22 (''06/22/2026 Senate Committee on Finance'', by Georgia State Senate, on the official georgiastatesenate channel; Vimeo publish stamp 2026-06-18, title date used).'
+    source: https://www.legis.ga.gov/committees/senate/138
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/130
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/130
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177422346
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Government Oversight''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014175) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Government Oversight committee''s page URL for H. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Official agenda GovOAgenda9.24.26.pdf: committee met 2026-09-24 10:00 AM-12:00 PM in 307 CLOB, but no Vimeo recording of that meeting found on the channel (newest channel items that week are study committees). Newest Vimeo recording 2026-03-26 (''03/26/2026 Senate Committee on Government Oversight'', by Georgia State Senate, on the official georgiastatesenate channel).'
+    source: https://www.legis.ga.gov/committees/senate/130
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/76
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/76
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177112507
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Health and Human Services''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014174) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Health and Human Services committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording 2026-03-25 (''03/25/2026 Senate Committee on Health and Human Services'', by Georgia State Senate, on the official georgiastatesenate channel). Committee pages exist on legis.ga.gov but numeric page IDs could not be verified via text.'
+    source: https://www.legis.ga.gov/committees/senate/76
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/77
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/77
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176677136
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Higher Education''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014173) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Higher Education committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording 2026-03-24 (''03/24/2026 Senate Committee on Higher Education'', by Georgia State Senate, on the official georgiastatesenate channel). Committee pages exist on legis.ga.gov but numeric page IDs could not be verified via text.'
+    source: https://www.legis.ga.gov/committees/senate/77
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Labor
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/78
+    schedule: https://www.legis.ga.gov/committees/Senate/minutes/78
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1177428010
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-17: official committee page captured from the legis.ga.gov Senate committees index (official name shown ''SENATE COMMITTEE ON Insurance and Labor''); the page has no dedicated agendas tab — closest official links are its Meeting Archives Vimeo showcase (vimeo.com/showcase/12014166) and its Meeting Minutes page (used for I). open https://www.legis.ga.gov/committees/senate (official Senate committees index, JS-rendered so text methods only show ''Loading...'') and extract the Insurance and Labor committee''s page URL for H and its schedule/agendas link for I. 2026 standing committee per Senate Rules 2-1.3 (legis.ga.gov 2025-2026 Senate Rules PDF) and the 2026-01-12 Lt. Governor committee-chairs announcement. Newest Vimeo recording 2026-03-26 (''03/26/2026 Senate Committee on Insurance and Labor'', by Georgia State Senate, on the official georgiastatesenate channel). Committee pages exist on legis.ga.gov but numeric page IDs could not be verified via text.'
+    source: https://www.legis.ga.gov/committees/senate/78
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/79
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/911211789
+      captions: could not tell
+      access: open
+    note: Standing committee of 5 (O.C.G.A. 28-6-1; 2025-2026 Senate Rules); chair Colton Moore. Newest recording on the official Senate Vimeo channel is '2/13/2024 Senate Committee on Interstate Cooperation' by Georgia State Senate - stopped posting video after 2024-02-13. Committee did meet 2025-02-28 (SB 62 passed committee per John Birch Society alert) but no video of that meeting was posted on the official channel. Archive pages 1-90 (Oct 2026 back to Jan 2024) scanned; no newer Interstate Cooperation recording.
+    source: https://www.legis.ga.gov/committees/senate/79
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Investigations Special
+    still_meets: 'yes'
+    url: https://www.senate.ga.gov/committees/en-US/2025StudyCommittees.aspx
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1169726481
+      captions: could not tell
+      access: open
+    note: Special committee reauthorized by SR 5 (adopted 2025-01-13); scope expanded by SR 292 (adopted 2025-03-27) to campaign-finance matters. Chair Bill Cowsert. H is the official senate.ga.gov 2025 Special and Study Committees page listing SR 5 with appointments and Video Archive link. L = '03/03/2026 Senate Special Committee on Investigations' by Georgia State Senate; also 03/02/2026 and 02/20/2026 hearings posted.
+    source: https://www.senate.ga.gov/committees/en-US/2025StudyCommittees.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/80
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176359450
+      captions: could not tell
+      access: open
+    note: Standing committee of 10 (2025-2026 Senate Rules); chair Brian Strickland. L = '03/23/2026 Senate Committee on Judiciary' by Georgia State Senate (newest found; also 03/02/2026, 02/19/2026, 02/05/2026 postings).
+    source: https://www.legis.ga.gov/committees/senate/80
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Metropolitan Atlanta Rapid Transit Overview
+    still_meets: 'yes'
+    url: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=132&Session=1031
+    schedule: http://www.senate.ga.gov/committees/en-US/CommitteeMinutes132.aspx
+    video:
+      platform: Vimeo
+      url: https://vimeo.com/showcase/gasenmartoc
+      captions: could not tell
+      access: no video found
+    note: Joint House-Senate statutory oversight committee for MARTA; committee meets (2025 and 2026 Meeting Minutes posted on senate.ga.gov). Its recordings live in a committee showcase (vimeo.com/showcase/gasenmartoc, linked from the official senate.ga.gov committee page) which is PRIVATE - 'Sorry, you don't have permission to watch here.' No public MARTOC recording found on the chamber's official Vimeo channel (archive pages 1-90 scanned, Oct 2026 back to Jan 2024) or indexed elsewhere. I = the committee's official minutes page on senate.ga.gov.
+    source: https://www.senate.ga.gov/Committees/en-US/Committee.aspx?Committee=132&Session=1031
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/81
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1176328102
+      captions: could not tell
+      access: open
+    note: Standing committee of 8 (2025-2026 Senate Rules); chair John Albers. L = '03/23/2026 Senate Committee on Public Safety' by Georgia State Senate (newest found; also 03/02/2026, 02/25/2026, 02/17/2026 postings; subcommittee videos exist separately).
+    source: https://www.legis.ga.gov/committees/senate/81
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Reapportionment and Redistricting
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/140
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/891073926
+      captions: could not tell
+      access: open
+    note: Standing committee of 15 (2025-2026 Senate Rules); chair Mike Hodges (Shelly Echols chaired in 2023). Last met during the Nov-Dec 2023 redistricting special session - stopped posting video after 2023-12-04. L = '12/04/2023 - Senate Committee on Reapportionment and Redistricting (part 2)' by Georgia State Senate (part 1 and a 12/01/2023 meeting also posted). No 2024-2026 meetings found.
+    source: https://www.legis.ga.gov/committees/senate/140
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/82
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1175303465
+      captions: could not tell
+      access: open
+    note: Standing committee of 7 (2025-2026 Senate Rules); chair Rick Williams. L = '03/24/2026 Senate Committee on Retirement' by Georgia State Senate (newest found; also 03/17/2026, 03/10/2026, 03/03/2026, 02/25/2026 postings).
+    source: https://www.legis.ga.gov/committees/senate/82
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.senate.ga.gov
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1203506908
+      captions: could not tell
+      access: open
+    note: 'Standing committee of 14 (2025-2026 Senate Rules); chair Matt Brass; meets after each legislative day to set the calendar. H: the Rules Committee''s individual page URL could not be verified in text view (senate.ga.gov committee-list pages do not render for text fetch and legis.ga.gov committee ID for Rules not published in a citable source) - using the official Senate site; committee confirmed active in the 2025-2026 Senate Rules. L = ''06/22/2026 Senate Committee on Rules'' by Georgia State Senate (2026 special session; newest found; also 06/18/2026, 03/30/2026, 03/25/2026, 03/23/2026 postings).'
+    source: https://www.senate.ga.gov
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Science and Technology
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate/142
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      example: https://vimeo.com/1172581383
+      captions: could not tell
+      access: open
+    note: Standing committee of 5 (2025-2026 Senate Rules); chair Ed Setzler. L = '03/11/2026 Senate Committee on Science and Technology' by Georgia State Senate (newest found; also 02/15/2024 posting).
+    source: https://www.legis.ga.gov/committees/senate/142
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Committee on Eliminating Georgia's Income Tax
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/other-committees/senate/2025/eliminating-ga-income-tax
+    schedule: https://senatepress.net/category/media-advisory
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/9603707
+      example: https://vimeo.com/1147427090
+      captions: could not tell
+      access: open
+    note: Special committee created July 2025 by Lt. Gov. Burt Jones; chair Blake Tillery. Delivered final report 2026-01-07 recommending income-tax elimination path (produced SB 476/SB 477, passed Senate Feb 2026). H is the official legis.ga.gov committee page (cited in Lt. Gov. press releases). K is the committee's official Vimeo showcase (linked by the Lt. Gov. press office). L = '01/07/2026 Senate Special Committee on Eliminating Georgia's Income Tax' by Georgia State Senate (final-recommendations vote; also 11/17/2025, 10/21/2025, 9/17/2025, 8/19/2025 meetings).
+    source: https://www.legis.ga.gov/other-committees/senate/2025/eliminating-ga-income-tax
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Governmental Operations
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014138
+      example: https://vimeo.com/1177130494
+      captions: could not tell
+      access: open
+    note: 'Official archive is the Georgia State Senate Vimeo channel (vimeo.com/georgiastatesenate; user_name ''Georgia State Senate'' verified via API); committee posts to its own showcase ''2026 State and Local Governmental Operations Committee'' (7 videos). Newest: ''03/26/2026 Senate Committee on State and Local Governments'' (title variant of the official committee name). Chaired by Sen. Clint Dixon per 2026-01-12 Lt. Governor chairs release (ltgov.georgia.gov); listed as standing committee in 2025-2026 Senate Rules sec. 2-1.3. Per-committee pages live on legis.ga.gov (JS-rendered; individual committee URL not retrievable via text fetch), so H is the official Senate committees listing.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Institutions and Property
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014136
+      example: https://vimeo.com/1168656824
+      captions: could not tell
+      access: open
+    note: 'Own showcase ''2026 State Institutions and Property Committee'' (2 videos) on the official Georgia State Senate Vimeo channel. Newest: ''03/16/2026 Senate Committee on State Institutions and Property''. Chaired by Sen. Ed Harbison per 2026-01-12 Lt. Governor chairs release; standing committee in 2025-2026 Senate Rules sec. 2-1.3. Per-committee pages on legis.ga.gov are JS-rendered, so H is the official Senate committees listing.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014131
+      example: https://vimeo.com/1176709338
+      captions: could not tell
+      access: open
+    note: 'Own showcase ''2026 Transportation Committee'' (4 videos) on the official Georgia State Senate Vimeo channel. Newest: ''03/25/2026 Senate Committee on Transportation'' (matches 2026-03-25 committee agenda TransportationAgenda3.25.26.pdf on legis.ga.gov). Chaired by Sen. Greg Dolezal per 2026-01-12 Lt. Governor chairs release; standing committee in 2025-2026 Senate Rules sec. 2-1.3. Per-committee pages on legis.ga.gov are JS-rendered, so H is the official Senate committees listing.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Urban Affairs
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014125
+      example: https://vimeo.com/1232130615
+      captions: could not tell
+      access: open
+    note: 'Own showcase ''2026 Urban Affairs Committee'' (4 videos) on the official Georgia State Senate Vimeo channel. Newest: ''2026-10-06 | Senate | Senate Urban Affairs Committee''. Chaired by Sen. Donzella James per 2026-01-12 Lt. Governor chairs release; standing committee in 2025-2026 Senate Rules sec. 2-1.3. Per-committee pages on legis.ga.gov are JS-rendered, so H is the official Senate committees listing.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Military and Homeland Security
+    still_meets: 'yes'
+    url: https://www.legis.ga.gov/committees/senate
+    schedule: https://www.legis.ga.gov/schedule/senate
+    video:
+      platform: same as the chamber's archive
+      url: https://vimeo.com/showcase/12014121
+      example: https://vimeo.com/1176678375
+      captions: could not tell
+      access: open
+    note: 'Own showcase ''2026 Veterans, Military, and Homeland Security Committee'' (5 videos) on the official Georgia State Senate Vimeo channel. Newest: ''03/24/2026 Senate Committee on Veterans, Military, & Homeland Security''. Chaired by Sen. Chuck Payne per 2026-01-12 Lt. Governor chairs release; standing committee in 2025-2026 Senate Rules sec. 2-1.3. Per-committee pages on legis.ga.gov are JS-rendered, so H is the official Senate committees listing.'
+    source: https://www.legis.ga.gov/committees/senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.ga.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Georgia Public Service Commission (PSC)
+  kind: utility commission
+  url: https://psc.ga.gov/
+  holds_meetings: 'yes'
+  calendar: https://psc.ga.gov/agendas-calendars/commission-calendar/
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/c/georgiapublicservicecommission
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/c/georgiapublicservicecommission
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/c/georgiapublicservicecommission
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCZSMyme2G_zmisHwuQAztFQ
+  captions: written transcript filed in the case docket
+  download: 'no'
+  live: https://www.youtube.com/c/georgiapublicservicecommission
+  access: open
+  note: 'Blue columns cross-checked against psc.ga.gov: name ''Georgia Public Service Commission (PSC)'', home and calendar URLs all open and correct; no conflicts found. Voting meetings are called ''Administrative Sessions'' (roughly biweekly); committee hearings (Facilities Protection/Telecommunications/Energy/Administrative Affairs) run on the same cycle. Event calendar entries for hearings carry docket numbers in their titles. Newest videos observed on the PSC YouTube channel on 2026-10-17: hearing ''PSC Docket No. 57171 RTP Revenue Credit and Allocation Methodology Hearing 10-15-2026'' (streamed 1 day prior, 331 views) and voting meeting ''PSC Administrative Session 10-06-2026'' (streamed 11 days prior). Direct per-video watch URLs are not exposed by text-only fetching, so voting_recent_video/hearings_recent_video are left blank; the recordings exist as titled videos on the channel, newest-first. Hearing types on the calendar include docket-specific evidentiary hearings, GUFPA hearings, and public forums (e.g. Public Forum Savannah 9-15-2026). Court-reporter transcripts are filed in case dockets: e.g. the Docket 27800 (Vogtle certification) hearing transcript of Feb. 9, 2009 is cited by page in the official Docket 43011 staff filing, and the May 28, 2026 fuel/storm-cost hearing was transcribed per the commission''s own stipulation documents. YouTube streaming has been the PSC''s live/archive method since at least April 2020 (PSC media advisories of that date already point to the channel). No sign-in, no CAPTCHA, no access problems encountered on the PSC site or the YouTube channel.'
+  source: https://psc.ga.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Georgia General Assembly site API (www.legis.ga.gov/api)
+  kind: undocumented JSON on an official site
+  carries: Legislation search, documents and meetings used by the site; webservices.legis.ga.gov (older SOAP service) did not answer.
+  terms: Calls answer 401 without a bearer token. The open-source scraper obtains the token from /api/authentication/token using a key embedded in the site's JavaScript. That is not a documented public credential, so I did not use it.
+  url: https://www.legis.ga.gov/
+  example: https://www.legis.ga.gov/api/meetings?startDate=2026-10-01&endDate=2026-10-31
+  kept_up: Open States GA scraper pushed 2026-10-14.
+  note: 2026-10-14 GET /api/meetings and /api/georgia-code/titles returned 401; connection to webservices.legis.ga.gov timed out. No terms or developer page found.
+  source: https://www.legis.ga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Rules and Regulations of the State of Georgia (Secretary of State), published by Fastcase
+  kind: none found (official web pages only)
+  carries: HTML browse by rule; monthly Bulletin PDFs hold only new and amended rules.
+  url: https://rules.sos.ga.gov/
+  example: https://rules.sos.ga.gov/gac/515-3
+  kept_up: Site shows current through 2026-09-17 (earlier research); chapter page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html)
+  source: https://rules.sos.ga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Georgia Rules and Regulations site (Secretary of State) and EPD proposed rules page
+  carries: Georgia has no register. rules.sos.ga.gov loaded for Python today (200) but an API-style path returned 403 and the reader notes say it refuses scripts. The Environmental Protection Division's proposed rules page is the only other list. A 'Download PDF' page offers code chapters.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: rules.sos.ga.gov: robots.txt allows this path but disallows named AI crawlers (ClaudeBot, GPTBot); asks for a 2 second pause between requests.'
+  url: https://rules.sos.ga.gov/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://rules.sos.ga.gov/ returned 200 (23533 bytes). GET of /api/policy-library-public/collections on this host returned 403 Forbidden.
+  source: https://rules.sos.ga.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Georgia PSC FACTS search services and published Swagger spec
+  kind: undocumented JSON on an official site
+  carries: JSON of every filing in a date range for one industry, plus a docket search service. The PSC publishes a Swagger spec for its 'STARS API' (318 paths, 395 KB). Its /api/v1/External/Public paths include SearchFacts, DocketFilter, DocumentFilingsFilter, FetchDocumentsByDocketId and ManageUserSubscription (docket subscriptions for signed-in users). The spec also lists internal paths that write data; only the public search services are needed.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: services.psc.ga.gov: no robots.txt (HTTP 404); psc.ga.gov: no robots.txt (HTTP 404).'
+  url: https://services.psc.ga.gov/swagger/index.html
+  example: https://psc.ga.gov/facts-advanced-search/document-filings-service/?docketId=&documentId=&statusId=&industryId=3&description=&company=&filedDateFrom=2026-10-12&filedDateTo=2026-10-14&receivedDateFrom=&receivedDateTo=&pageSize=3&pageNumber=1
+  kept_up: Returned 16 electric filings dated 12 to 14 Oct 2026
+  note: 2026-10-14 plain Python GET https://psc.ga.gov/facts-advanced-search/ returned 200 (29442 bytes). GET of the filings service returned 200 JSON; GET of swagger/v1/swagger.json returned 200, 395,964 bytes.
+  source: https://services.psc.ga.gov/swagger/index.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

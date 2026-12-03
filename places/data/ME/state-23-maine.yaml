@@ -1,0 +1,679 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-me
+name: Maine
+kind: state
+state: ME
+census:
+  geoid: '23'
+law:
+- what: statutes
+  name: Maine Revised Statutes
+  publisher: Maine Revisor of Statutes
+  url: https://legislature.maine.gov/statutes/
+  contents: https://legislature.maine.gov/statutes/
+  unit: whole title as one PDF
+  link_pattern: 'https://legislature.maine.gov/statutes/{TITLE}/title{TITLE}.pdf (whole title), {TITLE}ch{CHAPTER}.pdf (chapter), {TITLE}sec{SECTION}.pdf (section) — TITLE = 1–39A (64 titles); example: https://legislature.maine.gov/statutes/35-a/title35-Asec3474.pdf'
+  example: https://legislature.maine.gov/statutes/1/title1.pdf
+  pages: 64 titles
+  format: PDF (HTML and Word also offered on TOC)
+  current_through: changes made through the Second Regular Session of the 132nd Maine Legislature, current through 2026-10-01
+  bulk:
+    status: none found
+    format: per-title/chapter/section PDF or MS-Word; current through 2026-10-01
+  terms:
+    text: https://legislature.maine.gov/legis/statutes/32/title32sec1081.pdf (Revisor of Statutes footer) - 'The State of Maine claims a copyright in its codified statutes... All copyrights and other rights to statutory text are reserved by the State of Maine.'
+    url: https://legislature.maine.gov/legis/statutes/32/title32sec1081.pdf
+  crawl_delay: none (legislature.maine.gov/robots.txt has no Crawl-delay)
+  note: Official Maine Legislature site. Title PDFs carry the full text of the title — the largest unit, preferred.
+  source: https://legislature.maine.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-me/mrs
+    sections: 46484
+    current_to: Revisor of Statutes' title PDFs as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Code of Maine Rules
+  publisher: Maine Secretary of State
+  url: https://www.maine.gov/sos/cec/rules/rules.html
+  contents: https://www.maine.gov/sos/cec/rules/rules.html
+  unit: rule chapter (one Word document per chapter)
+  link_pattern: 'No stable derivable pattern: chapters are Word files linked from per-department chapter-list pages under https://www.maine.gov/sos/rulemaking/agency-rules/ (TOC lists ~21 departments). Legacy numeric paths such as /sos/cec/rules/65/407/407c313.docx are dead (HTTP 404). Pattern = department chapter-list page → per-chapter Word download link.'
+  example: https://www.maine.gov/meopa/sites/maine.gov.meopa/files/inline-files/407c110.pdf
+  pages: ~21 departments; hundreds of rule chapters (exact count not verified)
+  format: Word (docx), some PDF
+  current_through: not stated as a single date; SOS says rules are posted most often within a week of filing
+  bulk:
+    status: none found
+    format: HTML chapter lists by department; no date shown
+  terms:
+    text: https://legislature.maine.gov/legis/statutes/32/title32sec1081.pdf (Revisor of Statutes footer) - 'The State of Maine claims a copyright in its codified statutes... All copyrights and other rights to statutory text are reserved by the State of Maine.'
+    url: https://legislature.maine.gov/legis/statutes/32/title32sec1081.pdf
+  crawl_delay: none (www.maine.gov/robots.txt has no Crawl-delay)
+  note: 'Official Maine Secretary of State. SOS disclaimer: online copies are not certified/official for adjudicatory use. Chapter pages have moved from the old rules.html structure to /sos/rulemaking/agency-rules/.'
+  source: https://www.maine.gov/sos/cec/rules/rules.html
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-me/cmr
+    sections: 8512
+    current_to: Secretary of State's rule chapter files as saved 15 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Maine
+  url: https://legislature.maine.gov/doc/10674
+  source: https://legislature.maine.gov/doc/10674
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-me/const
+    sections: 143
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Maine Secretary of State weekly rulemaking notices
+  url: https://www.maine.gov/sos/rulemaking/notices/rulemaking-notices-current
+  source: https://www.maine.gov/sos/rulemaking/notices/rulemaking-notices-current
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://legislature.maine.gov
+  schedule: https://legislature.maine.gov/Calendar/
+  bills_listed: 'yes'
+  next_session: '2026-12-02'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://legislature.maine.gov/audio/
+    example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97699
+    status: found
+  floor_video:
+    platform: audio only
+    url: https://legislature.maine.gov/audio/
+    status: found
+  organized: one recording per hearing
+  find_one: 'The legislature''s media player (legislature.maine.gov/audio/) is backed by a Harmony (Sliq) archive: open the Calendar (legislature.maine.gov/Calendar/), find the committee''s meeting date, and the meeting links to its own Harmony player page. Single-hearing URL pattern: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=<eventId> (viewMode=1 for chamber sessions) — e.g. fk=97699 (House Committee on Ethics, 2026-10-02) and fk=97249 (Energy, Utilities and Technology, 2026-03-31). Event data is also queryable via the site''s own JSON API (legislature.maine.gov/backend/breeze/data/legEvent).'
+  youtube: https://www.youtube.com/channel/UCx7hJbrB_-t8KJgDiAbPuwg
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2015-01-07'
+  live: https://legislature.maine.gov/audio/
+  access: open
+  note: 'Maine''s streaming service (legislature.maine.gov/audio/) is Harmony-backed; the media app''s own code builds player URLs as sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=<eventId> (committees) / viewMode=1 (chambers), and the legislature''s site generates https forms (the host drops non-browser https clients, so http links verified here). Most substantive committees are joint (covered on the joint row); the House-only committee with recent video is Ethics (2026-10-02, verified playable, title ''Maine State Legislature - House Committee on Ethics''). House floor sessions in the media system are audio-only events (no House video since 2026-01-07), hence P=audio only and R=none found. Hearing notices list LDs — official: the legislature''s ''Schedule of Public Hearings and Work Sessions by Committee'' is organized by LD (e.g. legislature.maine.gov/legis/bills/phwkSched_ps.asp). The legislature''s official YouTube channel (youtube.com/mainestatelegislature -> UCx7hJbrB_-t8KJgDiAbPuwg, ''Maine State Legislature'') also posts committee videos. Captions could not be verified via text fetch; player pages expose direct .mp4 files.'
+  committees:
+  - name: Bills in the Second Reading
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official House committees list page. Official legislature Calendar API (breeze getCommitteeEvents, the same data feed the Calendar page uses) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee. It acts pro-forma on the House floor with no separately recorded hearings; Maine''s substantive committee work is done by the joint standing committees. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official House committees list page. Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee (''Election'' search hits were only the Legislative Council''s Artist Selection Committee, a different body). It meets pro-forma with no separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Engrossed Bills
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official House committees list page. Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee. It acts pro-forma with no separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: Sliq or Harmony
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97699
+      captions: could not tell
+      access: open
+    note: 'Committee verified on the official House committees list page. Official Calendar API shows 4 events since 2016: 2021-06-02, 2026-07-27, 2026-09-09, 2026-10-02 (hosts vary ''House Ethics Committee'' vs ''House Committee on Ethics'', same body). Newest verified on the official Harmony player page (meetingId 28494, title ''House Committee on Ethics'', 2026-10-02 10:00-12:07, 16:9 video, AudioOnly=false; HLS playlist HEAD 200). Player data carries no caption tracks (ccItems empty), so captions could not be confirmed. No committee-specific archive page exists; recordings live in the chamber-level Harmony archive.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Leaves of Absence
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official House committees list page. Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee. It acts pro-forma with no separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Business of the House
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/house/committees/
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official House committees list page. Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee; ''Rules'' hits were the Joint Select Committee on Joint Rules (different body, excluded as impostor). No separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/house/committees/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.maine.gov/audio/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legislature.maine.gov
+  schedule: https://legislature.maine.gov/Calendar/
+  bills_listed: 'yes'
+  next_session: '2026-12-02'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://legislature.maine.gov/audio/
+    example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97702
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'The legislature''s media player (legislature.maine.gov/audio/) is backed by a Harmony (Sliq) archive: open the Calendar (legislature.maine.gov/Calendar/), find the committee''s meeting date, and the meeting links to its own Harmony player page. Single-hearing URL pattern: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=<eventId> — e.g. fk=97702 (Environment and Natural Resources, 2026-09-28) and fk=97700 (State and Local Government, 2026-09-21). Event data is also queryable via the site''s own JSON API (legislature.maine.gov/backend/breeze/data/legEvent, EventType CH = committee hearing).'
+  youtube: https://www.youtube.com/channel/UCx7hJbrB_-t8KJgDiAbPuwg
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2022-06-02'
+  live: https://legislature.maine.gov/audio/
+  access: open
+  note: 'Floor columns not applicable on the joint/interim row. In Maine most substantive committees are joint standing committees, so this row carries the main committee-hearing sources. M is the newest video hearing of a followed joint standing committee: Environment and Natural Resources, 2026-09-28 (verified playable, title ''Maine State Legislature - Environment and Natural Resources'', direct .mp4). Newest joint hearings overall (Sept 2026 special-session period): Education and Cultural Affairs and Housing and Economic Development on 2026-09-29. Hearing notices list LDs (J=yes). Oldest video recording seen: 2022-06-02 (Health and Human Services hearing; the streaming service launched June 2022 — the legislature''s own notice says live committee video moved to its streaming service on June 6, 2022). Captions could not be verified via text fetch; player pages expose direct .mp4 files.'
+  committees:
+  - name: Agriculture, Conservation and Forestry
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/ACF
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97711
+      captions: could not tell
+      access: open
+    note: 'Verified via legislature.maine.gov backend (LegEvent): event 97711, Host=''Agriculture, Conservation and Forestry'', 2026-09-22 10:00, Cross Building Room 214, VideoEvent=true — newest video event for this committee. Harmony player page title ''Maine State Legislature - Agriculture, Conservation and Forestry'' with embedded HLS stream URL (sg002-live.sliq.net 2026/09/22 mp4 playlist) — single-hearing URL, playable, no sign-in. Committee confirmed current in the legislature''s Committee entity (Code ACF, ValidTo null). No per-committee video page; recordings live in the legislature''s Harmony archive.'
+    source: https://legislature.maine.gov/committee/#Committees/ACF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Utilities and Technology
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/EUT
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97249
+      captions: could not tell
+      access: open
+    note: 'Verified via legislature.maine.gov backend (LegEvent): event 97249, Host=''Energy, Utilities and Technology'', 2026-03-31 14:30, State House Room 436, VideoEvent=true — newest video event for this committee. Harmony player page title ''Maine State Legislature - Energy, Utilities and Technology'' with embedded HLS stream URL (sg002-live.sliq.net 2026/03/31 mp4 playlist) — single-hearing URL, playable, no sign-in. Committee confirmed current in the legislature''s Committee entity (Code EUT, ValidTo null). No per-committee video page; recordings live in the legislature''s Harmony archive.'
+    source: https://legislature.maine.gov/committee/#Committees/EUT
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environment and Natural Resources
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/ENR
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97702
+      captions: could not tell
+      access: open
+    note: 'Verified via legislature.maine.gov backend (LegEvent): event 97702, Host=''Environment and Natural Resources'', 2026-09-28 10:00, Cross Building Room 216, VideoEvent=true — newest video event for this committee. Harmony player page title ''Maine State Legislature - Environment and Natural Resources'' with embedded HLS stream URL (sg002-live.sliq.net 2026/09/28 mp4 playlist) — single-hearing URL, playable, no sign-in. Committee confirmed current in the legislature''s Committee entity (Code ENR, ValidTo null). No per-committee video page; recordings live in the legislature''s Harmony archive.'
+    source: https://legislature.maine.gov/committee/#Committees/ENR
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/SLG
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97700
+      captions: could not tell
+      access: open
+    note: 'Verified via legislature.maine.gov backend (LegEvent): event 97700, Host=''State and Local Government'', 2026-09-21 10:00, Cross Building Room 214, VideoEvent=true — newest video event for this committee. Harmony player page title ''Maine State Legislature - State and Local Government'' with embedded HLS stream URL (sg002-live.sliq.net 2026/09/21 mp4 playlist) — single-hearing URL, playable, no sign-in. Committee confirmed current in the legislature''s Committee entity (Code SLG, ValidTo null). No per-committee video page; recordings live in the legislature''s Harmony archive.'
+    source: https://legislature.maine.gov/committee/#Committees/SLG
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Financial Affairs
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/AFA
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97382
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (legislature.maine.gov/backend/breeze/data/getCommittees?legislature=132): AFA Appropriations and Financial Affairs. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Committee on Appropriations and Financial Affairs''. Shares the legislature''s central Harmony archive (tenant 00281); no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/AFA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Criminal Justice and Public Safety
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/CJPS
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97306
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): CJPS Criminal Justice and Public Safety. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Criminal Justice and Public Safety''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/CJPS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education and Cultural Affairs
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/EDU
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97713
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): EDU Education and Cultural Affairs. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Education and Cultural Affairs''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/EDU
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/government-oversight-committee
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97584
+      captions: could not tell
+      access: open
+    note: 'Exists: official 132nd Legislature committee list (getCommittees API) includes GOC Government Oversight — 12-member statutory joint committee overseeing OPEGA (3 MRSA 991-997). Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Committee on Government Oversight''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/government-oversight-committee
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/HHS
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97467
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): HHS Health and Human Services. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Committee on Health and Human Services''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/HHS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Coverage, Insurance and Financial Services
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/HCIFS
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97694
+      captions: could not tell
+      access: open
+    note: Official 132nd Legislature committee list (getCommittees API) gives HCIFS as 'Health Coverage, Insurance and Financial Services' — exactly matching the Sept 2026 name (the Senate web page renders it with an Oxford comma, a style variant only). Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified 'Maine State Legislature - Committee on Health Coverage, Insurance and Financial Services'. Shares the legislature's central Harmony archive; no committee-specific video page.
+    source: https://legislature.maine.gov/committee/#Committees/HCIFS
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing and Economic Development
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/HED
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97715
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): HED Housing and Economic Development. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Housing and Economic Development''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/HED
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Inland Fisheries and Wildlife
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/IFW
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97289
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): IFW Inland Fisheries and Wildlife. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Inland Fisheries and Wildlife''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/IFW
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/JUD
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97707
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): JUD Judiciary. Caveat: the newest 2026-09-23 events (12:00 fk 97708, 11:00 fk 97705, 10:00 fk 97706) return ''Select meeting has been deleted already'' in the Harmony archive; using the same-day 09:00 session (fk 97707), whose player page title is verified ''Maine State Legislature - Judiciary''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/JUD
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/LAB
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97714
+      captions: could not tell
+      access: open
+    note: 'Official 132nd Legislature committee list (getCommittees API): LAB Labor. Most recent 2026 meeting from getCommitteeEvents API; Harmony player page title verified ''Maine State Legislature - Labor''. Shares the legislature''s central Harmony archive; no committee-specific video page.'
+    source: https://legislature.maine.gov/committee/#Committees/LAB
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/execdir/legislative-council/9071
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97384
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list (backend/breeze/data/getCommittees?legislature=132): ''Legislative Council'' (code LC). Newest past video event in the official legEvent archive is 2026-04-14 (LM, Id 97384); future-scheduled events 2026-10-22/11-19/12-03 exist but have not happened yet. PowerBrowser page title ''Maine State Legislature - Legislative Council'' confirms the committee''s own recording. Player offers closed-caption UI; captions could not be verified via text fetch. Player page exposes mp4/m3u8 stream. The Legislative Council is the legislature''s administrative body; it has no per-committee video page.'
+    source: https://legislature.maine.gov/execdir/legislative-council/9071
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Marine Resources
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/MAR
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97145
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''Marine Resources'' (code MAR); official hearing room Cross Building, Room 202 (this recording in State House, Room 334). Newest video event 2026-03-26 (CH, Id 97145). PowerBrowser page title ''Maine State Legislature - Marine Resources'' confirms the committee''s own recording. Player offers closed-caption UI; captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/MAR
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Personnel
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/PER
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97885
+      captions: could not tell
+      access: open
+    note: Official 132nd list name is 'Personnel Committee' (code PER; official HearingRoom State House, Room 334) - a subcommittee of the Legislative Council (see official 'Council Committees' page listing Personnel Committee as a current subcommittee). Newest video event 2026-10-08 (LM, 'Virtual Meeting', Id 97885). PowerBrowser page title 'Maine State Legislature - Personnel Committee' confirms the committee's own recording. Player offers closed-caption UI; captions could not be verified via text fetch. No per-committee video page.
+    source: https://legislature.maine.gov/committee/#Committees/PER
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/RUL
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=92415
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''Rules'' (code RUL); the legislature''s 132nd ''Joint Committee Members'' page lists the ''Joint Select Committee on Joint Rules'' (5 members). Newest video event 2025-01-09 (LM, Id 92415, ''To consider changes to the Joint Rules''); the Joint Rules Committee meets at the start of the biennium to adopt Joint Rules, so few recordings exist. PowerBrowser page title ''Maine State Legislature - Committee on Rules'' confirms the committee''s own recording. Captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/RUL
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State House Facilities
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/SHF
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97669
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''State House Facilities Committee'' (code SHF; official HearingRoom State House, Room 334; this recording in Room 126) - a subcommittee of the Legislative Council (official ''Council Committees'' page lists it as current). Newest video event 2026-10-09 (LM, Id 97669). PowerBrowser page title ''Maine State Legislature - State House Facilities Committee'' confirms the committee''s own recording. Captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/SHF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Taxation
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/TAX
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97241
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''Taxation'' (code TAX; official hearing room State House, Room 127). Newest committee-own video event 2026-03-19 (WS, Id 97241); the 2026-03-19 LM event (Id 97264) is not playable (PowerBrowser redirects to NoEvent). Impostor excluded: the 2026-06-30 event mentioning Taxation was hosted by the Real Estate Property Tax Relief Task Force, not this committee. PowerBrowser page title ''Maine State Legislature - Taxation'' confirms the committee''s own recording. Captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/TAX
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/TRA
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97325
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''Transportation'' (code TRA; official hearing room State House, Room 126). Newest video event 2026-03-30 (WS, Id 97325). PowerBrowser page title ''Maine State Legislature - Transportation'' confirms the committee''s own recording. Captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/TRA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Legal Affairs
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/committee/#Committees/VLA
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97709
+      captions: could not tell
+      access: open
+    note: 'Name verified against legislature''s official 132nd committee list: ''Veterans and Legal Affairs'' (code VLA; official hearing room State House, Room 437). Newest video event 2026-09-21 (CH, Id 97709). PowerBrowser page title ''Maine State Legislature - Veterans and Legal Affairs'' confirms the committee''s own recording. Captions could not be verified via text fetch. No per-committee video page.'
+    source: https://legislature.maine.gov/committee/#Committees/VLA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.maine.gov/Calendar/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legislature.maine.gov
+  schedule: https://legislature.maine.gov/Calendar/
+  bills_listed: 'yes'
+  next_session: '2026-12-02'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://legislature.maine.gov/audio/
+    example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=97249
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://legislature.maine.gov/audio/
+    example: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=1&fk=97581
+    status: found
+  organized: one recording per hearing
+  find_one: 'The legislature''s media player (legislature.maine.gov/audio/) is backed by a Harmony (Sliq) archive: open the Calendar (legislature.maine.gov/Calendar/), find the committee''s meeting date, and the meeting links to its own Harmony player page. Single-hearing URL pattern: http://sg001-harmony.sliq.net/00281/Harmony/en/PowerBrowser/PowerBrowserV3?viewMode=3&fk=<eventId> (viewMode=1 for chamber sessions) — e.g. fk=97249 (Energy, Utilities and Technology, 2026-03-31) and fk=97581 (Senate session, 2026-09-30, viewMode=1). Event data is also queryable via the site''s own JSON API (legislature.maine.gov/backend/breeze/data/legEvent).'
+  youtube: https://www.youtube.com/channel/UCx7hJbrB_-t8KJgDiAbPuwg
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2022-09-20'
+  live: https://legislature.maine.gov/audio/
+  access: open
+  note: 'Maine has no Senate-only standing committees — all substantive committees are joint — so M uses the newest video hearing of a followed joint standing committee: Energy, Utilities and Technology, 2026-03-31 (verified playable, title ''Maine State Legislature - Energy, Utilities and Technology'', direct .mp4). Senate floor sessions are video-archived in the same Harmony system (R verified: title ''Maine State Legislature - Senate'', 2026-09-30). Hearing notices list LDs (J=yes; see row 117 notes). Oldest Senate video seen: 2022-09-20 (the streaming service launched June 2022). The host''s https endpoint drops non-browser clients; http links verified. Captions could not be verified via text fetch.'
+  committees:
+  - name: Bills in Their Second Reading
+    still_meets: renamed (new name in Notes)
+    url: https://legislature.maine.gov/standing-committees-of-the-senate
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      captions: neither
+      access: no video found
+    note: 'Official name: Bills in the Second Reading (official Senate Standing Committees page; also 132nd Senate Legislative Record 2026-01-08, Senate Rule 201.5 appointments). Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events. It acts pro-forma with no separately recorded hearings.'
+    source: https://legislature.maine.gov/standing-committees-of-the-senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conduct and Ethics
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/standing-committees-of-the-senate
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official Senate Standing Committees page (also 132nd Senate Legislative Record 2026-01-08, Senate Rule 201.6 appointments). Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events for this committee (the 4 ''Ethics'' hits are the House Ethics Committee, different body). No separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/standing-committees-of-the-senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Engrossed Bills
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/standing-committees-of-the-senate
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official Senate Standing Committees page (also 132nd Senate Legislative Record 2026-01-08, Senate Rule 201.5 appointments). Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events. It acts pro-forma with no separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/standing-committees-of-the-senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: renamed (new name in Notes)
+    url: https://legislature.maine.gov/standing-committees-of-the-senate
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      captions: neither
+      access: no video found
+    note: 'Official name: Senate Rules (official Senate Standing Committees page; also 132nd Senate Legislative Record 2026-01-08, Senate Rule 201.3 appointments). Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events; ''Rules'' hits were the Joint Select Committee on Joint Rules (different body, excluded as impostor). No separately recorded hearings.'
+    source: https://legislature.maine.gov/standing-committees-of-the-senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Senatorial Vote
+    still_meets: 'yes'
+    url: https://legislature.maine.gov/standing-committees-of-the-senate
+    schedule: https://legislature.maine.gov/Calendar/
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: 'Committee verified on the official Senate Standing Committees page (also 132nd Senate Legislative Record 2026-01-08, Senate Order 4 appointments). Official legislature Calendar API (breeze getCommitteeEvents) queried 2016-01-01 to 2026-10-18: zero scheduled events. It acts pro-forma (canvassing votes) with no separately recorded hearings. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.maine.gov/standing-committees-of-the-senate
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://legislature.maine.gov/audio/
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Maine Public Utilities Commission (MPUC)
+  kind: utility commission
+  url: https://www.maine.gov/mpuc/
+  holds_meetings: 'yes'
+  calendar: http://www.maine.gov/mpuc/news/calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: other
+    url: https://boxcast.tv/channel/iyzf05zfuugzp7qqixvr
+    example: https://boxcast.tv/view/deliberations-klcxxw0nh0pato63o0wq
+    status: found
+  hearings_video:
+    platform: other
+    url: https://boxcast.tv/channel/iyzf05zfuugzp7qqixvr
+    status: found
+  organized: one recording per meeting or hearing
+  captions: written transcript filed in the case docket
+  archive_from: '2025-01-07'
+  live: https://boxcast.tv/channel/iyzf05zfuugzp7qqixvr
+  access: open
+  note: 'MPUC deliberative sessions (voting meetings) stream live and are archived on the Commission''s own BoxCast channel (host: BoxCast, hence ''other''). Newest verified playing recording: 2026-10-06 deliberations (38 min; the BoxCast title is the generic ''Deliberations'', but it is linked from the MPUC''s own 10/6/2026 event page which names the body). The 2026-10-14 deliberations broadcast was not yet published on BoxCast (''Broadcast Is Unavailable'') - deliberation links appear on their event pages a few days after the meeting. Hearings, technical conferences and workshops are also broadcast (e.g. ''Technical Conference CMP/Charter/Comcast Rapid Response Investigation'', 2026-10-14; scheduled hearing broadcast for docket 2025-00356 on 2026-10-19), but their event pages did not link a specific recording URL, so no single recent hearing video could be pinned down; use the channel listing. Deliberation event pages show a ''Transcript:'' heading but the recent examples had no transcript link posted; court-reporter transcripts of proceedings are filed in case dockets (e.g. the 2026-04-08 technical-conference transcript in docket 2025-343). Calendar archive lists deliberations back to at least 2025-01-07; older sessions used the legacy puc-rss.maine.gov player (links still in older event pages). Two maine.gov whatsnew event pages returned transient 403s to the text-fetch tool while the same site loaded fine via other URLs - noted as flaky access, not a login barrier.'
+  source: http://www.maine.gov/mpuc/news/calendar
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Maine Legislature site backend (legislature.maine.gov/backend/breeze)
+  kind: undocumented JSON on an official site
+  carries: JSON behind the committee and calendar pages (getCommittees, getCalendarEventsRaw). I found no bill-listing call; bills are HTML search results and PDF papers found by LD number.
+  url: https://legislature.maine.gov/
+  example: https://legislature.maine.gov/backend/breeze/data/getCommittees?legislature=132
+  kept_up: Open States ME scraper (pushed 2026-10-14) uses the calendar call.
+  note: 2026-10-14 GET getCommittees?legislature=132 200 JSON (3.4 KB). getCalendarEventsRaw with guessed dates returned 404, so its parameters are unconfirmed.
+  source: https://legislature.maine.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Code of Maine Rules (Secretary of State, Rulemaking), one Word file per chapter
+  kind: none found (official web pages only)
+  carries: Rules by department and sub-agency; each chapter is a .doc, .docx or PDF file (Vaquill handles all three).
+  url: https://www.maine.gov/sos/cec/rules/rules.html
+  example: https://www.maine.gov/sos/rulemaking/agency-rules
+  kept_up: Page Last-Modified 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Wed, 14 Oct 2026 13:44:47 GMT)
+  source: https://www.maine.gov/sos/cec/rules/rules.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Maine DEP Proposed Rulemaking RSS (maine.gov What's New tool)
+  kind: official feed
+  carries: RSS with 12 items (newest 9 Oct 2026, for example Chapter 156 CO2 Budget Trading Program) from the Department of Environmental Protection's rulemaking list; the same page lists feeds for Opportunity for Comment (tid=1205) and Request for Proposals (tid=1204). The Maine.gov RSS directory lists many agency feeds; none was found for the Public Utilities Commission or the Secretary of State's weekly rulemaking notices.
+  terms: Public record; no license, API terms or reuse terms found on the pages read.
+  url: https://www.maine.gov/dep/social/rss.html
+  example: http://www.maine.gov/tools/whatsnew/rss.php?tid=1171
+  kept_up: Newest item 9 Oct 2026
+  note: 2026-10-14 GET of the feed returned 200 application/rss+xml, 12 items.
+  source: https://www.maine.gov/dep/social/rss.html
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Maine Secretary of State weekly rulemaking notices
+  carries: One Word file each Wednesday listing proposals (agency, chapter, summary, hearing, deadline) and adoptions; older files are on a prior-years page. No feed was found. The 'Bulk Data' link on the page is for business filings.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.maine.gov: robots.txt allows this path.'
+  url: https://www.maine.gov/sos/rulemaking/notices/rulemaking-notices-current
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.maine.gov/sos/rulemaking/notices/rulemaking-notices-current returned 200 (103608 bytes).
+  source: https://www.maine.gov/sos/rulemaking/notices/rulemaking-notices-current
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Maine Revised Statutes (Office of the Revisor of Statutes), HTML per section with PDF and Word per title or chapter
+  kind: official bulk download
+  carries: Whole-title PDFs such as https://legislature.maine.gov/statutes/35-A/title35-A.pdf (answered 200) cover each title.
+  terms: 'Site text: titles, chapters or sections "may be downloaded in either PDF or MS-Word format".'
+  url: https://legislature.maine.gov/statutes/
+  example: https://legislature.maine.gov/statutes/35-A/title35-Asec3210.html
+  kept_up: Section page Last-Modified 2026-10-07; site shows no crawl delay.
+  note: 2026-10-14 GET example_call returned 200 (text/html, Last-Modified Wed, 07 Oct 2026 16:22:08 GMT); title35-A.pdf also returned 200
+  source: https://legislature.maine.gov/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Maine PUC Case Management System (CMS)
+  carries: ASP.NET (CQM). The public search takes a start date in the address and shows 20 rows, 100 after one postback. Registered users can subscribe to a case's notification list for Commission issuances, filings and data requests. The CMS goes down on the 4th Sunday of each month from 6 a.m. to noon. No RSS or API was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: mpuc-cms.maine.gov: no robots.txt (HTTP 404).'
+  url: https://mpuc-cms.maine.gov/CQM.Public.WebUI/ExternalHome.aspx
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://mpuc-cms.maine.gov/CQM.Public.WebUI/ExternalHome.aspx returned 200 (18405 bytes).
+  source: https://mpuc-cms.maine.gov/CQM.Public.WebUI/ExternalHome.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

@@ -1,0 +1,1318 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ms
+name: Mississippi
+kind: state
+state: MS
+census:
+  geoid: '28'
+law:
+- what: statutes
+  url: https://www.sos.ms.gov/communications-publications/mississippi-law
+  contents: http://www.sos.ms.gov/publications-external-affairs/mississippi-law
+  unit: n/a — code text lives on LexisNexis; LexisNexis is blocked by tooling policy
+  link_pattern: no stable pattern observed (LexisNexis URLs are tokenized); official index is the SOS Mississippi Law page
+  pages: ~99 titles (Mississippi Code has 99 titles; count from SOS page's description)
+  format: HTML (on LexisNexis)
+  current_through: not stated on SOS page
+  bulk:
+    status: none found
+    format: No bulk download. Official online code is hosted by LexisNexis (the state's official publisher) at Michie's Legal Resources; no state-published ZIP/XML/JSON/API. No currency date shown on the SOS page.
+  terms:
+    text: 'No dedicated terms-of-use page found on sos.ms.gov. The official Mississippi Law page states the copyright restriction instead: https://www.sos.ms.gov/publications-external-affairs/mississippi-law — "Pursuant to Section 1-1-9 Miss. Code Ann., the laws of Mississippi are copyrighted by the State of Mississippi."'
+    url: https://www.sos.ms.gov/publications-external-affairs/mississippi-law
+  crawl_delay: none (sos.ms.gov)
+  blocks: LexisNexis is blocked by tooling policy — could not verify any code text pages
+  note: 'CORRECTION: the given address sos.ms.gov/communications-publications/mississippi-law returns 404; the live official page is http://www.sos.ms.gov/publications-external-affairs/mississippi-law. That page explicitly states ''LexisNexis Publishing is the official publisher of the Mississippi Code of 1972'' — commercial-site-as-official-publisher confirmed. Neither example could be opened because lexisnexis.com is blocked by tooling policy (do not retry).'
+  source: https://www.sos.ms.gov/communications-publications/mississippi-law
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: not published as a whole code
+    note: The newest official edition of the whole code is from July 2020; the current text is published only on LexisNexis.
+- what: agency rules
+  name: Mississippi Administrative Code
+  publisher: Mississippi Secretary of State
+  url: https://www.sos.ms.gov/communications-publications/administrative-code
+  contents: https://www.sos.ms.gov/adminsearch/default.aspx
+  unit: part as one PDF
+  link_pattern: https://www.sos.ms.gov/adminsearch/ACCode/{DOCID}c.pdf — DOCID is an opaque document ID (e.g. 00000368c); no human-readable pattern — find PDFs via the TOC search form
+  example: https://www.sos.ms.gov/adminsearch/ACCode/00000368c.pdf
+  pages: ~40 titles
+  format: PDF
+  current_through: 'not stated globally; individual documents carry ''History: Updated <date>'' (e.g. April 2026)'
+  bulk:
+    status: none found
+    format: No bulk download. Mississippi Administrative Code is an online searchable service plus individual per-rule PDFs (e.g. /adminsearch/ACCode/00000210c.pdf). No currency date shown.
+  terms:
+    text: 'No dedicated terms-of-use page found on sos.ms.gov. The official Mississippi Law page states the copyright restriction instead: https://www.sos.ms.gov/publications-external-affairs/mississippi-law — "Pursuant to Section 1-1-9 Miss. Code Ann., the laws of Mississippi are copyrighted by the State of Mississippi."'
+    url: https://www.sos.ms.gov/publications-external-affairs/mississippi-law
+  blocks: none found (PDFs fetch as text)
+  note: 'CORRECTION: the given address .../communications-publications/administrative-code returns 404; the live official page is https://www.sos.ms.gov/adminsearch/default.aspx, where SOS states it is the official registrar for agency rules and publisher of the Mississippi Administrative Code. First example = Title 40 (Wildlife) Part 2; second = Title 30 Part 2401. Both opened with real rule text.'
+  source: https://www.sos.ms.gov/communications-publications/administrative-code
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ms/mac
+    sections: 20243
+    current_to: Secretary of State's Administrative Code part files as saved 17 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Mississippi
+  url: https://www.sos.ms.gov/content/documents/ed_pubs/pubs/Mississippi_Constitution.pdf
+  source: https://www.sos.ms.gov/content/documents/ed_pubs/pubs/Mississippi_Constitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ms/const
+    sections: 308
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Mississippi Administrative Bulletin (AdminSearchService)
+  url: https://www.sos.ms.gov/adminsearch/default.aspx?current_page=Bulletin
+  example: https://www.sos.ms.gov/adminsearch/AdminSearchService.asmx/BulletinSearch
+  source: https://www.sos.ms.gov/adminsearch/default.aspx?current_page=Bulletin
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.legislature.ms.gov/
+  schedule: https://www.legislature.ms.gov/legislators/house-standing-meetings/
+  bills_listed: 'no'
+  next_session: '2027-01-05'
+  hearings_video:
+    url: https://www.legislature.ms.gov/webcastmenu
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.legislature.ms.gov/webcastmenu
+    status: found
+  organized: one recording per hearing
+  find_one: The Mississippi Legislature YouTube channel (linked from legislature.ms.gov/webcastmenu) posts one video per meeting/session; find a hearing by its date-titled video, e.g. '10.13.26 Full Legislature Meeting' at youtube.com/watch?v=qojYnb2IlZA. House committees are not webcast, so House hearing videos do not exist.
+  youtube: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCaLmAgbQMuI7kLvDNV6LluA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-12'
+  live: https://www.legislature.ms.gov/webcastmenu
+  access: open
+  note: 'NEEDS_BROWSER: pull a specific recent House floor-session video URL (watch?v=) from the Mississippi Legislature YouTube channel (channel page is JS-rendered). House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via enterprise-journal.com). Impostor excluded: ''House Broadcast - October 15, 2026 AM'' (youtube.com/watch?v=mAfaPCeur1Y) is another jurisdiction''s 43rd Legislature, not Mississippi. Z: channel has posted since the 2020 session per Lt. Gov. office; 2026-02-12 is the oldest date confirmed via FastDemocracy''s catalog of channel videos (MS House Floor 12 Feb 2026).'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Conservation and Water Resources
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County Affairs
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Utilities
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Accountability, Efficiency, Transparency
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Apportionment and Elections
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations A
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations B
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations C
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL — MS House committees have no individual pages (frame-embedded roster), so this is the closest official page; the NEEDS_BROWSER page-URL hunt is moot (no per-committee pages exist to capture). | HOUSE COMMITTEE HEARING VIDEOS DO NOT EXIST: legislature.ms.gov/webcastmenu lists only the House floor webcast, Senate webcast, and the Mississippi Legislature YouTube channel (no committee links); Mississippi Today confirms ''The House does livestream its proceedings in the House chamber, but not its 49 committees''; YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) search found no House-committee-titled hearing videos (Senate committee videos on the channel are a different chamber and do not count). | Committee existence verified in the official House Rules standing-committee list (billstatus.ls.state.ms.us/htms/h_rules.pdf), which names all 10 committees. | Pages checked: legislature.ms.gov/committees, /committees/house-committees/ (JS, no committee text), /webcastmenu, house-schedule (JS, meeting content not retrievable via text); billstatus session committee pages unreachable via text (DNS/timeout). Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations D
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: named as a standing House committee with Chair Sam C. Mims, V on Speaker Jason White''s 2024-2027 committee list (jasonwhitems.com); House Appropriations subcommittees A/E meeting announcements appear in 2026 House floor proceedings. NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA) for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 referrals. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations E
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: named as a standing House committee with Chair Karl Oliver on Speaker Jason White''s 2024-2027 committee list (jasonwhitems.com); ''Appropriations E committee'' meeting announced on the House floor in 2026 session proceedings. NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 referrals. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Financial Services
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Shane Aguirre (Speaker White 2024-2027 list, jasonwhitems.com); 2026 House bills (e.g., HB 1597, HB1597CS/HB1597PS official PDFs at billstatus.ls.state.ms.us) are addressed ''To: Banking and Financial Services''. NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 bill texts. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Commerce
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Lee Yancey (Speaker White 2024-2027 list, jasonwhitems.com); 2026 bills referred ''To: Business and Commerce'' (HB 866, HB 1095, HB 1552, enrolled HB 1532). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 referrals. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Constitution
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Price Wallace (Speaker White 2024-2027 list, jasonwhitems.com); 2026 concurrent resolutions referred ''To: Constitution'' (HC 26, HC 4, HC 28, HC 29, HC 1, HC 39). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 referrals. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Becky Currie (Speaker White 2024-2027 list, jasonwhitems.com); 2026 HB 1694 referred ''To: Corrections; Appropriations A''. NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 referrals. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Drug Policy
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Stacey Hobgood-Wilkes (Speaker White 2024-2027 list, jasonwhitems.com); 2026 House bills referred ''To: Drug Policy'' (HB 1590, HB 448; official HB 865 committee substitute at billstatus.ls.state.ms.us). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 bill texts. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Rob Roberson (Speaker White 2024-2027 list, jasonwhitems.com); 2026 House bills referred ''To: Education'' (HB 1202 official PDF at billstatus.ls.state.ms.us; HB 193, HB 1205, HB 1246). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, billstatus 2026 bill texts. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrolled Bills
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Stephen A. Horne (Speaker White 2024-2027 list, jasonwhitems.com). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, Speaker''s committee list. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://www.legislature.ms.gov/calendars-and-schedules/house-schedule/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Committee exists: standing House committee with Chair Vince Mangold (Speaker White 2024-2027 list, jasonwhitems.com). NO VIDEO: legislature.ms.gov/webcastmenu offers only House Webcast, Senate Webcast, and Mississippi Legislature YouTube Channel (floor meetings only) — no House committee webcasts; faams.org notes only Senate committee meetings are streamed, none for the House. Searched the official MS Legislature YouTube channel for committee-titled videos — only floor/full-legislature videos found. Pages checked: webcastmenu, committees/house-committees, calendars-and-schedules/house-schedule, Speaker''s committee list. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Contingent Fund
+    still_meets: could not tell
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD: G=''could not tell'' — the sheet lists this under the wrong chamber; the committee actually exists as a JOINT committee (evidence documented below). COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). SURPRISE: exists, but as a JOINT committee, not a House standing committee. Official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf), JOINT COMMITTEES: ''Executive Contingent Fund (5 Senators, 5 Representatives)''. Joint Rule 34(a): ''Committee on Executive Contingent Fund, to consist of five (5) senators and five (5) representatives.'' It is NOT in the current House Rules Rule 60 House-standing list. No per-committee page exists on legislature.ms.gov (its /committees/ page is a nav stub with no committee pages; member lists appear only in session documents). No per-committee schedule/agendas page exists; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered and lists no agendas. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (channel ID confirmed, feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done: no other-state committee videos). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus.ls.state.ms.us/htms/h_rules.pdf, /htms/s_rules.pdf, 2024 HR 5. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Forestry
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Forestry 11'' (11 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Gaming 19'' (19 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Housing 7'' (7 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Insurance 21'' (21 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Interstate Cooperation 7'' (7 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Investigate State Offices
+    still_meets: could not tell
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD: G=''could not tell'' — the sheet lists this under the wrong chamber; the committee actually exists as a JOINT committee (evidence documented below). COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). SURPRISE: exists, but as a JOINT committee, not a House standing committee. Official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf), JOINT COMMITTEES: ''Investigate State Offices (9 Senators, 9 Representatives)''. Joint Rule 34(d): ''Committee to Investigate State Offices or Departments, nine (9) on the part of the Senate and nine (9) on the part of the House''. It is NOT in the current House Rules Rule 60 House-standing list (it appeared as a House committee in older official lists, e.g. 2001/2006 House committee member listings). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, s_rules.pdf, 2001/2006 h_cmtememb.htm, 2024 HR 5. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary A
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Judiciary A 25'' (25 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary B
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Judiciary B 25'' (25 members). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local and Private Legislation
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). Existence verified in official House Rules (billstatus.ls.state.ms.us/htms/h_rules.pdf), Rule 60 standing committees: ''Local and Private Legislation 7'' (7 members; name matches sheet exactly). No per-committee page exists on legislature.ms.gov (/committees/ is a nav stub; member lists only in session documents). No per-committee schedule/agendas page; the House-wide House Standing Meetings page (legislature.ms.gov/legislators/house-standing-meetings/) is JS-rendered. VIDEO: NONE FOUND, firm. House committees are not webcast: ''The House does livestream its proceedings in the House chamber, but not its 49 committees'' (Mississippi Today, via chamber row). legislature.ms.gov/webcastmenu posts only full-legislature/floor meetings to the official Mississippi Legislature YouTube channel (feed title ''Mississippi Legislature''). Web search for committee-titled hearing videos on that channel returned none (impostor check done). Pages checked: legislature.ms.gov/committees/, /help/, /legislators/house-standing-meetings/, /webcastmenu, billstatus h_rules.pdf, 2024 HR 5. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Management
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Management is a standing committee per official HR 5 (As Adopted by House, 2024 Regular Session), Rule 60: ''The following shall be the standing committees of the House: (a) Rules Committee, as provided for in Rule 11 of these rules; (b) Management Committee, as provided for in Rule 11A of these rules...'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Manly Barton. H/I: No per-committee own page or schedule/agenda page found on legislature.ms.gov or billstatus.ls.state.ms.us; legislature.ms.gov help page (legislature.ms.gov/help/) describes only a master House Committee list and master House Schedule — deep legislature.ms.gov paths failed to load (network error). HR 30 (2025, As Introduced) proposing Rule 104.1A would have required House committee agendas on the House website, indicating agendas were not routinely posted. VIDEO: firm none found. legislature.ms.gov/webcastmenu posts full-legislature webcasts on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA); House committees are not webcast. Checked channel video titles (recent through 2020): all committee-titled videos are Senate committees (Room 216 = Senate committee room: e.g. ''Public Health and Welfare - Room 216, 15 October, 2026'', ''Government Structure - Room 216'', ''Medicaid - Room 216, 1 Dec., 2022'', ''Energy Committee - Senate - Room 216'') or joint committees (JLBC, Joint Committee on Redistricting and Reapportionment). No House-titled committee video found. Also consistent with third-party note: ''Some of the Senate committee meetings are also streamed live on the channel.'' No NEEDS_BROWSER — existence confirmed via official text. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Marine Resources
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Marine Resources is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Marine Resources 11'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Brent Anderson. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Official channel (UCaLmAgbQMuI7kLvDNV6LluA) carries no Marine Resources hearing video. Impostor check: Senate has a similarly-named ''Ports and Marine Resources'' committee — its videos, if any appeared, would not count; none found for either House or Senate title on the channel. Legislature webcast page (legislature.ms.gov/webcastmenu) posts only full-legislature meetings; House committees are not webcast. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Medicaid is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Medicaid 19'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Missy McGee. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: channel videos titled ''Medicaid - Room 216, 1 Dec., 2022'', ''Medicaid - Room 216, 10 November, 2022'', ''Medicaid Committee Medicaid Delivery Options - Room 216, 30 November 2021'' are the SENATE Medicaid committee (Senate standing committees include ''Medicaid 11 members'' per official s_rules.pdf; Room 216 is the Senate committee room) — not this House committee, so they do not count. No House Medicaid hearing video exists on the channel. No NEEDS_BROWSER. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military Affairs
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Military Affairs is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Military Affairs 15'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Lester Carpenter. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: Senate''s analogue is ''Veterans and Military Affairs'' (official s_rules.pdf) — no videos for it or for House Military Affairs on the official channel (UCaLmAgbQMuI7kLvDNV6LluA). Web searches for ''Mississippi House Military Affairs committee hearing video'' returned no official channel video. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipalities
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Municipalities is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Municipalities 17'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Randy Rushing. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: Senate also has a ''Municipalities'' committee (11 members, s_rules.pdf); neither chamber''s Municipalities committee has a hearing video on the official channel (UCaLmAgbQMuI7kLvDNV6LluA). Web searches for a House Municipalities hearing video returned no official channel video. No NEEDS_BROWSER. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ports, Harbors and Airports
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Ports, Harbors and Airports is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Ports, Harbors and Airports 11'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Jeffrey S. Guice. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: Senate''s analogue is ''Ports and Marine Resources'' (s_rules.pdf); no video for it or for House Ports, Harbors and Airports on the official channel (UCaLmAgbQMuI7kLvDNV6LluA). Web searches returned no official channel hearing video. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health and Human Services
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Public Health and Human Services is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Public Health and Human Services 29'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Sam Creekmore IV. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: channel videos titled ''Public Health and Welfare - Room 216, 15 October, 2026'', ''Public Health and Welfare Committee (12/11/2020) Room 216'' etc. are the SENATE Public Health and Welfare committee (19 members, s_rules.pdf) — different committee, not counted. No ''Public Health and Human Services'' (House) hearing video exists on the channel. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Property
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Public Property is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''Public Property 15'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Richard Bennett. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: Senate also has a ''Public Property'' committee (7 members, s_rules.pdf); no hearing video for either chamber''s Public Property committee on the official channel (UCaLmAgbQMuI7kLvDNV6LluA). Web searches returned no official channel video. No NEEDS_BROWSER. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: Rules is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60: ''The following shall be the standing committees of the House: (a) Rules Committee, as provided for in Rule 11 of these rules...'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Fred Shanks. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. The official channel (UCaLmAgbQMuI7kLvDNV6LluA) carries no House Rules committee hearing video. No NEEDS_BROWSER. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Affairs
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). EXISTENCE: State Affairs is a standing committee per official HR 5 (As Adopted by House, 2024), Rule 60 committee list: ''State Affairs 13'' (billstatus.ls.state.ms.us/documents/2024/html/HR/HR0005PS.htm); also in current h_rules.pdf. Note: State Affairs is a NEW committee created in 2024 under Speaker Jason White (news lead, hattiesburgpatriot.com: ''State Affairs, another new committee... will be made up of 13 members''). Chair per Speaker''s Jan 2024 list (news lead, northsidesun.com): Hank Zuber III. H/I: No per-committee own page or schedule/agenda page found; only master House Committee list / House Schedule described on legislature.ms.gov/help/. VIDEO: firm none found. Impostor check: channel video ''Government Structure - Room 216, 14 October, 2026'' is the SENATE Government Structure committee — the Senate analogue of House State Affairs — not this committee, not counted. No State Affairs (House) hearing video on the channel. No NEEDS_BROWSER. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Library
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings (Ways and Means, Workforce Development, Tourism, Technology, Transportation) returned no videos; channel carries floor sessions only (impostor check: no similarly-named out-of-state committee videos on the channel). EXISTENCE: State Library is a House standing committee — Speaker White''s 2024-2028 committee-chairs announcement (jasonwhitems.com; also claymansell.com/post/speaker-white-announces-house-committee-chairs-and-vice-chairs) lists ''State Library | Chair: Karl Gibbs | Vice Chair: Stephanie Foster''; Vote Smart and FastDemocracy list Rep. Karl Gibbs as Chairman of the MS House State Library Committee; Joint Rules (billstatus.ls.state.ms.us/htms/j_rules.pdf) establish a joint Committee on State Library. It is NOT listed in the 2026 House Standing Meetings PDF (https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) — no reserved meeting slot, i.e., it has no regular schedule. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing (''House Committees'' under /committees) and the ''Measures by House Committee'' page (legislature.ms.gov/legislation/measures-by-house-committee/) are JS-rendered and return no text; checked 2026-10-17. I: official House standing-meetings schedule PDF cited above. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings (Ways and Means, Workforce Development, Tourism, Technology, Transportation) returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Technology — reserved slot Wednesday 9:00, Room 401-A; Speaker White''s 2024-2028 announcement lists ''Technology | Chair: Jill Ford | Vice Chair: John G. Faulkner''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Tourism — reserved slot Thursday 11:30, Room 402; Speaker White''s 2024-2028 announcement lists ''Tourism | Chair: Greg Haney | Vice Chair: Oscar Denton''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Transportation — reserved slots Wednesday 11:00 Room 204 and Thursday 11:00 Room 202; Speaker White''s 2024-2028 announcement lists ''Transportation | Chair: Steve Massengill | Vice Chair: Joseph Tubb''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Universities and Colleges
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Universities & Colleges — reserved slot Wednesday 3:00, Room 204; Speaker White''s 2024-2028 announcement lists ''Universities and Colleges | Chair: Donnie Scoggin | Vice Chair: Gregory Holloway, Sr.''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      example: https://www.youtube.com/watch?v=Qx0U24t-Lg8
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com search ''site:youtube.com Mississippi Legislature "Ways and Means" committee'' returned no results; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Ways and Means — reserved slots Tuesday and Thursday 10:00, Room 201-H; 2026 official bill SB 2208 (billstatus) references ''The Chairman of the Ways and Means Committee of the Mississippi House of Representatives''; Speaker White''s announcement lists ''Ways and Means | Chair: Trey Lamar | Vice Chair: Jody Steverson''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the newest recording of this committee on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is "Ways and Means - Room 113, Sept. 23, 2025; 1:30 PM" (2025-09-24).'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildlife, Fisheries and Parks
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Wildlife, Fisheries & Parks — reserved slot Wednesday 10:00, Room 114; Speaker White''s announcement lists ''Wildlife Fisheries and Parks | Chair: Bill Kinkade | Vice Chair: Jimmy Fondren''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce Development
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Workforce Development — reserved slot Tuesday 9:30, Room 402; 2026 official bills HB 1472, HB 338, HB 841 (billstatus) were referred to House Workforce Development; Speaker White''s announcement lists ''Workforce Development | Chair: Donnie Bell | Vice Chair: Dana McLean''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Youth and Family Affairs
+    still_meets: 'yes'
+    url: http://legislature.ms.gov/committees/house-committees/
+    schedule: https://billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'COORD-NORMALIZED 2026-10-17: H set to the official House committees roster URL (committees have no individual pages; any ''H=none found'' note below is superseded). CHAMBER ARCHIVE (MS House): NONE FOUND — firm. legislature.ms.gov/webcastmenu posts only House Webcast, Senate Webcast, Mississippi Legislature YouTube channel (https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/featured), and Live Webcasts — no committee webcast/archive. Secondary confirmation (Mississippi Today via enterprise-journal.com): ''The House does livestream its proceedings in the House chamber, but not its 49 committees.'' site:youtube.com searches for MS Legislature House committee hearings returned no videos; channel carries floor sessions only. EXISTENCE: official 2026 House Standing Meetings PDF (billstatus.ls.state.ms.us/2026/pdf/H_Standing.pdf, updated 2026-01-05) lists Youth and Family Affairs — reserved slot Tuesday 8:30, Room 103; Speaker White''s announcement lists ''Youth and Family Affairs | Chair: Otis Anthony | Vice Chair: Kabir Karriem''. H: no per-committee page URL resolvable via text methods — legislature.ms.gov committee listing and ''Measures by House Committee'' page are JS-rendered and return no text; checked 2026-10-17. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: http://legislature.ms.gov/committees/house-committees/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legislature.ms.gov/webcastmenu
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legislature.ms.gov/
+  schedule: https://www.legislature.ms.gov/webcastmenu
+  bills_listed: 'no'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.legislature.ms.gov/webcastmenu
+    example: https://www.youtube.com/watch?v=qojYnb2IlZA
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'The joint redistricting committee''s eight statewide hearings (Aug-Sep 2026) were broadcast live on the Mississippi Legislature YouTube channel (per Mississippi Free Press); recordings are posted one video per hearing. Example: ''10.13.26 Full Legislature Meeting'' at youtube.com/watch?v=qojYnb2IlZA, the channel''s most recent video as of 2026-10-14.'
+  youtube: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCaLmAgbQMuI7kLvDNV6LluA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-12'
+  live: https://www.legislature.ms.gov/webcastmenu
+  access: open
+  note: 'Video title (''10.13.26 Full Legislature Meeting'') does not name a specific committee; it is on the official Mississippi Legislature channel (channel name verified via its RSS feed title) and is the channel''s most recent video as of 2026-10-14, consistent with a joint/full-legislature meeting. Z: 2026-02-12 is the oldest date confirmed via FastDemocracy''s catalog; channel has posted since the 2020 session.'
+  committees:
+  - name: Performance Evaluation and Expenditure Review
+    still_meets: 'yes'
+    url: https://www.peer.ms.gov/
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'PEER = the Joint Legislative Committee on Performance Evaluation and Expenditure Review, the legislature''s joint oversight committee created in 1973 (confirmed on its official site peer.ms.gov: ''a nonpartisan standing committee of the Mississippi Legislature''). Searched the official Mississippi Legislature YouTube channel (@MississippiLegislature, UCaLmAgbQMuI7kLvDNV6LluA) via YouTube channel search for PEER committee hearing videos — none found (search returned only Joint Committee on Redistricting videos). Checked peer.ms.gov directly: the site offers Publications, About the PEER Committee, Committee Members, Review Process, FAQ, News, and Recent Reports (latest Report #735, 10/02/2026) but no meeting video archive and no meeting schedule page (I none found). The joint redistricting committee''s Aug–Sep 2026 hearings ARE on the channel, confirming joint hearings are posted there when streamed — PEER simply posts no hearing videos. J=none found, P=no video found. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: https://www.peer.ms.gov/
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.legislature.ms.gov/
+  schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+  bills_listed: 'no'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.legislature.ms.gov/webcastmenu
+    status: found
+  floor_video:
+    platform: YouTube
+    url: https://www.legislature.ms.gov/webcastmenu
+    status: found
+  organized: one recording per hearing
+  find_one: The Mississippi Legislature YouTube channel (linked from legislature.ms.gov/webcastmenu) posts one video per meeting/session; some Senate committee meetings are streamed live on the channel (per Lt. Gov. streaming page and faams.org). Find a hearing by its date-titled video, e.g. '10.13.26 Full Legislature Meeting' at youtube.com/watch?v=qojYnb2IlZA.
+  youtube: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCaLmAgbQMuI7kLvDNV6LluA
+  captions: could not tell
+  download: 'no'
+  archive_from: '2026-02-12'
+  live: https://www.legislature.ms.gov/webcastmenu
+  access: open
+  note: 'NEEDS_BROWSER: pull specific recent Senate committee-hearing and Senate floor-session video URLs (watch?v=) from the Mississippi Legislature YouTube channel (channel page is JS-rendered). Lt. Gov. streaming page (ltgovhosemann.ms.gov/streaming): ''The Mississippi Senate is in the process of launching a project to webcast all committee meetings... Floor debate is available on webcast when the Senate is in session. Visit Mississippi Legislature - YouTube.'' Z: 2026-02-12 is the oldest date confirmed via FastDemocracy''s catalog of channel videos (MS Senate Floor 12 Feb 2026); channel has posted since the 2020 session.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=ZaZNJSR5qyQ
+      captions: could not tell
+      access: open
+    note: 'Committee still exists: Senate standing committee per Senate Rules (SR 1) and current Senate committee chairmen announcements (Chuck Younger, Chair; Andy Berry, Vice-Chair). legislature.ms.gov committee pages are JS-rendered with no text-resolvable individual page. Senate identity confirmed via Room 210 (Senate committee room); House-lookalike Room 113 videos excluded. Video verified playable via oEmbed on official @MississippiLegislature channel; title matches committee name.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: County Affairs
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=jtuHpCqXXl0
+      captions: could not tell
+      access: open
+    note: 'Committee still exists: Senate standing committee per Senate Rules (SR 1) and current Senate committee chairmen announcements (Derrick Simmons, Chair; Joseph M. Seymour, Vice-Chair). legislature.ms.gov committee pages are JS-rendered with no text-resolvable individual page. Senate identity confirmed via Room 409; House-lookalike Room 113 videos excluded. Video verified playable via oEmbed on official @MississippiLegislature channel; title matches committee name.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=3vGp7ihT9wI
+      captions: could not tell
+      access: open
+    note: 'Committee still exists: Senate standing committee per Senate Rules (SR 1) and current Senate committee chairmen announcements (Joel R. Carter Jr., Chair; Bart Williams, Vice-Chair). legislature.ms.gov committee pages are JS-rendered with no text-resolvable individual page. Senate identity confirmed via Room 409; House-lookalike Room 113 videos excluded. Video verified playable via oEmbed on official @MississippiLegislature channel; title matches committee name.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Protection, Conservation and Water Resources
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=qG_jf5Y9adA
+      captions: could not tell
+      access: open
+    note: 'Committee still exists: Senate standing committee per Senate Rules (SR 1) and current Senate committee chairmen announcements (Scott DeLano, Chair; Mike Thompson, Vice-Chair). legislature.ms.gov committee pages are JS-rendered with no text-resolvable individual page. Senate identity confirmed via Room 409. Video verified playable via oEmbed on official @MississippiLegislature channel; title ''Environment Prot, Cons and Water Res'' matches committee name.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Accountability, Efficiency, Transparency
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=_YI1njr1--8
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Accountability, Efficiency, Transparency - Room 210, 19 March, 2026; 1:00 PM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=Mississippi+Legislature+Accountability+Efficiency+Transparency+Committee and extract the watch?v= URL of the video titled ''Accountability, Efficiency, Transparency - Room 210, 19 March, 2026; 1:00 PM'' on the official Mississippi Legislature channel. Verified via text: official channel posts this Senate committee''s meetings (Room 210 is a Senate webcast room; 2021 titles explicitly say ''Senate - Accountability, Efficiency, Transparency''); newest meeting 2026-03-19. G=yes: named in current-term Senate committee chairs list (David Parker, Chair) and 2025 Senate Summary of Legislation TOC (legislature.ms.gov). H: individual committee pages are JS-only at legislature.ms.gov/committees/senate-committees/ (URL unverifiable via text). I: official Senate Committee Schedule (all Senate committees; printed 2026-10-15). K: channel posts one video per meeting, no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=op5vIXqrGMo
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Appropriations - Room 216, 16 July, 2026; 6:25" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Appropriations+-+Room+216%22+2026+Mississippi+Legislature&sp=CAISAhAB and extract the watch?v= URL of the video titled ''Appropriations - Room 216, 16 July, 2026; 6:25'' on the official Mississippi Legislature channel. Verified via text: date-sorted channel search confirms this is the newest Senate Appropriations meeting video (2026-07-16; 2021 titles explicitly say ''Senate - Appropriations''). G=yes: current-term chairs list (W. Briggs Hopson III, Chair); 2026 bills referred ''To: Appropriations'' (official bill texts). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Business and Financial Institutions
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=TaENg9kKTnI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Business and Financial Institutions - Room 216, 25 March, 2026; 9:30 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=Mississippi+Legislature+Business+and+Financial+Institutions+Committee and extract the watch?v= URL of the video titled ''Business and Financial Institutions - Room 216, 25 March, 2026; 9:30 AM'' on the official Mississippi Legislature channel. Verified via text: newest of 19 channel videos for this committee, 2026-03-25 (2021 titles explicitly say ''Senate - Business and Financial Institutions''). G=yes: current-term chairs list (John A. Polk, Chair); 2025 Senate Summary of Legislation TOC (legislature.ms.gov). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Constitution
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=4b7RLLhmru8
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Constitution - Room 210, 1 April, 2024: 4:30 PM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Constitution+-+Room%22+Mississippi+Legislature and extract the watch?v= URL of the video titled ''Constitution - Room 210, 1 April, 2024: 4:30 PM'' on the official Mississippi Legislature channel. Verified via text: newest Senate Constitution video on the channel is 2024-04-01 (only other Senate one is ''Senate - Constitution, Room 216, 2/1/2021''; the 2024-10-24 ''Constitution - Room 113'' video is the HOUSE committee, excluded). Not stale (2024-04-01 is after 2025-01-01). G=yes: current-term chairs list (Angela Burks Hill, Chair). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=n1bcwNgnzbU
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Corrections - Room 210, 24 March, 2026; 10:30 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Corrections+-+Room%22+Mississippi+Legislature+OR+%22Senate+-+Corrections%22 and extract the watch?v= URL of the video titled ''Corrections - Room 210, 24 March, 2026; 10:30 AM'' on the official Mississippi Legislature channel. Verified via text: newest of 20 channel videos for this committee, 2026-03-24, all in Senate webcast rooms (210/216/409). G=yes: current-term chairs list (Juan Barnett, Chair); official Senate Committee Schedule 2026-10-15 lists ''Joint meeting with Corrections Committee''. H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Drug Policy
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=lYNVkEw3Izw
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Drug Policy - Room 409, 26 February, 2026; 2:30 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Drug+Policy+-+Room%22+Mississippi+Legislature and extract the watch?v= URL of the video titled ''Drug Policy - Room 409, 26 February, 2026; 2:30 P.M.'' on the official Mississippi Legislature channel. Verified via text: newest Senate Drug Policy video, 2026-02-26 (Room 113 videos are the HOUSE Drug Policy committee, excluded; Room 409 is Senate-side). G=yes: current-term chairs list (Angela Turner-Ford, Chair); 2025 Senate Summary of Legislation TOC (legislature.ms.gov). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic and Workforce Development
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=fFb5jwE_L9U
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Economic and Workforce Development - Room 409, 31 March, 2026; 9:30 A.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Economic+and+Workforce+Development+-+Room%22+Mississippi+Legislature and extract the watch?v= URL of the video titled ''Economic and Workforce Development - Room 409, 31 March, 2026; 9:30 A.M.'' on the official Mississippi Legislature channel. Verified via text: newest of 18 channel videos for this committee, 2026-03-31 (2021 title explicitly says ''Senate - Economic and Workforce Development''). G=yes: current-term chairs list (Daniel H. Sparks, Chair); 2025 Senate Summary of Legislation TOC (legislature.ms.gov). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=BQ4vZrfkF88
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Education - Room 409, 25 February, 2026; 1:30 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Education+-+Room%22+Mississippi+Legislature+2026 and extract the watch?v= URL of the video titled ''Education - Room 409, 25 February, 2026; 1:30 P.M.'' on the official Mississippi Legislature channel. Verified via text: newest Senate Education video, 2026-02-25; Rooms 216/409 are Senate webcast rooms (House streams from Room 113/chamber); ''Education - Room 216, 29 January, 2026'' matches news report of Senate Education Committee meeting that day. G=yes: current-term chairs list (Dennis DeBar Jr., Chair). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=FRTObBfaSts
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Elections - Room 409, 26 February, 2026; 1:00 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Elections+-+Room%22+Mississippi+Legislature and extract the watch?v= URL of the video titled ''Elections - Room 409, 26 February, 2026; 1:00 P.M.'' on the official Mississippi Legislature channel. Verified via text: newest Senate Elections video, 2026-02-26 (2021 titles explicitly say ''Senate - Elections''; all in Senate webcast rooms 210/216/409). G=yes: current-term chairs list (Jeremy England, Chair). H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. K: no per-committee playlists.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrolled Bills
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No Enrolled Bills committee meeting video found on the official Mississippi Legislature YouTube channel. Pages checked: YouTube channel search for ''Enrolled Bills Mississippi Legislature Senate Committee'' (only unrelated result: 14-year-old ''Lt Gov Reeves Picks Senate Committee Chiefs'') and for ''"Enrolled Bills - Room" OR "Enrolled Bills Committee"'' (only unrelated non-legislature videos). Committee is procedural (prepares enrolled bills for signature) and does not hold public streamed hearings. G=yes: current-term chairs list (David Jordan, Chair); Sept 2026 reporting notes Juan Barnett was vice chairman of the Senate Enrolled Bills Committee. H: individual committee pages JS-only (see row 1212 note). I: official Senate Committee Schedule. Checked 2026-11-12 by Tocqueville Project hearing tools: none of the 700 recordings posted since 2025-01-01 on the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber is titled with this committee.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive Contingent Fund
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=FDK2YW_69Lc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Executive Contingent Fund - Room 409, 23 Jan., 2024; 1:00 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Executive+Contingent+Fund%22+Mississippi+Senate and extract the watch?v= URL for the newest video titled ''Executive Contingent Fund - Room 409, 23 Jan., 2024; 1:00 P.M.'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2024-01-23 (verified via channel search 2026-10-17; no 2025/2026 videos found). Newest recording is before 2025-01-01: stopped posting video after 2024-01-23. Text methods could not extract watch URLs (YouTube search pages strip URLs; RSS 404s; web search does not index these low-view videos). Existence verified via official Joint Rules (billstatus.ls.state.ms.us/htms/j_rules.pdf — joint committee, 5 senators + 5 representatives). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 409 is a Senate-side committee room (per ltgovhosemann.ms.gov).'
+    source: https://www.youtube.com/watch?v=FDK2YW_69Lc
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=kI1Y8iSUS6Q
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Finance - Room 216, 30 March, 2026; 11:00 PM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Finance%22+Mississippi+Senate+committee+Room and extract the watch?v= URL for the newest video titled ''Finance - Room 216, 30 March, 2026; 11:00 PM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-03-30 (verified via channel search 2026-10-17; grab any newer one if present). Text methods could not extract watch URLs (YouTube search pages strip URLs; RSS 404s; web search does not index these low-view videos). Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Finance 26 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 216 is a Senate committee room (House streams from Rm 113 / House Chamber).'
+    source: https://www.youtube.com/watch?v=kI1Y8iSUS6Q
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Forestry
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=2kyIFg3tLf4
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Forestry - Room 210, 25 March, 2026; 1:15 PM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Forestry%22+Mississippi+Senate+committee+Room and extract the watch?v= URL for the newest video titled ''Forestry - Room 210, 25 March, 2026; 1:15 PM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-03-25 (verified via channel search 2026-10-17; grab any newer one if present). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Forestry 9 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 210 is Senate-side (per ltgovhosemann.ms.gov).'
+    source: https://www.youtube.com/watch?v=2kyIFg3tLf4
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Gaming
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=maWvorK_5qc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Gaming - Room 210, 2 February, 2026; 1:30 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Gaming%22+Mississippi+Senate+committee+Room and extract the watch?v= URL for the newest video titled ''Gaming - Room 210, 2 February, 2026; 1:30 P.M.'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-02-02 (verified via channel search 2026-10-17; grab any newer one if present). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Gaming 9 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 210 is Senate-side (per ltgovhosemann.ms.gov).'
+    source: https://www.youtube.com/watch?v=maWvorK_5qc
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Structure
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=PrNQ5qDQig0
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Government Structure - Room 216, 14 October, 2026; 9:00 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Government+Structure%22+Mississippi+Senate+committee and extract the watch?v= URL for the newest video titled ''Government Structure - Room 216, 14 October, 2026; 9:00 AM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-10-14 (verified via channel search 2026-10-17; grab any newer one if present). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Government Structure 7 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Name is unique to the Senate (no House counterpart).'
+    source: https://www.youtube.com/watch?v=PrNQ5qDQig0
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Highways and Transportation
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=rwPaOE_ezbM
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Highways and Transportation - Room 216, 25 March, 2026; 11:45 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Highways+and+Transportation%22+Mississippi+Legislature and extract the watch?v= URL for the newest video titled ''Highways and Transportation - Room 216, 25 March, 2026; 11:45 AM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-03-25 (verified via channel search 2026-10-17; grab any newer one if present). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Highways and Transportation 19 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 216 is a Senate committee room (House streams from Rm 113 / House Chamber).'
+    source: https://www.youtube.com/watch?v=rwPaOE_ezbM
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=z67kdzJOBik
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Housing - Room 216, 29 January, 2026; 10:45 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Housing%22+Mississippi+Legislature+committee+Room and extract the watch?v= URL for the newest video titled ''Housing - Room 216, 29 January, 2026; 10:45 AM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2026-01-29 (verified via channel search 2026-10-17; grab any newer one if present; skip ''Housing Study Committee'' videos — a different body). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Housing 7 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Name is unique to the Senate (no House counterpart).'
+    source: https://www.youtube.com/watch?v=z67kdzJOBik
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=30PP8N_U7T8
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Insurance - Room 216, 4 March, 2025; 9:00 AM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Insurance%22+Mississippi+Legislature+Senate+committee+Room and extract the watch?v= URL for the newest video titled ''Insurance - Room 216, 4 March, 2025; 9:00 AM'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2025-03-04 (verified via channel search 2026-10-17; grab any newer one if present; skip ''Insurance Study Committee'' videos — a different body). Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Insurance 13 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 216 is a Senate committee room (House streams from Rm 113 / House Chamber).'
+    source: https://www.youtube.com/watch?v=30PP8N_U7T8
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate and Federal Cooperation
+    still_meets: 'yes'
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=1EIJ3dAWZcY
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Interstate and Federal Cooperation - Room 409, 24 Jan., 2024; 2:00 P.M." — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. open https://www.youtube.com/results?search_query=%22Interstate+and+Federal+Cooperation%22+Mississippi+Legislature and extract the watch?v= URL for the newest video titled ''Interstate and Federal Cooperation - Room 409, 24 Jan., 2024; 2:00 P.M.'' on the official Mississippi Legislature channel (UCaLmAgbQMuI7kLvDNV6LluA) — meeting date 2024-01-24 (verified via channel search 2026-10-17; no 2025/2026 videos found). Newest recording is before 2025-01-01: stopped posting video after 2024-01-24. Text methods could not extract watch URLs. Existence verified via official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf — ''Interstate and Federal Cooperation 5 members''). No per-committee page or agendas found on legislature.ms.gov via text methods. Room 409 is a Senate-side committee room (per ltgovhosemann.ms.gov).'
+    source: https://www.youtube.com/watch?v=1EIJ3dAWZcY
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Investigate State Offices
+    still_meets: could not tell
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos
+      captions: could not tell
+      access: open
+    note: 'COORD: G=''could not tell'' — the sheet lists this under the wrong chamber; the committee actually exists as a JOINT committee (evidence documented below). NEEDS_BROWSER: https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Investigate State Offices'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a JOINT committee, not a standing committee: official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''JOINT COMMITTEES — Executive Contingent Fund (5 Senators, 5 Representatives) Investigate State Offices (9 Senators, 9 Representatives) State Library (5 Senators, 5 Representatives) Enrolled Bills (5 Senators, 5 Representatives)''; Albert Butler chaired its Senate members per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles, citizenportal.ai article extracts (no video URL exposed). Recording page added 2026-11-12 by Tocqueville Project hearing tools: the Mississippi Legislature''s YouTube channel, which titles each meeting "<Committee> - <date>" without naming the chamber; the House and Senate both have a committee by this name, so no single recording is given as an example.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary, Division A
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=RoFJoYcFS1g
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Jud A - Room 216, 15 July, 2026; 5:00 PM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Judiciary, Division A'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Judiciary, Division A ... 15 members''; Brice Wiggins, Chair per 2026 chairmen announcement; meetings scheduled 2026-11-09 and 2026-11-10 on the official Senate Committee Schedule (billstatus.ls.state.ms.us/htms/s_sched.htm, printed 2026-10-15). The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles, citizenportal.ai article extracts (no video URL exposed).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary, Division B
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=kGEzsMmi5Tc
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Judiciary, Division B - Room 409, 1 April, 2026; 11:30 A.M." — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Judiciary, Division B'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Judiciary, Division B ... 15 members''; Joey Fillingane, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles. Do not confuse with Mississippi House Judiciary B videos.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=3YilA27SdJI
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Labor - Room 409, 30 January, 2025; 2:30 P.M." — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Labor'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Labor ... 9 members''; Jason Barrett, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles. Do not confuse with the U.S. Senate HELP committee or other states'' labor committees.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local and Private
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=kj3d2J-4Iao
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Local and Private - Room 210, 30 March, 2026; 11:00 AM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Local and Private'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Local and Private ... 5 members''; Rita Potts Parks, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=_oaHL_TxaeU
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Medicaid - Room 216, 27 February, 2026; 9:30 AM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Medicaid'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Medicaid ... 11 members''; Kevin Blackwell, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipalities
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=7HoJZ3ohjm4
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Municipalities - Room 216, 30 January, 2026; 9:30 AM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Municipalities'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Municipalities ... 11 members''; Chad McMahan, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ports and Marine Resources
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=dkaliMSLzDQ
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Ports and Marine Resources - Room 216, 2 March, 2026; 3:30 PM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Ports and Marine Resources'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Ports and Marine Resources ... 11 members''; Mike Thompson, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Health and Welfare
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=50aGmjXYC-8
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Public Health and Welfare - Room 216, 15 October, 2026; 10:00 AM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Public Health and Welfare'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Public Health and Welfare ... 19 members''; Hob Bryan, Chair per 2026 chairmen announcement; meeting 2026-10-15 (joint with Corrections Committee) on the official Senate Committee Schedule (billstatus.ls.state.ms.us/htms/s_sched.htm, printed 2026-10-15). The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles, citizenportal.ai article extracts (no video URL exposed). Do not confuse with House Public Health and Human Services committee videos.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Property
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=dRtbZgKsC-4
+      captions: could not tell
+      access: no video found
+    note: 'BROWSER-RESOLVED 2026-10-18: "Public Property - Room 210, 3 March, 2026; 1:15 PM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA/videos (official Mississippi Legislature YouTube channel, linked from legislature.ms.gov/webcastmenu) — search/scroll for a video verifiably of a Senate ''Public Property'' committee hearing (title/page must name Mississippi + the committee); capture the single watch?v= URL and meeting date; check for captions. Committee exists (G=yes) as a standing committee per official Senate Rules (billstatus.ls.state.ms.us/htms/s_rules.pdf): ''Public Property ... 7 members''; Benjamin Suber, Chair per 2026 chairmen announcement. The channel posts one video per meeting with no per-committee playlists. Text-method pages checked with no verifiable committee video found: channel videos tab (JS-only, empty text extract), YouTube channel RSS (404), multiple web searches of YouTube titles.'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=D0iLWTybeeg
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Rules - Room 216, 4 March, 2025; 4:10 PM" — opened individually on the official Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); exact title and channel confirmed on the watch page. Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA (channel UCaLmAgbQMuI7kLvDNV6LluA, handle @MississippiLegislature, linked from legislature.ms.gov/webcastmenu). Find the video titled ''Rules - Room 216, 4 March, 2025; 4:10 PM'' — the newest Senate Rules Committee video found via YouTube channel search (verified 2026-10-17; no Rules committee video appears among the channel''s 100 most recent uploads, Oct 2026–Mar 2026, and none newer surfaced in date-filtered search). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf lists ''Rules, as provided for in Rule 65'' among standing committees). MS Senate committees have no individual pages on legislature.ms.gov (H none found; consistent with prior wave-14 MS Senate batches). I = official Mississippi State Senate Committee Schedule. No per-committee playlist on the channel (K none found). Watch pages return no text to fetchers, so captions could not be checked (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=I9YTYSmBi-8
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Technology - Room 216, 18 March, 2026; 2:00 PM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA. Find video #80, titled ''Technology - Room 216, 18 March, 2026; 2:00 PM'' — the newest Senate Technology Committee video (verified 2026-10-17 via the channel''s reverse-chronological uploads list; no Technology video is newer). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf). MS Senate committees have no individual pages on legislature.ms.gov (H none found). I = official Mississippi State Senate Committee Schedule. No per-committee playlist (K none found). Captions could not be checked via text (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=4sdJpKnT9c0
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Tourism - Room 210, 2 February, 2026; 4:00 P.M." — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA (or YouTube search within the channel). Find the video titled ''Tourism - Room 210, 2 February, 2026; 4:00 P.M.'' — the newest Senate Tourism Committee video found via YouTube channel search (verified 2026-10-17; no Tourism video appears among the channel''s 100 most recent uploads, Oct 2026–Mar 2026). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf). MS Senate committees have no individual pages on legislature.ms.gov (H none found). I = official Mississippi State Senate Committee Schedule. No per-committee playlist (K none found). Captions could not be checked via text (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Universities and Colleges
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=WaolgKl_lWo
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Universities and Colleges - Room 216, 12 March, 2026; 9:30 AM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA. Find video #97, titled ''Universities and Colleges - Room 216, 12 March, 2026; 9:30 AM'' — the newest Senate Universities and Colleges video (verified 2026-10-17 via the channel''s reverse-chronological uploads list; no newer one exists). Confirm it is the SENATE committee''s recording (Room 216 is a Senate webcast room; the House committee of the same name meets in the House Chamber — e.g., the channel also hosts ''House - Universities and Colleges, House Chamber, 1/27/2021'', which must NOT be used). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf). MS Senate committees have no individual pages on legislature.ms.gov (H none found). I = official Mississippi State Senate Committee Schedule. No per-committee playlist (K none found). Captions could not be checked via text (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans and Military Affairs
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=LHo5Oo1XU9M
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Veterans and Military Affairs - Room 210, 30 March, 2026; 12:30 PM" — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA. Find video #47, titled ''Veterans and Military Affairs - Room 210, 30 March, 2026; 12:30 PM'' — the newest Senate Veterans and Military Affairs video (verified 2026-10-17 via the channel''s reverse-chronological uploads list; no newer one exists). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf). MS Senate committees have no individual pages on legislature.ms.gov (H none found). I = official Mississippi State Senate Committee Schedule. No per-committee playlist (K none found). Captions could not be checked via text (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Wildlife, Fisheries and Parks
+    still_meets: 'yes'
+    schedule: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=m48EKIDAXio
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Wildlife, Fisheries and Parks - Room 409, 13 October, 2026; 10:00 A.M." — newest official-channel video on the Mississippi Legislature YouTube channel (UCaLmAgbQMuI7kLvDNV6LluA, @MississippiLegislature); title names the Senate committee with a Senate room (216/210/409). Open the official ''Mississippi Legislature'' YouTube channel uploads playlist https://www.youtube.com/playlist?list=UUaLmAgbQMuI7kLvDNV6LluA. Find video #3, titled ''Wildlife, Fisheries and Parks - Room 409, 13 October, 2026; 10:00 A.M.'' — the newest Senate Wildlife, Fisheries and Parks video (verified 2026-10-17 via the channel''s reverse-chronological uploads list and YouTube channel search; streamed 4 days ago). Extract the single-video watch URL for L and confirm the date for M. Committee verified as a Senate standing committee in the Senate Rules (SR 1; billstatus.ls.state.ms.us/htms/s_rules.pdf). MS Senate committees have no individual pages on legislature.ms.gov (H none found). I = official Mississippi State Senate Committee Schedule. No per-committee playlist (K none found). Captions could not be checked via text (O could not tell); video is on the public channel (P open).'
+    source: https://billstatus.ls.state.ms.us/htms/s_sched.htm
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Cybersecurity Select
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ms/committees/upper-Cybersecurity-Select-25327901-fcbf-40e0-81c5-88e5e6b81365.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Ethics
+    url: https://billstatus.ls.state.ms.us/htms/s_cmtememb.xml
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ms/committees/upper-Ethics-04d3043b-3bbe-4ebe-834a-217a5b2cae97.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Redistricting and Reapportionment Select
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ms/committees/upper-Redistricting-and-Reapportionment-Select-a24f1614-65dc-448f-99c1-1eb4a63112c1.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: State Library
+    url: https://billstatus.ls.state.ms.us/htms/s_cmtememb.xml
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ms/committees/upper-State-Library-95c361f3-93e5-4d25-8521-585d00bb7815.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.legislature.ms.gov/webcastmenu
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Mississippi Public Service Commission (PSC)
+  kind: utility commission
+  url: https://www.psc.ms.gov/
+  holds_meetings: 'yes'
+  calendar: https://www.psc.ms.gov/exec-sec/hearings
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@MississippiPSC
+    example: https://www.youtube.com/live/SoaJw6iPyPQ?si=w-6oM8FO87IoWZlU
+    status: found
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@MississippiPSC
+    example: https://www.youtube.com/watch?v=wbrs3EN_O5w
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@MississippiPSC
+  captions: could not tell
+  download: 'no'
+  archive_from: '2022'
+  live: https://www.psc.ms.gov/webcast
+  access: open
+  note: Monthly open meetings stream on YouTube; evidentiary hearings (e.g., Atmos Energy rate case, docket 2025UN59, heard Sept. 30-Oct. 2, 2025) are also posted. Mississippi SB2259 (2026) requires state bodies to livestream public meetings.
+  source: https://www.psc.ms.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Mississippi bill status XML (billstatus.ls.state.ms.us)
+  kind: official feed
+  carries: 'XML with a DTD: allmsrs.xml (every measure and its last action), one history XML per bill (history/HB/HB0001.xml) and committee member XML files (htms/{h|s}_cmtememb.xml).'
+  url: https://billstatus.ls.state.ms.us/
+  example: https://billstatus.ls.state.ms.us/2026/pdf/all_measures/allmsrs.xml
+  kept_up: allmsrs.xml dated 2026-06-22 (session over); bill history XML dated 2026-06-22. Open States MS scraper reads it.
+  note: 2026-10-14 GET 2026/pdf/all_measures/allmsrs.xml 200 text/xml (1,920,768 bytes); 2026/pdf/history/HB/HB0001.xml 200 text/xml.
+  source: https://billstatus.ls.state.ms.us/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Mississippi Administrative Code per-rule PDFs (Secretary of State adminsearch)
+  kind: none found (official web pages only)
+  carries: One PDF per rule number under /adminsearch/ACCode/<id>.pdf (example 2.4 MB, 2026-08-11); search interface only for discovery.
+  url: https://www.sos.ms.gov/adminsearch/
+  example: https://www.sos.ms.gov/adminsearch/ACCode/00000210c.pdf
+  kept_up: Example PDF Last-Modified 2026-08-11.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 2448255 bytes, Last-Modified Tue, 11 Aug 2026 13:37:57 GMT)
+  source: https://www.sos.ms.gov/adminsearch/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Mississippi Administrative Bulletin (AdminSearchService)
+  kind: undocumented JSON on an official site
+  carries: A script service behind the search page returns filings proposed in a date range (agency, rule, summary, system number and the file names of the scanned notice and full text). The notice itself is a scan with no text.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.sos.ms.gov: robots.txt allows this path.'
+  url: https://www.sos.ms.gov/adminsearch/default.aspx?current_page=Bulletin
+  example: https://www.sos.ms.gov/adminsearch/AdminSearchService.asmx/BulletinSearch
+  kept_up: Returned filings dated 2 Oct 2026
+  note: 2026-10-14 plain Python GET https://www.sos.ms.gov/adminsearch/default.aspx?current_page=Bulletin returned 200 (11736 bytes). POST above returned 200 application/json.
+  source: https://www.sos.ms.gov/adminsearch/default.aspx?current_page=Bulletin
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Mississippi PSC monthly dockets and CTS portal
+  carries: The PSC site posts, for each monthly open meeting, a PDF docket of every pending case by section with docket number, utility, filing date and caption. The case tracking portal (ctsportal.psc.ms.gov) fails TLS (incomplete certificate chain) for both Python and WebFetch, and the reader notes say a Cloudflare Turnstile check sits in front of every search.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.psc.ms.gov: robots.txt allows this path.'
+  url: https://www.psc.ms.gov/exec-sec/dockets
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: '2026-10-14 plain Python GET https://www.psc.ms.gov/exec-sec/dockets returned 200 (89305 bytes). ctsportal.psc.ms.gov: Python SSL error ''unable to get local issuer certificate''; WebFetch ''unable to verify the first certificate''.'
+  source: https://www.psc.ms.gov/exec-sec/dockets
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

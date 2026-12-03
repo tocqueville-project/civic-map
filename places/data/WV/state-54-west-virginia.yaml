@@ -1,0 +1,934 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-wv
+name: West Virginia
+kind: state
+state: WV
+census:
+  geoid: '54'
+law:
+- what: statutes
+  name: West Virginia Code
+  publisher: West Virginia Legislature
+  url: https://code.wvlegislature.gov/
+  contents: https://code.wvlegislature.gov/
+  unit: article (HTML section list + full-article PDF)
+  link_pattern: https://code.wvlegislature.gov/{CHAPTER}-{ARTICLE} — CHAPTER = 1–66 plus lettered chapters (5A–5H, 6A–6D, 7A, 8A, 9A, 11A, 11B, 15A, 16A, 17A); ARTICLE = article number within chapter; full-article PDFs at https://code.wvlegislature.gov/pdf/{CHAPTER}-{ARTICLE}/
+  example: https://code.wvlegislature.gov/8-14
+  pages: ~70 chapters
+  format: HTML + PDF
+  current_through: not stated on site; article PDFs are generated on demand and stamped with retrieval date (2026-10-14)
+  bulk:
+    status: none found
+    format: HTML browse by chapter/article; no date shown
+  crawl_delay: 'none (robots.txt has no Crawl-delay; only Disallow: /wp-admin/)'
+  note: Official site of the WV Legislature. Article page lists sections; following an internal link lands on the full-article PDF.
+  source: https://code.wvlegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wv/code
+    sections: 31293
+    current_to: Legislature's code pages as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: West Virginia Code of State Rules
+  publisher: West Virginia Secretary of State
+  url: https://apps.sos.wv.gov/adlaw/csr/
+  contents: https://apps.sos.wv.gov/adlaw/csr/
+  unit: rule series as one PDF (filing PDF contains the full rule text of the series)
+  link_pattern: https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId={DOCID}&Format=PDF — DOCID = numeric per-filing document ID (not derivable; found via the site's rule search); rule citations use {TITLE}CSR{SERIES} (e.g. 191CSR3, 155CSR09)
+  example: https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=59341&Format=PDF
+  pages: hundreds of title-series across ~200+ title numbers; exact count not verified
+  format: PDF
+  current_through: not stated on site as a single date; filings carry filing/effective dates
+  bulk:
+    status: none found
+    format: searchable HTML database; no date shown
+  crawl_delay: none (robots.txt has no Crawl-delay; Disallows cover executive journal, business, email, templates — not /adlaw/csr/readfile.aspx)
+  blocks: CSR browse page is JS-driven (no rule text in text fetch), but individual rule PDFs open directly. No CAPTCHA/fee seen.
+  note: Official WV Secretary of State Administrative Law Division. DocId is per-filing, not derivable from the citation, so crawling requires the site search or filing index. Both example PDFs opened with real rule text (191 CSR 3, 155 CSR 9).
+  source: https://apps.sos.wv.gov/adlaw/csr/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-wv/csr
+    sections: 12670
+    current_to: Final filed Word file of each active rule as saved 23 Oct 2026, with the listings of 16 and 19 Oct 2026
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of West Virginia
+  url: https://code.wvlegislature.gov/west-virginia-constitution
+  source: https://code.wvlegislature.gov/west-virginia-constitution
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-wv/const
+    sections: 203
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: West Virginia State Register through the Secretary of State's rule filing database
+  url: https://apps.sos.wv.gov/adlaw/Register/Rules/Rules/Pending
+  source: https://apps.sos.wv.gov/adlaw/Register/Rules/Rules/Pending
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Delegates
+  website: https://www.wvlegislature.gov
+  schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?input=02/26/26&chart=fin
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: audio only
+    url: https://home.wvlegislature.gov/?p=3508
+    status: found
+  floor_video:
+    platform: audio only
+    url: https://home.wvlegislature.gov/?p=3508
+    status: found
+  organized: one recording per hearing
+  find_one: The House's Archived Recordings page (home.wvlegislature.gov/?p=3508) lists every meeting newest-first; each entry has a play button for its own mp3, filed at house.wvlegislature.gov/files/meetings/H-YYYY-MM-DD-HHMM-<committee>.mp3. No video archive for committees — committee meetings are audio-streamed by rule, and the archive is mp3 audio only.
+  youtube: https://www.youtube.com/channel/UCyawg6i7FZaV8hH-e3c8zlQ
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2025-01-08'
+  live: https://home.wvlegislature.gov/live-media/
+  access: open
+  note: 'The House of Delegates keeps audio-only recordings (mp3) of committee meetings and floor sessions; per the House''s own announcement, floor sessions are live-streamed with audio AND video but committee meetings are audio-streamed, and the archive is audio only. The official ''West Virginia House of Delegates'' YouTube channel (verified: the legislature''s Office of Reference and Information page lists youtube.com/c/WestVirginiaHouseofDelegates as one of its three managed channels) is sparsely used — newest substantive videos are 2021-2022, so it is recorded in V but not used for M. Committee agendas on wvlegislature.gov list bills (J=yes). Newest House-committee audio: 2026-05-19 (Subcommittee on Public Health); the Sep 15 and Aug 9-10, 2026 entries are joint interim meetings, not House-only. Newest floor-session audio: 2026-03-14.'
+  committees:
+  - name: Agriculture, Commerce, and Tourism
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=act
+    schedule: https://www.wvlegislature.gov/committees/house/house_com_agendas.cfm?Chart=act&input=10/18/2026
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-18-1530-House-Subcommittee-on-Agriculture-Commerce-and-Tourism.mp3
+      captions: neither
+      access: open
+    note: House audio is mp3-only by design (no video); official page title 'House Agriculture, Commerce, and Tourism Subcommittee' and archive files label it 'House-Subcommittee-on-Agriculture-Commerce-and-Tourism'. Newest archived meeting 2026-05-18 (mp3 HEAD 200). Earlier meetings met in House Government Organization Committee Room / House Education Committee Room.
+    source: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=act
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Manufacturing
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=enm
+    schedule: https://www.wvlegislature.gov/committees/house/house_com_agendas.cfm?Chart=enm&input=10/18/2026
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2025-03-11-1600-House-Subcommittee-on-Energy-and-Manufacturing.mp3
+      captions: neither
+      access: open
+    note: House audio is mp3-only by design (no video); official page title 'House Energy and Manufacturing Subcommittee'. Only 3 archived meetings found in the whole archive (2025-02-19, 2025-03-04, 2025-03-11); no 2026-session recordings. Newest 2025-03-11 (mp3 HEAD 200).
+    source: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=enm
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Public Works
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=epw
+    schedule: https://www.wvlegislature.gov/committees/house/house_com_agendas.cfm?Chart=epw&input=10/18/2026
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-19-0900-House-Standing-Committee-on-Energy-and-Public-Works.mp3
+      captions: neither
+      access: open
+    note: House audio is mp3-only by design (no video); full standing committee 'House Energy and Public Works' (Chart=epw). Newest archived meeting 2026-05-19 9:00am (mp3 HEAD 200). Regular session meetings in House Judiciary Committee Room.
+    source: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=epw
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=loc
+    schedule: https://www.wvlegislature.gov/committees/house/house_com_agendas.cfm?Chart=loc&input=10/18/2026
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-02-17-1300-House-Subcommittee-on-Local-Governments.mp3
+      captions: neither
+      access: open
+    note: House audio is mp3-only by design (no video); official page title 'House Local Government Subcommittee' and archive files label it 'House-Subcommittee-on-Local-Governments'. Newest archived meeting 2026-02-17 (mp3 HEAD 200).
+    source: https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=loc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=edu
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=edu
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-18-1400-House-Standing-Committee-on-Education.mp3
+      captions: neither
+      access: open
+    note: 'House committees are mp3-only by design (no committee video exists). Still meets under this name (official House committees page lists Education, Chart=edu; 2026 restructure kept six standing committees incl. Education). Newest own-labeled standing-committee audio: 2026-05-18 (HEAD 200). Subcommittee audios the same week (Public Education, Educational Choice, Higher Education) are separate recordings — L is the standing committee''s own.'
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=edu
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=fin
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=fin
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-09-15-0900-House-Standing-Committee-on-Finance.mp3
+      captions: neither
+      access: open
+    note: Still meets under this name (official House committees page, Chart=fin). Newest labeled Finance audio 2026-09-15 (HEAD 200); archive entry notes 'Joint Finance - September 15, 2026' (joint interim finance meeting filed under the standing Finance label). Next newest standing Finance audio 2026-05-18.
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=fin
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Organization
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=gov
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=gov
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-18-1400-House-Standing-Committee-on-Government-Organization.mp3
+      captions: neither
+      access: open
+    note: Still meets under this name (official House committees page, Chart=gov). Newest own-labeled standing-committee audio 2026-05-18 (HEAD 200). A 2026-08-09 interim entry is labeled 'Floor Session' with notes 'Joint Standing Committee on Government Organization' — excluded as not the standing committee's own recording.
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=gov
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Resources
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=hhr
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=hhr
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-19-0900-House-Standing-Committee-on-Health-and-Human-Resources.mp3
+      captions: neither
+      access: open
+    note: Still meets under this name (official House committees page, Chart=hhr). Newest standing-committee audio 2026-05-19 (HEAD 200). Same-week subcommittee audios (Public Health, Human Services, Health Care Regulation) are separate recordings.
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=hhr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=jud
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=jud
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2026-05-18-0900-House-Standing-Committee-on-the-Judiciary.mp3
+      captions: neither
+      access: open
+    note: Still meets under this name (official House committees page, Chart=jud). Newest standing-committee audio 2026-05-18 (HEAD 200). Same-week Judiciary subcommittee audios (Courts, Legal Services, Homeland Security) are separate recordings.
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=jud
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=rul
+    schedule: http://www.wvlegislature.gov/committees/House/house_com_agendas.cfm?chart=rul
+    video:
+      platform: audio only
+      example: https://house.wvlegislature.gov/files/meetings/H-2025-03-27-1000-House-Committee-on-Rules.mp3
+      captions: neither
+      access: open
+    note: Still meets under this name (listed on official House committees page, Chart=rul). Only 3 Rules audios in the whole archive (2025-03-19, 2025-03-26, 2025-03-27), all filed as 'House Committee on Rules' — newest 2025-03-27 (HEAD 200). No 2026 Rules audio posted (Rules meets infrequently); date is after 2025-01-01 so no stale flag.
+    source: http://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=rul
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://home.wvlegislature.gov/?p=3508
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.wvlegislature.gov
+  schedule: http://WWW.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5376&abb=GOVFIN
+  bills_listed: 'no'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/channel/UCxTZ7B1NGsmgS43rcz3y19w
+    example: https://www.youtube.com/watch?v=0mT-8rxH8CI
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'The legislature''s Office of Reference and Information manages an official ''West Virginia Legislature'' YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w; listed alongside the House and Senate channels on the legislature''s own public-information page) that posts joint/interim committee meeting videos, titled ''<Committee> (MM-DD-YY)''. Find one hearing by scrolling the channel''s videos for the committee and date. Example: https://www.youtube.com/watch?v=0mT-8rxH8CI (''Joint Standing Committee on Finance (06-15-26)'', posted 2026-06-17). Interim meeting schedules/agendas are on wvlegislature.gov/committees/interims/agenda.cfm?recordid=<id>&abb=<code>.'
+  youtube: https://www.youtube.com/channel/UCxTZ7B1NGsmgS43rcz3y19w
+  captions: could not tell
+  download: 'no'
+  archive_from: '2024-09-12'
+  live: https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents
+  access: open
+  note: 'Floor columns not applicable on the joint/interim row. Interim committee agendas (wvlegislature.gov/committees/interims/agenda.cfm) list meeting dates/times and discussion topics, not bills to be heard, hence J=no. The Sept 2026 interim meetings (Sept 13-15) appear in the Senate Harmony archive but their archive streams were not yet assembled as of 2026-10-17, so M uses the newest YouTube-posted joint hearing: Joint Standing Committee on Finance (06-15-26), posted 2026-06-17. Z is the oldest video seen in the channel''s 15-entry public RSS feed; the channel holds more history. Interim meetings also stream live via the Senate Harmony upcoming-events page (AA). Captions could not be verified via text fetch; YouTube shows no download file.'
+  committees:
+  - name: Agriculture and Rural Development
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=agri
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=AGRI
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=264vFBJGMKM
+      captions: could not tell
+      access: open
+    note: Stopped posting video after 2022-05-22; committee still meets (latest agenda 2026-08-10, Senate Judiciary). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API and watch pages).
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=agri
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Children and Families
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=JCCH
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=JCCH
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ciHQhffzKZ4
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Children and Families (Sept list omits ''Joint Committee on'' prefix). Stopped posting video after 2022-11-15; committee still meets (Dec 2025 interim report on legislature blog). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=JCCH
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Corrections and Public Safety Legislative Oversight Interim Committees
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=rjcfa
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=rjcfa
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Legislative Oversight Committee on Corrections and Public Safety (Sept-list name is a word-order variant); formerly Legislative Oversight Committee on Regional Jail and Correctional Facility Authority (same abb=rjcfa; new name in use from Oct 2025 per agenda archive). Meets regularly (latest 2026-09-15, Senate Judiciary); no video on the official legislature YouTube channel (full 121-video uploads archive scanned).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=rjcfa
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Department of Transportation Accountability Legislative Oversight Commission
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=TRANSP
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=TRANSP
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Joint Legislative Oversight Commission on Dept of Transportation Accountability (Sept-list name is a word-order variant; created by WV Code 4-14-3). Meets regularly (latest 2026-09-15, Senate Judiciary); no video on the official legislature YouTube channel (full 121-video uploads archive scanned).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=TRANSP
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=edt
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=EDT
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Qtk7JKHVycA
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Standing Committee on Economic Development (Sept list omits ''Joint Standing Committee on'' prefix); called ''Joint Standing Committee on Economic Development and Tourism'' through Feb 2025 interim per agenda archive. Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=edt
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ED
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=ED
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CMwakrcWLPs
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Standing Committee on Education (Sept list omits ''Joint Standing Committee on'' prefix). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ED
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education Accountability
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ED_LOCEA
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=ED_LOCEA
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0RBat3ETPCI
+      captions: could not tell
+      access: open
+    note: 'Official name: Legislative Oversight Commission on Education Accountability (Sept list omits ''Legislative Oversight Commission on'' prefix). Stopped posting video after 2023-05-07; committee still meets (latest agenda 2026-09-14, Senate Judiciary). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ED_LOCEA
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy and Public Works
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ENERGY
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=ENERGY
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ClNUdtj6JTU
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Committee on Energy and Public Works; called Joint Standing Committee on Energy and Manufacturing through Feb 2025 interim per agenda archive (new name from Sept 2025). Newest official-channel video is under the former name (2023-11-14); no video posted under the current name — stopped posting video after 2023-11-14. A 2025-12-08 meeting stream exists only on the unofficial West Virginia Democratic Party YouTube channel (not an official source). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=ENERGY
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=FIN
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=FIN
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=0mT-8rxH8CI
+      captions: could not tell
+      access: open
+    note: 'Official name: Joint Standing Committee on Finance (Sept list omits ''Joint Standing Committee on'' prefix). Video confirmed public on the official West Virginia Legislature YouTube channel via oEmbed; captions unverifiable from text (YouTube bot-gates player API).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=FIN
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Flooding Legislative Interim
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=JLCF
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=JLCF
+    video:
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Joint Legislative Committee on Flooding (Sept list ''Flooding Legislative Interim'' is a word-order variant). Meets regularly (latest 2026-09-13, Senate Judiciary); no video on the official legislature YouTube channel (full 121-video uploads archive scanned).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=JLCF
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Forest Management Review Commission
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=formanag
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=FORMANAG
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=NVVh6c05TBI
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Forest Management Review Commission (05-07-23)" (55:31) — found via the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w, @wvlegislature), opened as a single-video watch page, and confirmed playing with the committee name in the title. open https://www.youtube.com/results?search_query=%22Forest+Management+Review+Commission%22 and copy the watch URL of "Forest Management Review Commission (05-07-23)" on the official West Virginia Legislature channel (UCxTZ7B1NGsmgS43rcz3y19w) into L; that is the newest video found for this committee (title date 2023-05-07). Stopped posting video after 2023-05-07. Committee still meets under this name (statutory WV Code 5-24-3; latest agenda 2025-10-06). Newer audio exists: 2025-09-09 meeting audio on the legislature''s archived-audio page (home.wvlegislature.gov/archived-audio-test), filed under House Judiciary with note "This is Joint Forest Management Review Commission held in House Judiciary for September Interims".'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=formanag
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fusion Center Oversight
+    still_meets: renamed (new name in Notes)
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=fcjoc
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=FCJOC
+    video:
+      captions: neither
+      access: no video found
+    note: 'Official current name per wvlegislature.gov interim committee list: "West Virginia Fusion Center Joint Oversight Committee" (Sept 2026 list said "Fusion Center Oversight"). No video on the official West Virginia Legislature YouTube channel (YouTube search for "Fusion Center" returns no video from that channel) and no entry on the legislature''s archived-audio page. Meetings are confidential by statute (WV Code 15A-12-3(c): "Meetings of the select committee shall be confidential..."), so no public video is expected; committee page shows "No current agenda available" / "No documents available".'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=fcjoc
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government and Finance
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=govfin
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=GOVFIN
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=mnDugmKL0js
+      captions: could not tell
+      access: open
+    note: '"Joint Committee on Government and Finance (06-22-25)" on the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w), via the channel RSS feed; matches the 2025-06-22 interim meeting on the committee''s agenda list. Official name "Joint Committee on Government and Finance" (Sept 2026 list said "Government and Finance"). Committee active (latest agenda 2026-09-14).'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=govfin
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Organization
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=govorg
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=GOVORG
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=D1mPbGn2ql8
+      captions: could not tell
+      access: open
+    note: '"Joint Standing Committee on Government Organization (06-15-26)" on the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w), via the channel RSS feed; matches the 2026-06-15 interim meeting on the committee''s agenda list. Committee active (latest agenda 2026-09-14).'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=govorg
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=jthealth
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=JTHEALTH
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Z5axry7J-uY
+      captions: could not tell
+      access: open
+    note: '"Joint Standing Committee on Health (06-15-26)" on the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w), via the channel RSS feed.'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=jthealth
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Resources Accountability
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=health
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=HEALTH
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=FsZRrIYajcc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Legislative Oversight Commission on Health and Human Resources Accountability (09-10-24)" (33:45) — found via the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w, @wvlegislature), opened as a single-video watch page, and confirmed playing with the committee name in the title. open https://www.youtube.com/results?search_query=%22Health+and+Human+Resources+Accountability%22+West+Virginia and copy the watch URL of "Legislative Oversight Commission on Health and Human Resources Accountability (09-10-24)" on the official West Virginia Legislature channel (UCxTZ7B1NGsmgS43rcz3y19w) into L; that is the newest video found for this committee (title date 2024-09-10). Stopped posting video after 2024-09-10. Official name "Legislative Oversight Commission on Health and Human Resources Accountability" (statutory WV Code 16-29E-4; Sept 2026 list said "Health and Human Resources Accountability"); committee still active (latest agenda 2026-09-14).'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=health
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance and Public Employees Insurance Agency
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=ins_peia
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=INS_PEIA
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=NIdJDI2UkDY
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Standing Committee on Insurance and PEIA (11-12-23)" (55:00) — found via the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w, @wvlegislature), opened as a single-video watch page, and confirmed playing with the committee name in the title. open https://www.youtube.com/results?search_query=%22Insurance+and+PEIA%22 and copy the watch URL of "Joint Standing Committee on Insurance and PEIA (11-12-23)" on the official West Virginia Legislature channel (UCxTZ7B1NGsmgS43rcz3y19w) into L; that is the newest video found for this committee (title date 2023-11-12). Stopped posting video after 2023-11-12. Official name "Joint Standing Committee on Insurance and PEIA" (Sept 2026 list said "Insurance and Public Employees Insurance Agency"); committee still active (latest agenda 2026-09-14).'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=ins_peia
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=jud
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=JUD
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=06enIkY9XOs
+      captions: could not tell
+      access: open
+    note: '"Joint Standing Committee on the Judiciary (06-15-26)" on the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w), via the channel RSS feed.'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=jud
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Law Institute
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=law
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=LAW
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: WV Law Institute is a statutory advisory law-revision body at the WVU College of Law (WV Code 4-12), not a hearing-holding interim committee; on the official interim list under this name and still exists (2026 HB 4137 updates it). No video on the official West Virginia Legislature YouTube channel (YouTube search returns nothing from that channel for it) and no entry on the legislature's archived-audio page; its agenda page shows "No agenda records were found for this committee". Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=law
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions and Retirement
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=penret
+    schedule: https://www.wvlegislature.gov/committees/Interims/agenda.cfm?abb=PENRET
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=SWLBMgqgzVg
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: "Joint Standing Committee on Pensions and Retirement (05-07-23)" (23:29) — found via the official West Virginia Legislature YouTube channel (UCxTZ7B1NGsmgS43rcz3y19w, @wvlegislature), opened as a single-video watch page, and confirmed playing with the committee name in the title. open https://www.youtube.com/results?search_query=%22Joint+Standing+Committee+on+Pensions+and+Retirement%22 and copy the watch URL of "Joint Standing Committee on Pensions and Retirement (05-07-23)" on the official West Virginia Legislature channel (UCxTZ7B1NGsmgS43rcz3y19w) into L; that is the newest video found for this committee (title date 2023-05-07). Stopped posting video after 2023-05-07. Official name "Joint Standing Committee on Pensions and Retirement" (Sept 2026 list said "Pensions and Retirement"); committee still active (latest agenda 2025-12-08). Newer audio exists: 2025-10-06 meeting audio on the legislature''s archived-audio page (combined Finance/Pensions interim meeting).'
+    source: https://www.wvlegislature.gov/committees/Interims/committee.cfm?abb=penret
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rule-Making Review
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=rmr
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=RMR
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Legislative Rule-Making Review Committee (interim list: ''Rule-Making Review Committee''). Active: official agenda archive lists meetings through Tuesday, October 13, 2026 (meets in Senate Judiciary room). No recordings found on the official West Virginia Legislature YouTube channel (@wvlegislature, UCxTZ7B1NGsmgS43rcz3y19w): full channel search for ''Rule-Making''/''Legislative Rule-Making'' returned zero committee videos, and the channel''s 30 most-recent uploads tab (checked 2026-10-18) has none. Committee''s own pages link no video. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=rmr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Special Investigations
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=si
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=SI
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name: Commission on Special Investigations. Listed on the legislature''s current interim-committee roster. Its official agenda archive is empty (commission meets in executive/confidential session). No recordings found on the official West Virginia Legislature YouTube channel (@wvlegislature): channel searches for ''Special Investigations'' and ''Commission on Special Investigations'' returned zero videos (checked 2026-10-18). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=si
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology and Infrastructure
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=tech_infra
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=TECH_INFRA
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=dgYu3EqbNLQ
+      captions: captions on the video
+      access: open
+    note: 'Newest video found is 2024-09-08 — stopped posting video after 2024-09-08. Committee still active: official agenda archive shows a meeting Sunday, September 13, 2026, but no 2025-2026 recordings on the official channel (channel search + 30 most-recent uploads tab checked 2026-10-18). Video verified via YouTube oEmbed: title ''Joint Standing Committee on Technology and Infrastructure (09-08-24)'', author ''West Virginia Legislature'' (@wvlegislature), public. Captions confirmed via YouTube timedtext (HTTP 200).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=tech_infra
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans' Affairs Select
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=scv
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=SCV
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=wn5WMIfbFgY
+      captions: captions on the video
+      access: open
+    note: 'Official name: Select Committee on Veterans'' Affairs (Sept 2026 list: ''Veterans'' Affairs Select''). Newest video found is 2023-11-13 — stopped posting video after 2023-11-13. Committee still active: official agenda archive shows a meeting Monday, August 10, 2026, but no newer recordings on the official channel (channel search + 30 most-recent uploads tab checked 2026-10-18). Video verified via YouTube oEmbed: title ''Select Committee on Veterans'' Affairs (11-13-23)'', author ''West Virginia Legislature'' (@wvlegislature), public. Captions confirmed via YouTube timedtext (HTTP 200).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=scv
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Volunteer Fire Departments and Emergency Medical Services Interim
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=vfdems
+    schedule: https://www.wvlegislature.gov/committees/interims/agenda.cfm?abb=VFDEMS
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ntB3v-zgX-E
+      captions: captions on the video
+      access: open
+    note: 'Official name: Joint Committee on Volunteer Fire Departments and Emergency Medical Services. Newest video found is 2023-11-14 — stopped posting video after 2023-11-14. Committee still active: official agenda archive shows a meeting Monday, September 14, 2026, but no newer recordings on the official channel (channel search + 30 most-recent uploads tab checked 2026-10-18). Video verified via YouTube oEmbed: title ''Joint Committee on Volunteer Fire Departments and Emergency Medical Services (11-14-23)'', author ''West Virginia Legislature'' (@wvlegislature), public. Captions confirmed via YouTube timedtext (HTTP 200).'
+    source: https://www.wvlegislature.gov/committees/interims/committee.cfm?abb=vfdems
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/channel/UCxTZ7B1NGsmgS43rcz3y19w
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.wvlegislature.gov
+  schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm
+  bills_listed: 'yes'
+  next_session: '2027-01-13'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents
+    example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/-1/59032
+    status: found
+  floor_video:
+    platform: Sliq or Harmony
+    url: https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents
+    example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/-1/59047
+    status: found
+  organized: one recording per hearing
+  find_one: 'The Senate Clerk''s daily posts link the Senate''s archived video page (sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents); the Recordings view lets you filter by category (Senate/Committee) and date, and each event opens its own PowerBrowser player page. Single-event URL pattern: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/<date>/-1/<eventId> — e.g. /20261017/-1/59032 (Senate Energy, Industry and Mining, 2026-03-12) and /20261017/-1/59047 (Senate floor, 2026-03-14). Event data is also queryable via the site''s own JSON API (api/Data/GetListViewData, categoryId 5=Senate, 3=Committee).'
+  youtube: https://www.youtube.com/channel/UCU26nKcSqjFbMmJmCCMdosw
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2016-02-06'
+  live: https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents
+  access: open
+  note: 'Senate committee meetings and floor sessions are video-archived on the Senate''s Harmony (Sliq) system; the link is published on the Senate Clerk''s official daily schedule posts (e.g. ''All Senate Committee meetings and floor sessions are available for both live streaming and to watch again in our archives... https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents''). Senate committee agendas on wvlegislature.gov list bills (J=yes). The Harmony host''s https endpoint drops non-browser clients, but plain http serves the same pages (verified: player pages render, titles name ''West Virginia Senate'', and each page exposes a direct .mp4). Archive paged back via the site''s JSON API to 2016-02-06. The official ''West Virginia Senate'' YouTube channel exists (one of the legislature''s three managed channels) but its videos are generically titled ''West Virginia Senate Live Stream'', so it is recorded in V only. Captions could not be verified via text fetch.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=agr
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=agr&input=10/18/2026
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/-1/59052
+      captions: neither
+      access: open
+    note: Senate video archive = chamber's Harmony (Sliq) tenant 00289. Newest agriculture-titled recording is 2026-08-10 'Agriculture and Rural Development in Session' (interim committee meeting, event 59052); event-page title names 'West Virginia Senate'. HLS playlist.m3u8 for the VOD mp4 verified (200). Standing committee usually meets in 208-W. No captions or transcript on the player page.
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=agr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Energy, Industry and Mining
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=eim
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=eim&input=10/18/2026
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261017/-1/59032
+      captions: neither
+      access: open
+    note: Senate video archive = chamber's Harmony (Sliq) tenant 00289. Newest recording 2026-03-12 'WV Senate Energy, Industry and Mining in Session' (event 59032); page title 'West Virginia Senate - WV Senate Energy, Industry and Mining in Session'. HLS playlist.m3u8 for the VOD mp4 verified (200). Meets in 208-W. No captions or transcript on the player page.
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=eim
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Organization
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=gov
+    schedule: http://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March%2010
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59010
+      captions: could not tell
+      access: open
+    note: 'Still meets under this name (official Senate committees page lists it). Newest committee recording: 2026-03-10 ''WV Senate Government Organization Committee in Session'' (Harmony event 59010, W208; player page 200-verified). Session ended 2026-03-14; no newer Gov Org committee video in the Harmony archive window Mar-Sep 2026. No per-committee video page — shared chamber Harmony archive (tenant 00289). Per-video captions unverifiable via text (player has caption UI, no per-event caption flag in API).'
+    source: http://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=gov
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: http://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=nrs
+    schedule: http://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=Wednesday
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59021
+      captions: could not tell
+      access: open
+    note: 'Still meets under this name (official Senate committees page lists it). Newest committee recording: 2026-03-11 ''WV Senate Natural Resources Committee in Session'' (Harmony event 59021, W208; player page 200-verified). No newer Natural Resources video in archive window Mar-Sep 2026. No per-committee video page — shared chamber Harmony archive. Per-video captions unverifiable via text.'
+    source: http://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=nrs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=bnk
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59024
+      captions: could not tell
+      access: open
+    note: Newest own recording 2026-03-11 (Harmony event 59024, Room 451M). Page title names 'West Virginia Senate - WV Senate Banking and Insurance Committee in Session'; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text. 2026 session meetings all in the chamber Harmony archive (tenant 00289).
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=bnk
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Confirmations
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=con
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=03/11/25&Chart=con
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59043
+      captions: could not tell
+      access: open
+    note: Newest own recording 2026-03-14 (Harmony event 59043, Room 208W). Page title names 'West Virginia Senate - WV Senate Confirmations Committee in Session'; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text. Committee last posted agenda 03/11/25; met during 2026 session.
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=con
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=ecd
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59013
+      captions: could not tell
+      access: open
+    note: Newest own recording 2026-03-10 (Harmony event 59013, Room 451M). Page title names 'West Virginia Senate - WV Senate Economic Development Committee'; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text.
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=ecd
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=edu
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59020
+      captions: could not tell
+      access: open
+    note: Newest own recording 2026-03-11 (Harmony event 59020, Room 451M). Page title names 'West Virginia Senate - WV Senate Education Committee in Session'; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text.
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=edu
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrolled Bills
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=enb
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=February
+    video:
+      status: none found
+      captions: neither
+      access: no video found
+    note: Zero events titled Enrolled Bills in the chamber Harmony archive (2,672 committee events scanned, 2017-2026). Committee still listed on the official Senate committees page (Chart=enb); latest posted agenda 2025-02-05. Procedural committee that does not webcast. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=enb
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=fin
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59034
+      captions: could not tell
+      access: open
+    note: 'Newest own recording 2026-03-12 (Harmony event 59034, Room 451M). Page title names ''West Virginia Senate - WV Senate Finance Committee in Session''; direct VOD HLS stream HEAD-checked 200. Impostor check: ''Joint Committee on Government and Finance'' events (newest 2026-09-14, e.g. 59072) are a joint body, not the Senate Finance Committee - excluded. Captions/transcript could not be verified from page text.'
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=fin
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Resources
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=hhr
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=3/10/2026&Chart=hhr
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59012
+      captions: could not tell
+      access: open
+    note: 'Newest own recording 2026-03-10 (Harmony event 59012, Room 451M). Page title names ''West Virginia Senate - WV Senate Health and Human Resources Committee in Session''; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text. Note: ''Joint Standing Committee on Health'' (2026-08-11) is a joint body - excluded.'
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=hhr
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Interstate Cooperation
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=int
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/57808
+      captions: could not tell
+      access: open
+    note: 'stopped posting video after 2023-03-06. Newest own recording 2023-03-06 (Harmony event 57808, Room 451M); page title names ''West Virginia Senate - Senate Interstate Cooperation Committee''; direct VOD HLS stream HEAD-checked 200. Impostor check: ''Commission on Interstate Cooperation'' events (newest 2024-12-09) are a separate statutory body, not this Senate standing committee - excluded. Latest posted agenda 2021-03-24. Captions/transcript could not be verified from page text.'
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=int
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=jud
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/59030
+      captions: could not tell
+      access: open
+    note: 'Newest own recording 2026-03-11 (Harmony event 59030, Room 208W). Page title names ''West Virginia Senate - WV Senate Judiciary Committee in Session''; direct VOD HLS stream HEAD-checked 200. Impostor check: ''Joint Standing Committee on the Judiciary'' (2026-08-10, event 59053) is a joint body, not the Senate Judiciary Committee - excluded. Captions/transcript could not be verified from page text.'
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=jud
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military
+    still_meets: 'yes'
+    url: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=mil
+    schedule: http://www.legis.state.wv.us/committees/senate/senate_com_agendas.cfm?input=March
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20261018/-1/58990
+      captions: could not tell
+      access: open
+    note: Newest own recording 2026-03-05 (Harmony event 58990, Room 208W). Page title names 'West Virginia Senate - WV Senate Military Committee'; direct VOD HLS stream HEAD-checked 200. Captions/transcript could not be verified from page text.
+    source: http://www.legis.state.wv.us/committees/senate/SenateCommittee.cfm?Chart=mil
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Pensions
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=pen
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=pen
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20260225/-1/58948
+      captions: neither
+      access: open
+    note: 'Senate video archive = chamber''s Harmony (Sliq) tenant 00289 (official archive link per WV Legislature press releases). Newest recording 2026-02-25 ''WV Senate Pensions Committee in Session'' (event 58948); page title ''West Virginia Senate - WV Senate Pensions Committee in Session''. HLS playlist.m3u8 for the VOD mp4 verified (200); no caption/subtitle tracks in playlist, no VTT file. Official committee list: https://www.wvlegislature.gov/committees/senate/main.cfm'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=pen
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=rul
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=rul
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Still listed on the official Senate committee list, but zero Rules-titled recordings in the chamber''s Harmony (Sliq) tenant 00289 archive: searched all 976 Committee-category events (2023-01-08 to 2026-09-15) plus 365 Senate-category events via the tenant''s public GetListViewData JSON API. The Senate''s official line is that all committee meetings are archived, but none are titled Rules; the committee''s official page also posts no agendas (agenda page loads with nothing listed). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=rul
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: School Choice
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=sch
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=sch
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20260311/-1/59025
+      captions: neither
+      access: open
+    note: 'Official full name per the Senate committee list and committee page: ''Select Committee on School Choice'' (a select committee; still listed, meets under this name). Newest recording 2026-03-11 ''WV Senate Select Committee on School Choice in Session'' (event 59025) in the chamber''s Harmony (Sliq) tenant 00289; page title ''West Virginia Senate - WV Senate Select Committee on School Choice in Session''. HLS playlist.m3u8 for the VOD mp4 verified (200); no caption/subtitle tracks in playlist, no VTT file.'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=sch
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Substance Use Disorder and Mental Health Select
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=sud
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=sud
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20250326/-1/58589
+      captions: neither
+      access: open
+    note: 'Official full name per the Senate committee list: ''Select Committee on Substance Use Disorder and Mental Health'' (a select committee; still listed, meets under this name). Newest recording 2025-03-26 ''WV Senate Select Committee on Substance Use Disorder and Mental Health in Session'' (event 58589) in the chamber''s Harmony (Sliq) tenant 00289; page title names ''West Virginia Senate''. HLS playlist.m3u8 for the VOD mp4 verified (200); no caption/subtitle tracks in playlist, no VTT file.'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=sud
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation and Infrastructure
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=trn
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=trn
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20260311/-1/59019
+      captions: neither
+      access: open
+    note: 'Newest recording 2026-03-11 ''WV Senate Transportation and Infrastructure Committee'' (event 59019) in the chamber''s Harmony (Sliq) tenant 00289; page title ''West Virginia Senate - WV Senate Transportation and Infrastructure Committee''. HLS playlist.m3u8 for the VOD mp4 verified (200); no caption/subtitle tracks in playlist, no VTT file. Official committee list: https://www.wvlegislature.gov/committees/senate/main.cfm'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=trn
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce
+    still_meets: 'yes'
+    url: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=wrk
+    schedule: https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?Chart=wrk
+    video:
+      platform: same as the chamber's archive
+      example: http://sg001-harmony.sliq.net/00289/Harmony/en/PowerBrowser/PowerBrowserV3/20260309/-1/59001
+      captions: neither
+      access: open
+    note: 'Newest recording 2026-03-09 ''WV Senate Workforce Committee in Session'' (event 59001) in the chamber''s Harmony (Sliq) tenant 00289; page title ''West Virginia Senate - WV Senate Workforce Committee in Session''. HLS playlist.m3u8 for the VOD mp4 verified (200); no caption/subtitle tracks in playlist, no VTT file. Official committee list: https://www.wvlegislature.gov/committees/senate/main.cfm'
+    source: https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=wrk
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://sg001-harmony.sliq.net/00289/Harmony/en/View/UpcomingEvents
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Public Service Commission of West Virginia (PSC)
+  kind: utility commission
+  url: https://www.psc.state.wv.us/
+  holds_meetings: 'yes'
+  calendar: https://www.psc.state.wv.us/default.htm
+  dockets_listed: 'yes'
+  organized: live only, no recordings kept
+  youtube: https://www.youtube.com/@WVPSC
+  captions: written transcript filed in the case docket
+  live: http://www.psc.state.wv.us/scripts/WebCast/default.cfm
+  access: open
+  note: 'WV PSC holds evidentiary, public-comment and local hearings rather than separate open voting/business meetings; it decides by written order. Most proceedings in the Howard M. Cunningham hearing room are webcast live via ''Commission Webcast'' and some are also livestreamed on the YouTube channel (@WVPSC), but no archive of full hearings was found - the channel carries only short informational clips (newest ~2026-10-12, ''Explaining the most recent electric rate case''). The webcast page shows ''No active stream at this time'' when idle, and per the terms of use the webcast is informational only, not the official record. Transcripts: Commission orders designate court-reporter hearing transcripts (e.g. Tr.1/Tr.2 for evidentiary hearings held Dec 3-4, 2025) filed in each case''s WebDocket. Recent hearing example: evidentiary hearing in the MidAtlantic Resiliency Link transmission case set for 2026-10-26 through 2026-11-02. Technical note: direct curl to psc.state.wv.us from this VM returned 400 ''This IP Address may be forbidden''; every page opened fine via the text-fetch tool, and no sign-in or human check was encountered.'
+  source: http://www.psc.state.wv.us/scripts/WebCast/about.cfm
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'West Virginia Legislature: no bill feed found (news RSS only)'
+  carries: Bill status pages (Bill_Status) and bulletin board pages; the RSS page offers news releases and a live-feed list only.
+  url: https://www.wvlegislature.gov/
+  kept_up: Site current.
+  note: 2026-10-14 GET Bill_Status.cfm 200; RSS page /RSS/lric_rss.cfm 200 HTML (news); /rss and /downloads returned 403, /data and /api 404.
+  source: https://www.wvlegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: West Virginia Code of State Rules (Secretary of State Administrative Law)
+  kind: none found (official web pages only)
+  carries: A 1.8 MB index page lists rules by agency, each with its own page and PDF; no bulk file found.
+  url: https://apps.sos.wv.gov/adlaw/csr/
+  example: https://apps.sos.wv.gov/adlaw/csr/
+  kept_up: Index answered 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 1831110 bytes)
+  source: https://apps.sos.wv.gov/adlaw/csr/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: West Virginia State Register through the Secretary of State's rule filing database
+  carries: The weekly Register PDF is a scan with no text. The Pending Rules list (about 200 rules with agency, name, latest step and date) and each rule's page are open HTML; notices are text PDFs. The Secretary of State's Administrative Law site also has a Subscribe with RSS page (apps.sos.wv.gov/adlaw/csr/Subscribe.aspx) with a Create RSS Feed form for choosing what to follow; the form was not submitted, so the feed address format and its coverage of Register filings are unknown.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: apps.sos.wv.gov: robots.txt allows this path.'
+  url: https://apps.sos.wv.gov/adlaw/Register/Rules/Rules/Pending
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.sos.wv.gov/adlaw/Register/Rules/Rules/Pending returned 200 (407505 bytes).
+  source: https://apps.sos.wv.gov/adlaw/Register/Rules/Rules/Pending
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: West Virginia Code (Legislature), HTML per section
+  kind: none found (official web pages only)
+  carries: Chapter, article and section pages; /pdf/{chapter}/ returned HTTP 500 to a plain request; no bulk file found.
+  url: https://code.wvlegislature.gov/
+  example: https://code.wvlegislature.gov/24-2-1/
+  kept_up: Section page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 19381 bytes)
+  source: https://code.wvlegislature.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: West Virginia PSC WebDocket and Case Subscriptions
+  carries: A plain GET form lists every filing, order and memo in a date range for case numbers that contain a text (electric cases end -E-). Case Subscriptions send emails summarizing daily Commission activity that matches filters the user defines, after creating an account. The reader notes say the site refused scripts on 6 Oct and answered on 8 Oct.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.psc.state.wv.us: robots.txt disallows this path for all agents.'
+  url: https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesSearch.cfm
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesSearch.cfm returned 200 (6168 bytes).
+  source: https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesSearch.cfm
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

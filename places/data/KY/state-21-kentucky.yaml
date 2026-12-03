@@ -1,0 +1,1200 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ky
+name: Kentucky
+kind: state
+state: KY
+census:
+  geoid: '21'
+law:
+- what: statutes
+  name: Kentucky Revised Statutes
+  publisher: Kentucky Legislative Research Commission
+  url: https://apps.legislature.ky.gov/law/statutes/
+  contents: https://apps.legislature.ky.gov/law/statutes/
+  unit: section (each section has its own page; chapter pages are section lists)
+  link_pattern: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id={ID} for a section, https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id={ID} for a chapter index; ID = opaque numeric record id (not derivable from the KRS number — navigate from the TOC)
+  example: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=26706
+  pages: ~40 titles, ~430 chapters
+  format: HTML
+  current_through: Includes enactments through the 2026 Regular Session; KRS database last updated 10/14/2026 (stated on chapter pages)
+  bulk:
+    status: none found
+    format: none found — the official site publishes the KRS as individual HTML pages (chapter listings with one page per section at apps.legislature.ky.gov/law/statutes/); no whole-code bulk file found. No date shown (the site notes files were first posted 1996-09-11 and updated after each session, but gives no current-through date).
+  terms:
+    text: 'https://legislature.ky.gov/Law/statutes — ''Under KRS 61.874, it is unlawful to use any records available on this site for a commercial purpose without agreement with the Legislative Research Commission.'' Also: ''Placing these files on the Internet does not alter or relinquish any copyright or proprietary interest or entitlement of the Commonwealth of Kentucky relating to this information.'' No separate bulk-download terms found.'
+    url: https://legislature.ky.gov/Law/statutes
+  crawl_delay: could not fetch robots.txt (404 at apps.legislature.ky.gov/robots.txt)
+  note: Chapter/section links use opaque numeric ids, so there is no human-readable URL pattern. One outlink navigation from a chapter page misfired to an unrelated legislature page (text-fetch tool quirk); the two section URLs above were verified by direct open.
+  source: https://apps.legislature.ky.gov/law/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ky/krs
+    sections: 38848
+    current_to: KRS database as last updated 14 Oct 2026
+    built: '2026-10-22'
+- what: agency rules
+  name: Kentucky Administrative Regulations
+  publisher: Kentucky Legislative Research Commission
+  url: https://apps.legislature.ky.gov/law/kar/
+  contents: https://apps.legislature.ky.gov/law/kar/
+  unit: could not open
+  link_pattern: could not open
+  example: https://apps.legislature.ky.gov/law/kar/
+  bulk:
+    status: none found
+    format: 'none found — Kentucky Administrative Regulations are published one regulation per HTML page (e.g., apps.legislature.ky.gov/law/kar/titles/201/002/045/) with per-regulation PDF downloads (law/kar/downloads/docs/<id>/document.engrossed.pdf); no whole-KAR bulk file found. No date shown. Note: the apps.legislature.ky.gov/law/kar/ index page itself could not be opened (browser service returned HTTP 429).'
+  terms:
+    text: 'https://legislature.ky.gov/Law/statutes — ''Under KRS 61.874, it is unlawful to use any records available on this site for a commercial purpose without agreement with the Legislative Research Commission.'' Also: ''Placing these files on the Internet does not alter or relinquish any copyright or proprietary interest or entitlement of the Commonwealth of Kentucky relating to this information.'' No separate bulk-download terms found.'
+    url: https://legislature.ky.gov/Law/statutes
+  crawl_delay: could not fetch robots.txt (404 at apps.legislature.ky.gov/robots.txt)
+  blocks: fetch failed with no HTTP status (local worker error); not proven to be a site block
+  note: 'GAP: Kentucky Administrative Regulations (KAR) live on the same legislature site as the KRS and could not be fetched in this session; the failed request may not be repeated. Recommend a live-browser check to fill toc/unit/pattern/examples.'
+  source: https://apps.legislature.ky.gov/law/kar/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ky/kar
+    sections: 25603
+    current_to: Legislative Research Commission's KAR pages as saved 23 and 24 Oct 2026, and as saved 14 Oct 2026 for the regulations the later pass did not reach
+    built: '2026-10-26'
+- what: constitution
+  name: Constitution of Kentucky
+  url: https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=10
+  source: https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=10
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ky/const
+    sections: 276
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Kentucky Administrative Regulations lists (Legislative Research Commission)
+  url: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  example: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  source: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://legislature.ky.gov/
+  schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+    example: https://www.youtube.com/watch?v=CE-6WKool4M
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.ket.org/legislature/
+    example: https://www.youtube.com/watch?v=pW6aI9YSAZc
+    status: found
+  organized: one recording per hearing
+  find_one: Find a House standing committee video by title on the LRC YouTube channel (https://www.youtube.com/@KYLRCCommitteeMeetings/videos); titles follow '<Committee> (M-D-YY)', e.g. 'House Standing Committee on State Government (3-26-26)'. Session days are titled 'House Legislative Session Day <N> (M-D-YY)', e.g. 'House Legislative Session Day 19 (2-3-26)'. Chamber proceedings also air via KET at ket.org/legislature (linked from legislature.ky.gov).
+  youtube: https://www.youtube.com/@KYLRCCommitteeMeetings
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2026-01-14'
+  live: https://legislature.ky.gov/Public%20Services/PIO/Pages/Live-Streams.aspx
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee video is House Standing Committee on State Government (3-26-26); floor video is House Legislative Session Day 60 (4-15-26) Part 2, the latest session day on the official LRC channel. open https://www.youtube.com/@KYLRCCommitteeMeetings/videos, find ''House Standing Committee on State Government (3-26-26)'' for the single committee-hearing URL (M) and the most recent ''House Legislative Session Day'' video for the single session URL (R); the channel''s video list is JS-only and text fetch cannot extract watch URLs. KET (Kentucky Educational Television, ket.org/legislature) is the state public-affairs TV channel: legislature.ky.gov''s Live Streams page states ''Kentucky Educational Television (KET) livestreams Senate and House proceedings as well as many committee meetings'' and links https://www.ket.org/legislature/; KET archive pages are JS/ad-blocker gated so no single KET URL could be captured via text. The LRC YouTube channel is the legislature''s own (verified via channel page 2026-10-17: ''KY LRC Committee Meetings ... live streams and archived recordings for various committee meetings of the Kentucky Legislature'') and also posts ''House Legislative Session Day'' videos. 2026 regular session ended 2026-04-15 (sine die); standing committees last met in session. Z=2026-01-14 is the oldest LRC video title seen (Senate State and Local Government 1-14-26); the channel''s full history was not paginated so the exact oldest date is unconfirmed.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=339&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/298
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=ot70x5jtEgQ
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''House Standing Committee on Agriculture. (3-25-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''House Standing Committee on Agriculture (3-25-26)'' -- newest meeting 2026-03-25 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/298. Extract the single watch?v= URL for L, set M=2026-03-25, check captions for O. Room Annex Room 154 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=339&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=147&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/142
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=J6yrEIn2nk4
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''House Standing Committee on Local Government (4-1-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''House Standing Committee on Local Government (4-1-26)'' -- newest meeting 2026-04-01 (Meeting 11) per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/142. Extract the single watch?v= URL for L, set M=2026-04-01, check captions for O. Room Annex Room 171 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=147&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Energy
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=346&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/305
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=fqp1tXSJq4A
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''House Standing Committee on Natural Resources and Energy. (3-26-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''House Standing Committee on Natural Resources & Energy (3-26-26)'' (try ''and'' in place of ''&'' if no hit) -- newest meeting 2026-03-26 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/305. Extract the single watch?v= URL for L, set M=2026-03-26, check captions for O. Room Annex Room 154 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=346&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Revenue
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=84&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/81
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=tU34dw8-OOg
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''House Standing Committee on Appropriations and Revenue (4-15-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''House Standing Committee on Appropriations & Revenue (4-15-26)'' (try ''and'' in place of ''&'' if no hit) -- newest meeting 2026-04-15 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/81. Extract the single watch?v= URL for L, set M=2026-04-15, check captions for O. Room Annex Room 154 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive. NOTE: this is the same video as row 1524''s (duplicate committee in the blue columns).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=84&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=84&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/81
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=tU34dw8-OOg
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Appropriations and Revenue (4-15-26)' verified via oEmbed on official KY LRC Committee Meetings channel (author_name=KY LRC Committee Meetings).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=84&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=85&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/82
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=XiarkUjmfUE
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Banking and Insurance. (3-25-26)' verified via oEmbed on official KY LRC Committee Meetings channel. Meeting Materials page lists 2026 agendas through 3-25-2026.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=85&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Investment
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=192&CommitteeType=House%20Standing%20Committee
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Procedural committee (reports bill referrals from Committee on Committees). Its legislature.ky.gov detail page lists no meeting materials link; no recordings found on the KY LRC Committee Meetings channel (multiple YouTube searches returned no Committee on Committees video). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=192&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Elections, Constitutional Amendments and Intergovernmental Affairs
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=343&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/302
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=YgGPYFyvMR0
+      captions: could not tell
+      access: open
+    note: Newest 2026 video 'House Standing Committee on Economic Development & Workforce Investment (2-12-26)' verified via oEmbed on official KY LRC channel. Agendas exist for 3-19-26 and 3-26-26 meetings (CommitteeDocuments/302) but no video of those meetings was found.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=343&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrollment
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=148&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/143
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Tkr0tlJJAuo
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Elections, Constitutional Amend. and Intergovernmental Affairs (3-5-26)' verified via oEmbed on official KY LRC Committee Meetings channel.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=148&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Families and Children
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=193&CommitteeType=House%20Standing%20Committee
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Enrollment is a 3-member procedural committee (enrolling bills for the Governor). Its legislature.ky.gov detail page lists no meeting materials link; no agendas and no recordings found on the KY LRC channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=193&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Services
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=401&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/360
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=xPXe4POJkYQ
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Families and Children. (3-26-26)' verified via oEmbed on official KY LRC Committee Meetings channel.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=401&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Impeachment Special
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=400&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/359
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=H0LAOvKLTUw
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Health Services (3-12-26)' verified via oEmbed on official KY LRC Committee Meetings channel (Meeting 9, Annex Room 149, covered HB 583/SB 18/SB 173/HCR 103/HCR 113 per agenda).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=400&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: renamed (new name in Notes)
+    url: https://apps.legislature.ky.gov/CommitteeDocuments/397
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/397
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=8bi-Hdh_zVs
+      captions: could not tell
+      access: open
+    note: 'Renamed: official name per legislature.ky.gov agendas is ''2026 Regular Session Impeachment Committee (H)'' — a House special committee reviewing impeachment petitions (Judge Julie Goodman et al.). No Committee-Details page found for it; H and I point to its official materials page (CommitteeDocuments/397). Newest video ''2026 RS House Impeachment Committee (3-18-26) - Part 2'' verified via oEmbed on official KY LRC channel; title does not include ''Kentucky'' but the channel is the legislature''s own. No April 2026 meeting videos found.'
+    source: https://apps.legislature.ky.gov/CommitteeDocuments/397
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensing, Occupations and Administrative Regulations
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=92&CommitteeType=House%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/89
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=kc3Aq20bneA
+      captions: could not tell
+      access: open
+    note: Newest video 'House Standing Committee on Judiciary. (3-25-26)' verified via oEmbed on official KY LRC Committee Meetings channel.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=92&CommitteeType=House%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Postsecondary Education
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Licensing
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=O48J1J19XGM
+      captions: could not tell
+      access: open
+    note: 'Meets under this name on the official House Standing Committees list (legislature.ky.gov/Committees/house-standing-committee). Video ''House Standing Committee on Licensing, Occupations, and Administrative Regulations.(3-18-26)'' verified via YouTube oEmbed 2026-10-17 (author ''KY LRC Committee Meetings'', the legislature''s own channel = the chamber archive from wave 1; newest of several 2026 meetings: 3-18-26 > 3-11-26 > 2-25-26). Captions not verifiable via text methods (YouTube player API returned UNPLAYABLE from this client; video confirmed public via oEmbed). Agendas at apps.legislature.ky.gov/CommitteeDocuments/304.'
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Licensing
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Primary and Secondary Education
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Postsecondary%20Education
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=af2kLtas9lk
+      captions: could not tell
+      access: open
+    note: 'Meets under this name on the official House Standing Committees list. Video ''House Standing Committee on Postsecondary Education (3-24-26)'' verified via YouTube oEmbed 2026-10-17 (author ''KY LRC Committee Meetings'', the legislature''s own channel; newest 2026 meeting found: 3-24-26 > 3-17-26 > 3-3-26). Captions not verifiable via text methods (see row 1534). Room per the official 2026 Regular Session Standing Committee Schedule (legislature.ky.gov/Documents/Current_Standing_Schedule.pdf).'
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Postsecondary%20Education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Primary%20and%20Secondary%20Education
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=VvHDbToVM94
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official House Standing Committees list. Video 'House Standing Committee on Primary and Secondary Education. (3-25-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found, 1:08:31; a second same-day upload 'Upon Adjournment of House' exists for 3-25-26). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Primary%20and%20Secondary%20Education
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Small Business and Information Technology
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Rules
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee exists under this name on the official House Standing Committees list (legislature.ky.gov/Committees/house-standing-committee). No recording found: exact-phrase YouTube searches (''House Standing Committee on Rules'', ''House Committee on Rules'' Kentucky legislature) returned zero LRC-channel committee videos (only ''House Legislative Session Day'' videos and unrelated US-House results). Per House Rule 41 the Speaker chairs the Rules Committee and it posts the Orders of the Day by notice in the House Chamber; it has no meeting slot in the legislature''s 2026 Regular Session Standing Committee Schedule (legislature.ky.gov/Documents/Current_Standing_Schedule.pdf), i.e. it holds no separately scheduled public hearings to record. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Rules
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Small%20Business%20and%20Information%20Technology
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=RGweLRb-y1U
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official House Standing Committees list. Video 'House Standing Committee on Small Business and Information Technology (2-18-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found; prior recordings date to 2024). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Small%20Business%20and%20Information%20Technology
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism and Outdoor Recreation
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=State%20Government
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=CE-6WKool4M
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official House Standing Committees list. Video 'House Standing Committee on State Government (3-26-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found, 58:36). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=State%20Government
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Tourism%20and%20Outdoor%20Recreation
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=m0OJROnC8lo
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official House Standing Committees list. Video 'House Standing Committee on Tourism and Outdoor Recreation (3-12-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found, 21:14; earlier 2026 uploads 2-19-26 and 1-22-26). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Tourism%20and%20Outdoor%20Recreation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Military Affairs and Public Protection
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Transportation
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=yxlW7FqI72A
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official House Standing Committees list. Video 'House Standing Committee on Transportation. (3-24-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found, 27:13; earlier 2026 uploads 3-10-26 and 2-3-26). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/House%20Standing%20Committee/Pages/Committee.aspx?Title=Transportation
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://legislature.ky.gov/
+  schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+    example: https://www.youtube.com/watch?v=0zc5DKSF0iw
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim joint committee videos are on the LRC YouTube channel (https://www.youtube.com/@KYLRCCommitteeMeetings/videos) with titles ''<Committee> (M-D-YY)''. Example: ''Interim Joint Committee on Tourism, Small Business, and Information Technology (10-15-26)'' -> https://www.youtube.com/watch?v=0zc5DKSF0iw.'
+  youtube: https://www.youtube.com/@KYLRCCommitteeMeetings
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2026-01-14'
+  live: https://legislature.ky.gov/Public%20Services/PIO/Pages/Live-Streams.aspx
+  access: open
+  note: M verified via YouTube oEmbed 2026-10-17 (title 'Interim Joint Committee on Tourism, Small Business, and Information Technology (10-15-26)', author 'KY LRC Committee Meetings'). Interim joint committees meet during the interim and their recordings are posted on the same LRC channel with titles '<Committee> (M-D-YY)'. Same Z caveat as rows 80-81 (oldest LRC title seen 2026-01-14; full history not paginated).
+  committees:
+  - name: 2026-2028 Budget Preparation and Submission Statutory
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=430&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/389
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=YjzzsQ_yLL4
+      captions: could not tell
+      access: open
+    note: Listed as '2026 - 2028 Budget Preparation & Submission' (RSN 430) on the legislature's Statutory Committees page. Statutory committee that meets in budget-preparation years; official Meeting Materials page shows only the 5-22-25 meeting. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title '2026 - 2028 Budget Preparation & Submission (5-22-25)', author 'KY LRC Committee Meetings'. Room Annex Room 154 per the 5-22-25 agenda.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=430&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Regulation Review
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=3&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/3
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=EW2WiwRKLDc
+      captions: could not tell
+      access: open
+    note: Listed as 'Administrative Regulation Review Sub.' (RSN 3) on the legislature's Statutory Committees page; meets monthly. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Administrative Regulation Review Subcommittee (10-13-26)', author 'KY LRC Committee Meetings'. Newest matching video. Room Annex Room 149 per the October 2026 detailed agenda on the official Meeting Materials page (Nov/Dec 2026 tentative agendas also posted).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=3&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=302&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/261
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=0ZRPCjoHYOI
+      captions: could not tell
+      access: open
+    note: Listed as 'Agriculture' (RSN 302) on the legislature's Interim Joint Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Interim Joint Committee on Agriculture (10-1-26)', author 'KY LRC Committee Meetings'. Newest matching video. Room Annex Room 154 per the October 1, 2026 agenda on the official Meeting Materials page.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=302&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Air Mobility and Aviation Economic Development Task Force
+    still_meets: merged or gone
+    url: https://apps.legislature.ky.gov/committees/special/AMAED_TF/minutes_all.html
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/394
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGshQxWcdm1aObQjNR4Cql7U
+      example: https://www.youtube.com/watch?v=iqA17DbUPJY
+      captions: could not tell
+      access: open
+    note: '2025-interim task force only: legislature.ky.gov lists it under Prior Committees as ''2025''; official Meeting Materials page (CommitteeDocuments/394) shows 6 meetings 7-14-25 through 12-2-25, none in 2026; no 2026 videos on the LRC channel. Continuation resolutions 26RS SCR13/HCR16 (reestablishing it as the ''Aviation Economic Development Task Force'') died in committee and never passed. Newest video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title ''Air Mobility & Aviation Economic Development Task Force (12-2-25)'', author ''KY LRC Committee Meetings''. Room Annex Room 149 per the 12-2-25 agenda.'
+    source: https://apps.legislature.ky.gov/committees/special/AMAED_TF/minutes_all.html
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Revenue
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=10&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/10
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=c6ltBbSVtH0
+      captions: could not tell
+      access: open
+    note: Listed as 'Appropriations & Revenue' (RSN 10) on the legislature's Interim Joint Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Interim Joint Committee on Appropriations & Revenue (10-7-26)', author 'KY LRC Committee Meetings'. Newest matching video. Room Annex Room 149 per the 10-7-2026 agenda on the official Meeting Materials page.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=10&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Artificial Intelligence Task Force
+    still_meets: merged or gone
+    url: https://apps.legislature.ky.gov/committees/special/AI_TF_25/minutes_all.html
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/393
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=0NBFlGyWb8o
+      captions: could not tell
+      access: open
+    note: '2025-interim task force only: established by the LRC 2025-05-30 per 25RS SCR 142; legislature.ky.gov lists it under Prior Committees as ''Artificial Intelligence Task Force 2025''; official Meeting Materials page (CommitteeDocuments/393) shows 6 meetings 6-26-25 through 11-13-25, none in 2026; final recommendations issued November 2025; no 2026 reauthorization found and no 2026 videos on the LRC channel. Newest video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title ''Artificial Intelligence Task Force 2025 (11-13-25)'', author ''KY LRC Committee Meetings''. Room Annex Room 171 per the 11-13-25 agenda.'
+    source: https://apps.legislature.ky.gov/committees/special/AI_TF_25/minutes_all.html
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=26&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/25
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=a0hIZQJXBNE
+      captions: could not tell
+      access: open
+    note: Listed as 'Banking & Insurance' (RSN 26) on the legislature's Interim Joint Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Interim Joint Committee on Banking & Insurance (10-6-26)', author 'KY LRC Committee Meetings'. Newest matching video. Room Annex Room 149 per the 10-06-2026 agenda on the official Meeting Materials page.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=26&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Planning Advisory Board Statutory
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=9&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/9
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=dxGL2hANyYs
+      captions: could not tell
+      access: open
+    note: Listed as 'Capital Planning Advisory Board' (RSN 9) on the legislature's Statutory Committees page; still active -- a 10-21-26 draft meeting agenda is posted on the official Meeting Materials page (room Annex Room 129), but no video of that meeting is on the LRC channel as of 2026-10-17. Newest video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Capital Planning Advisory Board (10-8-25)', author 'KY LRC Committee Meetings'.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=9&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Projects and Bond Oversight
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=13&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/13
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=8h2kWPAQLuk
+      captions: could not tell
+      access: open
+    note: Listed as 'Capital Projects and Bond Oversight' (RSN 13) on the legislature's Statutory Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Capital Projects and Bond Oversight Committee (10-15-26)', author 'KY LRC Committee Meetings'. Newest matching video (meeting was 2 days ago). Room Annex Room 129 per the 10-15-26 agenda on the official Meeting Materials page.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=13&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Disaster Prevention and Resiliency Task Force
+    still_meets: merged or gone
+    url: https://apps.legislature.ky.gov/committees/special/DPARTF/minutes_all.html
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/392
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=5_ZjKB8E_Ls
+      captions: could not tell
+      access: open
+    note: '2025-interim task force only: legislature.ky.gov lists it under Prior Committees as ''2025''; official Meeting Materials page (CommitteeDocuments/392) shows 6 meetings 6-27-25 through 11-21-25, none in 2026; no 2026 videos on the LRC channel. Reestablishment resolution 26RS HCR66 died in the 2026 RS (recommitted to Appropriations & Revenue 2026-04-15, session ended). Newest video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title ''Disaster Prevention and Resiliency Task Force (11-21-25)'', author ''KY LRC Committee Meetings''. Room Annex Room 131 per the 11-21-25 agenda.'
+    source: https://apps.legislature.ky.gov/committees/special/DPARTF/minutes_all.html
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development and Workforce Investment
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=354&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/313
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=UV1a56drB2E
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Economic Development & Workforce Investment'' (RSN 354). Video verified via YouTube oEmbed: title ''Interim Joint Committee on Economic Development & Workforce Investment (10-15-26)'', author ''KY LRC Committee Meetings''. Channel has no per-committee playlists; videos live on the LRC channel''s main feed.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=354&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=29&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=29&CommitteeType=Interim%20Joint%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=MR2qNWCxzi8
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Education'' (RSN 29). Video verified via oEmbed: title ''Interim Joint Committee on Education (10-6-26)'', author ''KY LRC Committee Meetings''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=29&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Families and Children
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=410&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=410&CommitteeType=Interim%20Joint%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=NCcLaOxWd8Q
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Families and Children'' (RSN 410). Video verified via oEmbed: title ''Interim Joint Committee on Families and Children.(9-16-26)'', author ''KY LRC Committee Meetings''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=410&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Contract Review
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=143&CommitteeType=Statutory%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=143&CommitteeType=Statutory%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=ZcpzNJSdFrw
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov statutory committee listing as ''Government Contract Review Committee'' (RSN 143). Video verified via oEmbed: title ''Government Contract Review Committee (10-13-26)'', author ''KY LRC Committee Meetings''. Statutory committee; meets year-round.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=143&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Services
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=407&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=407&CommitteeType=Interim%20Joint%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=Q_Ugu_kBl5E
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Health Services'' (RSN 407). Video verified via oEmbed: title ''Interim Joint Committee on Health Services. (9-15-26)'', author ''KY LRC Committee Meetings''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=407&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Housing Task Force
+    still_meets: could not tell
+    url: https://apps.legislature.ky.gov/CommitteeDocuments/395
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/395
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=cambzcZnAxE
+      captions: could not tell
+      access: open
+    note: 'The Kentucky Housing Task Force met during the 2024 and 2025 interims; at its fifth and final 2025 meeting (11-24-25) it adopted its final report. No 2026 interim meeting found on legislature.ky.gov or the LRC channel as of 2026-10-17; newest channel video is the 11-24-25 meeting. Meeting materials index apps.legislature.ky.gov/CommitteeDocuments/395 cited in official task force minutes. Video verified via oEmbed: title ''Kentucky Housing Task Force 2025 (11-24-25)'', author ''KY LRC Committee Meetings''.'
+    source: https://apps.legislature.ky.gov/CommitteeDocuments/395
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Information Technology Oversight Statutory
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=431&CommitteeType=Statutory%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=431&CommitteeType=Statutory%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=Jc0C6JcqKhw
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov statutory committee listing as ''Information Technology Oversight Committee'' (RSN 431). Video verified via oEmbed: title ''Information Technology Oversight Committee (1-12-26)'', author ''KY LRC Committee Meetings''. Newest 2026 video is 1-12-26 (infrequent schedule). Not the ''Investments in IT Improvements & Modernization Projects Oversight Board'', which also appears on the channel under its own name.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=431&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=8&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=8&CommitteeType=Interim%20Joint%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=P9qKeYJET8Y
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Judiciary'' (RSN 8). Video verified via oEmbed: title ''Interim Joint Committee on Judiciary (9-3-26)'', author ''KY LRC Committee Meetings''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=8&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Juvenile Justice Oversight Council Statutory
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=414&CommitteeType=Statutory%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=414&CommitteeType=Statutory%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=TIqmLVsXjlE
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov statutory committee listing as ''Juvenile Justice Oversight Council'' (RSN 414). Video verified via oEmbed: title ''Juvenile Justice Oversight Council. (9-24-26)'', author ''KY LRC Committee Meetings''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=414&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Oversight and Investigations
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=385&CommitteeType=Statutory%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=385&CommitteeType=Statutory%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=JezUneKZodw
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov statutory committee listing as ''Legislative Oversight & Investigations Committee'' (RSN 385). Video verified via oEmbed: title ''Legislative Oversight & Investigations Committee (10-8-26)'', author ''KY LRC Committee Meetings''. Statutory committee; meets year-round.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=385&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Research Commission
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=4&CommitteeType=Statutory%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=4&CommitteeType=Statutory%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=VLU9ueNCaM8
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov statutory committee listing as ''Legislative Research Commission'' (RSN 4). Video verified via oEmbed: title ''Legislative Research Commission (7-8-26)'', author ''KY LRC Committee Meetings'' — the title is the commission''s exact official name. This is the LRC commission''s own meeting, not a committee hearing.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=4&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensing, Occupations and Administrative Regulations
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=53&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=53&CommitteeType=Interim%20Joint%20Committee
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=ygAF_asAJSs
+      captions: could not tell
+      access: open
+    note: 'On legislature.ky.gov interim joint committee listing as ''Licensing, Occupations, & Administrative Regulations'' (RSN 53). Video verified via oEmbed: title ''Interim Joint Committee on Licensing, Occupations, & Administrative Regulations (10-15-26)'', author ''KY LRC Committee Meetings''. Not the Administrative Regulation Review Subcommittee (separate statutory subcommittee, RSN 3).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=53&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=27&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/26/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=9N0Camk7FYE
+      captions: could not tell
+      access: open
+    note: 'Hearings posted to the official LRC YouTube channel ''KY LRC Committee Meetings'' (@KYLRCCommitteeMeetings), linked from legislature.ky.gov; committee has no own playlist. Video verified via oEmbed: ''Interim Joint Committee on Local Government.(9-15-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=27&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Make America Healthy Again Kentucky Task Force
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/PriorCommittees.aspx
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/391/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=o9YQREfB2rw
+      captions: could not tell
+      access: open
+    note: '2025 interim task force established by 2025 HCR 41 / SCR 61; re-established for 2026 interim per 26 RS BR 2417 / SCR 193. Minutes and meeting materials archived at apps.legislature.ky.gov (special/MAHAKYTF). Video verified via oEmbed: ''Make America Healthy Again Kentucky Task Force (12-16-25)''.'
+    source: https://legislature.ky.gov/Committees/Pages/PriorCommittees.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid Oversight and Advisory Board Statutory
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=437&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/396/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=WBlfdTFqS-8
+      captions: could not tell
+      access: open
+    note: 'Official legislature name is ''Medicaid Oversight and Advisory Board'' (''Statutory'' in the Sept 2026 list denotes committee type, not the name). Video verified via oEmbed: ''Medicaid Oversight and Advisory Board (9-23-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=437&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Energy
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=303&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/262/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=GZP3jUJQVIw
+      captions: captions on the video
+      access: open
+    note: 'Video verified via oEmbed: ''Interim Joint Committee on Natural Resources & Energy.(8-6-26)''; watch page shows captionTracks (auto captions).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=303&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Pension Oversight Board
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=328&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/287/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=5xl5sBOK4lY
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: ''Public Pension Oversight Board (9-22-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=328&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Race and Access to Opportunity Commission
+    still_meets: renamed (new name in Notes)
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=386&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/345/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=pIy1t7-xvdo
+      captions: could not tell
+      access: open
+    note: 'Official legislature name is ''Commission on Race & Access to Opportunity'' (Sept 2026 list names it ''Race and Access to Opportunity Commission''). Video verified via oEmbed: ''Commission on Race & Access to Opportunity. (6-20-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=386&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=34&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/33/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=-_YUb_7LO8I
+      captions: captions on the video
+      access: open
+    note: 'Video verified via oEmbed: ''Interim Joint Committee on State Government. (9-15-26)''; watch page shows captionTracks (auto captions).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=34&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tobacco Settlement Agreement Fund Oversight
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=175&CommitteeType=Statutory%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/166/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=cngXT2TrV6I
+      captions: could not tell
+      access: open
+    note: 'Official full name ''Tobacco Settlement Agreement Fund Oversight Committee'' (Sept 2026 list omits ''Committee''). Video verified via oEmbed: ''Tobacco Settlement Agreement Fund Oversight Committee (10-8-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=175&CommitteeType=Statutory%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Tourism, Small Business and Information Technology
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=358&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/317/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=0zc5DKSF0iw
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: ''Interim Joint Committee on Tourism, Small Business, and Information Technology (10-15-26)'' (original stream; a reupload VP3iqwTzmjQ of the same hearing also exists).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=358&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=35&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/34/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=rcNuQkd8Fno
+      captions: could not tell
+      access: open
+    note: 'Video verified via oEmbed: ''Interim Joint Committee on Transportation. (10-6-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=35&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Military Affairs and Public Protection
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=203&CommitteeType=Interim%20Joint%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/192/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=NuZiKsG8NXQ
+      captions: could not tell
+      access: open
+    note: 'Official legislature styling ''Veterans, Military Affairs, & Public Protection''. Video verified via oEmbed: ''Interim Joint Committee on Veterans, Military Affairs, & Public Protection.(9-16-26)''.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=203&CommitteeType=Interim%20Joint%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce Attraction and Retention Task Force
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/PriorCommittees.aspx
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/386/
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=2ZpvLiFD2Ic
+      captions: could not tell
+      access: open
+    note: 'stopped posting video after 2024-11-19. Task force established by 2024 SJR 176; re-established for the 2026 Interim per 26 RS HCR 57 (BR 1800), but no 2026 meeting videos found on the channel. Video verified via oEmbed: ''Workforce Attraction and Retention Task Force (11-19-24) - Upon Adjournment of IJC on EDWI''.'
+    source: https://legislature.ky.gov/Committees/Pages/PriorCommittees.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://legislature.ky.gov/
+  schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+  bills_listed: 'yes'
+  next_session: '2027-01-05'
+  hearings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+    example: https://www.youtube.com/watch?v=rqZVEYbVUr0
+    status: found
+  floor_video:
+    platform: state public affairs TV channel
+    url: https://www.ket.org/legislature/
+    example: https://www.youtube.com/watch?v=sBhFNVcIRAA
+    status: found
+  organized: one recording per hearing
+  find_one: Find a Senate standing committee video by title on the LRC YouTube channel (https://www.youtube.com/@KYLRCCommitteeMeetings/videos); titles follow '<Committee> (M-D-YY)', e.g. 'Senate Standing Committee on Judiciary (3-26-26)'. Session days are titled 'Senate Legislative Session Day <N> (M-D-YY)'. Chamber proceedings also air via KET at ket.org/legislature (linked from legislature.ky.gov).
+  youtube: https://www.youtube.com/@KYLRCCommitteeMeetings
+  captions: captions on the video
+  download: 'no'
+  archive_from: '2026-01-14'
+  live: https://legislature.ky.gov/Public%20Services/PIO/Pages/Live-Streams.aspx
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: committee video is Senate Standing Committee on Judiciary (3-26-26); floor video is Senate Legislative Session Day 60 (4-15-26) Part 3, the latest Senate session-day upload. open https://www.youtube.com/@KYLRCCommitteeMeetings/videos, find ''Senate Standing Committee on Judiciary (3-26-26)'' for the single committee-hearing URL (M) and the most recent ''Senate Legislative Session Day'' video for the single session URL (R); the channel''s video list is JS-only and text fetch cannot extract watch URLs. Same KET/LRC notes as row 80: KET (ket.org/legislature) is the legislature-linked state public-affairs TV channel for chamber proceedings; the LRC''s own YouTube channel (verified 2026-10-17) posts all committee meetings plus ''Senate Legislative Session Day'' videos (e.g. FastDemocracy cites ''KY LRC Senate Legislative Session Day 33 (2026-02-24)''). 2026 regular session ended 2026-04-15 (sine die). Z caveat as row 80.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=272&CommitteeType=Senate%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/257
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=X8V84VWu0X0
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''Senate Standing Committee on Agriculture. (3-24-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''Senate Standing Committee on Agriculture (3-24-26)'' -- newest meeting 2026-03-24 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/257. Extract the single watch?v= URL for L, set M=2026-03-24, check captions for O. Room Annex Room 131 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=272&CommitteeType=Senate%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Energy
+    still_meets: 'yes'
+    url: https://apps.legislature.ky.gov/CommitteeDocuments/258
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/258
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=Fu7KTiL7BgA
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''Senate Standing Committee on Natural Resources & Energy. (3-25-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''Senate Standing Committee on Natural Resources & Energy (3-25-26)'' (try ''and'' in place of ''&'' if no hit) -- newest meeting 2026-03-25 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/258. Extract the single watch?v= URL for L, set M=2026-03-25, check captions for O. Room Annex Room 129 per agenda. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://apps.legislature.ky.gov/CommitteeDocuments/258
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State and Local Government
+    still_meets: 'yes'
+    url: https://apps.legislature.ky.gov/CommitteeDocuments/79
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/79
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=tbrtwBaR4fs
+      captions: could not tell
+      access: open
+    note: 'RESOLVED via text 2026-10-17: video found via YouTube channel search on the official @KYLRCCommitteeMeetings channel (oEmbed-verified title ''Senate Standing Committee on State and Local Government (3-25-26)'', author ''KY LRC Committee Meetings''). open https://www.youtube.com/@KYLRCCommitteeMeetings/videos (official LRC channel; the video listing is JS-only and not indexed by search engines), channel-search ''Senate Standing Committee on State & Local Government (3-25-26)'' (try ''and'' in place of ''&'' if no hit) -- newest meeting 2026-03-25 per the official Meeting Materials index https://apps.legislature.ky.gov/CommitteeDocuments/79. Extract the single watch?v= URL for L, set M=2026-03-25, check captions for O. Room Annex Room 131 (usual; 3/18/2026 met in Room 171) per agendas. The LRC livestreams all committee meetings to YouTube (official LRC Live-Streams page, 2026-10-17). Archive = chamber archive.'
+    source: https://apps.legislature.ky.gov/CommitteeDocuments/79
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations and Revenue
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Senate%20Standing%20Committees/Pages/Committee.aspx
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=vWIlJTAKTZI
+      captions: could not tell
+      access: open
+    note: 'Meets under this name on the official Senate Standing Committees list (the committee''s own jurisdiction text is on that page). NOTE: the legislature''s own video title spells it ''Senate Standing Committee on Appropriation and Revenue.'' (singular ''Appropriation'', a channel typo); the committee''s official name is ''Appropriations and Revenue''. Video verified via YouTube oEmbed 2026-10-17 (author ''KY LRC Committee Meetings'', the legislature''s own channel; newest 2026 meeting found, 4-14-26, 6:26; earlier 2026 uploads 3-25-26 and 2-11-26). Individual Committee-Details pages exist behind the list but need an RSN not exposed in text; H is the verified official Senate standing-committees list page. Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.'
+    source: https://legislature.ky.gov/Committees/Senate%20Standing%20Committees/Pages/Committee.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Banking and Insurance
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Senate%20Standing%20Committees/Pages/Committee.aspx
+    schedule: https://apps.legislature.ky.gov/LegislativeCalendar
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=owjJYq_e3lU
+      captions: could not tell
+      access: open
+    note: Meets under this name on the official Senate Standing Committees list (committee jurisdiction text on that page). Video 'Senate Standing Committee on Banking and Insurance. (3-24-26)' verified via YouTube oEmbed 2026-10-17 (author 'KY LRC Committee Meetings', the legislature's own channel; newest 2026 meeting found, 1:04:08; earlier 2026 uploads 3-17-26, 2-24-26, 2-10-26). H is the verified official Senate standing-committees list page (individual Committee-Details pages need an RSN not exposed in text). Captions not verifiable via text methods. Room per the official 2026 Standing Committee Schedule.
+    source: https://legislature.ky.gov/Committees/Senate%20Standing%20Committees/Pages/Committee.aspx
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Committee on Committees
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=194&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Committee on Committees is still a Senate standing committee per legislature.ky.gov (CommitteeRSN=194). Checked the official KY LRC YouTube channel (@KYLRCCommitteeMeetings, channel linked from legislature.ky.gov 'Live Coverage' page) — no videos for this procedural committee; it is not on the 2026 Regular Session standing schedule and has no committee playlist (108 playlists checked). No impeachment-type recordings apply. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=194&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Development, Tourism and Labor
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=162&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGtUK4EHpn90F_dSWz6qBhhp
+      example: https://www.youtube.com/watch?v=WOIxifquCLc
+      captions: could not tell
+      access: open
+    note: Own playlist 'Senate Standing Committee on Economic Development, Tourism, & Labor' on the official KY LRC YouTube channel (chamber's archive channel). Newest hearing video is 'Senate Standing Committee on Economic Development, Tourism, and Labor (3-26-26)' (oEmbed-verified title, channel 'KY LRC Committee Meetings'). Room 169 per 2026 Regular Session standing schedule (updated 1-22-26; Thu 11am-12pm). Captions could not be verified — YouTube bot-check (429) blocked caption-track checks via text; no transcript page found.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=162&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=73&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGvWtnVhuIHQtH1S7-jV-xmn
+      example: https://www.youtube.com/watch?v=Nvdnwohme74
+      captions: could not tell
+      access: open
+    note: 'Own playlist ''Senate Standing Committee on Education'' on the official KY LRC YouTube channel. Newest hearing video is ''Senate Standing Committee on Education. (4-15-26)'' (oEmbed-verified, channel ''KY LRC Committee Meetings''). Room 154 per 2026 session schedule (Thu 10-11am). Note: playlist also contains one House Standing Committee on Transportation video (1-30-24) — excluded as not this committee. Captions could not be verified via text (YouTube 429 bot-check).'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=73&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrollment
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=195&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Enrollment is still a Senate standing committee per legislature.ky.gov (CommitteeRSN=195). Checked the official KY LRC YouTube channel and its 108 playlists — no Senate Enrollment videos or playlist; it is not on the 2026 session standing schedule (meets only as needed). Procedural committee; no recordings posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=195&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Families and Children
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=403&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGt8W_4B6Tk13om1ay8sEbBZ
+      example: https://www.youtube.com/watch?v=oHw2HrgTYIg
+      captions: could not tell
+      access: open
+    note: Own playlist 'Senate Standing Committee on Families & Children' on the official KY LRC YouTube channel. Newest hearing video is 'Senate Standing Committee on Families and Children.(3-24-26)' (oEmbed-verified, channel 'KY LRC Committee Meetings'). Room 129 per 2026 session schedule (Tue 8-9am). Joint/concurrent House-Senate videos in the playlist are this committee's too (named on title) but the chosen L is the newest Senate-titled meeting. Captions could not be verified via text (YouTube 429 bot-check).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=403&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Services
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=402&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGvcMOWJaiAvtGZgWVRASINU
+      example: https://www.youtube.com/watch?v=zebsB_BYfz8
+      captions: could not tell
+      access: open
+    note: Own playlist 'Senate Standing Committee on Health Services/Health and Welfare' on the official KY LRC YouTube channel. Newest hearing video is 'Senate Standing Committee on Health Service (3-18-26) - Reupload' (oEmbed-verified, channel 'KY LRC Committee Meetings'; title uses singular 'Service' but is this committee's 3-18-26 meeting). Room 129 per 2026 session schedule (Wed 8-9am). Playlist includes older Health & Welfare-era titles (pre-2023). Captions could not be verified via text (YouTube 429 bot-check).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=402&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Impeachment Special
+    still_meets: renamed (new name in Notes)
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=439&CommitteeType=Special
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: same as the chamber's archive
+      captions: neither
+      access: no video found
+    note: 'Official name is ''2026 RS Impeachment Committee (S)'' (special committee list on legislature.ky.gov; CommitteeRSN=439) — rename noted. Checked the official KY LRC YouTube channel: the only impeachment videos are ''2026 RS House Impeachment Committee (3-16-26)'' and ''(1-21-26) - Part 1'', plus 2023 House ones — all HOUSE, excluded as not this Senate committee. No Senate impeachment video or playlist found; committee not on the 2026 standing schedule (ad hoc). Impostor exclusion: House impeachment videos on the same channel.'
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=439&CommitteeType=Special
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=78&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGtrym98-kS3OSfdoHt7y_nN
+      example: https://www.youtube.com/watch?v=rqZVEYbVUr0
+      captions: could not tell
+      access: open
+    note: Own playlist 'Senate Standing Committee on Judiciary' on the official KY LRC YouTube channel. Newest hearing video is 'Senate Standing Committee on Judiciary (3-26-26)' (oEmbed-verified, channel 'KY LRC Committee Meetings'). Room 149 per 2026 session schedule (Thu 9-10am). Captions could not be verified via text (YouTube 429 bot-check).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=78&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Licensing and Occupations
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=81&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGu83b_YCuAGnAyFtSC7LZYb
+      example: https://www.youtube.com/watch?v=CoFiXKePjlg
+      captions: could not tell
+      access: open
+    note: Own playlist 'Senate Standing Committee on Licensing & Occupations' on the official KY LRC YouTube channel. Newest hearing video is 'Senate Standing Committee on Licensing and Occupations. (4-1-26)' (oEmbed-verified, channel 'KY LRC Committee Meetings'). Room 131 per 2026 session schedule (Tue 9-10am). Playlist goes back to 2021; several 2026-session meetings (2-6 through 4-1-26). Captions could not be verified via text (YouTube 429 bot-check).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=81&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=113&CommitteeType=Senate
+    schedule: https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: neither
+      access: no video found
+    note: Rules is still a Senate standing committee per legislature.ky.gov (CommitteeRSN=113). Checked the official KY LRC YouTube channel and its 108 playlists — no Senate Rules videos or playlist; it is not on the 2026 session standing schedule. Procedural committee; no recordings posted. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=113&CommitteeType=Senate
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=83&CommitteeType=Senate%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/80
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGtObpOMmj3n2PH2v9yjMmKg
+      example: https://www.youtube.com/watch?v=rDE5_M8Wlpc
+      captions: could not tell
+      access: open
+    note: Listed as 'Transportation (S)' (RSN 83) on the legislature's Senate Standing Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Senate Standing Committee on Transportation. (4-1-26)', author 'KY LRC Committee Meetings'. Newest of 30 matching videos; 2026 RS ended ~mid-April 2026. Room Annex Room 131 per the 4-1-26 agenda on the official Meeting Materials page. Captions not verifiable (YouTube watch pages rate-limited text fetches).
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=83&CommitteeType=Senate%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans, Military Affairs and Public Protection
+    still_meets: 'yes'
+    url: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=191&CommitteeType=Senate%20Standing%20Committee
+    schedule: https://apps.legislature.ky.gov/CommitteeDocuments/180
+    video:
+      platform: YouTube
+      url: https://www.youtube.com/playlist?list=PLB4pJ2v0CMGugE4X7vgPNAwEfzBjyBD9s
+      example: https://www.youtube.com/watch?v=gpI5ETe5a9g
+      captions: could not tell
+      access: open
+    note: Listed as 'Veterans, Military Affairs, & Public Protection (S)' (RSN 191) on the legislature's Senate Standing Committees page. Video found via channel search on the official @KYLRCCommitteeMeetings channel; oEmbed-verified title 'Senate Standing Committee on Veterans, Military Affairs, and Public Protection (3-26-26)', author 'KY LRC Committee Meetings'. Newest matching video. Room Annex Room 131 per the 3-26-26 agenda on the official Meeting Materials page.
+    source: https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=191&CommitteeType=Senate%20Standing%20Committee
+    checked: '2026-10-17'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.youtube.com/@KYLRCCommitteeMeetings/videos
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Kentucky Public Service Commission (PSC)
+  kind: utility commission
+  url: https://psc.ky.gov/
+  holds_meetings: 'yes'
+  calendar: https://psc.ky.gov/Home/Hearings
+  dockets_listed: 'yes'
+  hearings_video:
+    platform: YouTube
+    url: https://psc.ky.gov/Video
+    example: https://youtu.be/KWv-WBgxEhI
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/user/KYPSC
+  feed: https://www.youtube.com/feeds/videos.xml?user=KYPSC
+  captions: neither
+  download: 'no'
+  archive_from: '2025-11-20'
+  live: https://psc.ky.gov/Video
+  access: open
+  note: 'No separate voting-session video page was found for the KY PSC: the Commission votes via written orders, and its public video program covers hearings. The ''Recent Hearing Videos'' page table lists 26 recent hearings back to Nov 2025, with case numbers, companies, case categories and hearing dates. Per KRS 278.360 and 807 KAR 5:001 the hearing record is the digital video recording itself (''a digital video transcript shall be made of the hearing''), which is why captions is set to ''neither'' — no written transcript or on-screen captions were verified. Video titles are the body''s own (e.g. ''2026-00094, Kentucky American Water Company'' on the official Kentucky Public Service Commission YouTube channel). Links verified via curl text fetch only; playback not verified in a browser.'
+  source: https://psc.ky.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Kentucky Legislative Research Commission: no API, feed or download found'
+  carries: Web pages, nightly Word copies of the Legislative Record and bill-watch email alerts only.
+  url: https://legislature.ky.gov/
+  kept_up: Site current.
+  note: '2026-10-14 GET home 200 and scanned for feed or API links: none; /rss, /data, /api, /downloads returned 404; a web search of the domain found nothing. apps.legislature.ky.gov/record/26rs/ returned 403 to a plain request.'
+  source: https://legislature.ky.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Kentucky Administrative Regulations (Legislative Research Commission), HTML per regulation with PDF and Word downloads
+  kind: none found (official web pages only)
+  carries: Title, chapter and regulation pages; Vaquill states there is no XML or bulk feed.
+  url: https://apps.legislature.ky.gov/law/kar/titles/
+  example: https://apps.legislature.ky.gov/law/kar/titles/807/005/
+  kept_up: Chapter listing 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 34755 bytes)
+  source: https://apps.legislature.ky.gov/law/kar/titles/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Kentucky Administrative Regulations lists (Legislative Research Commission)
+  carries: Open lists of every proposed and every emergency regulation with last-updated dates; each links a page with full text and the filing record (filed date, hearing, comment period, contact, impact analysis).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: apps.legislature.ky.gov: no robots.txt (HTTP 404).'
+  url: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  example: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://apps.legislature.ky.gov/law/kar/proposed-regulations/ returned 200 (118370 bytes).
+  source: https://apps.legislature.ky.gov/law/kar/proposed-regulations/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Kentucky Revised Statutes (Legislative Research Commission), one HTML page per chapter
+  kind: none found (official web pages only)
+  carries: Chapter pages with all sections (example chapter 250 is 36 KB); the index lists every chapter.
+  url: https://apps.legislature.ky.gov/law/statutes/
+  example: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38453
+  kept_up: Chapter page 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 36126 bytes)
+  source: https://apps.legislature.ky.gov/law/statutes/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Kentucky PSC case search and case notification
+  carries: A plain POST search lists open electric cases with number, filing date, category, utilities and title; a case page gives hearings and filings. PSC orders say anyone may get email when documents are filed in a case through a free account ('Sign Up for Case Notification' under Commission Records). No RSS or API was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: psc.ky.gov: robots.txt allows this path.'
+  url: https://psc.ky.gov/Case/SearchCases/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://psc.ky.gov/Case/SearchCases/ returned 200 (37070 bytes).
+  source: https://psc.ky.gov/Case/SearchCases/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

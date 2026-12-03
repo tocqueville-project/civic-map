@@ -1,0 +1,84 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ga/place-1349008
+name: Macon-Bibb County
+kind: consolidated government
+state: GA
+county_id: us-ga/county-13021
+census:
+  geoid: '1349008'
+  cog_id: '102163'
+  gnis: '02761437'
+  census_name: Macon-Bibb County
+  cog_name: COUNTY OF MACON-BIBB
+  lsad: '00'
+  funcstat: A
+  population: 157556
+  population_year: 2025
+  lat: 32.808995
+  lon: -83.694051
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: https://www.maconbibb.us/
+  source: https://www.maconbibb.us/
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'yes'
+  how_sure: confirmed
+  quote: Update and administer the zoning code of Macon-Bibb County to support adequate residential and commercial development and to preserve rural land, historic structures and open spaces
+  source: https://mbpz.org/
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+codes:
+- what: code of ordinances
+  url: https://library.municode.com/ga/macon-bibb_county/codes/code_of_ordinances
+  host: municode
+  adopted: '2024-11-19'
+  source: https://library.municode.com/ga/macon-bibb_county/codes/code_of_ordinances
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning research (14 Oct 2026)'
+boards:
+- name: Macon-Bibb County Commission
+  kind: governing
+  url: https://maconbibbcoga.portal.civicclerk.com/
+  source: https://maconbibbcoga.portal.civicclerk.com/
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+- name: Planning or zoning board
+  kind: planning
+  url: https://mbpz.org/category/hearing-info/hearing-agendas/
+  source: https://mbpz.org/category/hearing-info/hearing-agendas/
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+  note: Its name was not recorded; its agendas are at this page.
+- name: Construction Board of Appeals
+  kind: zoning
+  url: https://maconbibbcoga.civicclerk.com/
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 6 meetings of this body.
+agendas:
+  url: https://maconbibbcoga.portal.civicclerk.com/
+  platform: CivicClerk
+  source: https://maconbibbcoga.portal.civicclerk.com/
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  url: https://www.youtube.com/@MaconBibbCounty
+  platform: YouTube
+  status: found
+  access: open
+  source: https://www.maconbibb.us/862019commish/
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: 'Newest recording seen: 2026-10-13'
+saved:
+  code: false
+  meetings: 896
+  transcripts: 0
+updated: '2026-11-12'

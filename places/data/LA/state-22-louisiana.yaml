@@ -1,0 +1,959 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-la
+name: Louisiana
+kind: state
+state: LA
+census:
+  geoid: '22'
+law:
+- what: statutes
+  url: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=67&level=Parent
+  contents: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=67&level=Parent
+  unit: section
+  link_pattern: 'Folder TOCs at https://www.legis.la.gov/legis/Laws_Toc.aspx?folder={FOLDER_ID}&title={TITLE} — FOLDER_ID is an internal folder ID (not the title number): 67=Civil Code, 97=RS Title 23, 96=RS Title 22/1000, 123=RS Title 49, 116=RS Title 42, 86=RS Title 12/1000, 92=RS Title 18. Sections at https://legis.la.gov/legis/Law.aspx?d={DOCID} — DOCID is an internal document ID (not the section number).'
+  example: https://legis.la.gov/legis/Law.aspx?d=110925
+  pages: not stated on site
+  format: HTML
+  current_through: not stated on site (sections reflect the 2025 Acts of the legislature)
+  bulk:
+    status: none found
+  terms:
+    text: https://LEGIS.LA.GOV/Legis/Disclaimer.aspx — 'The Legislature makes no warranty of, nor assumes any legal liability or responsibility for, the accuracy, completeness, or usefulness of any information contained herein.' No copying/scraping restriction stated.
+    url: https://LEGIS.LA.GOV/Legis/Disclaimer.aspx
+  crawl_delay: none (robots.txt returns 404 at /legis/ and site root)
+  blocks: none found (a single 429 error occurred but was from the fetch service, not the site)
+  note: 'CORRECTION to the given address: ''folder'' is an internal folder ID, NOT the revised-statute title number — the folder-ID-to-title mapping above was verified by opening each folder TOC. Also note the OSR quick links on the same domain reference folders 211 (Senate Rules) and 73 (House Rules), which are legislature internal rules, not LAC content — an easy mix-up.'
+  source: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=67&level=Parent
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: not gathered
+    note: The Legislature posts each section as its own web page and offers no whole copy; a page by page crawl was set aside.
+- what: agency rules
+  name: Louisiana Administrative Code
+  publisher: Louisiana Division of Administration
+  url: https://www.doa.la.gov/doa/osr/
+  contents: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
+  unit: whole title as one Word file
+  link_pattern: https://www.doa.la.gov/media/{MEDIAID}/{TITLE}.docx — MEDIAID is a per-file media identifier and TITLE is the LAC title (e.g. .../media/j1vpjkkd/04v01-09.docx for Title 4, .../media/vk1nwvdm/71.docx for Title 71)
+  example: https://www.doa.la.gov/media/j1vpjkkd/04v01-09.docx
+  pages: not stated on site
+  format: Word (.docx)
+  current_through: not stated as a single date; TOC page shows a 'Last Amended Date' per title (varies by title)
+  bulk:
+    status: none found
+  terms:
+    text: https://LEGIS.LA.GOV/Legis/Disclaimer.aspx — 'The Legislature makes no warranty of, nor assumes any legal liability or responsibility for, the accuracy, completeness, or usefulness of any information contained herein.' No copying/scraping restriction stated.
+    url: https://LEGIS.LA.GOV/Legis/Disclaimer.aspx
+  crawl_delay: none (robots.txt returns 404)
+  blocks: text fetcher cannot extract .docx content ('no extractable content') — files downloaded but readable text could not be verified in-browser; a live-browser or Word-capable read path is needed to see full text
+  note: Each LAC title is published as a single Word .docx document on the Office of the State Register page; both example links were successfully reached (HTTP 200) but the fetcher returns no extractable text from .docx. doa.louisiana.gov is an identical alias of www.doa.la.gov. A live browser can open these files; bulk download of all titles was not attempted.
+  source: https://www.doa.la.gov/doa/osr/
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-la/lac
+    sections: 26693
+    current_to: Division of Administration's title files as saved 14 Oct 2026
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Louisiana
+  url: https://senate.la.gov/Documents/LAConstitution.pdf
+  source: https://senate.la.gov/Documents/LAConstitution.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-la/const
+    sections: 325
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Louisiana Register (Division of Administration monthly Word file)
+  url: https://www.doa.la.gov/doa/osr/louisiana-register/
+  source: https://www.doa.la.gov/doa/osr/louisiana-register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.house.louisiana.gov/
+  schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-04-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://house.louisiana.gov/H_Video/Hse_Video_OnDemand
+    example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0521_26_hg
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://house.louisiana.gov/H_Video/Hse_Video_OnDemand
+    example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Jun/0601_26_26RS
+    status: found
+  organized: one recording per hearing
+  find_one: 'From house.louisiana.gov open Video On Demand (H_Video/Hse_Video_OnDemand) and browse by date/committee; a single meeting plays at H_Video/VideoArchivePlayer?v=<path>. Examples: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0521_26_hg (House and Governmental Affairs, 2026-05-21); https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Jan/0121_26_CPRA (CPRA Board, 2026-01-21).'
+  captions: could not tell
+  download: 'no'
+  archive_from: '1999-01-01'
+  live: https://legis.la.gov/legis/video.aspx?roomid
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent House floor session is 2026-06-01 (Jun/Jul/Aug/Sep/Oct 2026 archives contain no House Chamber floor sessions — confirmed via the archive House Chamber filter). open https://house.louisiana.gov/H_Video/Hse_Video_OnDemand in a live browser, pick the most recent House floor session video, and record its single-meeting VideoArchivePlayer URL + date (R/S). The archive listing is JS-driven and does not render in text view. M verified: the Power Coalition letter cites this URL as the May 21, 2026 House and Governmental Affairs meeting (with timestamps). J: committee agendas list bills to be heard (per lca.org guide and the cited meeting). Z: State Library of Louisiana guide says House committee video online from 1999; earliest directly seen 2026-01-21.'
+  committees:
+  - name: Agriculture, Forestry, Aquaculture and Rural Development
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Agriculture
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0507_26_ag
+      captions: could not tell
+      access: open
+    note: Committee page lists recent meetings (May 7, Apr 27, Apr 22, Apr 9, Mar 26) with per-meeting Agenda/Video/Roll Call/Minutes links into the chamber VOD archive. Video URL follows the official archive pattern; committee code 'ag' verified via official agenda file 0507_26_ag.pdf (House Committee on Agriculture, Forestry, Aquaculture, and Rural Development, May 7, 2026, Committee Room 3). Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required to reach the player.
+    source: https://house.louisiana.gov/H_Cmtes/Agriculture
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Commerce
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0518_26_co
+      captions: could not tell
+      access: open
+    note: Committee page lists recent meetings (May 18, May 11, May 5, Apr 22, Apr 21) with per-meeting Agenda/Video/Roll Call/Minutes links into the chamber VOD archive. Video URL follows the official archive pattern; committee code 'co' verified via official agenda file 0518_26_co.pdf (House Committee on Commerce, May 18, 2026, Committee Room 1). Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/Commerce
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Municipal, Parochial and Cultural Affairs
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Municipal
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0507_26_mp
+      captions: could not tell
+      access: open
+    note: Committee page confirmed as 'Municipal, Parochial and Cultural Affairs Committee'. Video URL follows the official archive pattern; committee code 'mp' verified via official agenda file 0507_26_mp.pdf (House Committee on Municipal, Parochial and Cultural Affairs, May 7, 2026, Committee Room 6) — the most recent 2026 agenda indexed for this committee. Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/Municipal
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Environment
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/NaturalResources
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0519_26_nr
+      captions: could not tell
+      access: open
+    note: Committee page lists recent meetings (May 26, May 19, May 12, May 6, Apr 29) with per-meeting Agenda/Video/Roll Call/Minutes links into the chamber VOD archive; committee page also lists a May 26, 11:00 AM meeting but no official agenda was indexed for that date, so the newest verified agenda (May 19) is used. Video URL follows the official archive pattern; committee code 'nr' verified via official agenda file 0519_26_nr.pdf (House Committee on Natural Resources and Environment, May 19, 2026, Committee Room 4). Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/NaturalResources
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration of Criminal Justice
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/CriminalJustice
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0519_26_cj
+      captions: could not tell
+      access: open
+    note: Committee page confirmed as 'Administration of Criminal Justice Committee'. Video URL follows the official archive pattern; committee code 'cj' verified via official agenda file 0519_26_cj.pdf (House Committee on Administration of Criminal Justice, May 19, 2026, Committee Room 6) — the most recent 2026 agenda indexed for this committee. Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/CriminalJustice
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Appropriations
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0511_26_ap
+      captions: could not tell
+      access: open
+    note: Committee page lists recent meetings (May 26, May 18, May 11, May 5, Apr 27, ...) with per-meeting Agenda/Video/Roll Call/Minutes links into the chamber VOD archive, but no official agenda was indexed for the May 26 or May 18 listings, so the newest verified agenda (May 11) is used. Video URL follows the official archive pattern; committee code 'ap' verified via official agenda file 0511_26_ap.pdf (House Committee on Appropriations, May 11, 2026, Committee Room 5). Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/Appropriations
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Civil Law and Procedure
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/CivilLaw
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0526_26_cl
+      captions: could not tell
+      access: open
+    note: Committee page lists recent meetings (May 26, May 18, May 11, May 5, Apr 27) with per-meeting Agenda/Video/Roll Call/Minutes links into the chamber VOD archive. Video URL follows the official archive pattern; committee code 'cl' verified via official agenda file 0526_26_cl.pdf (House Committee on Civil Law and Procedure, May 26, 2026, Committee Room 4). Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/CivilLaw
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Disaster Recovery Select
+    still_meets: 'yes'
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: House Select Committee on Disaster Recovery still active (Rep. Jerome Zeringue chairs; listed in current member committee assignments at house.louisiana.gov/H_Reps/H_Reps_CmtesFull), but meets rarely. Newest documented meeting is 2024-04-05 (official minutes DISASTER_MINUTES_040524.pdf) — before 2025-01-01, i.e. stale; no 2025-2026 meeting, agenda, or VOD archive recording found. No standalone committee page exists on house.louisiana.gov (H=none found). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Education
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0519_26_ed
+      captions: could not tell
+      access: open
+    note: Committee page confirmed at house.louisiana.gov/H_Cmtes/Education. Video URL follows the official archive pattern; committee code 'ed' verified via official agenda file 0519_26_ed.pdf (House Committee on Education, May 19, 2026, Committee Room 1) — the most recent 2026 agenda indexed for this committee. Archive player is JS-rendered; title could not be text-verified, so identity is established structurally via committee code + date match to the official agenda. No sign-in required.
+    source: https://house.louisiana.gov/H_Cmtes/Education
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Enrollment
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'House Committee on Enrollment is listed on the House''s official special-committees page (chair: Hilferty). It is a procedural body (enrolls bills); no video-recorded hearings found in the House archived-video listings for Jan-Oct 2026 or Mar-Jun 2025, and the archive''s committee filter has no Enrollment category. Checked house.louisiana.gov/H_Video/2026 monthly archive pages and 2025 session months. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0531_26_hec
+      captions: neither
+      access: open
+    note: 'House Executive Committee listed on the House''s official special-committees page (chair: Mike Johnson). House archived-video listing names ''House Executive Committee'', May 31 5:00 PM, HCR-1, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code hec); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/HealthAndWelfare.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0526_26_hw
+      captions: neither
+      access: open
+    note: 'House archived-video listing names ''Health and Welfare'', May 26 11:00 AM, HCR-6, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code hw); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/HealthAndWelfare.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland Security Select
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0526_26_hscohs
+      captions: neither
+      access: open
+    note: 'House Select Committee on Homeland Security listed on the House''s official special-committees page. House archived-video listing names ''House Select Committee on Homeland Security'', May 26 9:00 AM, HCR-2, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code hscohs); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: House and Governmental Affairs
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/HouseAndGov.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0521_26_hg
+      captions: neither
+      access: open
+    note: 'House archived-video listing names ''House and Governmental Affairs'', May 21 9:00 AM, HCR-2, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code hg); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/HouseAndGov.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Insurance.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0519_26_in
+      captions: neither
+      access: open
+    note: 'House archived-video listing names ''Insurance'', May 19 9:00 AM, HCR-3, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code in); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/Insurance.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Judiciary.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/may/0520_26_ju
+      captions: neither
+      access: open
+    note: 'House archived-video listing names ''Judiciary'', May 20 11:30 AM, HCR-1, with agenda and video icons. The archive''s own link uses lowercase ''may'' in the path (copied verbatim). Player page loads (HTTP 200) embedding that meeting''s own video element (code ju); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/Judiciary.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Industrial Relations
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Labor.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://www.house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0520_26_li
+      captions: neither
+      access: open
+    note: 'House archived-video listing names ''Labor and Industrial Relations'', May 20 9:00 AM, HCR-5, with agenda and video icons. Player page loads (HTTP 200) embedding that meeting''s own video element (code li); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/Labor.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budgetary Control Council
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched.aspx
+    video:
+      platform: other
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/03/0330_26_lbcc
+      captions: neither
+      access: open
+    note: 'Joint Legislative Budgetary Control Council is a joint body; its video is in the LA Senate''s archived video repository (not the House archive). Senate archive listing names ''Legislative Budgetary Control Council'', Mar 30 10:00 AM, Hainkel Room, with agenda (legis.la.gov Agenda.aspx?m=25573) and video icons; newest Senate-archived LBCC meeting found (checked Mar-Oct 2026 Senate archives). Player page loads (HTTP 200) embedding that meeting''s own video element (code lbcc); no caption track and no transcript posted. Note: underlying .mp4 404s on direct fetch (likely hotlink protection); playback not byte-verified via text methods.'
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Bureau
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Legislative Bureau is listed among joint special committees on the House's official special-committees page. It is a procedural joint body (bill review/enrollment); no video-recorded hearings found in the House archived-video listings (Jan-Oct 2026, Mar-Jun 2025) or the Senate archived-video listings (Mar-Oct 2026). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs Special
+    still_meets: 'yes'
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'House Special Committee on Military and Veterans Affairs confirmed to exist: HR 247 of the 2025 Regular Session authorized it to study the Veterans Court Program Treatment Act (report due to House Judiciary by 2026-03-09); enrolled SB 317 names ''the chair of the House of Representatives Special Committee on Military and Veterans Affairs''. No meeting notices, agendas, minutes, or recordings found via official sources as of 2026-10-18; no committee page found under house.louisiana.gov/H_Cmtes. Per task guidance for rarely-meeting special committees, ''none found'' is the honest value. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Retirement
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Apr/0409_26_re
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: CONFIRMED PLAYING in the live browser (1:20:42; on-screen overlay named "Retirement" with date 4/9/26); the official H_Cmtes/Retirement page "Recent Meetings" (Apr 9, 9:00 AM, HCR-4) video link points to this exact URL. No captions or transcripts are offered on any VideoArchivePlayer page (native HTML5 player, no CC control); committee/archive pages do offer per-meeting Agenda PDF, Roll Call, and Minutes links. Open https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Apr/0409_26_re and confirm it plays the LA House Committee on Retirement''s 2026-04-09 hearing (HCR-4); also open https://house.louisiana.gov/H_Cmtes/Retirement ''Recent Meetings'' Video tab to capture the exact video URL and check captions/transcript availability. Best-effort L built from the confirmed convention: 2023 citation gives video code RE (house/2023/may/0518_23_RE cited as ''House Retirement Committee May 18, 2023 Video''); meeting date verified in official minutes https://house.louisiana.gov/H_CmteRecordRolCallVotes/Minutes/2026/RET%20MINUTES%20040926.pdf (met 2026-04-09, Room 4, chair Christopher Turner); 2026 path format (house/2026/Mon/) from the task''s example. Text fetch cannot verify playback, so L is best-effort. House Rule 12.8 requires committee-room proceedings be recorded and publicly viewable; archive is public, no sign-in.'
+    source: https://house.louisiana.gov/H_Cmtes/Retirement
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Highways and Public Works
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/Transportation
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0526_26_tr
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: The official H_Cmtes/Transportation page "Recent Meetings" (May 26, 10:00 AM, HCR-3) video link matches this URL exactly; the player page loaded but the stream stayed at 0:00/buffering despite repeated play/reload attempts, so in-player playback could not be visually confirmed this session. No captions or transcripts are offered on any VideoArchivePlayer page (native HTML5 player, no CC control); committee/archive pages do offer per-meeting Agenda PDF, Roll Call, and Minutes links. Open https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/May/0526_26_tr and confirm it plays the LA House Transportation, Highways and Public Works Committee''s 2026-05-26 hearing (HCR-3); also open https://house.louisiana.gov/H_Cmtes/Transportation ''Recent Meetings'' Video tab (page lists Agenda/Video/Roll Call/Minutes per meeting) to capture the exact video URL and check captions/transcript availability. Meeting verified via official agenda https://house.louisiana.gov/Agendas_2026/May_2026/0526_26_tr.pdf and the committee page''s Recent Meetings list (May 26, 10:00 AM, HCR-3). Video code TR confirmed by 2023 citation (house/2023/may/0501_23_TR, ''House Transportation Committee May 1, 2023 Video''). Text fetch cannot verify playback, so L is best-effort. Archive is public per House Rule 12.8, no sign-in.'
+    source: https://house.louisiana.gov/H_Cmtes/Transportation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/WaysAndMeans
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Apr/0427_26_wm
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: The official H_Cmtes/WaysAndMeans page "Recent Meetings" (Apr 27, 10:00 AM, HCR-6) video link matches this URL exactly; the player page loaded but the stream stayed at 0:00/buffering despite repeated play/reload attempts, so in-player playback could not be visually confirmed this session. No captions or transcripts are offered on any VideoArchivePlayer page (native HTML5 player, no CC control); committee/archive pages do offer per-meeting Agenda PDF, Roll Call, and Minutes links. Open https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Apr/0427_26_wm and confirm it plays the LA House Ways and Means Committee''s 2026-04-27 hearing (Room 6); also open https://house.louisiana.gov/H_Cmtes/WaysAndMeans ''Recent Meetings'' Video tab to capture the exact video URL and check captions/transcript availability. Meeting verified via official agenda https://house.louisiana.gov/Agendas_2026/Apr_2026/0427_26_wm.pdf (met 2026-04-27, Room 6, chair Tony Bacala, vice chair Ken Brass). Video code WM follows the agenda-code convention but is NOT confirmed by any citation — verify the actual code in the archive. Text fetch cannot verify playback, so L is best-effort. Archive is public per House Rule 12.8, no sign-in.'
+    source: https://house.louisiana.gov/H_Cmtes/WaysAndMeans
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Women and Children Select
+    still_meets: 'yes'
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Mar/0305_26_hscowa
+      captions: neither
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: Extracted from the official House VOD archive (H_Video/Hse_Video_OnDemand, Mar 2026 folder), which lists "House Select Committee on Women and Children - Mar 5, 1:00 PM, HCR-6"; no dedicated H_Cmtes page exists for this select committee (H_Cmtes/WomenAndChildren returns 404; it appears only as a heading on H_Cmtes/SpecialCommittees). Player page loaded but the stream stayed at 0:00/buffering, so in-player playback could not be visually confirmed this session. No captions or transcripts are offered on any VideoArchivePlayer page (native HTML5 player, no CC control); committee/archive pages do offer per-meeting Agenda PDF, Roll Call, and Minutes links. Open the House VOD archive https://house.louisiana.gov/H_Video/Hse_Video_OnDemand and look for the House Select Committee on Women and Children meeting of 2026-03-05 (1:00 p.m., HCR-6, chair Rep. Barbara Freiberg); extract the exact VideoArchivePlayer URL and check captions/transcript availability; also check whether an H_Cmtes page exists for this select committee (none found via text). Best-effort L uses the agenda code hscwc, which is NOT confirmed as the video code — verify the actual code; if no recording is posted, L should be ''none found''. Meeting verified via official notice https://house.louisiana.gov/Agendas_2026/Mar_2026/0305_26_hscwc.pdf. Committee exists per R.S. 46:1844 (2026 law, complaints to the House Select Committee on Women and Children) and member committee-assignment pages; it meets rarely. Text fetch cannot verify playback, so L is best-effort. Archive is public per House Rule 12.8, no sign-in.'
+    source: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: http://powercoalition.org/wp-content/uploads/2026/05/Letter-re-Opposition-to-SB-121-and-Call-for-Urgent-Amendments.pdf
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legis.la.gov/legis/home.aspx
+  schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+  bills_listed: 'yes'
+  next_session: '2027-04-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://house.louisiana.gov/H_Video/Hse_Video_OnDemand
+    example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Oct/1015_26_jlcb
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: Joint/interim meetings appear in the same House/Senate video archives; from house.louisiana.gov open Video On Demand and browse by date/committee, or check the House meeting schedule for joint meetings (e.g., Joint Highway Priority Construction, Joint Insurance).
+  captions: could not tell
+  download: 'no'
+  archive_from: '1999-01-01'
+  live: https://legis.la.gov/legis/video.aspx?roomid
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent joint/interim hearing is the Joint Legislative Committee on the Budget, 2026-10-15 10:00 AM, HCR-5 (matches the legis.la.gov lead). open https://house.louisiana.gov/H_Video/Hse_Video_OnDemand and https://senate.la.gov/Video_Archive in a live browser, find the most recent joint or interim committee hearing video, and record its single-meeting URL + committee + date (M/N/O). Leads: the Joint Legislative Committee on the Budget met 2026-10-15 (per legis.la.gov homepage); the House meeting schedule lists upcoming joint meetings (Transportation (Joint), Joint Highway Priority Construction, Joint Insurance). Both archive listings are JS-driven.'
+  committees:
+  - name: Atchafalaya Basin Program Oversight
+    still_meets: 'yes'
+    url: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Established by Joint Rule No. 7 (legis.la.gov/Legis/Law.aspx?d=113421) as the ''Atchafalaya Basin Program Oversight Committee''; listed in the House''s official special-committees roster. No meeting video found in the House or Senate archived-video listings for 2024, 2025, or 2026. SCR 38 of the 2026 Regular Session would repeal Joint Rule No. 7 effective March 2027 (conditional on SCR 29''s adoption), so the committee still exists as of 2026-10-18. Impostor excluded: the similarly named ''Joint Legislative Committee on Atchafalaya Basin Water Quality'' is a different body. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://house.louisiana.gov/H_Cmtes/SpecialCommittees.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capitol Security Council
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1177
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2025/Oct/1023_25_CSC
+      captions: could not tell
+      access: open
+    note: 'Capitol Security Council (R.S. 24:691; chair Jeremy Stine per the legis.la.gov roster). House archived-video listing names ''Capitol Security Council'', Oct 23 2025 11:00 AM, HCR-1, with agenda (house.louisiana.gov/Agendas_2025/Oct_2025/1023_25_CSC.pdf), video parts 1+2, roll call, minutes. Newest recording found; no 2026 meeting video in the archive. L is Video Part 1 (Part 2: same URL ending 1023_25_CSC2). Player page loads (HTTP 200).'
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1177
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Recovery Select
+    still_meets: 'yes'
+    url: https://legis.la.gov/legis/GroupMember.aspx?cid=j&gid=jeconrec
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name per legis.la.gov: ''Joint Select Committee on Louisiana Economic Recovery'' (COVID-era select committee; still on the official misc-committees list). No video found in the House or Senate archived-video listings for 2024, 2025, or 2026; the committee appears inactive since 2020. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://legis.la.gov/legis/GroupMember.aspx?cid=j&gid=jeconrec
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Audit Advisory Council
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=621
+    schedule: https://senate.la.gov/Sched/S_Sched.aspx
+    video:
+      platform: other
+      example: https://senate.la.gov/s_video/VideoArchivePlayer?v=senate/2026/10/1013_26_laac
+      captions: could not tell
+      access: open
+    note: Legislative Audit Advisory Council (R.S. 24:551; chair Jay Luneau per the legis.la.gov roster). Joint body; its video is in the LA Senate's archived video repository (senate.la.gov/s_video), not the House archive. Senate archive listing names 'Legislative Audit Advisory Council', Oct 13 10:00 AM, Room F, with agenda (legis.la.gov/legis/Agenda.aspx?m=6171) and video. Player page loads (HTTP 200).
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=621
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budget
+    still_meets: 'yes'
+    url: http://jlcb.legis.la.gov/
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Oct/1015_26_jlcb
+      captions: could not tell
+      access: open
+    note: Open States short name; the legislature's official name is 'Joint Legislative Committee on the Budget' (R.S. 24:651; jlcb.legis.la.gov). House archived-video listing names it, Oct 15 10:00 AM, HCR-5, with agenda, roll call, minutes links on the chamber VOD page. Player page loads (HTTP 200).
+    source: http://jlcb.legis.la.gov/
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Budgetary Control Council
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=627
+    schedule: https://senate.la.gov/Sched/S_Sched.aspx
+    video:
+      platform: other
+      example: https://senate.la.gov/s_video/VideoArchivePlayer?v=senate/2026/03/0330_26_lbcc
+      captions: could not tell
+      access: open
+    note: Joint body; its video is in the LA Senate's archived video repository (senate.la.gov/s_video), not the House archive. Senate archive listing names 'Legislative Budgetary Control Council', Mar 30 10:00 AM, Hainkel, with agenda (legis.la.gov/legis/Agenda.aspx?m=25573) and video. Player page loads (HTTP 200).
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=627
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Capital Outlay
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=626
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Apr/0422_26_jcapout
+      captions: could not tell
+      access: open
+    note: 'Official name per legis.la.gov: ''Joint Legislative Committee on Capital Outlay'' (BoardMembers.aspx?boardId=626); the House archive shortens it to ''Joint Capital Outlay''. Newest archived entry: Apr 22 (Upon Adj. JLCB), HCR-6, with agenda (house.louisiana.gov/Agendas_2026/Apr_2026/0422_26_jcapout.pdf) and video. Player page loads (HTTP 200).'
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=626
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Technology and Cybersecurity
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1134
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://house.louisiana.gov/H_Video/VideoArchivePlayer?v=house/2026/Jul/0722_26_jlcota
+      captions: could not tell
+      access: open
+    note: 'Official name per legis.la.gov: ''Joint Legislative Committee on Technology and Cybersecurity'' (R.S. 24:671; BoardMembers.aspx?boardId=1134). House archived-video listing names it, Jul 22 10:30 AM, HCR-4, with agenda (house.louisiana.gov/Agendas_2026/Jul_2026/0722_26_jlcota.pdf) and video. Player page loads (HTTP 200).'
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1134
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Medicaid Oversight
+    still_meets: 'yes'
+    url: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1125
+    schedule: https://www.house.louisiana.gov/H_Sched/Hse_MeetingSchedule.aspx
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Official name per legis.la.gov: ''Joint Medicaid Oversight Committee'' (Joint Rule No. 11; BoardMembers.aspx?boardId=1125). No video found in the House or Senate archived-video listings for 2024, 2025, or 2026; the committee meets only occasionally. Impostor excluded: Ohio''s JMOC and LDH''s Medicaid Advisory Committee are different bodies. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.'
+    source: https://www.legis.la.gov/legis/BoardMembers.aspx?boardId=1125
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Bond Commission
+    still_meets: 'yes'
+    url: https://www.treasury.la.gov/state-bond-commission
+    schedule: https://senate.la.gov/Sched/S_Sched.aspx
+    video:
+      platform: other
+      example: https://senate.la.gov/s_video/VideoArchivePlayer?v=senate/2026/10/1015_26_sbc
+      captions: could not tell
+      access: open
+    note: Joint body (statutory commission chaired by State Treasurer John Fleming; treasury.la.gov/state-bond-commission). Its video is in the LA Senate's archived video repository (senate.la.gov/s_video), not the House archive. Senate archive listing names 'State Bond Commission', Oct 15 9:00 AM, Room A-B, with agenda (legis.la.gov/legis/Agenda.aspx?m=6201) and video. Treasury's meetings page lists monthly meetings through 12/10/2026, all in Senate Committee Room A-B unless posted otherwise. Player page loads (HTTP 200).
+    source: https://www.treasury.la.gov/state-bond-commission
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.la.gov/legis/home.aspx
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://senate.la.gov/
+  schedule: https://www.legis.la.gov/legis/home.aspx
+  bills_listed: 'yes'
+  next_session: '2027-04-12'
+  hearings_video:
+    platform: legislature website video player
+    url: https://senate.la.gov/Video_Archive
+    example: https://senate.la.gov/VOD/senate/2026/05/051226sg.mp4
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://senate.la.gov/Video_Archive
+    example: https://senate.la.gov/s_video/VideoArchivePlayer?v=senate/2026/06/0601_26_26RS
+    status: found
+  organized: one recording per hearing
+  find_one: 'From senate.la.gov open Video Archive and browse by date/committee; single meetings have direct .mp4 links via their player pages. Example: https://senate.la.gov/VOD/senate/2026/05/051226sg.mp4 (Senate and Governmental Affairs, 2026-05-12), reached through https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/051226sg.'
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2008-01-01'
+  live: https://legis.la.gov/legis/video.aspx?roomid
+  access: open
+  note: 'BROWSER-RESOLVED 2026-10-17: most recent Senate floor session is 2026-06-01 (listed with three video parts P1/P2/P3 of the same meeting; Jul-Oct 2026 archives contain no Senate floor sessions). open https://senate.la.gov/Video_Archive in a live browser, pick the most recent Senate floor session video, and record its single-meeting URL + date (R/S). The archive listing is JS-driven. M verified: the on-demand player page for v=senate/2026/05/051226sg exposes the direct .mp4; the Power Coalition letter cites this meeting as the May 12, 2026 Senate and Governmental Affairs meeting (video_1 of 4 - meetings can be split into multiple parts). Z: State Library of Louisiana guide says Senate committee video online from 2008. I: legis.la.gov homepage lists Today''s Meetings.'
+  committees:
+  - name: Commerce, Consumer Protection and International Affairs
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Commerce.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0513_26_com
+      captions: could not tell
+      access: open
+    note: Exact-name newest in the 2026 Video Archive (player embeds direct .mp4). Archive also lists 'Commerce' 2026-05-20 (0520_26_co), same committee short name, not used. Archive browsed by year/month; committee pages carry no per-committee schedule link so I points to the Senate-wide schedule.
+    source: https://senate.la.gov/Sen_Committees/Commerce.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Quality
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/EnvQuality.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/04/0414_26_envq
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/EnvQuality.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local and Municipal Affairs
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/LocalMunicipal.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0521_26_lma
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/LocalMunicipal.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/NaturalResources.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0527_26_nr
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/NaturalResources.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Agriculture, Forestry, Aquaculture and Rural Development
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/AgricultureForestry.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0512_26_ag
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/AgricultureForestry.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Coastal Restoration and Flood Control
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/CoastalRestorationFloodCtrl.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Select Committee on Coastal Restoration and Flood Control verified on the Senate select-committees page (created by Senate Resolution); no video found in Senate Video Archive listings for 2024, 2025, or 2026. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://senate.la.gov/Sen_Committees/CoastalRestorationFloodCtrl.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Education.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0521_26_ed
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/Education.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Executive
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/ExecutiveCommittee.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Senate site titles it 'Executive Committee' (Special Committee; 'Executive' is the short name). Verified on the Senate special-committees page; no video found in Senate Video Archive listings for 2024, 2025, or 2026. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://senate.la.gov/Sen_Committees/ExecutiveCommittee.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Finance
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Finance.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0527_26_fnce
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/Finance.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Welfare
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/HealthWelfare.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/10/1012_26_hw
+      captions: could not tell
+      access: open
+    note: Newest Video Archive entry for this committee (interim meeting; player embeds direct .mp4, HEAD 200).
+    source: https://senate.la.gov/Sen_Committees/HealthWelfare.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Homeland Security
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/HomelandSecurity.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Select Committee on Homeland Security verified on the Senate select-committees page; no video found in Senate Video Archive listings for 2024, 2025, or 2026. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://senate.la.gov/Sen_Committees/HomelandSecurity.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Insurance
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Insurance.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0527_26_in
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/Insurance.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary A
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/JudiciaryA.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0519_26_juda
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/JudiciaryA.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary B
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/JudiciaryB.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0527_26_judb
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/JudiciaryB.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary C
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/JudiciaryC.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0519_26_judc
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/JudiciaryC.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Industrial Relations
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/LaborIndustrial.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0514_26_li
+      captions: could not tell
+      access: open
+    note: Newest 2026 Video Archive entry for this committee; player page embeds direct .mp4.
+    source: https://senate.la.gov/Sen_Committees/LaborIndustrial.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Military and Veterans Affairs Select
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/MilitaryVeteransAffairs.aspx
+    schedule: https://senate.la.gov/Sched/S_Sched
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2025/04/042225MVA
+      captions: could not tell
+      access: open
+    note: Senate site titles it 'Military and Veterans Affairs' (Select Committee on Military and Veterans Affairs per its page). Only recording in the Video Archive is 2025-04-22 (player embeds direct .mp4); no 2024 or 2026 recordings.
+    source: https://senate.la.gov/Sen_Committees/MilitaryVeteransAffairs.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Retirement
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Retirement
+    schedule: https://senate.la.gov/s_video/2026/may.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0511_26_re
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Retirement / May 11, 1:00 PM, Room E (18:37)'' - link copied exactly from the official senate.la.gov Video Archive month listing page (archive entry names the LA Senate committee); the player page loads with an embedded video (durations shown), confirming a valid single-meeting player URL. No sign-in or access workarounds. open https://senate.la.gov/s_video/2026/may.aspx, find the ''Retirement / May 11, 1:00 PM, Room E'' entry, copy its single-meeting video link (VideoArchivePlayer.aspx?v=senate/2026/05/...) and verify the player page loads with the embedded .mp4. Month-page video links render as image anchors not exposed by text fetch (only ''Technical Difficulties'' rows expose text links), so the URL could not be captured via text. Newest meeting in archive: 2026-05-11 (Room E); also met 2026-05-05, 2026-04-20, 2026-04-13, 2026-04-07 (all Room E). Committee page verified live under this name.'
+    source: https://senate.la.gov/Sen_Committees/Retirement
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Revenue and Fiscal Affairs
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/RevenueFiscal
+    schedule: https://senate.la.gov/s_video/2026/may.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0528_26_rfa
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Revenue and Fiscal Affairs / May 28, 9:30 AM, Hainkel (19:00)'' - link copied exactly from the official senate.la.gov Video Archive month listing page (archive entry names the LA Senate committee); the player page loads with an embedded video (durations shown), confirming a valid single-meeting player URL. No sign-in or access workarounds. open https://senate.la.gov/s_video/2026/may.aspx, find the ''Revenue and Fiscal Affairs / May 28, 9:30 AM, Hainkel'' entry, copy its single-meeting video link (VideoArchivePlayer.aspx?v=senate/2026/05/...) and verify the player page loads with the embedded .mp4. Month-page video links render as image anchors not exposed by text fetch, so the URL could not be captured via text. Newest meeting in archive: 2026-05-28 (Hainkel); also met 2026-05-19, 2026-05-11, 2026-04-27, 2026-04-20, 2026-04-07 (all Hainkel). Committee page verified live under this name.'
+    source: https://senate.la.gov/Sen_Committees/RevenueFiscal
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Senate and Governmental Affairs
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/SenateGovAffairs
+    schedule: https://senate.la.gov/s_video/2026/june.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/051226sg
+      captions: could not tell
+      access: open
+    note: Verified playable single-hearing player page (loads 200, embeds the .mp4) for Senate and Governmental Affairs, 2026-05-12 (Room F), matching the official May 2026 archive listing. Newest archive listing is June 1, 2026, 9:00 AM, Room F (also met 2026-05-27, 2026-05-20, 2026-05-12, 2026-05-08, 2026-05-06, 2026-04-28, 2026-04-22, 2026-04-15, 2026-04-08, 2026-04-01); its player URL is not text-extractable (video links render as image anchors) — NEEDS_BROWSER to capture it from https://senate.la.gov/s_video/2026/june.aspx if the newer date is wanted.
+    source: https://senate.la.gov/Sen_Committees/SenateGovAffairs
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Police Oversight Select
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/StatePoliceOversight
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: Select committee still listed on the official Senate select-committees page (https://senate.la.gov/CommitteesSpecial) under this name. Created to study State Police use-of-force policies and report back no later than 2022-10-31 (per its own page); no meetings appear in the Senate video archive for 2026 (checked Mar-Jun and Oct 2026 listings) or May 2025 — appears inactive since ~2022. No hearing schedule page and no archived hearing video found; browser pass would not help (no meeting listed). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the October 2026 research in this note, which searched the official recordings and found none for this committee.
+    source: https://senate.la.gov/Sen_Committees/StatePoliceOversight
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation, Highways and Public Works
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/Transportation
+    schedule: https://senate.la.gov/s_video/2026/may.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/0521_26_tr
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Transportation, Highways and Public Works / May 21, 9:30 AM, Room E (31:06)'' - link copied exactly from the official senate.la.gov Video Archive month listing page (archive entry names the LA Senate committee); the player page loads with an embedded video (durations shown), confirming a valid single-meeting player URL. No sign-in or access workarounds. open https://senate.la.gov/s_video/2026/may.aspx, find the ''Transportation, Highways and Public Works / May 21, 9:30 AM, Room E'' entry, copy its single-meeting video link (VideoArchivePlayer.aspx?v=senate/2026/05/...) and verify the player page loads with the embedded .mp4. Month-page video links render as image anchors not exposed by text fetch, so the URL could not be captured via text. Newest meeting in archive: 2026-05-21 (Room E); also met 2026-05-14, 2026-05-07, 2026-04-29, 2026-04-22, 2026-04-15, 2026-04-08, 2026-04-01 (all Room E). Committee page verified live under this name.'
+    source: https://senate.la.gov/Sen_Committees/Transportation
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Women and Children
+    still_meets: 'yes'
+    url: https://senate.la.gov/Sen_Committees/WomenChildren.aspx
+    schedule: https://senate.la.gov/s_video/2026/april.aspx
+    video:
+      platform: same as the chamber's archive
+      example: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/04/0427_26_sscwc
+      captions: could not tell
+      access: open
+    note: 'BROWSER-RESOLVED 2026-10-18: ''Senate Select Committee on Women and Children / Apr 27, 1:30 PM, Room E (P1 1:51:40; P2 at .../0427_26_sscwc2, 1:51:05)'' - link copied exactly from the official senate.la.gov Video Archive month listing page (archive entry names the LA Senate committee); the player page loads with an embedded video (durations shown), confirming a valid single-meeting player URL. No sign-in or access workarounds. open https://senate.la.gov/s_video/2026/april.aspx, find the ''Senate Select Committee on Women and Children / Apr 27, 1:30 PM, Room E'' entry, copy its single-meeting video link (VideoArchivePlayer.aspx?v=senate/2026/04/...) and verify the player page loads with the embedded .mp4. Month-page video links render as image anchors not exposed by text fetch, so the URL could not be captured via text. Newest meeting in archive: 2026-04-27 (Room E); also met 2026-03-10 (Hainkel). Committee page verified live under this name.'
+    source: https://senate.la.gov/Sen_Committees/WomenChildren.aspx
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://senate.la.gov/s_video/VideoArchivePlayer.aspx?v=senate/2026/05/051226sg
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Louisiana Public Service Commission (LPSC)
+  kind: utility commission
+  url: https://www.lpsc.louisiana.gov/
+  holds_meetings: 'yes'
+  calendar: https://lpscpubvalence.lpsc.louisiana.gov/portal/lpsc-web-portal?tab=calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://www.youtube.com/@louisianapsc/videos
+    example: https://www.youtube.com/watch?v=1QbgLAPJ18U
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@louisianapsc
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCzQCvs2iY46TRlQkkn7jeng
+  captions: written transcript posted on the site
+  download: 'no'
+  archive_from: '2025-09-18'
+  live: https://www.youtube.com/@louisianapsc
+  access: open
+  note: 'Monthly Business & Executive (voting) sessions are live-streamed and archived on YouTube (newest: September 2026 session, video 2026-09-24; transcript September-16-2026-BE.pdf). No hearing recordings found on the channel - only B&E live streams. Administrative-hearing transcripts are prepared by court reporters per ALJ division procedures (e.g. Docket U-37969) but no public hearing-video archive was found. Next B&E session: October 22, 2026 (agenda posted). recordings_back_to 2025-09-18 is the oldest of the 15 newest in the channel feed; channel joined 2020-06-17.'
+  source: https://www.lpsc.louisiana.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: 'Louisiana Legislature: no API, feed or download found'
+  carries: Bill search and BillInfo pages and document viewer links only; the document id must be read from each BillInfo page.
+  url: https://www.legis.la.gov/
+  kept_up: Site current.
+  note: 2026-10-14 GET /legis/Default.aspx 200; guessed /rss, /data, /api, /downloads paths returned 404; a web search of the domain found no developer page.
+  source: https://www.legis.la.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Louisiana Administrative Code, one Word file per title (Division of Administration, Office of the State Register)
+  kind: official bulk download
+  carries: 157 .docx links on the LAC page, one for each title or title part (example Title 1 volume 1, 83 KB, dated 2026-08-14).
+  url: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
+  example: https://www.doa.la.gov/media/5drkgqoj/01v01-03.docx
+  kept_up: Title file Last-Modified 2026-08-14; page answered 200.
+  note: 2026-10-14 GET example_call returned 200 (application/vnd.openxmlformats-officedocument.wordprocessingml.document, 83245 bytes, Last-Modified Fri, 14 Aug 2026 17:49:22 GMT)
+  source: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Louisiana Register (Division of Administration monthly Word file)
+  carries: One Word file a month with notices of intent, potpourri notices and emergency rules from every agency, linked from the DOA page. No feed or subscription link was found.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.doa.la.gov: no robots.txt (HTTP 404).'
+  url: https://www.doa.la.gov/doa/osr/louisiana-register/
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.doa.la.gov/doa/osr/louisiana-register/ returned 200 (134742 bytes).
+  source: https://www.doa.la.gov/doa/osr/louisiana-register/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Louisiana Revised Statutes and other bodies of law (legis.la.gov Laws), one page per section
+  kind: none found (official web pages only)
+  carries: Table of contents pages per body (Revised Statutes is folder 75) with Law.aspx pages per citation; no download page.
+  url: https://www.legis.la.gov/legis/Laws.aspx
+  example: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent
+  kept_up: Table of contents 200 on 2026-10-14.
+  note: 2026-10-14 GET example_call returned 200 (text/html, 86685 bytes)
+  source: https://www.legis.la.gov/legis/Laws.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-10-26'

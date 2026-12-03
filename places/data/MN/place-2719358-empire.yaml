@@ -1,0 +1,34 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-mn/place-2719358
+name: Empire
+kind: city
+state: MN
+county_id: us-mn/county-27037
+census:
+  geoid: '2719358'
+  cog_id: '167891'
+  gnis: 02831011
+  census_name: Empire city
+  cog_name: CITY OF EMPIRE
+  lsad: '25'
+  funcstat: A
+  population: 3063
+  population_year: 2025
+  lat: 44.679892
+  lon: -93.09224
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

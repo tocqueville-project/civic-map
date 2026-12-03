@@ -1,0 +1,958 @@
+# Tocqueville state file, format 1: this jurisdiction's own sources. How to fill it in: tocqueville/AGENTS.md
+id: us-ia
+name: Iowa
+kind: state
+state: IA
+census:
+  geoid: '19'
+law:
+- what: statutes
+  name: Code of Iowa
+  publisher: Iowa Legislative Services Agency
+  url: https://www.legis.iowa.gov/law/iowaCode
+  contents: https://www.legis.iowa.gov/law/iowaCode
+  unit: Code volume as one PDF (8 volumes — the largest unit holding the full official text)
+  link_pattern: https://www.legis.iowa.gov/docs/publications/ICV/{PUBID}.pdf — PUBID = opaque publication ID per volume (e.g., 1594654 = Vol. II, 1594660 = Vol. VIII), listed on the TOC page
+  example: https://www.legis.iowa.gov/docs/publications/ICV/1594654.pdf
+  pages: 8 volumes (I–VIII)
+  format: PDF
+  current_through: '2026 Iowa Code: enactments with January 1, 2026 or earlier effective dates through the 91st General Assembly, 2025 Regular Session (per Code preface)'
+  bulk:
+    status: none found
+    format: per-chapter XML/PDF/RTF; 2026 edition; no date shown
+  terms:
+    text: https://www.Legis.Iowa.gov/law/disclaimer - 'as is', no warranty; refer to official print/DVD/Internet version for legal rights. No restriction on copying/scraping found.
+    url: https://www.Legis.Iowa.gov/law/disclaimer
+  crawl_delay: 'none (no Crawl-delay; only Disallow: /chambers/)'
+  note: Per the Code preface, the PDF is the official copy; the searchable HTML on the Iowa Law Infobase is explicitly unofficial.
+  source: https://www.legis.iowa.gov/law/iowaCode
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ia/code
+    sections: 26841
+    current_to: 'Code of Iowa 2026: acts effective January 1, 2026, or earlier, through the 2025 regular session'
+    built: '2026-10-22'
+- what: agency rules
+  name: Iowa Administrative Code
+  publisher: Iowa Legislature
+  url: https://www.legis.iowa.gov/law/administrativeRules
+  contents: https://www.legis.iowa.gov/law/administrativeRules/agencies
+  unit: agency as one PDF (all chapters of an agency in one file); per-chapter PDFs/RTFs also available
+  link_pattern: https://www.legis.iowa.gov/docs/iac/agency/{PUBDATE}.{AGENCY}.pdf — PUBDATE = publication date (e.g., 10-14-2026); AGENCY = agency number from the TOC (e.g., 199 = Utilities Commission, 283 = College Student Aid Commission)
+  example: https://www.legis.iowa.gov/docs/iac/agency/10-14-2026.283.pdf
+  pages: ~75 agencies
+  format: PDF (RTF per chapter also)
+  current_through: Iowa Administrative Code — 10/14/2026 (Official Edition), updated biweekly (stated on TOC)
+  bulk:
+    status: none found
+    format: per-chapter PDF (official version)/RTF; 2026-10-14
+  terms:
+    text: https://www.Legis.Iowa.gov/law/disclaimer - 'as is', no warranty; refer to official print/DVD/Internet version for legal rights. No restriction on copying/scraping found.
+    url: https://www.Legis.Iowa.gov/law/disclaimer
+  crawl_delay: 'none (no Crawl-delay; only Disallow: /chambers/)'
+  note: Agency chapter listing pages follow https://www.legis.iowa.gov/law/administrativeRules/chapters?agency={AGENCY}&pubDate={PUBDATE}. The Utilities Commission rules include energy-relevant chapters (e.g., Ch. 45 distributed-generation interconnection).
+  source: https://www.legis.iowa.gov/law/administrativeRules
+  checked: '2026-10-14'
+  by: 'earlier research: where each state''s code pages live (Oct 2026)'
+  held:
+    status: built
+    codes:
+    - us-ia/iac
+    sections: 20175
+    current_to: Legislature's agency PDFs as saved 14 Oct 2026 (each page dated in its head, 'IAC 7/8/26')
+    built: '2026-10-22'
+- what: constitution
+  name: Constitution of Iowa
+  url: https://www.legis.iowa.gov/docs/publications/ICP/1518288.pdf
+  source: https://www.legis.iowa.gov/docs/publications/ICP/1518288.pdf
+  checked: '2026-10-26'
+  by: the project's own build (tocqueville/laws)
+  held:
+    status: built
+    codes:
+    - us-ia/const
+    sections: 184
+    current_to: Official copy as saved 26 Oct 2026 by the one-time cloud download job
+    built: '2026-10-26'
+- what: rules register
+  name: Iowa Administrative Bulletin (Legislature) and rule-change email subscriptions
+  url: https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings
+  example: https://www.legis.iowa.gov/subscribe/agencyChanges
+  source: https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+  held:
+    status: not gathered
+legislature:
+- body: House of Representatives
+  website: https://www.legis.iowa.gov
+  schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=02%2F05%2F2025&eDate=02%2F05%2F2025
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: YouTube
+    url: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=02%2F05%2F2025&eDate=02%2F05%2F2025
+    example: https://www.youtube.com/watch?v=2OI9_L72FhQ
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.legis.iowa.gov/chambers/video/archive?chamber=H
+    example: https://www.legis.iowa.gov/dashboard?view=video&chamber=H&clip=h20261002104804698&dt=2026-10-02
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open the House committee-meetings list (chamber=H, pick a date range); the ''Council, Interim and Public Hearings'' section shows a video icon per meeting — public-hearing icons open that hearing''s YouTube video on the Iowa General Assembly channel, interim/joint icons open the Sliq/Harmony player. Floor video: use the Daily Archives (chambers/video/archive?chamber=H), pick a date; each day is split into timestamped clips. Examples: 2026-03-18 HF 2739 public hearing https://www.youtube.com/watch?v=2OI9_L72FhQ ; 2026-10-02 House floor https://www.legis.iowa.gov/dashboard?view=video&chamber=H&clip=h20261002104804698&dt=2026-10-02 .'
+  youtube: https://www.youtube.com/@iowageneralassembly3143
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2025-01-13'
+  live: https://www.legis.iowa.gov/dashboard?view=videoLiveDual
+  access: open
+  note: 'YouTube channel verified via oEmbed as ''Iowa General Assembly'' (@iowageneralassembly3143). Standing committee meetings show agendas but no video column on the meetings list — video is posted for public hearings (YouTube) and interim/joint meetings (Sliq/Harmony). ARRC videos live on Sliq (sg001-harmony.sliq.net), e.g. the 2026-10-12 meeting. Floor archive oldest date seen 2025-01-13; newest 2026-10-02 (special session day). Download: the Sliq player offers Audio/Video download; YouTube shows no download button.'
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=694
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=694&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via /committees/publicHearings hearing-notice PDFs: sponsors were Ways and Means, Appropriations, Federal and Other Funds Appropriations Subcommittee, Judiciary, Education, Education Reform, Health and Human Services, State Government, and the Temporary Redistricting Advisory Commission. This committee held none, so no playable video of this committee exists. Chamber archive (where any future hearing video would post): https://www.youtube.com/@iowageneralassembly3143 Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=694
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=696
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=696&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=696
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=679
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=679&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=679
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=680
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=680&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=680
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administration and Rules
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=693
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=693&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=693
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=695
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=695&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=2OI9_L72FhQ
+      captions: could not tell
+      access: open
+    note: 'Public Hearing on HF 2739, 2026-03-18 8:00 AM RM 103, listed under Appropriations (groupID 695) on the legis.iowa.gov chamber meetings list with the YouTube video icon; the icon links to this video, titled ''HF 2739 Public Hearing'' on the Iowa General Assembly YouTube channel per the chamber''s title convention (oEmbed-verified: author ''Iowa General Assembly'', @iowageneralassembly3143). Chamber archive = that channel.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=695
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Economic Growth and Technology
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=331
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=331&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=331
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=686
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=686&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=vlwnPqF-22I
+      captions: could not tell
+      access: open
+    note: 'Public Hearing on HF 2612, 2024-02-21 5:00 PM RM 103, listed under Education (groupID 686) on the legis.iowa.gov chamber meetings list with the YouTube video icon; video titled ''HF 2612 Public Hearing'' on the Iowa General Assembly YouTube channel (oEmbed-verified). Stopped posting video after 2024-02-21: no public hearings by this committee with posted video found in the 2025 or 2026 sessions.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=686
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Environmental Protection
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=687
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=687&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=687
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=308
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=308&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=308
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=589
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=589&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=589
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=688
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=688&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=d14Fapm052U
+      captions: could not tell
+      access: open
+    note: 'Public Hearing on HSB 255, 2023-07-11 9:30 AM RM 103 (agenda shows subcommittee of the whole), listed under Health and Human Services (groupID 688) on the legis.iowa.gov chamber meetings list with the YouTube video icon; video titled ''HSB 255 Public Hearing'' on the Iowa General Assembly YouTube channel (oEmbed-verified). Stopped posting video after 2023-07-11: no public hearings by this committee with posted video found in the 2024, 2025, or 2026 sessions.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=688
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Higher Education
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=41010
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=41010&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'No public hearings by this committee with posted video found across the full legis.iowa.gov chamber meeting history (GA 90-91, Jan 2023-Apr 2026). Per the Iowa chamber convention, standing committee meetings post agendas but no video column; video is posted only for public hearings (YouTube, Iowa General Assembly channel) and for interim/joint meetings (Sliq/Harmony). J reflects that any future hearings would post to the chamber archive. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=41010
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=689
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=689&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=u3WvK3QF53M
+      captions: could not tell
+      access: open
+    note: Public Hearing on HF 583, 2025-02-27 9:30 AM RM 103, listed under Judiciary (groupID 689) on the legis.iowa.gov chamber meetings list with the YouTube video icon; video titled 'HF 583 Public Hearing' on the Iowa General Assembly YouTube channel (oEmbed-verified).
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=689
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Labor and Workforce
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=629
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=629&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page verified: Labor and Workforce (H) meets under this name in the 91st GA (groupID 629; same-named Senate committee excluded). Per chamber convention, standing committee meetings show agendas but no video column — video is posted only for public hearings (YouTube). This committee had zero public-hearing rows with video icons on the chamber meetings list (chamber=H) for 2024-01-01 through 2026-10-18; no own playlist/archive page exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=629
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Safety
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=670
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=670&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page verified: Public Safety (H) meets under this name in the 91st GA (groupID 670). Per chamber convention, standing committee meetings show agendas but no video column — video is posted only for public hearings (YouTube). This committee had zero public-hearing rows with video icons on the chamber meetings list (chamber=H) for 2024-01-01 through 2026-10-18; no own playlist/archive page exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=670
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=681
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=681&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page verified: State Government (H) meets under this name in the 91st GA (groupID 681; note the same-named Senate committee is groupID 702 — excluded). Per chamber convention, standing committee meetings show agendas but no video column — video is posted only for public hearings (YouTube). This committee had zero public-hearing rows with video icons on the chamber meetings list (chamber=H) for 2024-01-01 through 2026-10-18; no own playlist/archive page exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=681
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=682
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=682&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page verified: Transportation (H) meets under this name in the 91st GA (groupID 682; note the same-named Senate committee is groupID 691 — excluded). Per chamber convention, standing committee meetings show agendas but no video column — video is posted only for public hearings (YouTube). This committee had zero public-hearing rows with video icons on the chamber meetings list (chamber=H) for 2024-01-01 through 2026-10-18; no own playlist/archive page exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=682
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=642
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=642&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page verified: Veterans Affairs (H) meets under this name in the 91st GA (groupID 642; note the same-named Senate committee is groupID 628 — excluded). Per chamber convention, standing committee meetings show agendas but no video column — video is posted only for public hearings (YouTube). This committee had zero public-hearing rows with video icons on the chamber meetings list (chamber=H) for 2024-01-01 through 2026-10-18; no own playlist/archive page exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=642
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=683
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=683&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://www.youtube.com/watch?v=BJDfuYaU3Tk
+      captions: could not tell
+      access: open
+    note: 'Committee page verified: Ways and Means (H) meets under this name in the 91st GA (groupID 683; same-named Senate committee groupID 692 excluded). Public Hearing on SF 2472 (RM 103, 2026-04-21 9:00 AM) carries a video icon on the chamber meetings list linking to youtube.com/embed/BJDfuYaU3Tk; oEmbed title ''SF 2472 Public Hearing'', author ''Iowa General Assembly''. No own playlist/archive page. Standing committee meetings show agendas only, no video column.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=683
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.iowa.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Joint and interim committees
+  website: https://www.legis.iowa.gov
+  schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=02%2F05%2F2025&eDate=02%2F05%2F2025
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: Sliq or Harmony
+    url: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=02%2F05%2F2025&eDate=02%2F05%2F2025
+    example: https://sg001-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV3/20261012/-1/38056
+    status: found
+  floor_video:
+    platform: not applicable
+    status: none found
+  organized: one recording per hearing
+  find_one: 'Interim/joint meetings are in the ''Council, Interim and Public Hearings'' section of the chamber meetings list; the video icon opens that meeting''s own page — Administrative Rules Review Committee meetings open the Sliq/Harmony player, public hearings open YouTube. Example: ARRC 2026-10-12 https://sg001-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV3/20261012/-1/38056 .'
+  youtube: https://www.youtube.com/@iowageneralassembly3143
+  captions: could not tell
+  download: 'yes'
+  archive_from: '2025-02-10'
+  live: https://www.legis.iowa.gov/dashboard?view=videoLiveDual
+  access: open
+  note: 'ARRC is the joint Administrative Rules Review Committee; its videos are hosted on Sliq/Harmony — the 2026-10-12 page was verified (title ''Iowa State Legislature - Administrative Rules Review Committee'', scheduled/actual 10:59 AM-12:42 PM, Audio/Video download options). Public hearings from the same list open on the Iowa General Assembly YouTube channel instead. Earliest ARRC video link seen on the meetings list: 2025-02-10.'
+  committees:
+  - name: Administration
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=671
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=671&ga=all
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page still lists ''Administration Committee (J)'' under this name, but 79 historical meetings are listed with the newest on 2000-06-27 and none has a video link — committee appears dormant. No recordings found on Sliq/Harmony or YouTube. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=671
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Administrative Rules Review
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=705
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=705&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV3/20261012/-1/38056
+      captions: could not tell
+      access: open
+    note: 'Committee page lists ''Administrative Rules Review Committee (J)''. Recordings on Sliq/Harmony PowerBrowser (tenant 00285). 23 meetings listed (2025-2026), nearly all with video; newest with video is 2026-10-12 (verified event page: ''Iowa State Legislature - Administrative Rules Review Committee'', 1h 43m). Next meeting 2026-11-09 is scheduled, no video yet.'
+    source: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=705
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: All-Terrain Vehicles and Off-Road Utility Vehicles on Highways Interim
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=42784
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=42784&ga=91&session=2
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Same committee: site''s full name adds ''Study'' — ''All-Terrain Vehicles and Off-Road Utility Vehicles on Highways Interim Study Committee (J)''. Established by Legislative Council per 2025 Iowa Acts ch. 159; met once, 2025-12-30 12:00 PM in Room 116 (final report IP/1601548.pdf). The agenda''s ''view online'' link is only the live RoomRouter (Room 116), and the meeting row carries no video icon. No recording found on Sliq/Harmony or the Iowa General Assembly YouTube channel (channel search returned nothing). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=42784
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Area Education Agency Task Force
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=90&groupID=41009
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=41009&ga=90&session=2
+    video:
+      platform: YouTube
+      example: https://www.youtube.com/watch?v=F_i7FS2pg6g
+      captions: neither
+      access: open
+    note: 'Committee page lists ''Area Education Agency Task Force (J)''. Established by 2024 Iowa Acts HF 2612 sec. 16; met once, 2024-12-09 10:00 AM in RM 103 (report due 2024-12-31; appears done). Agenda said the meeting ''can be viewed live via YouTube''; the recording is on the legislature''s official Iowa General Assembly channel: ''Area Education Agency Task Force Meeting – 12/09/2024'' (oEmbed-verified, public). No caption tracks returned by YouTube timedtext list; no written transcript posted.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=90&groupID=41009
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Capital Projects
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=672
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=672&ga=all
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page still lists ''Capital Projects Committee (J)'' under this name, but 24 historical meetings are listed with the newest on 2007-06-13 and none has a video link — committee appears dormant. No recordings found on Sliq/Harmony or YouTube. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=672
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fiscal
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=704
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=704&ga=all
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page lists ''Fiscal Committee (J)''. 51 meetings listed (2007–2026); newest 2026-01-12 was held via Webex (virtual-meeting info only, no recording). None of the 51 meetings has a video link — no recordings found on Sliq/Harmony or YouTube. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=704
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Fuel Distribution Percentage Formula Review
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=33680
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=33680&ga=all
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page lists ''Fuel Distribution Percentage Formula Review Committee (J)''. Only 2 meetings listed (2019-09-20 and 2024-12-06); neither has a video link. No recordings found on Sliq/Harmony or YouTube (the YouTube-channel link on the page is a generic channel link in a meeting-notice email, not a meeting recording). Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=33680
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health Policy Oversight
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=24165
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=24165&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''Health Policy Oversight Committee (J)'', GA 91 (2025-01-13 to 2027-01-10); its meetings list shows zero meetings scheduled. No video icons for this committee in the official chamber meetings list (2025-01-01 to 2026-10-18); no videos of this committee on the Iowa General Assembly YouTube channel (@iowageneralassembly3143, 15 streams + 3 videos enumerated, all public hearings). Joint/interim archive is the legislature''s Sliq/Harmony tenant 00285. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=24165
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: International Relations
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=661
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=661&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''International Relations Committee (J)''. 3 meetings found: 2025-01-16 (RM 103), 2025-02-19 (RM 102), 2025-03-03 (RM 103); none carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=661
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Legislative Council
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=703
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=703&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''Legislative Council (J)''. 3 meetings found: 2025-08-14 (Room 22), 2026-01-15 (RM 22), 2026-08-20 (RM 22); none carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=703
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Public Retirement Systems
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=655
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=655&endYear=2026
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''Public Retirement Systems Committee'' (permanent statutory joint committee). Most recent meeting 2025-12-09 (RM 103); meeting history back to 2007 listed; no meeting carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=655
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: School Finance Formula Review
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=21383
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=21383&endYear=2026
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''School Finance Formula Review Committee'' (permanent statutory joint committee). Newest meeting 2024-12-16 (RM 304) - before 2025-01-01; its agenda named the Iowa General Assembly YouTube channel (@iowageneralassembly3143) as the live-stream location, but no saved recording of this meeting exists on the channel (channel fully enumerated: only public-hearing streams + 3 videos) and the meeting carries no video icon in the official meetings list. No playable recording found. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=21383
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Service
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=662
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=662&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''Service Committee (J)''. 2 meetings found: 2025-08-14 (RM 22), 2026-08-20 (RM 22); neither carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=662
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government Efficiency Review
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=41017
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=41017&endYear=2026
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''State Government Efficiency Review Committee'' (permanent statutory joint committee). 2 meetings found: 2025-11-17 (RM 103), 2026-01-21 (RM 103); neither carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?endYear=2026&groupID=41017
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Studies
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=663
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=663&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee page confirms ''Studies Committee (J)''. 2 meetings found: 2025-08-14 (RM 22), 2026-08-20 (RM 22); neither carries a video icon in the official meetings list. No videos of this committee on the Iowa General Assembly YouTube channel. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=663
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Subacute Mental Health Care Services Interim Study
+    still_meets: merged or gone
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=42785
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=42785&ga=91
+    video:
+      platform: same as the chamber's archive
+      captions: could not tell
+      access: no video found
+    note: '2025-interim study committee created by 2025 Iowa Acts ch.159 sec.41 (membership 2025-12-04 to 2025-12-31); met once 2026-01-06 9:30 AM in RM 103; official minutes (meetingID 41033) confirm no recommendations adopted; final report due 2026-01-12; not reauthorized for the 2026 interim (current interim studies are Early Childhood and Iowa Industrial New Jobs Training) - merged or gone per 2025-interim precedent. The single meeting carries no video icon in the official meetings list; no video on the Iowa General Assembly YouTube channel. Note: the minutes PDF mis-links committee documents to groupID 42784 (the ATV interim committee); correct groupID 42785 verified via legislator former-memberships listing.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=42785
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Early Childhood Interim
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&session=2&groupID=44369
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ia/committees/legislature-Early-Childhood-Interim-99b5de98-3f93-4ffb-9b70-ca3d64f6e379.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  - name: Industrial New Jobs Training Program Interim Study
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&session=2&groupID=44367
+    source: https://github.com/openstates/people/blob/bcdda400007b22d92cc889ca946d44a4c9811a28/data/ia/committees/legislature-Industrial-New-Jobs-Training-Program-Interim-Study-14761e84-d98a-4094-9346-62f300af7ce3.yml
+    checked: '2026-11-12'
+    by: Open States (openstates/people, public domain)
+    note: Listed by Open States; its schedule and video were not looked at yet.
+  source: https://www.legis.iowa.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+- body: Senate
+  website: https://www.legis.iowa.gov
+  schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=02/21/2024&eDate=02/21/2024&meetingID=38504
+  bills_listed: 'yes'
+  next_session: '2027-01-11'
+  hearings_video:
+    platform: YouTube
+    url: https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=02/21/2024&eDate=02/21/2024&meetingID=38504
+    example: https://www.youtube.com/watch?v=BJDfuYaU3Tk
+    status: found
+  floor_video:
+    platform: legislature website video player
+    url: https://www.legis.iowa.gov/chambers/video/archive?chamber=S
+    example: https://www.legis.iowa.gov/dashboard?view=video&chamber=S&clip=s20261002085748074&dt=2026-10-02
+    status: found
+  organized: one recording per hearing
+  find_one: 'Open the Senate committee-meetings list (chamber=S, pick a date range); the ''Council, Interim and Public Hearings'' section shows a video icon per meeting — public-hearing icons open that hearing''s YouTube video on the Iowa General Assembly channel, interim/joint icons open the Sliq/Harmony player. Floor video: use the Daily Archives (chambers/video/archive?chamber=S), pick a date; each day is split into timestamped clips. Examples: 2026-04-21 SF 2472 public hearing https://www.youtube.com/watch?v=BJDfuYaU3Tk ; 2026-10-02 Senate floor https://www.legis.iowa.gov/dashboard?view=video&chamber=S&clip=s20261002085748074&dt=2026-10-02 .'
+  youtube: https://www.youtube.com/@iowageneralassembly3143
+  captions: captions on the video
+  download: 'yes'
+  archive_from: '2025-01-13'
+  live: https://www.legis.iowa.gov/dashboard?view=videoLiveDual
+  access: open
+  note: YouTube channel verified via oEmbed as 'Iowa General Assembly' (@iowageneralassembly3143); the SF 2472 hearing video is titled 'SF 2472 Public Hearing'. Standing committee meetings show agendas but no video column — video is posted for public hearings (YouTube) and interim/joint meetings (Sliq/Harmony). Floor archive oldest date seen 2025-01-13; newest 2026-10-02 (special session day).
+  committees:
+  - name: Agriculture
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=323
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=323&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=323
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Commerce
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=326
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=326&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=326
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Local Government
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=698
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=698&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list. Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=698
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Natural Resources and Environment
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=699
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=699&ga=91
+    video:
+      platform: same as the chamber's archive
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Committee verified on GA 91 standing-committee list (name ''Natural Resources and Environment'' confirmed). Standing committee meetings show agendas/minutes but no video column; video is posted only for public hearings on the Iowa General Assembly YouTube channel. Audited all public hearings in GA 89 (7), GA 90 (6), GA 91 (5) via hearing-notice PDFs: this committee held none, so no playable video of this committee exists. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=699
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Appropriations
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=324
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=324&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/38025
+      captions: captions on the video
+      access: open
+    note: 'Senate Appropriations verified meeting under this name in the 91st GA (chair Tim Kraayenbrink). Newest archived video: 2026-05-02 meeting; PowerBrowser page title ''Iowa State Legislature - Appropriations'' names state and committee. CORRECTION TO CHAMBER CONVENTION: Senate standing-committee meetings DO have a Video column in the chamber meetings list when committee type = Standing (meetingsListChamber?chamber=S&reqType=S) - archived on the legislature''s own Sliq/Harmony tenant 00285 (sg002-harmony.sliq.net). Sliq metadata for this event shows a garbled ''Sunday, May 3, 2026, 2:49 PM - 2:44 PM, 23 Hours 55 Minutes'' window; M uses the official meetings-list date 2026-05-02. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch (player shows ''connection problem'' in text view) - same metadata-verification method as wave 1''s ARRC row.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=324
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Education
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=327
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=327&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37910
+      captions: captions on the video
+      access: open
+    note: 'Senate Education verified meeting under this name in the 91st GA (chair Lynn Evans). Newest archived video: 2026-04-07 meeting (scheduled/actual 1:15-1:22 PM, 7 min); PowerBrowser page title ''Iowa State Legislature - Education'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch (player shows ''connection problem'' in text view).'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=327
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ethics
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=307
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=307&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37889
+      captions: captions on the video
+      access: open
+    note: 'Senate Ethics verified meeting under this name in the 91st GA (chair Lynn Evans per official site as of 2026-10-18). Newest archived video: 2026-03-31 meeting (scheduled/actual 12:29-12:49 PM, 20 min); PowerBrowser page title ''Iowa State Legislature - Ethics'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=307
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Government Oversight
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=588
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=588&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37219
+      captions: captions on the video
+      access: open
+    note: 'Senate Government Oversight verified meeting under this name in the 91st GA (chair Kerry Gruenhagen per official site as of 2026-10-18; note Wikipedia''s stale table lists Amy Sinclair, but the legislature''s own roster is authoritative). Committee held only ONE meeting in the 91st GA - 2025-01-14 (organizational: call to order, roll call, approve 2023 minutes, adopt committee rules, adjourn); its video is archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285 (scheduled/actual 10:30-10:34 AM, 4 min). Page title ''Iowa State Legislature - Government Oversight'' names state and committee. No stale flag: newest recording (2025-01-14) is after 2025-01-01. The youtube.png icon on the committee''s own meetings page appears to be a generic marker; the resolvable archived video is the Sliq link above. Player offers Audio/Video download and a CC toggle.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=588
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Health and Human Services
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=328
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=328&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37871
+      captions: captions on the video
+      access: open
+    note: 'Senate Health and Human Services verified meeting under this name in the 91st GA (chair Kara Warme). Newest archived video: 2026-03-25 meeting (scheduled/actual 9:47-10:22 AM, 34 min); PowerBrowser page title ''Iowa State Legislature - Health and Human Services'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=328
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Judiciary
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=697
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=697&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37995
+      captions: captions on the video
+      access: open
+    note: 'Senate Judiciary verified meeting under this name in the 91st GA (chair Jason Schultz). Newest archived video: 2026-05-01 meeting (scheduled/actual 11:58 AM-12:42 PM, 43 min); PowerBrowser page title ''Iowa State Legislature - Judiciary'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch. The HF 583 public-hearing YouTube video (sponsored by ''the Judiciary Committee'') is a House-bill hearing, not a Senate committee recording - excluded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=697
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Rules and Administration
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=700
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=700&ga=91
+    video:
+      status: none found
+      captions: could not tell
+      access: no video found
+    note: 'Senate Rules and Administration verified meeting under this name in the 91st GA (chair Mike Klimesh). No archived video found: its committee meetings page (meetingsListComm?groupID=700&ga=91) has NO Video column at all (Date|Location|Agenda|Minutes only), and the chamber standing-committees list shows no video icons for any of its 2025-2026 meetings (01/13/2025 Senate Well; 01/12/2026 Senate Well; 02/04/2026 and 03/09/2026 in RM 22 - all ''On Call''). Firm none-found: the committee meets on-call in RM 22/Senate Well and its meetings are not archived in the chamber''s Sliq video system. Marked none found on 12 Nov 2026 by Tocqueville Project hearing tools, from the research above: the committee''s meetings on legis.iowa.gov list agendas and minutes but no recording, and in 2026 only public hearings (on YouTube) and some interim meetings (in the Senate''s Harmony archive) were recorded.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=700
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: State Government
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=702
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=702&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37873
+      captions: captions on the video
+      access: open
+    note: 'Senate State Government verified meeting under this name in the 91st GA (chair Ken Rozenboom). Newest archived video: 2026-03-25 meeting (scheduled/actual 11:07-11:38 AM, 30 min); PowerBrowser page title ''Iowa State Legislature - State Government'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=702
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Technology
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=38073
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=38073&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37833
+      captions: captions on the video
+      access: open
+    note: 'Senate Technology verified meeting under this name in the 91st GA (chair Charlie McClintock). Newest archived video: 2026-03-17 meeting (scheduled/actual 9:47-11:14 AM, 1h27m); PowerBrowser page title ''Iowa State Legislature - Technology'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=38073
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Transportation
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=691
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=691&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37846
+      captions: captions on the video
+      access: open
+    note: 'Senate Transportation verified meeting under this name in the 91st GA (chair Dan Zumbach). Newest archived video: 2026-03-18 meeting (scheduled/actual 1:49-2:50 PM, 1h); PowerBrowser page title ''Iowa State Legislature - Transportation'' names state and committee. Archived in the chamber''s meetings-list archive on the legislature''s Sliq/Harmony tenant 00285. Player offers Audio/Video download and a CC toggle; live playback can''t be exercised in text fetch.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=691
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Veterans Affairs
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=628
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=628&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37864
+      captions: could not tell
+      access: open
+    note: 'Committee page lists ''Veterans Affairs (S)''. Meeting recordings live on the legislature''s Sliq/Harmony PowerBrowser (tenant 00285) — the legislature''s video archive; public hearings also post to the Iowa General Assembly YouTube channel. Newest listed meeting with video is 2026-03-24 (verified event page: ''Iowa State Legislature - Veterans Affairs'', 8 min). Note: the site''s own video link carries a stale date in the URL path (20210107) but the event ID resolves to the correct 2026-03-24 meeting.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=628
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Ways and Means
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=692
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=692&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg001-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV3/20261002/-1/38051
+      captions: could not tell
+      access: open
+    note: 'Committee page lists ''Ways and Means (S)''. Meeting recordings live on the legislature''s Sliq/Harmony PowerBrowser (tenant 00285); public hearings also post to the Iowa General Assembly YouTube channel. Newest listed meeting with video is 2026-10-02 (verified event page: ''Iowa State Legislature - Ways and Means'', 3h 42m).'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=692
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  - name: Workforce
+    still_meets: 'yes'
+    url: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=325
+    schedule: https://www.legis.iowa.gov/committees/meetings/meetingsListComm?groupID=325&ga=91
+    video:
+      platform: same as the chamber's archive
+      example: https://sg002-harmony.sliq.net/00285/Harmony/en/PowerBrowser/PowerBrowserV2/20210107/-1/37837
+      captions: could not tell
+      access: open
+    note: 'Committee page lists ''Workforce (S)''. Meeting recordings live on the legislature''s Sliq/Harmony PowerBrowser (tenant 00285); public hearings also post to the Iowa General Assembly YouTube channel. Newest listed meeting with video is 2026-03-17 (verified event page: ''Iowa State Legislature - Workforce'', 38 min). Note: the site''s own video link carries a stale date in the URL path (20210107) but the event ID resolves to the correct 2026-03-17 meeting.'
+    source: https://www.legis.iowa.gov/committees/committee?ga=91&groupID=325
+    checked: '2026-10-18'
+    by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+  source: https://www.legis.iowa.gov
+  checked: '2026-10-17'
+  by: 'earlier research: where each legislative chamber and committee posts video (Oct 2026)'
+agencies:
+- name: Iowa Utilities Commission (IUC), shown on rules.iowa.gov as the Utilities Division, agency 199
+  kind: utility commission
+  url: https://iuc.iowa.gov/
+  holds_meetings: 'yes'
+  calendar: https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
+  dockets_listed: 'yes'
+  meetings_video:
+    platform: YouTube
+    url: https://iub.iowa.gov/commission-activity/public-meeting-documents
+    example: https://www.youtube.com/watch?v=Gb0dk7uQ3mc
+    status: found
+  organized: one recording per meeting or hearing
+  youtube: https://www.youtube.com/@IowaUtilitiesCommission
+  feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCnWi2p0O8PA6xKhKoKWirrQ
+  captions: written transcript filed in the case docket
+  download: 'no'
+  archive_from: '2025-10-15'
+  live: https://www.youtube.com/@IowaUtilitiesCommission/streams
+  access: open
+  note: Monthly Commission public meetings are held in the IUC Hearing Room, 1375 E. Court Ave., Des Moines, livestreamed to YouTube and archived one video per month (recordings table goes back to 2025-10-15; channel also holds instructional webinars, e.g. 'Pipeline Permit Process & County Involvement' 2023-12-20). Meeting agendas cite docket numbers (e.g. Oct 15, 2025 agenda listed Docket No. NOI-2025-0001). The hearings section of the same page lists recent hearings with docket numbers and agenda PDFs only -- no hearing video links -- and states hearing transcripts are filed in the electronic filing system under the relevant docket number. The same commission issues the Iowa Code ch.
+  source: https://iuc.iowa.gov/
+  checked: '2026-10-17'
+  by: 'earlier research: where each utility commission posts meeting video (Oct 2026)'
+feeds:
+- for: bills
+  name: Iowa Legislature RSS feeds (legis.iowa.gov/subscribe/rss)
+  kind: official feed
+  carries: 'Five RSS feeds: newly filed bills (IowaBills.xml), newly filed amendments, standing committee meetings, appropriations subcommittee meetings and standing subcommittee meetings. The data.gov catalog also lists an Iowa floor votes dataset (CC0) on data.iowa.gov and an Iowa Legislation entry whose download link is only the search page; I did not open either.'
+  url: https://www.legis.iowa.gov/subscribe/rss
+  example: https://www.legis.iowa.gov/subscribe/rss/feeds/IowaBills.xml
+  kept_up: Feeds live 2026-10-14.
+  note: 2026-10-14 GET IowaBills.xml 200 application/xml; GET StandingCommMtgs.xml 200 application/xml.
+  source: https://www.legis.iowa.gov/subscribe/rss
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: legislative hearings
+  name: Iowa committee and subcommittee meeting RSS feeds
+  kind: official feed
+  carries: 'Three feeds: standing committee meetings, appropriations subcommittee meetings and standing subcommittee meetings, with dates and bills on the agenda.'
+  url: https://www.legis.iowa.gov/subscribe/rss
+  example: https://www.legis.iowa.gov/subscribe/rss/feeds/StandingCommMtgs.xml
+  kept_up: Feeds live 2026-10-14.
+  note: 2026-10-14 GET StandingCommMtgs.xml 200 application/xml.
+  source: https://www.legis.iowa.gov/subscribe/rss
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state agency rules
+  name: Iowa Administrative Code, one PDF per agency (legis.iowa.gov/docs/iac/agency)
+  kind: official bulk download
+  carries: One PDF per agency number (example agency 199, Utilities, 3.3 MB), an IAC index PDF, and a bulletin PDF each cycle.
+  url: https://www.legis.iowa.gov/law/administrativeRules
+  example: https://www.legis.iowa.gov/docs/iac/agency/199.pdf
+  kept_up: Bulletin dated 2026-10-14 on the landing page.
+  note: 2026-10-14 GET example_call returned 200 (application/pdf, 3343912 bytes)
+  source: https://www.legis.iowa.gov/law/administrativeRules
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state registers
+  name: Iowa Administrative Bulletin (Legislature) and rule-change email subscriptions
+  carries: Bulletin every other Wednesday; each issue has a page of documents and one PDF. The Legislature offers an email subscription to administrative rule changes by agency (including the Utilities Commission and the Environmental Protection Commission). Its RSS feeds cover only bills and committee meetings.
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: www.legis.iowa.gov: robots.txt allows this path.'
+  url: https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings
+  example: https://www.legis.iowa.gov/subscribe/agencyChanges
+  kept_up: Reachable 14 Oct 2026 (HTTP 200); no dated signal of updates beyond that
+  note: 2026-10-14 plain Python GET https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings returned 200 (41581 bytes). legis.iowa.gov/subscribe/rss lists five feeds, none for rules.
+  source: https://www.legis.iowa.gov/law/administrativeRules/bulletinSupplementListings
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: state statutes
+  name: Iowa Code 2026, one structured XML file per chapter (legis.iowa.gov ICC slim XML)
+  kind: official bulk download
+  carries: slim:Document XML with the chapter's section list, headnotes, nested body and history (example chapter 476, 420 KB); chapter lists come from /law/iowaCode/chapters?title=<roman>&year=2026; per-chapter PDF and RTF also exist.
+  url: https://www.legis.iowa.gov/law/iowaCode
+  example: https://www.legis.iowa.gov/docs/publications/ICC/2026/attachments/476_slim.xml
+  kept_up: Chapter 476 Last-Modified 2026-07-10; the 2025 path returned 404, so the year folder follows the edition.
+  note: 2026-10-14 GET example_call returned 200 (application/xml, 419949 bytes, Last-Modified Fri, 10 Jul 2026 15:50:01 GMT)
+  source: https://www.legis.iowa.gov/law/iowaCode
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+- for: utility commission dockets
+  name: Iowa Utilities Commission Electronic Filing System (EFS) and hearing calendar
+  kind: official feed
+  carries: EFS was redesigned on 18 Dec 2023. A guest's docket or filing search answers 401 (reader notes). Registered users can subscribe to dockets by email (since July 2024). The Commission keeps its public hearings, meetings and technical conferences in a public Google Calendar, which is the iCal file shown (about 1.2 MB, 1,147 events).
+  terms: 'Public record; no license, API terms or reuse terms found on the pages read. Robots check 14 Oct 2026: efs.iowa.gov: robots.txt disallows this path for all agents; calendar.google.com: robots.txt disallows this path for all agents.'
+  url: https://efs.iowa.gov/
+  example: https://calendar.google.com/calendar/ical/iowa.gov_1qaeij61ffpcpcq7shfl9v5d3o%40group.calendar.google.com/public/basic.ics
+  kept_up: Calendar is live (1,147 events)
+  note: 2026-10-14 plain Python GET https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar returned 200 (155142 bytes). GET of the iCal address returned 200 text/calendar, 1,248,218 bytes.
+  source: https://efs.iowa.gov/
+  checked: '2026-10-14'
+  by: 'earlier research: official data services and bulk files (Oct 2026)'
+updated: '2026-11-12'

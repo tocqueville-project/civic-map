@@ -1,0 +1,70 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ky/place-2148006
+name: Louisville/Jefferson County
+kind: consolidated government
+state: KY
+county_id: us-ky/county-21111
+census:
+  geoid: '2148006'
+  cog_id: '165866'
+  gnis: 01967434
+  census_name: Louisville/Jefferson County metro government (balance)
+  cog_name: METRO GOVERNMENT OF LOUISVILLE-JEFFERSON COUNTY
+  lsad: '00'
+  funcstat: F
+  population: 641962
+  population_year: 2025
+  lat: 38.165376
+  lon: -85.647377
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.louisvilleky.gov
+  source: http://www.louisvilleky.gov
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'yes'
+  how_sure: unverified
+  quote: LAND USE ORDINANCE. An official action of the Metro Council which is a regulation of a general and permanent nature relating to the use and development of land within Jefferson County. It is enforceable as a local law and includes any provision of the Code of Ordinances which embodies all or part of an ordinance.
+  source: https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-16283
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+  note: Earlier research recorded this answer without a page that can be cited. Confirm it from the county's own pages and record the page and its words.
+codes:
+- what: other
+  url: https://louisvilleky.gov/government/planning-design/land-development-code
+  host: own site
+  source: https://louisvilleky.gov/government/planning-design/land-development-code
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning research (14 Oct 2026)'
+boards:
+- name: Louisville Metro Council
+  kind: governing
+  url: https://louisville.legistar.com/Calendar.aspx
+  source: https://louisville.legistar.com/Calendar.aspx
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+agendas:
+  url: https://louisville.legistar.com/Calendar.aspx
+  platform: Legistar
+  source: https://louisville.legistar.com/Calendar.aspx
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  url: https://www.youtube.com/@LouisvilleMetroTV
+  platform: YouTube
+  status: found
+  access: open
+  source: https://www.youtube.com/@LouisvilleMetroTV
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: 'Board: county YouTube channel; Newest recording seen: 2026-10-17'
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

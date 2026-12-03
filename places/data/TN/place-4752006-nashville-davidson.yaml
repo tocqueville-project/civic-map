@@ -1,0 +1,76 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-tn/place-4752006
+name: Nashville-Davidson
+kind: consolidated government
+state: TN
+county_id: us-tn/county-47037
+census:
+  geoid: '4752006'
+  cog_id: '175728'
+  gnis: 02405092
+  census_name: Nashville-Davidson metropolitan government (balance)
+  cog_name: METROPOLITAN GOVERNMENT OF NASHVILLE-DAVIDSON COUNTY
+  lsad: '00'
+  funcstat: F
+  population: 721074
+  population_year: 2025
+  lat: 36.172178
+  lon: -86.784602
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.nashville.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: 'yes'
+  how_sure: confirmed
+  quote: An ordinance to amend Title 17 of the Metropolitan Code of Laws, the Zoning Ordinance of The Metropolitan Government of Nashville and Davidson County, by changing from IWD to ORI zoning for properties located at 502 Lester Avenue and 406 Woodycrest Avenue
+  source: https://nashville.legistar.com/LegislationDetail.aspx?ID=7108410&GUID=5B034C72-6A9A-42FF-B1C9-5B02C9FA453A
+  checked: '2026-10-15'
+  by: 'earlier research: county zoning map (Oct 2026)'
+codes:
+- what: code of ordinances
+  url: https://library.municode.com/tn/metro_government_of_nashville_and_davidson_county/codes/code_of_ordinances?nodeId=THCH_PTICHMEGONADACOTE_CH6DELA_S8.602FU
+  host: municode
+  source: https://library.municode.com/tn/metro_government_of_nashville_and_davidson_county/codes/code_of_ordinances?nodeId=THCH_PTICHMEGONADACOTE_CH6DELA_S8.602FU
+  checked: '2026-10-14'
+  by: 'earlier research: county zoning research (14 Oct 2026)'
+boards:
+- name: Metropolitan Council of Nashville & Davidson County
+  kind: governing
+  url: https://nashville.legistar.com/Calendar.aspx
+  source: https://nashville.legistar.com/Calendar.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+- name: Planning or zoning board
+  kind: planning
+  url: https://nashville.legistar.com/DepartmentDetail.aspx?ID=41950&GUID=930D4DD9-5EA7-4FD8-A9BC-65F63FADFFF6&Search=
+  source: https://nashville.legistar.com/DepartmentDetail.aspx?ID=41950&GUID=930D4DD9-5EA7-4FD8-A9BC-65F63FADFFF6&Search=
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+  note: Its name was not recorded; its agendas are at this page.
+agendas:
+  url: https://nashville.legistar.com/Calendar.aspx
+  platform: Legistar
+  source: https://nashville.legistar.com/Calendar.aspx
+  checked: '2026-10-14'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  url: https://www.youtube.com/@MetroNashvilleNetwork/videos
+  platform: YouTube
+  status: found
+  access: open
+  source: https://nashville.legistar.com/
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: 'Newest recording seen: 2026-10-17'
+saved:
+  code: false
+  meetings: 4800
+  transcripts: 4301
+updated: '2026-11-12'

@@ -1,0 +1,66 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-ct/cousub-0914058300
+name: Town of Oxford
+kind: town
+state: CT
+county_id: us-ct/county-09140
+census:
+  geoid: 0914058300
+  cog_id: '101730'
+  gnis: 00213486
+  census_name: Oxford town
+  cog_name: TOWN OF OXFORD
+  funcstat: A
+  population: 13311
+  population_year: 2025
+  lat: 41.444033
+  lon: -73.148235
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_cousubs_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.oxfordct.gov
+  source: https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-09-24'
+  by: Census Bureau, 2026 Government Units Listing
+zoning:
+  answer: unknown
+codes: []
+boards:
+- name: Board of Selectmen
+  kind: governing
+  url: https://www.oxford-ct.gov/AgendaCenter
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 46 meetings of this body.
+- name: Planning and Zoning Commission
+  kind: planning
+  url: https://www.oxford-ct.gov/AgendaCenter
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 64 meetings of this body.
+- name: Zoning Board of Appeals
+  kind: zoning
+  url: https://www.oxford-ct.gov/AgendaCenter
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown holds 4 meetings of this body.
+agendas:
+  url: https://www.oxford-ct.gov/AgendaCenter
+  platform: CivicPlus Agenda Center
+  access: open
+  source: https://huggingface.co/datasets/jazzypajamas/mytown-local-gov-meetings
+  checked: '2026-11-12'
+  by: MyTown (mytown.theboringparts.com), CC BY 4.0, release of 2026-11-12
+  note: MyTown reads this government's meetings from this page (505 so far, the newest dated 2026-10-20). Confirm from the government's own website that it links here.
+video: {}
+saved:
+  code: false
+  meetings: 505
+  transcripts: 0
+updated: '2026-11-12'

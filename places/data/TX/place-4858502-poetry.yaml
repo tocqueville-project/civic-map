@@ -1,0 +1,37 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-tx/place-4858502
+name: Poetry
+kind: town
+state: TX
+county_id: us-tx/county-48231
+counties:
+- us-tx/county-48231
+- us-tx/county-48257
+census:
+  geoid: '4858502'
+  cog_id:
+  gnis: 02830614
+  census_name: Poetry town
+  lsad: '43'
+  funcstat: A
+  population: 1542
+  population_year: 2025
+  lat: 32.862161
+  lon: -96.277992
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+zoning:
+  answer: unknown
+codes: []
+boards: []
+agendas: {}
+video: {}
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+notes:
+- The 2026 Gazetteer lists this as an active incorporated place; the Census Bureau's 2026 Government Units Listing does not list it yet.
+updated: '2026-11-12'

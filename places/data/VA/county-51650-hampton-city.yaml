@@ -1,0 +1,24 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-va/county-51650
+name: Hampton city
+kind: county
+state: VA
+county_id:
+has_government: false
+governed_by: us-va/place-5135000
+census:
+  geoid: '51650'
+  cog_id:
+  gnis: 01498554
+  census_name: Hampton city
+  population: 137315
+  population_year: 2025
+  lat: 37.047961
+  lon: -76.297293
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  checked: '2026-10-21'
+notes:
+- This county has no separate county government; the government recorded in us-va/place-5135000 governs it. Fill in that file instead.
+updated: '2026-11-12'

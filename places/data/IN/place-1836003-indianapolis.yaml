@@ -1,0 +1,70 @@
+# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+id: us-in/place-1836003
+name: Indianapolis
+kind: city
+state: IN
+county_id: us-in/county-18097
+census:
+  geoid: '1836003'
+  cog_id: '207957'
+  gnis: 02395424
+  census_name: Indianapolis city (balance)
+  cog_name: CITY OF INDIANAPOLIS
+  lsad: '00'
+  funcstat: F
+  population: 901116
+  population_year: 2025
+  lat: 39.776664
+  lon: -86.145935
+  sources:
+  - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+  - https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv
+  - https://www2.census.gov/programs-surveys/gus/datasets/2026/gov_units_2026.zip
+  checked: '2026-10-21'
+website:
+  url: http://www.indy.gov/eGov/County
+  source: http://www.indy.gov/eGov/County
+  checked: '2026-10-01'
+  by: 'earlier research: county zoning map (Oct 2026)'
+zoning:
+  answer: 'yes'
+  how_sure: likely
+  source: 'earlier research: Indiana county read, 1 Oct 2026 (rechecked 8 Oct)'
+  checked: '2026-10-01'
+  by: 'earlier research: county zoning map (Oct 2026)'
+  note: Earlier research read the county's own ordinance but kept no web address; add the page.
+codes: []
+boards:
+- name: Indianapolis-Marion County City-County Council
+  kind: governing
+  url: https://www.indy.gov/agency/city-county-council
+  source: https://www.indy.gov/agency/city-county-council
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+- name: Planning or zoning board
+  kind: planning
+  url: https://indianapolis-in.municodemeetings.com/
+  source: https://indianapolis-in.municodemeetings.com/
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+  note: Its name was not recorded; its agendas are at this page.
+agendas:
+  url: https://www.indy.gov/agency/city-county-council
+  platform: own site
+  source: https://www.indy.gov/agency/city-county-council
+  checked: '2026-10-13'
+  by: 'earlier research: county agenda pages (Oct 2026)'
+video:
+  url: https://indianapolis.granicus.com/ViewPublisher.php?view_id=3
+  platform: Granicus
+  status: found
+  access: open
+  source: https://www.indy.gov/activity/watch-previously-recorded-programs
+  checked: '2026-10-17'
+  by: 'earlier research: county video check (17 Oct 2026)'
+  note: 'Newest recording seen: 2026-10-05'
+saved:
+  code: false
+  meetings: 0
+  transcripts: 0
+updated: '2026-11-12'

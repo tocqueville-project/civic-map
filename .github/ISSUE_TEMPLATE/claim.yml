@@ -1,0 +1,30 @@
+name: Claim a county or a batch
+description: Say what you are working on, so two people do not map the same places.
+title: "Claim: "
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Claim a county (or a batch from a task file) before you start, and close this issue when you hand it back
+        or give it up. Claims older than two weeks with no hand-back may be taken by someone else.
+  - type: input
+    id: state
+    attributes:
+      label: State
+      placeholder: Indiana
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: County or batch
+      description: A county's name, or the title of your task file.
+      placeholder: Hamilton County
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: What you will map
+      description: For example "codes and meeting video for every city and town".
