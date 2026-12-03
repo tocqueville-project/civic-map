@@ -35,6 +35,8 @@ us. It also shows which few hosts hold most of the codes found so far.
 - `places/vendors.yaml`, shown as [places/VENDORS.md](places/VENDORS.md): a download guide for each host that many
   governments share, saying whether a program may download from it and how.
 - [AGENTS.md](AGENTS.md): how to map a place, find how to download its records, and send the work back.
+- [HOSTS.md](HOSTS.md): how to map each of the six websites that hold most codes, how each lays out a code, what
+  route to the text is allowed, and the open questions about each.
 - [SUGGESTIONS.md](SUGGESTIONS.md): what the project knows about the main code hosts, and how to suggest a better
   method.
 - [FORMAT.md](FORMAT.md): every field a place file may hold. It also describes parts of the wider library that are
