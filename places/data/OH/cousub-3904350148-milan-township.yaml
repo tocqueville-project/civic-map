@@ -24,7 +24,14 @@ census:
   checked: '2026-10-21'
 zoning:
   answer: unknown
-codes: []
+codes:
+- what: code of ordinances
+  url: https://codelibrary.amlegal.com/codes/milan/latest/overview
+  host: american legal
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-12-03'
+  by: publisher client list (General Code source library, saved 3 Dec 2026)
+  note: Taken from General Code's public source library list, which names this government and its county and links to its code on American Legal Publishing's Code Library. Matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
 boards: []
 agendas: {}
 video: {}

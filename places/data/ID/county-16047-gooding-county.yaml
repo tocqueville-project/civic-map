@@ -33,7 +33,14 @@ zoning:
   checked: '2026-10-11'
   by: 'earlier research: county zoning map (Oct 2026)'
   note: Earlier research found this answer in a published listing, not in the county's own words. Confirm it from the county's own pages and record the page and its words.
-codes: []
+codes:
+- what: code of ordinances
+  url: https://codelibrary.amlegal.com/codes/goodingid/latest/overview
+  host: american legal
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-12-03'
+  by: publisher client list (General Code source library, saved 3 Dec 2026)
+  note: Taken from General Code's public source library list, which names this government and its county and links to its code on American Legal Publishing's Code Library. Matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
 boards:
 - name: Board of County Commissioners
   kind: governing

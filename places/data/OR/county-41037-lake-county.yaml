@@ -41,6 +41,13 @@ codes:
   checked: '2026-10-13'
   by: 'earlier research: code catalog (13 Oct 2026)'
   note: Taken from the code catalog of 13 Oct 2026, which carried this address from earlier county research as where the county's code is published. Confirm it from the county's own website and replace the source with the page there that links to the code.
+- what: code of ordinances
+  url: https://lake.county.codes
+  host: other
+  source: https://www.generalcode.com/source-library/?state=NY
+  checked: '2026-12-03'
+  by: publisher client list (General Code source library, saved 3 Dec 2026)
+  note: Taken from General Code's public source library list, which names this government and its county and links to its code on another General Code site. Matched to this file by state, name, kind of government and county. The source is the publisher's list (it shows every state's codes), not the government's own page. Confirm it from the government's own website and replace the source with the page there that links to the code.
 boards:
 - name: Lake County Board of Commissioners
   kind: governing
