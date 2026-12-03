@@ -25,6 +25,9 @@ Later on 3 December 2026, after the publisher list described below was added, th
 
 The first three hosts hold 93 percent of the codes found so far. A few governments have codes on two hosts, so the
 rows add up to more than 8,737. The steps for each host are in [places/VENDORS.md](places/VENDORS.md).
+[HOSTS.md](HOSTS.md) takes each of the six hosts in turn: how to find every government it serves, how a code is
+laid out on it, what route to the text is allowed, what the library would need to build, and which to do first. Its
+numbered open questions are a good place to start.
 
 ## What the publishers' own lists have given so far
 
