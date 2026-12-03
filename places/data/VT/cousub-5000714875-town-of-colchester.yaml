@@ -1,4 +1,4 @@
-# Tocqueville place file, format 1. How to fill it in: tocqueville/AGENTS.md
+# Tocqueville place file, format 1. How to fill it in: AGENTS.md
 id: us-vt/cousub-5000714875
 name: Town of Colchester
 kind: town
@@ -29,7 +29,44 @@ website:
   by: Census Bureau, 2026 Government Units Listing
 zoning:
   answer: unknown
-codes: []
+codes:
+- what: code of ordinances
+  url: https://clerkshq.com/Colchester-vt
+  host: other
+  source: https://www.colchestervt.gov/157/Regulations
+  checked: '2026-12-03'
+  by: github:ericwp1989-dev, with an AI assistant
+  note: The host is ClerkBase (clerkshq.com). The town's link, https://clerkshq.com/default.ashx?clientsite=Colchester-vt, forwards to this address. The same ClerkBase site also carries the charter, ordinances pending codification and the Development Regulations.
+  get:
+    how: web pages
+    steps:
+    - Fetch https://clerkshq.com/toc/Colchester-vt?path=Colchester_Code, (the comma is part of the address). It returns the code's table of contents as a plain HTML list.
+    - Each list link's href is one chapter as a plain HTML page, for example /Content/Colchester-vt/books/code/Colchc01.htm. Fetch each one from https://clerkshq.com.
+    - A link that carries a data-toc-url attribute has parts below it. Fetch that address the same way to list them.
+    - No sign in, no human check and no robots file (robots.txt answered 404) on 2026-12-03. Pause between pages.
+    formats:
+    - html
+    sample: https://clerkshq.com/Content/Colchester-vt/books/code/Colchc01.htm
+    tried: '2026-12-03'
+    by: github:ericwp1989-dev, with an AI assistant
+- what: land development code
+  url: https://www.colchestervt.gov/DocumentCenter/View/12007/S49-Complete-Final
+  host: own site
+  source: https://www.colchestervt.gov/157/Regulations
+  checked: '2026-12-03'
+  by: github:ericwp1989-dev, with an AI assistant
+  note: The document is titled Development Regulations, Supplement 49, effective May 5, 2026. It holds the zoning districts and the subdivision rules in one file. The address changes with each supplement, so read the newest link from the source page.
+  get:
+    how: whole file
+    steps:
+    - Open https://www.colchestervt.gov/157/Regulations and read the link named Development Regulations Supplement, which points to /DocumentCenter/View/<number>/<name>.
+    - Fetch that address. It returns the whole regulations as one PDF with a text layer (315 pages, about 9 MB).
+    - The site's robots rules allow general visitors on /DocumentCenter, but they turn away named AI training crawlers (ClaudeBot, GPTBot, CCBot and others) and state ai-train=no. The project owner should read them before any bulk use.
+    formats:
+    - pdf
+    sample: https://www.colchestervt.gov/DocumentCenter/View/12007/S49-Complete-Final
+    tried: '2026-12-03'
+    by: github:ericwp1989-dev, with an AI assistant
 boards: []
 agendas: {}
 video: {}
@@ -37,4 +74,4 @@ saved:
   code: false
   meetings: 0
   transcripts: 0
-updated: '2026-11-12'
+updated: '2026-12-03'
